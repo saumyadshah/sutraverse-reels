@@ -35,3 +35,7 @@ chat v3 (cold open), FX-layer motion Reels, official-artwork film posts, events 
 | Rani ki Vav ₹100 note (day 1) | 122 | 61.5 | 16.1 | 0 | 0 | 0 |
 | Chaniya choli chat v2 (day 1) | 117 | 54.6 | 29.2 | 0 | 0 | 0 |
 Account 22–28 Nov: 3,792 views, 3,269 reached, 4 followers. Lessons for w/c 30 Nov: timely cinema + official poster + named person; "it's design / it's wrong" reveal hooks; 25–30 s; no chat, no swipe carousels.
+- 2026-11-29 19:30 · Laalo ₹50 lakh → ₹100 crore · brand v1.1 cinema · number-paradox hook · 36 s · skip 46.4% · watched 32.7% · 0/0/0 · 171 plays (day 1, posted late)
+- 2026-11-29 10:00 · Undhiyu Surti vs Kathiyawadi · brand v1.1 food · rivalry/colour hook · 30 s · skip 74.8% · watched 22.3% · 0/0/0 · 118 plays
+- 2026-11-28 19:30 · Manthan / Amul · brand v1.1 cinema · "producer was 5 lakh farmers" reveal · 36 s · skip 68.9% · watched 17.8% · 1/1/0 · 426 plays
+- Lesson (29 Nov PREP): the number-paradox hook (Laalo) gave the best skip rate yet (46%) and watch % (33%); the food-rivalry hook skipped 75%. Applied to 30 Nov 10:00: hook = a superlative + paradox ("world's oldest signboard? In Kutch, and nobody can read it"), with the signs popping in on frame two.

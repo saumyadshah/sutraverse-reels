@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  4.81,
+  9.69,
+  13.72,
+  19.2,
+  23.13,
+  27.91
+ ],
+ "ends": [
+  4.81,
+  9.69,
+  13.72,
+  19.2,
+  23.13,
+  27.91,
+  32.99
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s1.wav",
+   "at": -0.14,
+   "on": 0.2,
+   "off": 4.65
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s2.wav",
+   "at": 4.64,
+   "on": 0.35000000000000003,
+   "off": 4.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s3.wav",
+   "at": 9.47,
+   "on": 0.4,
+   "off": 3.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s4.wav",
+   "at": 13.35,
+   "on": 0.55,
+   "off": 5.550000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s5.wav",
+   "at": 18.93,
+   "on": 0.45,
+   "off": 3.9000000000000004
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s6.wav",
+   "at": 22.96,
+   "on": 0.35000000000000003,
+   "off": 4.65
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1000-dholavira-signboard/vo_fast_1.06/s7.wav",
+   "at": 27.69,
+   "on": 0.4,
+   "off": 4.4
+  }
+ ]
+}
