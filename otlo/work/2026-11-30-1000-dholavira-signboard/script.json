@@ -1,0 +1,187 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.06,
+ "images": [
+  {
+   "id": "board",
+   "source": "commons",
+   "query": "Ten Indus Scripts Dholavira",
+   "min_width": 700
+  },
+  {
+   "id": "board",
+   "source": "commons",
+   "query": "Dholavira signboard",
+   "min_width": 700
+  },
+  {
+   "id": "board2",
+   "source": "commons",
+   "query": "Dholavira inscription",
+   "min_width": 700
+  },
+  {
+   "id": "site1",
+   "source": "commons",
+   "query": "Dholavira",
+   "min_width": 1200
+  },
+  {
+   "id": "site2",
+   "source": "commons",
+   "query": "Dholavira",
+   "min_width": 1200
+  },
+  {
+   "id": "site3",
+   "source": "commons",
+   "query": "Dholavira",
+   "min_width": 1200
+  },
+  {
+   "id": "site4",
+   "source": "commons",
+   "query": "Dholavira Harappan",
+   "min_width": 1000
+  },
+  {
+   "id": "gate",
+   "source": "commons",
+   "query": "Dholavira north gate",
+   "min_width": 900
+  },
+  {
+   "id": "citadel",
+   "source": "commons",
+   "query": "Dholavira citadel",
+   "min_width": 1000
+  },
+  {
+   "id": "reservoir",
+   "source": "commons",
+   "query": "Dholavira reservoir",
+   "min_width": 1000
+  },
+  {
+   "id": "rann",
+   "source": "commons",
+   "query": "Rann of Kutch",
+   "min_width": 1200
+  },
+  {
+   "id": "rann2",
+   "source": "commons",
+   "query": "Great Rann of Kutch white desert",
+   "min_width": 1200
+  },
+  {
+   "id": "khadir",
+   "source": "commons",
+   "query": "Khadir Bet",
+   "min_width": 800
+  },
+  {
+   "id": "seal",
+   "source": "commons",
+   "query": "Indus script seal",
+   "min_width": 700
+  },
+  {
+   "id": "seal2",
+   "source": "commons",
+   "query": "Indus seal National Museum",
+   "min_width": 700
+  },
+  {
+   "id": "logo_asi",
+   "source": "wiki_logo",
+   "page": "Archaeological Survey of India"
+  },
+  {
+   "id": "logo_unesco",
+   "source": "wiki_logo",
+   "page": "UNESCO"
+  },
+  {
+   "id": "logo_whc",
+   "source": "wiki_logo",
+   "page": "World Heritage Site"
+  }
+ ],
+ "thumb": {
+  "chip_gu": "ઓટલો · એ કેમ?",
+  "chip_en": "OTLO Explains",
+  "gu": "સૌથી જૂનું સાઇનબોર્ડ",
+  "en": "And nobody can read it.",
+  "ribbon_gu": "ધોળાવીરા, કચ્છ",
+  "ribbon_en": "",
+  "art_t": 2.6,
+  "art_clip": [
+   80,
+   700,
+   920,
+   720
+  ]
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "દુનિયાનું સૌથી જૂનું સાઇનબોર્ડ? કચ્છમાં! ને કોઈ વાંચી ન શકે.",
+   "en": [
+    "The world's oldest signboard?",
+    "It's in Kutch! And nobody can read it."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "આ છે ધોળાવીરા, કચ્છના રણમાં ખડીર બેટ પર, લગભગ પાંચ હજાર વર્ષ જૂનું શહેર.",
+   "en": [
+    "This is Dholavira, on Khadir island, Rann of Kutch:",
+    "a city about 5,000 years old."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "નેવુંના દાયકામાં, ઉત્તર દરવાજે ખોદકામ ચાલતું હતું, ને માટીમાં સફેદ ચમક દેખાઈ!",
+   "en": [
+    "In the 1990s, digging at the north gate,",
+    "archaeologists saw a white glint in the soil!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "જિપ્સમના દસ મોટા અક્ષર, દરેક આશરે છત્રીસ સેન્ટિમીટરનો. બોર્ડ લગભગ ત્રણ મીટર!",
+   "en": [
+    "Ten big signs made of gypsum, each about 36 cm.",
+    "The board: nearly three metres!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "લાકડું ઊંધું પડીને સડી ગયું, પણ અક્ષરો એ જ ક્રમમાં માટીમાં સચવાઈ રહ્યા.",
+   "en": [
+    "The wooden board fell face down and rotted away,",
+    "but the signs stayed in the soil, in order."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પણ લખ્યું શું છે? કોઈ નથી જાણતું. સિંધુ લિપિ હજુ ઉકેલાઈ જ નથી!",
+   "en": [
+    "But what does it say? Nobody knows.",
+    "The Indus script is still undeciphered!"
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "આ શિયાળે કચ્છ જાઓ, તો ધોળાવીરા જરૂર જોજો. કોને મોકલશો? પૂરી વાત કેપ્શનમાં.",
+   "en": [
+    "Going to Kutch this winter? Don't miss Dholavira.",
+    "Who will you send this to? More in the caption."
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
