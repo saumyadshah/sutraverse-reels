@@ -4,24 +4,6 @@
  "speed": 1.06,
  "images": [
   {
-   "id": "board",
-   "source": "commons",
-   "query": "Ten Indus Scripts Dholavira",
-   "min_width": 700
-  },
-  {
-   "id": "board",
-   "source": "commons",
-   "query": "Dholavira signboard",
-   "min_width": 700
-  },
-  {
-   "id": "board2",
-   "source": "commons",
-   "query": "Dholavira inscription",
-   "min_width": 700
-  },
-  {
    "id": "site1",
    "source": "commons",
    "query": "Dholavira",
@@ -44,12 +26,6 @@
    "source": "commons",
    "query": "Dholavira Harappan",
    "min_width": 1000
-  },
-  {
-   "id": "gate",
-   "source": "commons",
-   "query": "Dholavira north gate",
-   "min_width": 900
   },
   {
    "id": "citadel",
@@ -107,6 +83,18 @@
    "id": "logo_whc",
    "source": "wiki_logo",
    "page": "World Heritage Site"
+  },
+  {
+   "id": "signs",
+   "source": "commons",
+   "query": "Ten Indus Scripts discovered near the northern gateway of the Dholavira citadel",
+   "min_width": 400
+  },
+  {
+   "id": "signs",
+   "source": "commons",
+   "query": "Dholavira Indus Scripts northern gateway",
+   "min_width": 400
   }
  ],
  "thumb": {
@@ -135,39 +123,39 @@
   },
   {
    "id": "s2",
-   "gu": "આ છે ધોળાવીરા, કચ્છના રણમાં ખડીર બેટ પર, લગભગ પાંચ હજાર વર્ષ જૂનું શહેર.",
+   "gu": "આ છે ધોળાવીરા: કચ્છના રણમાં, લગભગ પાંચ હજાર વર્ષ જૂનું શહેર.",
    "en": [
-    "This is Dholavira, on Khadir island, Rann of Kutch:",
+    "This is Dholavira, in the Rann of Kutch:",
     "a city about 5,000 years old."
    ]
   },
   {
    "id": "s3",
-   "gu": "નેવુંના દાયકામાં, ઉત્તર દરવાજે ખોદકામ ચાલતું હતું, ને માટીમાં સફેદ ચમક દેખાઈ!",
+   "gu": "નેવુંના દાયકામાં, ઉત્તર દરવાજે ખોદકામમાં સફેદ ચમક દેખાઈ!",
    "en": [
     "In the 1990s, digging at the north gate,",
-    "archaeologists saw a white glint in the soil!"
+    "they saw a white glint in the soil!"
    ]
   },
   {
    "id": "s4",
-   "gu": "જિપ્સમના દસ મોટા અક્ષર, દરેક આશરે છત્રીસ સેન્ટિમીટરનો. બોર્ડ લગભગ ત્રણ મીટર!",
+   "gu": "જિપ્સમના દસ મોટા અક્ષર. આખું બોર્ડ, લગભગ ત્રણ મીટર લાંબું!",
    "en": [
-    "Ten big signs made of gypsum, each about 36 cm.",
-    "The board: nearly three metres!"
+    "Ten big signs made of gypsum.",
+    "The whole board: nearly three metres long!"
    ]
   },
   {
    "id": "s5",
-   "gu": "લાકડું ઊંધું પડીને સડી ગયું, પણ અક્ષરો એ જ ક્રમમાં માટીમાં સચવાઈ રહ્યા.",
+   "gu": "લાકડું ઊંધું પડીને સડી ગયું, પણ અક્ષરો એ જ ક્રમમાં રહ્યા.",
    "en": [
-    "The wooden board fell face down and rotted away,",
-    "but the signs stayed in the soil, in order."
+    "The wooden board fell face down and rotted,",
+    "but the signs stayed, in the same order."
    ]
   },
   {
    "id": "s6",
-   "gu": "પણ લખ્યું શું છે? કોઈ નથી જાણતું. સિંધુ લિપિ હજુ ઉકેલાઈ જ નથી!",
+   "gu": "પણ લખ્યું શું છે? કોઈ નથી જાણતું. સિંધુ લિપિ હજુ ઉકેલાઈ નથી!",
    "en": [
     "But what does it say? Nobody knows.",
     "The Indus script is still undeciphered!"
@@ -175,10 +163,10 @@
   },
   {
    "id": "s7",
-   "gu": "આ શિયાળે કચ્છ જાઓ, તો ધોળાવીરા જરૂર જોજો. કોને મોકલશો? પૂરી વાત કેપ્શનમાં.",
+   "gu": "આ શિયાળે કચ્છ જાઓ, તો ધોળાવીરા જોજો! પૂરી વાત કેપ્શનમાં.",
    "en": [
-    "Going to Kutch this winter? Don't miss Dholavira.",
-    "Who will you send this to? More in the caption."
+    "Going to Kutch this winter? See Dholavira!",
+    "Full story in the caption."
    ]
   }
  ],
