@@ -302,7 +302,7 @@ Not sponsored.                              (when the subject could look promoti
 
 #<EXACTLY 5 hashtags, last one always #Otlo>
 ```
-- **Detail**: aim for 1,300–2,000 characters in total. Every added fact needs two sources, like the Reel.
+- **Detail**: aim for 1,600–2,100 characters in total. **Hard limit 2,200 (Instagram rejects longer); check with `python3 -c "print(len(open('caption.txt').read()))"` and trim prose or keywords, never sources.** Every added fact needs two sources, like the Reel.
 - **Sources and credits**: one per line, a `* ` bullet each, never several on one line.
 - **Tags**: from `otlo/handles.md` or verified with `vidiq_ig_profile` only; never guess a handle.
 - **Exactly 5 hashtags (Saumya's rule).** Keywords block in square brackets above them.
