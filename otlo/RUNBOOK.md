@@ -327,6 +327,12 @@ is usually "Save it" or "Send it to the family group".
   containerId every ~10 s until `PUBLISHED`; write `permalink` into the ready file. Stop on errors; never start a
   second container for the same post. If access expired, log "RECONNECT NEEDED".
 
+### 8-CATCH-UP. No missed slots (Saumya, 29 Nov 2026)
+- Catch-up runs fire at 10:25 and 19:55 IST. If the slot's ready file has no permalink, they publish it late
+  (continuing an existing container, never a second one) and record "posted late". If they still can't, they email
+  Saumya "OTLO ACTION NEEDED" with the failed step. A PUBLISH run that is blocked must log the exact step and push,
+  so the catch-up can finish it.
+
 ### 9. Record (PUBLISH runs; PREP runs record Ready)
 - Calendar: Status → `Posted` (or `Skipped`), and append the permalink (or the reason) to column G.
 - Append to `otlo/logs/<YYYY-MM-DD>.md`: slot, row, POSTED/SKIPPED, permalink, sources, QA numbers, anything odd.
