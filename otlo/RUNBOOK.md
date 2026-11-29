@@ -341,6 +341,12 @@ Not sponsored.                              (when the subject could look promoti
   containerId every ~10 s until `PUBLISHED`; write `permalink` into the ready file. Stop on errors; never start a
   second container for the same post. If access expired, log "RECONNECT NEEDED".
 
+### 8-CONNECTION. Instagram connection check (every PREP run, first thing; Saumya, 29 Nov 2026)
+- Call `vidiq_social_account_list` (platform INSTAGRAM). If account 29167885212872260 has `canPublish` false or
+  `connectionActive` false, start the run's final reply with "OTLO ACTION NEEDED: reconnect Instagram in vidIQ"
+  (open the chat and ask to reconnect, or app.vidiq.com), then carry on preparing the post. Meta access can expire;
+  only Saumya can renew it.
+
 ### 8-CATCH-UP. No missed slots (Saumya, 29 Nov 2026)
 - Catch-up runs fire at 10:25 and 19:55 IST. If the slot's ready file has no permalink, they publish it late
   (continuing an existing container, never a second one) and record "posted late". If they still can't, they email
