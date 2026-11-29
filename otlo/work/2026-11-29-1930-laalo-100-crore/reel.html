@@ -1,0 +1,99 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO feature: Laalo, one year after ₹100 crore (brand standard v1.1, 29 Nov 2026). Structure modelled on 2026-11-28-amul-manthan-v2. -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/brand.css">
+<style>
+.chart{position:absolute;left:96px;top:720px;width:800px;height:560px;z-index:3}
+.chart .base{position:absolute;left:0;right:0;top:470px;height:5px;background:#1B2A4A;border-radius:3px}
+.chart .bar{position:absolute;bottom:90px;width:120px;background:#1B2A4A;border-radius:6px 6px 0 0;transform-origin:50% 100%}
+.chart .bar.big{background:#B8322A}
+.chart .v{position:absolute;width:170px;text-align:center;font-family:'Fraunces',serif;font-weight:800;font-size:42px;color:#1B2A4A}
+.chart .v.big{color:#B8322A;font-size:56px}
+.chart .wk{position:absolute;top:484px;width:170px;text-align:center;font:700 22px/1.25 'Fira Sans',sans-serif;letter-spacing:3px;text-transform:uppercase;color:#6B6457}
+.eqrow{position:absolute;left:96px;right:170px;z-index:3;display:flex;align-items:baseline;gap:22px}
+.vs{position:absolute;left:470px;top:880px;z-index:6;font-family:'Fraunces',serif;font-weight:900;font-size:96px;color:#B8322A;font-style:italic}
+.rbar{position:absolute;left:96px;height:46px;border-radius:0 8px 8px 0;transform-origin:0 50%;z-index:3}
+.rlab{position:absolute;left:96px;z-index:3;font:700 24px 'Fira Sans',sans-serif;letter-spacing:4px;text-transform:uppercase;color:#6B6457}
+.arrow{position:absolute;z-index:3;font-family:'Fraunces',serif;font-weight:800;color:#D9A441}
+.cue{font:600 34px 'Fira Sans','Anek Gujarati',sans-serif;color:#E3A21A;margin-top:26px}
+</style></head><body class="otlo">
+<div id="stage">
+
+<!-- S1 HOOK: ₹50 lakh film, day one ₹2 lakh. Poster plate + budget credit card + day-1 seal -->
+<div class="scene" data-s="0" data-e="4.6" data-wipe="none"><div class="o-card"></div><div class="o-rule"></div><div class="o-toran"></div><div class="o-kicker"><span class="g">OTLO CINEMA</span> · <b class="g">બૉક્સ ઑફિસ</b></div><div class="o-progress"></div><div class="o-head"><div class="gu">₹50 લાખની ફિલ્મ. <em>પહેલો દિવસ: ₹2 લાખ!</em></div><div class="en">Its first day earned <i>just ₹2 lakh.</i></div></div>
+ <div class="o-layer" data-par="70" style="position:absolute;left:0;top:0;width:1080px;height:1848px;z-index:4">
+  <div class="o-plate" style="transform:rotate(-3deg);left:110px;top:700px;width:420px;height:560px"><div class="o-tape"></div><div class="frame" style="height:560px"><img class="photo" src="img/poster.jpg" style="object-position:50% 30%"></div><div class="cr">Official poster · Manifest Films</div></div></div>
+ <div class="o-credit o-fade" data-in="0.4" style="left:560px;top:760px;width:330px"><div class="sm">BUDGET</div><div class="who" style="color:#1B2A4A">₹50 લાખ</div><div class="sm" style="margin-top:14px">DAY 1</div><div class="who" id="d1">₹<span data-count="2" data-at="1.4" data-dur="0.6">0</span> લાખ</div></div>
+ <div class="o-seal" data-in="2.2" style="left:600px;top:1080px;width:220px;height:220px;font-size:30px">ફક્ત<br>₹2 લાખ</div>
+</div>
+
+<!-- S2: the film, no stars, no big budget; director lower third (name only, no face) -->
+<div class="scene" data-s="4.6" data-e="9.8"><div class="o-card"></div><div class="o-rule"></div><div class="o-toran"></div><div class="o-kicker"><span class="g">૧૦ ઑક્ટોબર ૨૦૨૫</span> · <b>RELEASE</b></div><div class="o-progress"></div><div class="o-head"><div class="gu" data-kinetic="words" data-at="4.75"><em>લાલો</em> – કૃષ્ણ સદા સહાયતે</div><div class="en o-fade" data-in="5.2">No big stars. <i>No big budget.</i></div></div>
+ <div class="o-layer" data-par="40" style="position:absolute;left:0;top:0;width:1080px;height:1848px;z-index:3">
+  <div class="o-plate" data-in="4.8" data-rot="2" style="left:320px;top:630px;width:440px;height:580px"><div class="frame" style="height:580px"><img class="photo" src="img/poster.jpg" style="object-position:50% 30%"></div><div class="cr">Poster: Laalo – Krishna Sada Sahaayate, official</div></div></div>
+ <div class="o-lower" data-in="6.2" style="left:96px;top:1120px"><div class="bar"></div><div class="tx"><div class="nm">અંકિત સખિયા</div><div class="rl">Director · Laalo</div></div></div>
+ <div class="o-seal" data-in="7.0" style="left:110px;top:720px;width:200px;height:200px;font-size:28px">ગુજરાતી<br>ફિલ્મ</div>
+</div>
+
+<!-- S3: infographic: weeks 1-3 vs week 4 -->
+<div class="scene" data-s="9.8" data-e="16"><div class="o-card"></div><div class="o-rule"></div><div class="o-toran"></div><div class="o-kicker"><span class="g">પહેલા ચાર અઠવાડિયાં</span> · <b>THE TURN</b></div><div class="o-progress"></div><div class="o-head"><div class="gu" data-kinetic="words" data-at="9.95">ત્રણ અઠવાડિયાં: <em>₹1.5 કરોડથી ઓછું</em></div><div class="en o-fade" data-in="10.4">Then week four <i>turned the tide.</i></div></div>
+ <div class="chart">
+  <div class="base"></div>
+  <div class="bar" id="b1" style="left:25px;height:24px"></div><div class="v" style="left:0;top:330px">0.40</div><div class="wk" style="left:0">Week 1</div>
+  <div class="bar" id="b2" style="left:225px;height:18px"></div><div class="v" style="left:200px;top:336px">0.30</div><div class="wk" style="left:200px">Week 2</div>
+  <div class="bar" id="b3" style="left:425px;height:45px"></div><div class="v" style="left:400px;top:309px">0.75</div><div class="wk" style="left:400px">Week 3</div>
+  <div class="bar big" id="b4" style="left:625px;height:132px"></div><div class="v big o-fade" data-in="13.6" style="left:600px;top:200px">2.20</div><div class="wk" style="left:600px;color:#B8322A">Week 4<br>Sunday alone</div>
+  <div class="o-label" style="position:absolute;left:0;top:20px">₹ crore · India · reported</div>
+ </div>
+ <div class="o-seal" data-in="14.2" style="left:400px;top:800px;width:200px;height:200px;font-size:28px">બાજી<br>પલટાઈ!</div>
+</div>
+
+<!-- S4 (NIGHT): ₹100 crore in 51 days, one year ago this week -->
+<div class="scene night" data-s="16" data-e="21.4"><div class="o-card night"></div><div class="o-rule"></div><div class="o-toran"></div><div class="o-kicker"><span class="g">એક વર્ષ પહેલાં</span> · <b>NOV 2025</b></div><div class="o-progress"></div><div class="o-head"><div class="gu" data-kinetic="words" data-at="16.15">૫૧ દિવસમાં <em>₹100 કરોડ પાર!</em></div><div class="en o-fade" data-in="16.6">₹100 crore in 51 days</div></div>
+ <div class="eqrow o-fade" data-in="16.4" style="top:760px"><span class="o-stat" style="font-size:230px">₹<span class="acc" data-count="100" data-at="16.5" data-dur="1.8">0</span></span></div>
+ <div class="o-label o-fade" data-in="17" style="position:absolute;left:100px;top:1000px;z-index:3">કરોડ · crore, worldwide gross (reported)</div>
+ <div class="o-seal" data-in="18.6" style="left:600px;top:1060px;width:220px;height:220px;font-size:34px">DAY<br>51</div>
+ <div class="o-src" style="top:1300px">DeshGujarat, 30 Nov 2025 · Pinkvilla, 28 Nov 2025</div>
+</div>
+
+<!-- S5: the record: Chaal Jeevi Laiye vs Laalo -->
+<div class="scene" data-s="21.4" data-e="27"><div class="o-card"></div><div class="o-rule"></div><div class="o-toran"></div><div class="o-kicker"><span class="g">નવો રેકોર્ડ</span> · <b>THE RECORD</b></div><div class="o-progress"></div><div class="o-head"><div class="gu" data-kinetic="words" data-at="21.55">પહેલી ગુજરાતી ફિલ્મ, <em>₹100 કરોડ પાર</em></div><div class="en o-fade" data-in="22.0">Chaal Jeevi Laiye's record, <i>broken.</i></div></div>
+ <div class="o-plate" data-in="21.7" data-rot="-5" style="left:110px;top:780px;width:330px;height:330px"><div class="frame" style="height:330px"><img class="photo" src="img/cjl.jpg"></div><div class="cr">Chaal Jeevi Laiye! (2019)</div></div>
+ <div class="o-plate" data-in="22.3" data-rot="4" style="left:560px;top:680px;width:330px;height:440px"><div class="o-tape"></div><div class="frame" style="height:440px"><img class="photo" src="img/poster.jpg" style="object-position:50% 30%"></div><div class="cr">Laalo (2025)</div></div>
+ <div class="vs o-fade" data-in="22.6">vs</div>
+ <div class="o-label o-fade" data-in="23.2" style="position:absolute;left:120px;top:1200px;z-index:3;color:#1B2A4A">~₹50 cr</div>
+ <div class="o-label o-fade" data-in="23.6" style="position:absolute;left:600px;top:1250px;z-index:3;color:#B8322A">₹100 cr+</div>
+ <div class="o-seal" data-in="24.4" style="left:410px;top:1150px;width:170px;height:170px;font-size:26px">નવો<br>રેકોર્ડ</div>
+</div>
+
+<!-- S6 (NIGHT): ₹50 lakh -> ₹120 crore+, about 240x -->
+<div class="scene night" data-s="27" data-e="32"><div class="o-card night"></div><div class="o-rule"></div><div class="o-toran"></div><div class="o-kicker"><span class="g">આખરે</span> · <b>THE FINAL TALLY</b></div><div class="o-progress"></div><div class="o-head"><div class="gu" data-kinetic="words" data-at="27.15">₹50 લાખથી <em>₹120 કરોડથી વધુ</em></div><div class="en o-fade" data-in="27.6">About 240 times its budget</div></div>
+ <div class="eqrow o-fade" data-in="27.4" style="top:720px"><span class="o-stat" style="font-size:120px">₹50 લાખ</span></div>
+ <div class="arrow o-fade" data-in="27.9" style="left:110px;top:860px;font-size:90px">↓</div>
+ <div class="eqrow o-fade" data-in="28.3" style="top:960px"><span class="o-stat" style="font-size:140px">₹<span class="acc" data-count="120" data-at="28.4" data-dur="1.2">0</span> કરોડ+</span></div>
+ <div class="o-seal" data-in="29.8" style="left:620px;top:700px;width:220px;height:220px;font-size:46px">≈240×</div>
+ <div class="o-label o-fade" data-in="29" style="position:absolute;left:100px;top:1150px;z-index:3">worldwide · reported estimate</div>
+</div>
+
+<!-- S7 (NIGHT): end slate -->
+<div class="scene night" data-s="32" data-e="37"><div class="o-card night"></div><div class="o-rule"></div><div class="o-toran"></div>
+ <div class="o-kicker" style="left:0;right:0;text-align:center;top:262px"><span class="g">હવે પછીની </span><b class="g">લાલો કઈ?</b></div>
+ <div class="o-end" style="top:360px"><div class="o-badge-end" data-in="31.7" style="display:inline-block"><svg viewBox="0 0 400 400" width="300" height="300"><circle cx="200" cy="200" r="200" fill="#1B2A4A"/><circle cx="200" cy="200" r="184" fill="none" stroke="#E3A21A" stroke-width="6"/><line x1="90" y1="110" x2="310" y2="110" stroke="#E3A21A" stroke-width="6"/><g><polygon points="98,110 128,110 113,140" fill="#C2185B"/><polygon points="128,110 158,110 143,140" fill="#E3A21A"/><polygon points="158,110 188,110 173,140" fill="#C2185B"/><polygon points="188,110 218,110 203,140" fill="#E3A21A"/><polygon points="218,110 248,110 233,140" fill="#C2185B"/><polygon points="248,110 278,110 263,140" fill="#E3A21A"/><polygon points="278,110 308,110 293,140" fill="#C2185B"/></g><text x="200" y="252" text-anchor="middle" font-family="Anek Gujarati" font-weight="700" font-size="104" fill="#F3E9D6">ઓટલો</text><text x="200" y="316" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="56" letter-spacing="8" style="font-stretch:75%" fill="#E3A21A">OTLO</text></svg></div>
+  <div class="gu o-fade" data-in="32.6" style="font:700 74px 'Rasa',serif;color:#F4EAD7;margin-top:30px">હવે પછીની લાલો કઈ ફિલ્મ?</div>
+  <div class="en o-fade" data-in="33.0" style="font-family:'Fraunces',serif;font-weight:600;font-size:48px;color:#D9A441;text-transform:none;margin-top:8px">Which film is the next Laalo?</div>
+  <div class="h o-fade" data-in="33.4">@OTLO.GUJARAT · ગુજરાતની વાતો, ઓટલા પર</div>
+  <div class="cue o-fade" data-in="33.8">📖 પૂરી વાત કેપ્શનમાં · Full story in the caption</div></div>
+</div>
+</div>
+<script>
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push((tl, g) => {
+  tl.fromTo(['#b1','#b2','#b3'], {scaleY: 0}, {scaleY: 1, duration: 0.5, ease: 'power2.out', stagger: 0.35}, 10.6);
+  tl.fromTo('#b4', {scaleY: 0}, {scaleY: 1, duration: 0.8, ease: 'back.out(1.6)'}, 13.2);
+});
+</script>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/SplitText.min.js"></script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+</body></html>
