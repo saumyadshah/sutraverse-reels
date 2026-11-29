@@ -121,7 +121,7 @@ Every post must also meet all of these; the review in Step 6 checks each one.
    in the first caption line ("Paid partnership with …" / #ad) and uses Instagram's paid-partnership label.
    Editorial posts never take money and say so when the subject could look promotional ("Not sponsored").
    Still no automated replies/DMs and no deleting posts.
-8. **Mandatory for every post: highest-quality export, a designed thumbnail/cover, the full caption formula
+8. **Mandatory for every post: highest-quality export, a designed thumbnail/cover, the full caption formula v4 (detailed, one source per line, "Full story in the caption" cue in the Reel)
    (with the [keywords] block and exactly 5 hashtags), and the skills listed below.** A post missing any of these is not posted.
 9. **When in doubt, skip the topic, not the slot** (Saumya, 22 Nov), **but never post weak content** (28 Nov). If this
    slot's topic fails rule 2, 3 or 4, mark its row `Skipped` with the reason and make a **backup** from the weekly
@@ -260,42 +260,56 @@ Swipe-style Reels: same video settings; slides rendered 1080×1350 lossless.
   line, re-queue. Layout problems: fix the HTML, re-queue (voice is reused).
 - At most 2 rebuilds. Still failing → row `Skipped`, log, stop.
 
-### 7. Caption → `caption.txt` (≤ 2,200 characters) — the Otlo formula v3 (28 Nov)
-- **Line 1 is a second hook**, not a summary: a number, a contradiction or a question the video raises but the
-  first line doesn't answer. It must make "…more" worth tapping.
-- **Context, not a transcript**: 2–3 lines that add what the Reel couldn't (a date, a name, a "why"), never a
-  retelling of every scene.
-- **One specific, natural ask** that fits this post (vary them: a one-word answer, "tag the friend who…",
-  "send it to your family group", "save it for Sunday"), never the same CTA two posts in a row, never "like and
-  share", never desperate.
-- **Credits**: sources; official artwork credit; "Not sponsored" when the subject could look promotional; the
-  paid-partnership line first when it is one.
-- **Tags**: first check `otlo/handles.md` (handles Saumya supplied; treat as verified, never guess one). For films/events/businesses, list the official handles to tag in the ready file (verified with
-  `vidiq_ig_profile`, or seen tagged on the official account's own posts) and @mention one or two in the caption
-  where natural (the studio, the director).
-- `[keywords]`: 8–12 real search phrases, English + Gujarati script, comma-separated, in square brackets.
-- **Exactly 5 hashtags**, all about this subject.
-Built from the reference accounts (Dukaan Didi, Balakheji, Manka Daily): a one-line hook above the fold, a
-two-to-three-line mini story with the "why", one takeaway, one specific ask, sources inline.
+### 7. Caption → `caption.txt` (≤ 2,200 characters) — the Otlo formula v4 (Saumya, 29 Nov 2026; replaces v3)
+Saumya's rules: the caption is **detailed and adds information the Reel doesn't have**, **every source on its own
+line**, and the Reel says **"more in the caption"** wherever the caption carries more. Her model caption is
+`otlo/work/2026-11-28-amul-manthan-v2/caption.txt` — follow its shape exactly:
 ```
-<Gujarati hook, ≤ 70 chars, the same idea as the video's first line> <one emoji at most>
-<English hook, ≤ 90 chars: a paradox, felt question or reveal>
+<emoji> <Hook line: the Reel's surprising fact as a question + answer, ≤ 90 chars>
+<One line on why the story is remarkable.>
+<2–3 sentences: the core story with concrete names, dates, places, numbers.> <one emoji at most>
 
-<2–3 short English lines: what happened / why it matters, with one concrete detail (date, place, number)>
-<1 Gujarati line summing it up>
+<emoji> <Section heading 1, e.g. "The Story Behind …">
+<2–4 sentences of real context the Reel had no room for: who, when, how, why.>
 
-<Specific ask in Gujarati + English: comment a word / "save it for <day>" / "send it to <who>">
+<emoji> <Section heading 2>
+<2–4 sentences: a second angle, a detail, a quote ("…") or a consequence.>
 
-Sources: <outlets>. <any "check locally" caveat>
-Illustration and voice: Otlo.            (same for swipe-style Reels)
-Follow @otlo.gujarat · ગુજરાતની વાતો, ઓટલા પર
+<emoji> <Section heading 3 (optional), e.g. "From Gujarat to Cannes" / "Today">
+<2–3 sentences bringing it to now.>
 
-[<8–12 SEO keywords and phrases, comma-separated: topic + year, English and Gujarati spellings, related searches>]
+✨ <One-line takeaway, can be three short sentences.>
 
-#<EXACTLY 5 hashtags: 2 topic (one may be Gujarati script), 1 niche (#GujaratiCulture / #GujaratiFood / #GujaratiCinema / #GujaratiFestivals), 1 audience/reach (e.g. #Gujarati, #Gujarat, #Amdavad), and always #Otlo>
+💬 Your Turn!
+<One specific question that fits this post (vary it every time).>
+Tell us in the comments! 👇
+<@verified handles, if any>
+━━━━━━━━━━━━━━
+📚 Sources & References:
+* <Source 1 (outlet or official site, and the page/article in a few words)>
+* <Source 2>
+* <… one per line, every source used for a fact in the Reel or caption>
+
+🖼️ Image & Design Credits:
+* <each photo/poster/logo on its own line: what it is, author/owner, licence, where from>
+* <logos: "… logos are used solely for identification." when logos appear>
+
+🗺️ Map: DataMeet (MIT License).            (only when a map is used)
+🎨 Original research, creative direction, design & score: OTLO
+Not sponsored.                              (when the subject could look promotional)
+━━━━━━━━━━━━━━
+[<10–15 SEO keywords and phrases, comma-separated: English + Gujarati script, topic + year, related searches>]
+
+#<EXACTLY 5 hashtags, last one always #Otlo>
 ```
-**Exactly 5 hashtags on every post (Saumya's rule), never more, never fewer.** No walls of text, no more than two emojis, no unrelated trending tags. Carousels: the ask
-is usually "Save it" or "Send it to the family group".
+- **Detail**: aim for 1,300–2,000 characters in total. Every added fact needs two sources, like the Reel.
+- **Sources and credits**: one per line, a `* ` bullet each, never several on one line.
+- **Tags**: from `otlo/handles.md` or verified with `vidiq_ig_profile` only; never guess a handle.
+- **Exactly 5 hashtags (Saumya's rule).** Keywords block in square brackets above them.
+- **"More in the caption" cue in the Reel (mandatory whenever the caption adds context, i.e. almost always):**
+  the end card carries a small line under the CTA: `📖 પૂરી વાત કેપ્શનમાં · Full story in the caption`
+  (Rasa/Fira, ~34 px, haldi colour on night cards), and the voice may say "વધુ વિગતો કેપ્શનમાં" in the last line when
+  the script has room. Keep it inside the safe zone.
 
 ### 8-PREP. Ready it and send the content email (PREP runs)
 - **Already readied in advance** (the slot's row is `Ready` and `otlo/ready/<date>-<HHMM>.json` exists, e.g. made
