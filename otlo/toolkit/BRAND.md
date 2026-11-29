@@ -32,6 +32,7 @@ paper, type, framing and a single recurring device, not through more graphics.)
 | Voice | `"single_take": true` in script.json | The whole script is recorded as ONE take (one model, Sulafat), then cut at the pauses: one consistent tone and timbre. Keep the script tight enough for natural pace (speed 1.0–1.1), 30–38 s. |
 | Music | `"score": "otlo"` | OTLO's original score (`bin/score.py`): tanpura, santoor motifs in Bhoopali, warm pad; a dhol/tabla groove enters at the turn and builds to the climax, then resolves. Ducked ~9 dB under the voice. |
 | Sound | automatic | Soft air swell under dissolves, paper slide on plates/lower thirds/cards/logos, letterpress thump on seals, logos and the badge. |
+| Caption cue | end card | Under the CTA: `📖 પૂરી વાત કેપ્શનમાં · Full story in the caption` (~34 px, haldi on night cards), inside the safe zone. Mandatory whenever the caption adds context (Saumya, 29 Nov). |
 | Official logos | `.o-logo` disc / `.o-logocard`, source `wiki_logo` | Only real logos of organisations the story is about (fetched from their Wikipedia infobox), on a white disc/card, never recoloured or distorted, credited in the caption. |
 
 ## Palette and type
