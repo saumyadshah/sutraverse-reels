@@ -1,0 +1,24 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.06,
+ "images": [
+  {"id": "poster", "source": "og", "url": "https://www.district.in/movies/laalo-krishna-sada-sahaayate-movie-tickets-MV204602", "credit": "Official poster, Laalo – Krishna Sada Sahaayate (via District)"},
+  {"id": "poster", "source": "og", "url": "https://www.sonyliv.com/trailer/laalo-krishna-sada-sahaayate-1090506763", "credit": "Official artwork, Laalo – Krishna Sada Sahaayate (via SonyLIV)"},
+  {"id": "poster", "source": "wiki_poster", "page": "Laalo – Krishna Sada Sahaayate", "credit": "Official poster, Laalo – Krishna Sada Sahaayate"},
+  {"id": "cjl", "source": "wiki_poster", "page": "Chaal Jeevi Laiye!", "credit": "Official poster, Chaal Jeevi Laiye! (2019)"},
+  {"id": "hall", "source": "commons", "query": "cinema hall empty seats auditorium", "min_width": 1400}
+ ],
+ "thumb": {"chip_gu": "ઓટલો સિનેમા", "chip_en": "OTLO Cinema", "gu": "₹50 લાખ → ₹100 કરોડ", "en": "Day 1: just ₹2 lakh", "ribbon_gu": "એક વર્ષ પહેલાં, આ જ અઠવાડિયે", "ribbon_en": "", "art_t": 2.6, "art_clip": [80, 700, 920, 720]},
+ "lines": [
+  {"id": "s1", "gu": "પચાસ લાખની ફિલ્મ. પહેલા દિવસની કમાણી? ફક્ત બે લાખ!", "en": ["A ₹50 lakh film.", "Its first-day earnings? Just ₹2 lakh!"]},
+  {"id": "s2", "gu": "ફિલ્મ હતી લાલો, કૃષ્ણ સદા સહાયતે. ન મોટા સ્ટાર, ન મોટું બજેટ.", "en": ["The film: Laalo – Krishna Sada Sahaayate.", "No big stars, no big budget."]},
+  {"id": "s3", "gu": "ત્રણ અઠવાડિયાંની કમાણી, દોઢ કરોડથી પણ ઓછી. પછી ચોથા અઠવાડિયે, બાજી પલટાઈ!", "en": ["Three weeks: under ₹1.5 crore in all.", "Then, in week four, the tide turned!"]},
+  {"id": "s4", "gu": "ને એક વર્ષ પહેલાં, આ જ અઠવાડિયે, એકાવન દિવસમાં સો કરોડ પાર!", "en": ["And one year ago this week,", "₹100 crore in 51 days!"]},
+  {"id": "s5", "gu": "સો કરોડ પાર કરનારી પહેલી ગુજરાતી ફિલ્મ. ચાલ જીવી લઈએનો રેકોર્ડ તૂટ્યો!", "en": ["The first Gujarati film past ₹100 crore.", "Chaal Jeevi Laiye's record, broken!"]},
+  {"id": "s6", "gu": "આખરે કમાણી, એકસો વીસ કરોડથી વધુ. એટલે બજેટના લગભગ બસો ચાલીસ ગણા!", "en": ["In the end: over ₹120 crore.", "About 240 times its budget!"]},
+  {"id": "s7", "gu": "હવે પછીની લાલો કઈ ફિલ્મ બનશે? કમેન્ટમાં કહો. પૂરી વાત કેપ્શનમાં.", "en": ["Which film will be the next Laalo?", "Tell us in the comments. Full story in the caption."]}
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
