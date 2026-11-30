@@ -47,3 +47,32 @@ Account 22–28 Nov: 3,792 views, 3,269 reached, 4 followers. Lessons for w/c 30
 - 2026-11-30 10:00 · Dholavira signboard (update) · 33 s · skip 62.2% · watched 20.0% · 0/0/0 · 117 plays
 - 2026-11-29 19:30 · Laalo ₹50 lakh → ₹100 crore (update) · 36 s · skip 42.3% · watched 42.3% · 1 share · 1,374 plays, 24 likes
 - Lesson (30 Nov PREP morning): Laalo is still the only breakout among the last 3 (13× the food/heritage Reels); evergreen food skipped 82%. Applied to 1 Dec 10:00 Amba: lead with the Laalo name in the hook ("Laalo's lead is back, with a lion"), official Amba poster + Laalo poster on frame two, a dated release (11 Dec) and a tag-a-friend ask.
+
+## Baseline, 30 Nov 2026 (vidIQ my_post_analytics, Reels 21–30 Nov, lifetime to date)
+| Reel | Views | Watched % | Skip % | Shares | Saves |
+|---|---|---|---|---|---|
+| Ruff & Tuff Kanya: what was said (26 Nov) | 1,475 | 24 | 63 | 6 | 2 |
+| Laalo ₹100 crore (29 Nov) | 1,374 | 42 | 42 | 1 | 0 |
+| OTLO News: Lavari Show FIR (30 Nov) | 1,309 | 32 | 64 | 8 | 2 |
+| Pol maze (27 Nov) | 1,157 | 22 | 57 | 4 | 1 |
+| Manthan (28 Nov) | 427 | 18 | 69 | 1 | 1 |
+| everything else (food, festivals, chat comedy, explainers) | 74–156 each | 7–30 | 54–89 | 0–1 | 0 |
+
+**What it says**
+1. Two tiers. Reels about something people are already talking about (a new film, a box-office record, a news story, a
+   well-known place with a twist) get ~10× the views. Evergreen food/festival explainers and chat comedy stop at the
+   follower pool (~120): Instagram isn't pushing them past it.
+2. Retention is the main weakness: skip rate 54–89% (people leave in the first 3 s), watched % mostly 8–25%. The best
+   retention (Laalo: 42% watched, 42% skip) had a number in the first frame and a famous name.
+3. Long Reels lose: 49–67 s Reels had the worst watched % (7–19%). Keep 25–35 s.
+4. Shares and saves are near zero except news/cinema (6–8 shares). Comments are almost nil: the comment questions are
+   too generic.
+5. Chat Reels (family group) all flatlined: discontinued, correctly.
+
+**Changes from now on**
+- Hook: show the surprising number, name or conflict in the first frame AND say it in the first 2 s; no slow builds,
+  no logo stings before the hook.
+- More timely topics (the trend desk), and give evergreen topics a "today" peg (an anniversary, a release, a season).
+- 25–35 s, one story, faster first scene (first cut by ~2 s).
+- Comment CTA = a specific, easy-to-answer choice ("Team green or red?", "Which city?"), not "share your thoughts".
+- Shareable framing: "send this to the friend who…" where it fits.
