@@ -39,3 +39,7 @@ Account 22–28 Nov: 3,792 views, 3,269 reached, 4 followers. Lessons for w/c 30
 - 2026-11-29 10:00 · Undhiyu Surti vs Kathiyawadi · brand v1.1 food · rivalry/colour hook · 30 s · skip 74.8% · watched 22.3% · 0/0/0 · 118 plays
 - 2026-11-28 19:30 · Manthan / Amul · brand v1.1 cinema · "producer was 5 lakh farmers" reveal · 36 s · skip 68.9% · watched 17.8% · 1/1/0 · 426 plays
 - Lesson (29 Nov PREP): the number-paradox hook (Laalo) gave the best skip rate yet (46%) and watch % (33%); the food-rivalry hook skipped 75%. Applied to 30 Nov 10:00: hook = a superlative + paradox ("world's oldest signboard? In Kutch, and nobody can read it"), with the signs popping in on frame two.
+- 2026-11-30 10:00 · Dholavira signboard · brand v1.1 heritage · superlative + paradox hook · 33 s · skip 62.2% · watched 20.3% · 0/0/0 · 117 plays (day 1)
+- 2026-11-30 07:45 · OTLO News: Lavari Show FIR · news · "what we know" · 32 s · skip 63.7% · watched 32.3% · 8 shares/2 saves/2 comments · 1,303 plays
+- 2026-11-29 19:30 · Laalo ₹50 lakh → ₹100 crore (lifetime update) · 36 s · skip 42.3% · watched 42.4% · 1/0/0 · 1,357 plays, 24 likes
+- Lesson (30 Nov PREP evening): news-of-the-day and big-number stories reach 10× evergreen heritage/food (~120 plays). Applied to 30 Nov 19:30 ponk: lead with the "now or next winter" scarcity, show the real food in frame two, keep 30 s, and end on a tag-a-friend ask (the share trigger).
