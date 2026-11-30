@@ -1,0 +1,20 @@
+poster ok og https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1
+poster exists
+tiffin wiki page: 21mu Tiffin | infobox image: 21mu Tiffin film poster.jpg
+tiffin ok wiki_poster https://upload.wikimedia.org/wikipedia/en/5/55/21mu_Tiffin_film_poster.jpg?utm_source=en.w
+lion ok File:Asiatic lion 03.jpg CC BY-SA 3.0
+lion2 ok File:Asiatic Lioness in the Gir Forest National Park and Wildlife Sanctuary.jpg CC BY-SA 4.0
+gir ok File:Portrait of an Asiatic lion at Gir National Park 02.jpg CC BY-SA 4.0
+gir2 COMMONS: no freely licensed match
+take 0 gemini-2.5-pro-preview-tts 429
+take 0 gemini-3.8-flash-tts 200
+SINGLE TAKE OK gemini-3.8-flash-tts 33.8 s, cuts [4.04, 9.25, 13.84, 19.06, 23.96, 27.82]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK
