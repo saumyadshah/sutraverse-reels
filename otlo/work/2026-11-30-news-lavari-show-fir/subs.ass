@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.92,Sub,,0,0,0,,One clip from The Lavari Show,
+Dialogue: 0,0:00:01.95,0:00:03.56,Sub,,0,0,0,,and now a police FIR. What
+Dialogue: 0,0:00:03.59,0:00:04.16,Sub,,0,0,0,,happened?
+Dialogue: 0,0:00:04.64,0:00:06.44,Sub,,0,0,0,,On 25 November, The Lavari Show
+Dialogue: 0,0:00:06.47,0:00:06.91,Sub,,0,0,0,,was held
+Dialogue: 0,0:00:06.94,0:00:08.38,Sub,,0,0,0,,at Parul University, near
+Dialogue: 0,0:00:08.41,0:00:08.94,Sub,,0,0,0,,Vadodara.
+Dialogue: 0,0:00:09.42,0:00:10.91,Sub,,0,0,0,,It is alleged that YouTuber
+Dialogue: 0,0:00:10.94,0:00:11.47,Sub,,0,0,0,,Bhuvan Bam
+Dialogue: 0,0:00:11.50,0:00:12.93,Sub,,0,0,0,,made an obscene remark and
+Dialogue: 0,0:00:12.96,0:00:13.92,Sub,,0,0,0,,gesture on stage.
+Dialogue: 0,0:00:14.40,0:00:16.13,Sub,,0,0,0,,On 29 November, Waghodia police
+Dialogue: 0,0:00:16.16,0:00:17.15,Sub,,0,0,0,,registered an FIR,
+Dialogue: 0,0:00:17.18,0:00:18.34,Sub,,0,0,0,,on a complaint by the
+Dialogue: 0,0:00:18.37,0:00:19.90,Sub,,0,0,0,,university's security head.
+Dialogue: 0,0:00:20.38,0:00:22.09,Sub,,0,0,0,,The university says permission
+Dialogue: 0,0:00:22.12,0:00:22.56,Sub,,0,0,0,,was only
+Dialogue: 0,0:00:22.59,0:00:24.36,Sub,,0,0,0,,for a clean comedy show. Police
+Dialogue: 0,0:00:24.39,0:00:25.43,Sub,,0,0,0,,are investigating.
+Dialogue: 0,0:00:25.91,0:00:27.71,Sub,,0,0,0,,Bhuvan Bam has not responded
+Dialogue: 0,0:00:27.74,0:00:29.48,Sub,,0,0,0,,yet. These are allegations.
+Dialogue: 0,0:00:29.51,0:00:31.21,Sub,,0,0,0,,Full story in the caption.

@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.46,
+  9.24,
+  14.22,
+  20.2,
+  25.73
+ ],
+ "ends": [
+  4.46,
+  9.24,
+  14.22,
+  20.2,
+  25.73,
+  32.11
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-news-lavari-show-fir/vo_fast_1.04/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 4.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-news-lavari-show-fir/vo_fast_1.04/s2.wav",
+   "at": 4.34,
+   "on": 0.30000000000000004,
+   "off": 4.6000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-news-lavari-show-fir/vo_fast_1.04/s3.wav",
+   "at": 9.12,
+   "on": 0.30000000000000004,
+   "off": 4.800000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-news-lavari-show-fir/vo_fast_1.04/s4.wav",
+   "at": 14.05,
+   "on": 0.35000000000000003,
+   "off": 5.8500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-news-lavari-show-fir/vo_fast_1.04/s5.wav",
+   "at": 20.03,
+   "on": 0.35000000000000003,
+   "off": 5.4
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-news-lavari-show-fir/vo_fast_1.04/s6.wav",
+   "at": 25.56,
+   "on": 0.35000000000000003,
+   "off": 5.65
+  }
+ ]
+}
