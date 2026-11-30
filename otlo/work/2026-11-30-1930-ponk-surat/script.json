@@ -3,18 +3,158 @@
  "direction": "",
  "speed": 1.06,
  "images": [
-  {"id": "ponk1", "source": "commons", "query": "intitle:Ponk", "min_width": 800},
-  {"id": "ponk2", "source": "commons", "query": "intitle:Ponk", "min_width": 800},
-  {"id": "ponk3", "source": "commons", "query": "intitle:Ponk", "min_width": 800},
-  {"id": "ponk4", "source": "commons", "query": "intitle:Ponk", "min_width": 800},
-  {"id": "ponk5", "source": "commons", "query": "intitle:Ponk", "min_width": 800},
-  {"id": "ponk6", "source": "commons", "query": "intitle:Ponk", "min_width": 800},
-  {"id": "sorghum", "source": "commons", "query": "Sorghum bicolor panicle green field India", "min_width": 1000},
-  {"id": "sorghum2", "source": "commons", "query": "jowar crop field", "min_width": 1000},
-  {"id": "sev", "source": "commons", "query": "sev Indian snack gram flour noodles", "min_width": 800},
-  {"id": "charcoal", "source": "commons", "query": "roasting corn on charcoal India street", "min_width": 1000},
-  {"id": "surat", "source": "commons", "query": "Tapi river Surat bridge", "min_width": 1200},
-  {"id": "vada", "source": "commons", "query": "intitle:vada fritters Gujarat", "min_width": 800}
+  {
+   "id": "ponk1",
+   "source": "commons",
+   "query": "intitle:Ponk",
+   "min_width": 800
+  },
+  {
+   "id": "ponk2",
+   "source": "commons",
+   "query": "intitle:Ponk",
+   "min_width": 800
+  },
+  {
+   "id": "ponk3",
+   "source": "commons",
+   "query": "intitle:Ponk",
+   "min_width": 800
+  },
+  {
+   "id": "ponk4",
+   "source": "commons",
+   "query": "intitle:Ponk",
+   "min_width": 800
+  },
+  {
+   "id": "ponk5",
+   "source": "commons",
+   "query": "intitle:Ponk",
+   "min_width": 800
+  },
+  {
+   "id": "ponk6",
+   "source": "commons",
+   "query": "intitle:Ponk",
+   "min_width": 800
+  },
+  {
+   "id": "sorghum",
+   "source": "commons",
+   "query": "Sorghum bicolor panicle green field India",
+   "min_width": 1000
+  },
+  {
+   "id": "sorghum2",
+   "source": "commons",
+   "query": "jowar crop field",
+   "min_width": 1000
+  },
+  {
+   "id": "sev",
+   "source": "commons",
+   "query": "sev Indian snack gram flour noodles",
+   "min_width": 800
+  },
+  {
+   "id": "charcoal",
+   "source": "commons",
+   "query": "roasting corn on charcoal India street",
+   "min_width": 1000
+  },
+  {
+   "id": "surat",
+   "source": "commons",
+   "query": "Tapi river Surat bridge",
+   "min_width": 1200
+  },
+  {
+   "id": "vada",
+   "source": "commons",
+   "query": "intitle:vada fritters Gujarat",
+   "min_width": 800
+  },
+  {
+   "id": "jp1",
+   "source": "commons",
+   "query": "Paunk",
+   "min_width": 600
+  },
+  {
+   "id": "jp2",
+   "source": "commons",
+   "query": "Hurda jowar",
+   "min_width": 600
+  },
+  {
+   "id": "jp3",
+   "source": "commons",
+   "query": "Ponk Surat",
+   "min_width": 600
+  },
+  {
+   "id": "jp4",
+   "source": "commons",
+   "query": "tender sorghum grains",
+   "min_width": 600
+  },
+  {
+   "id": "sorg",
+   "source": "commons",
+   "query": "Sorghum bicolor",
+   "min_width": 800
+  },
+  {
+   "id": "sorg2",
+   "source": "commons",
+   "query": "Sorghum field India",
+   "min_width": 800
+  },
+  {
+   "id": "sev2",
+   "source": "commons",
+   "query": "Sev food",
+   "min_width": 600
+  },
+  {
+   "id": "sev3",
+   "source": "commons",
+   "query": "Ratlami sev",
+   "min_width": 600
+  },
+  {
+   "id": "tapi",
+   "source": "commons",
+   "query": "Sardar bridge Surat",
+   "min_width": 1000
+  },
+  {
+   "id": "tapi2",
+   "source": "commons",
+   "query": "Surat city Tapi riverfront",
+   "min_width": 1000
+  },
+  {
+   "id": "roast",
+   "source": "ai",
+   "style": "photo",
+   "size": [
+    1080,
+    1350
+   ],
+   "prompt": "Close-up of several green sorghum (jowar) seed heads with tender green grains, laid on glowing orange charcoal embers in a shallow earthen pit at an Indian roadside stall at dusk, wisps of smoke, warm ember light, no people, no hands"
+  },
+  {
+   "id": "beat",
+   "source": "ai",
+   "style": "photo",
+   "size": [
+    1080,
+    1350
+   ],
+   "prompt": "Close-up of freshly roasted green jowar (sorghum) grains falling out of their husks onto a woven cloth after the heads are beaten with a wooden stick, motion blur on the grains, Indian winter morning light, no people, no faces, only the stick visible"
+  }
  ],
  "thumb": {
   "chip_gu": "ઓટલો · સ્વાદની શોધ",
@@ -24,16 +164,70 @@
   "ribbon_gu": "શિયાળાની સીઝન",
   "ribbon_en": "",
   "art_t": 2.6,
-  "art_clip": [80, 700, 920, 720]
+  "art_clip": [
+   80,
+   700,
+   920,
+   720
+  ]
  },
  "lines": [
-  {"id": "s1", "gu": "આ લીલા દાણા ફેબ્રુઆરી પછી શોધશો, તો આખું વર્ષ નહીં મળે!", "en": ["Look for these green grains after February,", "and you won't find them all year!"]},
-  {"id": "s2", "gu": "આ છે સુરતનો પોંક: કુમળી, લીલી જુવારના દાણા.", "en": ["This is Surat's ponk:", "tender, green jowar grains."]},
-  {"id": "s3", "gu": "હજીરા બાજુના ખેતરોથી ડૂંડા સીધા સુરતના સ્ટોલ પર આવે.", "en": ["The heads come from fields around Hazira", "straight to Surat's stalls."]},
-  {"id": "s4", "gu": "ડૂંડા કોલસા પર શેકાય, પછી ઝૂડીને દાણા છૂટા પડે!", "en": ["They're roasted over charcoal,", "then beaten till the grains fall out!"]},
-  {"id": "s5", "gu": "ઉપર લીંબુ-મરીની સેવ. ને વધારે ભૂખ હોય, તો પોંક વડા!", "en": ["Topped with lemon-pepper sev.", "Still hungry? Ponk vada!"]},
-  {"id": "s6", "gu": "સીઝન નવેમ્બરથી ફેબ્રુઆરી. પછી? સીધો આવતો શિયાળો!", "en": ["The season: November to February.", "After that? Wait for next winter!"]},
-  {"id": "s7", "gu": "જે સુરતી મિત્રએ હજુ પોંક નથી ખવડાવ્યો, એને ટેગ કરો! પૂરી વાત કેપ્શનમાં.", "en": ["Tag the Surti friend who still owes you ponk!", "Full story in the caption."]}
+  {
+   "id": "s1",
+   "gu": "આ લીલા દાણા ફેબ્રુઆરી પછી શોધશો, તો આખું વર્ષ નહીં મળે!",
+   "en": [
+    "Look for these green grains after February,",
+    "and you won't find them all year!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "આ છે સુરતનો પોંક: કુમળી, લીલી જુવારના દાણા.",
+   "en": [
+    "This is Surat's ponk:",
+    "tender, green jowar grains."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "હજીરા બાજુના ખેતરોથી ડૂંડા સીધા સુરતના સ્ટોલ પર આવે.",
+   "en": [
+    "The heads come from fields around Hazira",
+    "straight to Surat's stalls."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ડૂંડા કોલસા પર શેકાય, પછી ઝૂડીને દાણા છૂટા પડે!",
+   "en": [
+    "They're roasted over charcoal,",
+    "then beaten till the grains fall out!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ઉપર લીંબુ-મરીની સેવ. ને વધારે ભૂખ હોય, તો પોંક વડા!",
+   "en": [
+    "Topped with lemon-pepper sev.",
+    "Still hungry? Ponk vada!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "સીઝન નવેમ્બરથી ફેબ્રુઆરી. પછી? સીધો આવતો શિયાળો!",
+   "en": [
+    "The season: November to February.",
+    "After that? Wait for next winter!"
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "જે સુરતી મિત્રએ હજુ પોંક નથી ખવડાવ્યો, એને ટેગ કરો! પૂરી વાત કેપ્શનમાં.",
+   "en": [
+    "Tag the Surti friend who still owes you ponk!",
+    "Full story in the caption."
+   ]
+  }
  ],
  "single_take": true,
  "score": "otlo"
