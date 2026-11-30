@@ -1,64 +1,64 @@
 {
  "starts": [
   0.0,
-  3.86,
-  8.69,
-  12.77,
-  17.5,
-  21.53,
-  25.06
+  4.06,
+  9.19,
+  13.52,
+  18.55,
+  22.83,
+  26.56
  ],
  "ends": [
-  3.86,
-  8.69,
-  12.77,
-  17.5,
-  21.53,
-  25.06,
-  31.44
+  4.06,
+  9.19,
+  13.52,
+  18.55,
+  22.83,
+  26.56,
+  33.19
  ],
  "vo": [
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s1.wav",
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s1.wav",
    "at": 0.06,
    "on": 0.0,
-   "off": 3.5
+   "off": 3.7
   },
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s2.wav",
-   "at": 3.69,
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s2.wav",
+   "at": 3.89,
    "on": 0.35000000000000003,
-   "off": 4.7
+   "off": 5.0
   },
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s3.wav",
-   "at": 8.32,
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s3.wav",
+   "at": 8.82,
    "on": 0.55,
-   "off": 4.15
+   "off": 4.4
   },
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s4.wav",
-   "at": 12.5,
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s4.wav",
+   "at": 13.25,
    "on": 0.45,
-   "off": 4.7
+   "off": 5.0
   },
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s5.wav",
-   "at": 17.03,
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s5.wav",
+   "at": 18.08,
    "on": 0.65,
-   "off": 4.2
+   "off": 4.45
   },
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s6.wav",
-   "at": 21.31,
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s6.wav",
+   "at": 22.61,
    "on": 0.4,
-   "off": 3.45
+   "off": 3.6500000000000004
   },
   {
-   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo_fast_1.06/s7.wav",
-   "at": 24.94,
-   "on": 0.30000000000000004,
-   "off": 5.6000000000000005
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1000-amba-lion/vo/s7.wav",
+   "at": 26.39,
+   "on": 0.35000000000000003,
+   "off": 5.9
   }
  ]
 }

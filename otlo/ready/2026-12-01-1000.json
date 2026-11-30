@@ -1,0 +1,31 @@
+{
+ "dir": "otlo/work/2026-12-01-1000-amba-lion",
+ "time": "2026-12-01T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-01-1000-amba-lion/caption.txt",
+ "row": 28,
+ "title": "Friday ni Film: Amba, Laalo's lead is back, with a lion (in theatres 11 Dec)",
+ "concept": "OTLO brand standard v1.1 (Kankotri Press, modelled on amul-manthan-v2): hook frame with the Laalo poster drawing an arrow to the official Amba poster + 'with a lion' seal; Reeva Rachh as Amba (lower third, Gir plate); self-drawing Gujarat map with a Sasan Gir pin and a camera viewfinder (REC) over a real Gir photo for the international filmmaker; night card 'Who's Vanraj? A lion' with a real Gir lion portrait (labelled 'not a film still'); the official synopsis quote on a kankotri card; director card with the 21mu Tiffin and Amba posters; night end slate '11.12', tag who you're taking, caption cue. Aim: tags (who are you taking on the 11th) and shares among Laalo fans.",
+ "why_send": "Laalo is the page's best performer by 13x; this tells Laalo fans what its lead does next, with a lion, a real release date and a built-in tag ask.",
+ "hooks": {
+  "picked": "'લાલો'ની હિરોઈન પાછી આવી છે, આ વખતે એક સિંહ સાથે!",
+  "others": ["આ ગુજરાતી ફિલ્મમાં હીરોનું નામ છે વનરાજ, ને એ એક સિંહ છે!", "₹100 કરોડની 'લાલો' પછી, રીવા રાચ્છ હવે ગીરના જંગલમાં."],
+  "why": "the Laalo name is the proven draw (42% skip vs 62-82% for evergreen); the lion is the surprise in the same sentence; both posters on frame two"
+ },
+ "quality_review": {
+  "interesting_and_original": "yes: a release-week preview tied to the page's biggest hit, with the 'co-star is a lion' twist; not a generic trailer repost",
+  "hook_stops_scroll": "yes: frame two shows 'Laalo's heroine is back!' + both official posters + 'with a lion' seal; voice from 0.06 s",
+  "reveals_something": "yes: Laalo's lead's next film, its Gir setting, the lion Vanraj, the director's earlier 21mu Tiffin, the release date",
+  "script_concise": "yes: 7 lines, 33.2 s, one idea per line",
+  "images_real_and_relevant": "yes: official Amba, Laalo and 21mu Tiffin posters (credited); real Wikimedia Commons photos of Gir lions (credited, labelled 'not a film still'); DataMeet map; no AI images, no trailer clips or audio",
+  "motion_professional": "yes: toran sting, cinematic dissolves, kinetic Gujarati headlines, press plates with parallax, drawn arrow, self-drawing map with pin + ripple + Gir zone, viewfinder with blinking REC, question-mark pop, seals, badge stamp",
+  "voice_natural_consistent": "yes: single take, Sulafat, speed 1.0 (lowered from 1.06 after a 17.5 chars/s flag on s3; cuts checked against the take's silences, nothing truncated), chars/sec 12.1-16.4",
+  "subtitles_in_safe_zones": "yes: qa ok, no warnings, safezone.json empty (after fixing the S2 plate and end-card line)",
+  "correct_in_9x16_and_3x4": "yes: contact_safezones checked; headlines and hook inside the 3:4 frame",
+  "thumbnail_appealing": "yes: designed cover.html: 'લાલો પછી અંબા' + 'Laalo's lead, and a lion.' + Amba poster + Gir lion plate + '11 December' seal + badge",
+  "caption_structured": "yes: formula v4, 2,162 chars, sections, every source and credit on its own line, keywords block, exactly 5 hashtags",
+  "handles_verified": "yes: @vijaygiribava @reeva.rachh @neemtree_entertainment from otlo/handles.md (Saumya's registry); no official film account exists; @rupamentertainment not tagged because the distributor credit had only one source today",
+  "facts_sources_copyright": "yes: release 11 Dec 2026, Reeva Rachh, Gir, international filmmaker, Vanraj the lion, director Vijaygiri Bava, Neemtree / Vijaygiri FilmOs, supporting cast (District + Loktej, read today); Reeva Rachh is Laalo's lead (Loktej + Wikipedia Laalo); 21mu Tiffin and other films by Bava (Wikipedia Vijaygiri Bava + Wikipedia 21mu Tiffin); Laalo first Gujarati ₹100 crore (Wikipedia + DeshGujarat). Dropped (single source): distributor Rupam, dialogues by Raam Mori, poachers/forest-officer plot, Alessandra Whelan's name, 'raised Vanraj from a cub'. No verdict on the film. Not sponsored.",
+  "would_someone_share": "yes: Laalo fans + 'who are you taking on the 11th?' tag trigger"
+ },
+ "qa": {"duration": 33.2, "lufs": -14.7, "bit_rate": 12034298, "ok": true, "warnings": []}
+}

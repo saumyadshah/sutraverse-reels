@@ -43,3 +43,7 @@ Account 22–28 Nov: 3,792 views, 3,269 reached, 4 followers. Lessons for w/c 30
 - 2026-11-30 07:45 · OTLO News: Lavari Show FIR · news · "what we know" · 32 s · skip 63.7% · watched 32.3% · 8 shares/2 saves/2 comments · 1,303 plays
 - 2026-11-29 19:30 · Laalo ₹50 lakh → ₹100 crore (lifetime update) · 36 s · skip 42.3% · watched 42.4% · 1/0/0 · 1,357 plays, 24 likes
 - Lesson (30 Nov PREP evening): news-of-the-day and big-number stories reach 10× evergreen heritage/food (~120 plays). Applied to 30 Nov 19:30 ponk: lead with the "now or next winter" scarcity, show the real food in frame two, keep 30 s, and end on a tag-a-friend ask (the share trigger).
+- 2026-11-30 19:30 · Ponk, Surat · brand v1.1 food · scarcity hook · 29 s · skip 81.7% · watched 8.0% · 0/0/0 · 105 plays (day 1)
+- 2026-11-30 10:00 · Dholavira signboard (update) · 33 s · skip 62.2% · watched 20.0% · 0/0/0 · 117 plays
+- 2026-11-29 19:30 · Laalo ₹50 lakh → ₹100 crore (update) · 36 s · skip 42.3% · watched 42.3% · 1 share · 1,374 plays, 24 likes
+- Lesson (30 Nov PREP morning): Laalo is still the only breakout among the last 3 (13× the food/heritage Reels); evergreen food skipped 82%. Applied to 1 Dec 10:00 Amba: lead with the Laalo name in the hook ("Laalo's lead is back, with a lion"), official Amba poster + Laalo poster on frame two, a dated release (11 Dec) and a tag-a-friend ask.
