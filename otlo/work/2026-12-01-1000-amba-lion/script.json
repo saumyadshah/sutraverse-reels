@@ -1,0 +1,26 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.06,
+ "images": [
+  {"id": "poster", "source": "og", "url": "https://www.district.in/movies/amba-movie-tickets-MV231709", "credit": "Official poster, Amba (via District)"},
+  {"id": "poster", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg", "credit": "Official poster, Amba (via District)"},
+  {"id": "tiffin", "source": "wiki_poster", "page": "21mu Tiffin", "credit": "Official poster, 21mu Tiffin (2021)"},
+  {"id": "lion", "source": "commons", "query": "Asiatic lion male Gir", "min_width": 1200},
+  {"id": "lion2", "source": "commons", "query": "Asiatic lioness Gir forest", "min_width": 1200},
+  {"id": "gir", "source": "commons", "query": "Gir National Park forest", "min_width": 1200},
+  {"id": "gir2", "source": "commons", "query": "Gir forest teak trees Sasan", "min_width": 1200}
+ ],
+ "thumb": {"chip_gu": "ઓટલો સિનેમા", "chip_en": "OTLO Cinema", "gu": "લાલો પછી 'અંબા'", "en": "Laalo's lead, and a lion", "ribbon_gu": "૧૧ ડિસેમ્બરે થિયેટરમાં", "ribbon_en": "", "art_t": 2.6, "art_clip": [80, 700, 920, 720]},
+ "lines": [
+  {"id": "s1", "gu": "'લાલો'ની હિરોઈન પાછી આવી છે, આ વખતે એક સિંહ સાથે!", "en": ["Laalo's lead is back.", "This time, with a lion!"]},
+  {"id": "s2", "gu": "નવી ફિલ્મ 'અંબા'. રીવા રાચ્છ બને છે અંબા, ને વાર્તા છે ગીરની.", "en": ["The new film: Amba.", "Reeva Rachh plays Amba, in a story set in Gir."]},
+  {"id": "s3", "gu": "એક વિદેશી ફિલ્મમેકર ગીરની જંગલી સુંદરતા કેમેરામાં ઝીલવા આવે છે.", "en": ["An international filmmaker comes to Gir", "to capture its wild beauty."]},
+  {"id": "s4", "gu": "ને ત્યાં મળે છે અંબાને, ને વનરાજને. વનરાજ કોણ? એક સિંહ!", "en": ["There she meets Amba, and Vanraj.", "Who's Vanraj? A lion!"]},
+  {"id": "s5", "gu": "એક સ્ત્રી ને એક સિંહનો અનોખો નાતો. એ જ છે આ ફિલ્મની વાર્તા.", "en": ["A woman, a lion, and an extraordinary bond.", "That's the story."]},
+  {"id": "s6", "gu": "લેખક-દિગ્દર્શક વિજયગિરિ બાવા, '21મું ટિફિન'વાળા.", "en": ["Written and directed by Vijaygiri Bava,", "the maker of 21mu Tiffin."]},
+  {"id": "s7", "gu": "11 ડિસેમ્બરે થિયેટરમાં. કોની સાથે જશો? ટેગ કરો! પૂરી વાત કેપ્શનમાં.", "en": ["In theatres 11 December. Who are you taking?", "Tag them! Full story in the caption."]}
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
