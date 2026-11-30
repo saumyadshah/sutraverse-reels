@@ -1,0 +1,16 @@
+bb1 ok File:Bhuvan Bam singing.jpg CC BY-SA 4.0
+bb2 COMMONS: no freely licensed match
+pu1 ok File:Soultea-Pu-erh-first-grade-kanne.jpg CC BY 3.0
+pu2 COMMONS: no freely licensed match
+vad ok File:Baroda City, 1911.jpg Public domain
+take 0 gemini-2.5-pro-preview-tts 429
+take 0 gemini-3.8-flash-tts 200
+SINGLE TAKE OK gemini-3.8-flash-tts 33.4 s, cuts [4.62, 9.74, 15.11, 21.56, 27.52]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
