@@ -1,0 +1,89 @@
+{
+ "voice": "Sulafat",
+ "direction": "Calm, neutral Gujarati news anchor. Measured, serious, no jokes, no sensational tone.",
+ "speed": 1.04,
+ "images": [
+  {
+   "id": "bb1",
+   "source": "commons",
+   "query": "Bhuvan Bam",
+   "min_width": 800
+  },
+  {
+   "id": "bb2",
+   "source": "commons",
+   "query": "Bhuvan Bam 2019",
+   "min_width": 800
+  },
+  {
+   "id": "pu1",
+   "source": "commons",
+   "query": "Parul University",
+   "min_width": 800
+  },
+  {
+   "id": "pu2",
+   "source": "commons",
+   "query": "Parul University Vadodara campus",
+   "min_width": 1000
+  },
+  {
+   "id": "vad",
+   "source": "commons",
+   "query": "Vadodara city",
+   "min_width": 1200
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "લવારી શોની એક ક્લિપ, ને હવે પોલીસ ફરિયાદ. શું થયું છે?",
+   "en": [
+    "One clip from The Lavari Show,",
+    "and now a police FIR. What happened?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પચીસ નવેમ્બરે, વડોદરા પાસે પારુલ યુનિવર્સિટીમાં લવારી શો યોજાયો હતો.",
+   "en": [
+    "On 25 November, The Lavari Show was held",
+    "at Parul University, near Vadodara."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "આરોપ છે કે સ્ટેજ પર યુટ્યુબર ભુવન બામે અશ્લીલ ટિપ્પણી ને હરકત કરી.",
+   "en": [
+    "It is alleged that YouTuber Bhuvan Bam",
+    "made an obscene remark and gesture on stage."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "યુનિવર્સિટીના સિક્યુરિટી હેડની ફરિયાદ પર, ઓગણત્રીસ નવેમ્બરે વાઘોડિયા પોલીસે એફ.આઈ.આર. નોંધી.",
+   "en": [
+    "On 29 November, Waghodia police registered an FIR,",
+    "on a complaint by the university's security head."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "યુનિવર્સિટી કહે છે, મંજૂરી ફક્ત ક્લીન કોમેડી શોની હતી. પોલીસ તપાસ ચાલુ છે.",
+   "en": [
+    "The university says permission was only",
+    "for a clean comedy show. Police are investigating."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ભુવન બામે હજુ કોઈ જવાબ આપ્યો નથી. આ હજુ આરોપ છે. પૂરી વાત કેપ્શનમાં.",
+   "en": [
+    "Bhuvan Bam has not responded yet. These are allegations.",
+    "Full story in the caption."
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
