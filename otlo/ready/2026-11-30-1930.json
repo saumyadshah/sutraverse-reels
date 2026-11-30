@@ -1,0 +1,40 @@
+{
+ "dir": "otlo/work/2026-11-30-1930-ponk-surat",
+ "time": "2026-11-30T19:30+05:30",
+ "caption_file": "otlo/work/2026-11-30-1930-ponk-surat/caption.txt",
+ "row": 27,
+ "title": "Swad ni Shodh: Surat's ponk, the snack that only lives in winter",
+ "concept": "OTLO brand standard v1.1 (Kankotri Press, modelled on amul-manthan-v2): hook frame with real jowar ponk on a press plate and a 12-month strip where Nov-Feb light up green; what ponk is (jowar field -> green grains, hurda lower third); Hazira -> Surat on the self-drawing Gujarat map with an aerial plate of Adajan; night card 'roast, then beat' with real Commons process photos, numbered steps and rising embers; ponk + lemon-pepper sev with a ponk vada stamp; night-card infographic (Nov-Feb lit, peak Dec-Jan in haldi, count-up 4 months, 'next winter' seal); night end slate (tag your Surti friend + caption cue). Aim: tags and shares to Surti friends, comments on how people eat it.",
+ "why_send": "Seasonal and timely (the ponk season is on now), Surat pride, and a built-in tag trigger: 'the Surti friend who still owes you ponk'.",
+ "hooks": {
+  "picked": "આ લીલા દાણા ફેબ્રુઆરી પછી શોધશો, તો આખું વર્ષ નહીં મળે!",
+  "others": [
+   "આ નાસ્તો વર્ષમાં ફક્ત થોડા મહિના મળે છે.",
+   "સુરતના શિયાળાનો સ્વાદ લીલો છે!"
+  ],
+  "why": "scarcity + 'now or next winter' beats the plan's generic line; the food is on screen in frame two (30 Nov lesson)"
+ },
+ "quality_review": {
+  "interesting_and_original": "yes: a seasonal 'now or never' food story with the full field-to-stall process, not a generic food list",
+  "hook_stops_scroll": "yes: frame two shows the real green grains + 'ફક્ત શિયાળે મળે!' and the month strip lighting up; voice from 0.06 s",
+  "reveals_something": "yes: what ponk actually is (young green jowar, hurda in Maharashtra), that it is roasted and beaten out of the husk, and that the season is only ~4 months",
+  "script_concise": "yes: 7 lines, 28.8 s, one idea per line",
+  "images_real_and_relevant": "yes: all real Wikimedia Commons photos of jowar ponk, the ponk process, ponk sellers (cropped so no faces show), a jowar crop, sev and Adajan; credited on each plate. 'Ghau ponk' (wheat) photos were fetched but rejected as the wrong grain; no AI images",
+  "motion_professional": "yes: toran sting, cinematic dissolves, kinetic headlines, staggered press plates with parallax, month strip lighting, self-drawing map with route + pin + ripple, rising embers, stamps, count-up, badge stamp",
+  "voice_natural_consistent": "yes: single take, Sulafat, speed 1.06, chars/sec 12.5-16.2",
+  "subtitles_in_safe_zones": "yes: qa ok, no warnings (after 2 local layout fixes)",
+  "correct_in_9x16_and_3x4": "yes: contact_safezones checked; headlines and hook inside the 3:4 frame; cover checked in 3:4",
+  "thumbnail_appealing": "yes: designed cover.html: 'સુરતનો પોંક' + 'Here till February. Then gone.' + ponk plates + 'ફક્ત શિયાળે' seal + N-D-J-F strip + badge",
+  "caption_structured": "yes: formula v4, 2,091 chars, sections, every source and credit on its own line, keywords block, exactly 5 hashtags",
+  "handles_verified": "yes: no tags needed (no business or organisation featured); none guessed",
+  "facts_sources_copyright": "yes: tender green jowar (Wikipedia, Tarla Dalal, Slurrp, TFN, Travellers Scoop); from fields around Hazira to Surat stalls (Wikipedia, Tarla Dalal, TFN); roasted over charcoal then beaten (Wikipedia, Tarla Dalal; TFN/Slurrp threshed/pounded); lemon-pepper sev + lemon (Tarla Dalal, Slurrp); ponk vada fried fritters (Gujarat Orbit, Travellers Scoop); Adajan ponk market (TFN, Slurrp); hurda in Maharashtra (Wikipedia, Tarla Dalal, Slurrp); season Nov-Feb, peak Dec-Jan (Wikipedia, Tarla Dalal; Gujarat Orbit Nov-Feb). Dropped (single source): mud ovens/bhattis, garlic sev, 'green and soft', prices. Slurrp 24 Nov 2026, Curly Tales and Incredible India could not be read today and are not cited.",
+  "would_someone_share": "yes: Surat pride + seasonal FOMO + a tag-a-friend ask"
+ },
+ "qa": {
+  "duration": 28.8,
+  "lufs": -14.5,
+  "bit_rate": 11959730,
+  "ok": true,
+  "warnings": []
+ }
+}

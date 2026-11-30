@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.27,Sub,,0,0,0,,Look for these green grains
+Dialogue: 0,0:00:01.30,0:00:01.96,Sub,,0,0,0,,after February,
+Dialogue: 0,0:00:01.99,0:00:03.20,Sub,,0,0,0,,and you won't find them all
+Dialogue: 0,0:00:03.23,0:00:03.46,Sub,,0,0,0,,year!
+Dialogue: 0,0:00:03.94,0:00:05.24,Sub,,0,0,0,,This is Surat's ponk:
+Dialogue: 0,0:00:05.27,0:00:06.99,Sub,,0,0,0,,tender, green jowar grains.
+Dialogue: 0,0:00:07.47,0:00:08.76,Sub,,0,0,0,,The heads come from fields
+Dialogue: 0,0:00:08.79,0:00:09.42,Sub,,0,0,0,,around Hazira
+Dialogue: 0,0:00:09.45,0:00:10.82,Sub,,0,0,0,,straight to Surat's stalls.
+Dialogue: 0,0:00:11.30,0:00:12.79,Sub,,0,0,0,,They're roasted over charcoal,
+Dialogue: 0,0:00:12.82,0:00:14.42,Sub,,0,0,0,,then beaten till the grains fall
+Dialogue: 0,0:00:14.45,0:00:14.65,Sub,,0,0,0,,out!
+Dialogue: 0,0:00:15.13,0:00:16.85,Sub,,0,0,0,,Topped with lemon-pepper sev.
+Dialogue: 0,0:00:16.88,0:00:18.33,Sub,,0,0,0,,Still hungry? Ponk vada!
+Dialogue: 0,0:00:18.81,0:00:20.16,Sub,,0,0,0,,The season: November to
+Dialogue: 0,0:00:20.19,0:00:20.70,Sub,,0,0,0,,February.
+Dialogue: 0,0:00:20.73,0:00:22.21,Sub,,0,0,0,,After that? Wait for next
+Dialogue: 0,0:00:22.24,0:00:22.66,Sub,,0,0,0,,winter!
+Dialogue: 0,0:00:23.14,0:00:25.15,Sub,,0,0,0,,Tag the Surti friend who still
+Dialogue: 0,0:00:25.18,0:00:26.10,Sub,,0,0,0,,owes you ponk!
+Dialogue: 0,0:00:26.13,0:00:27.89,Sub,,0,0,0,,Full story in the caption.

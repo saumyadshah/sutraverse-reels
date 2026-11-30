@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  3.76,
+  7.29,
+  11.12,
+  14.95,
+  18.63,
+  22.96
+ ],
+ "ends": [
+  3.76,
+  7.29,
+  11.12,
+  14.95,
+  18.63,
+  22.96,
+  28.79
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 3.4000000000000004
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s2.wav",
+   "at": 3.64,
+   "on": 0.30000000000000004,
+   "off": 3.35
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s3.wav",
+   "at": 7.32,
+   "on": 0.15000000000000002,
+   "off": 3.5
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s4.wav",
+   "at": 11.05,
+   "on": 0.25,
+   "off": 3.6
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s5.wav",
+   "at": 14.93,
+   "on": 0.2,
+   "off": 3.4000000000000004
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s6.wav",
+   "at": 18.61,
+   "on": 0.2,
+   "off": 4.05
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-11-30-1930-ponk-surat/vo_fast_1.06/s7.wav",
+   "at": 22.79,
+   "on": 0.35000000000000003,
+   "off": 5.1000000000000005
+  }
+ ]
+}

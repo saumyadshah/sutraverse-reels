@@ -134,26 +134,6 @@
    "source": "commons",
    "query": "Surat city Tapi riverfront",
    "min_width": 1000
-  },
-  {
-   "id": "roast",
-   "source": "ai",
-   "style": "photo",
-   "size": [
-    1080,
-    1350
-   ],
-   "prompt": "Close-up of several green sorghum (jowar) seed heads with tender green grains, laid on glowing orange charcoal embers in a shallow earthen pit at an Indian roadside stall at dusk, wisps of smoke, warm ember light, no people, no hands"
-  },
-  {
-   "id": "beat",
-   "source": "ai",
-   "style": "photo",
-   "size": [
-    1080,
-    1350
-   ],
-   "prompt": "Close-up of freshly roasted green jowar (sorghum) grains falling out of their husks onto a woven cloth after the heads are beaten with a wooden stick, motion blur on the grains, Indian winter morning light, no people, no faces, only the stick visible"
   }
  ],
  "thumb": {
