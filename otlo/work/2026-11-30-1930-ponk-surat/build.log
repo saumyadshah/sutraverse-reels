@@ -1,24 +1,33 @@
-ponk1 ok File:Ghau Ponk 03.jpg CC BY-SA 4.0
-ponk2 ok File:Ghau Ponk 01.jpg CC BY-SA 4.0
-ponk3 ok File:Juvar ponk.jpg CC BY-SA 4.0
-ponk4 ok File:Ghau Ponk 02.jpg CC BY-SA 4.0
-ponk5 ok File:Frah et Sofia Samaha. Shaka Ponk. 2011.jpg CC BY-SA 4.0
-ponk6 ok File:Ghau Ponk and sliced raw mango pieces with spices 1.jpg CC BY-SA 4.0
+ponk1 exists
+ponk2 exists
+ponk3 exists
+ponk4 exists
+ponk5 exists
+ponk6 exists
 sorghum COMMONS: no freely licensed match
 sorghum2 COMMONS: no freely licensed match
-sev ok File:South Indian Mixture.jpg CC BY-SA 4.0
+sev exists
 charcoal COMMONS: no freely licensed match
-surat ok File:Bank Of River Tapi 08.jpg CC BY-SA 4.0
+surat exists
 vada COMMONS: no freely licensed match
-take 0 gemini-2.5-pro-preview-tts 429
-take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 29.3 s, cuts [3.95, 7.64, 11.6, 15.66, 19.4, 23.88]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-s7 kept (existing clip)
-
+jp1 ok File:Ponk process 1.jpg CC BY-SA 4.0
+jp2 COMMONS: no freely licensed match
+jp3 ok File:Ponk sellers.jpg CC BY 3.0
+jp4 ok File:Ponk process 2.jpg CC BY-SA 4.0
+sorg ok File:Sorghum bicolor noir MHNT.BOT.2016.12.2.jpg CC BY-SA 4.0
+sorg2 ok File:Sorghum crop Chinawal 08.jpg CC BY-SA 3.0
+sev2 ok File:Sev 2013-12-01 16-57.jpg CC BY-SA 3.0
+sev3 COMMONS: no freely licensed match
+tapi ok File:Aerial view of Surat ,Adajan Side.jpg CC BY-SA 4.0
+tapi2 COMMONS: no freely licensed match
+roast gemini-2.5-flash-image HTTP 429
+roast gemini-2.5-flash-image-preview HTTP 404
+roast gemini-3-pro-image-preview HTTP 429
+roast POLLINATIONS HTTP 503
+roast AI IMAGE FAILED
+beat gemini-2.5-flash-image HTTP 429
+beat gemini-2.5-flash-image-preview HTTP 404
+beat gemini-3-pro-image-preview HTTP 429
+beat POLLINATIONS HTTP 402
+beat AI IMAGE FAILED
 ASSETS OK
