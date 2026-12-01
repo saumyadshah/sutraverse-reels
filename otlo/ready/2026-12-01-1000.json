@@ -8,7 +8,10 @@
  "why_send": "Laalo is the page's best performer by 13x; this tells Laalo fans what its lead does next, with a lion, a real release date and a built-in tag ask.",
  "hooks": {
   "picked": "'લાલો'ની હિરોઈન પાછી આવી છે, આ વખતે એક સિંહ સાથે!",
-  "others": ["આ ગુજરાતી ફિલ્મમાં હીરોનું નામ છે વનરાજ, ને એ એક સિંહ છે!", "₹100 કરોડની 'લાલો' પછી, રીવા રાચ્છ હવે ગીરના જંગલમાં."],
+  "others": [
+   "આ ગુજરાતી ફિલ્મમાં હીરોનું નામ છે વનરાજ, ને એ એક સિંહ છે!",
+   "₹100 કરોડની 'લાલો' પછી, રીવા રાચ્છ હવે ગીરના જંગલમાં."
+  ],
   "why": "the Laalo name is the proven draw (42% skip vs 62-82% for evergreen); the lion is the surprise in the same sentence; both posters on frame two"
  },
  "quality_review": {
@@ -27,5 +30,13 @@
   "facts_sources_copyright": "yes: release 11 Dec 2026, Reeva Rachh, Gir, international filmmaker, Vanraj the lion, director Vijaygiri Bava, Neemtree / Vijaygiri FilmOs, supporting cast (District + Loktej, read today); Reeva Rachh is Laalo's lead (Loktej + Wikipedia Laalo); 21mu Tiffin and other films by Bava (Wikipedia Vijaygiri Bava + Wikipedia 21mu Tiffin); Laalo first Gujarati ₹100 crore (Wikipedia + DeshGujarat). Dropped (single source): distributor Rupam, dialogues by Raam Mori, poachers/forest-officer plot, Alessandra Whelan's name, 'raised Vanraj from a cub'. No verdict on the film. Not sponsored.",
   "would_someone_share": "yes: Laalo fans + 'who are you taking on the 11th?' tag trigger"
  },
- "qa": {"duration": 33.2, "lufs": -14.7, "bit_rate": 12034298, "ok": true, "warnings": []}
+ "qa": {
+  "duration": 33.2,
+  "lufs": -14.7,
+  "bit_rate": 12034298,
+  "ok": true,
+  "warnings": []
+ },
+ "container": "17895129507478630",
+ "upload": "f6ccf9c9-d7de-4f9b-9352-a23914d112df"
 }
