@@ -1,0 +1,29 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.04,
+ "images": [
+  {"id": "logo_rapido", "source": "wiki_logo", "page": "Rapido (app)"},
+  {"id": "logo_ola", "source": "wiki_logo", "page": "Ola Cabs"},
+  {"id": "logo_uber", "source": "wiki_logo", "page": "Uber"},
+  {"id": "auto", "source": "commons", "query": "auto rickshaw Ahmedabad", "min_width": 900},
+  {"id": "auto", "source": "commons", "query": "Ahmedabad autorickshaw", "min_width": 800},
+  {"id": "amd", "source": "commons", "query": "Ahmedabad traffic road", "min_width": 1000}
+ ],
+ "lines": [
+  {"id": "s1", "gu": "અમદાવાદમાં રેપિડો પર સાઠ દિવસનો બ્રેક! શું થયું?",
+   "en": ["Rapido gets a 60-day break in Ahmedabad.", "What happened?"]},
+  {"id": "s2", "gu": "અમદાવાદ આર.ટી.ઓ.એ રેપિડોનું એગ્રીગેટર લાઇસન્સ, એક ડિસેમ્બરથી સાઠ દિવસ માટે સસ્પેન્ડ કર્યું.",
+   "en": ["Ahmedabad RTO has suspended Rapido's aggregator licence,", "for 60 days from 1 December."]},
+  {"id": "s3", "gu": "આર.ટી.ઓ. કહે છે, લાઇસન્સ ફક્ત ઓટો-રિક્ષાનું હતું, પણ એપ પર બાઇક ને કાર પણ ચાલતી હતી.",
+   "en": ["The RTO says the licence was only for auto-rickshaws,", "but bikes and cabs also ran on the app."]},
+  {"id": "s4", "gu": "આરોપ છે કે તપાસમાં બીજા રાજ્યોની ગાડીઓ, ને પરમિટ, વીમા, પી.યુ.સી. વગરના વાહનો મળ્યા.",
+   "en": ["It is alleged that checks found out-of-state vehicles,", "and vehicles without permit, insurance or PUC."]},
+  {"id": "s5", "gu": "રેપિડોએ કહ્યું, અમે ફક્ત સોફ્ટવેર સર્વિસ છીએ. આર.ટી.ઓ.એ એ ન માન્યું. ઓલા-ઉબરને પણ નોટિસ.",
+   "en": ["Rapido said it is only a software service.", "The RTO didn't accept it. Ola and Uber got notices too."]},
+  {"id": "s6", "gu": "રેપિડો અપીલ કરી શકે છે. તમે હવે શેમાં જશો? ઓટો, બસ કે સ્કૂટર? પૂરી વાત કેપ્શનમાં.",
+   "en": ["Rapido can appeal. How will you travel now?", "Auto, bus or scooter? Full story in the caption."]}
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
