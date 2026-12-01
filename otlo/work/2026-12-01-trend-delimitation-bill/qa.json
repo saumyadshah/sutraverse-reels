@@ -1,0 +1,28 @@
+{
+ "video": {
+  "codec_name": "h264",
+  "profile": "High",
+  "width": 1080,
+  "height": 1920,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "30/1",
+  "bit_rate": "12017602"
+ },
+ "duration": 52.8,
+ "lufs": -14.2,
+ "chars_per_sec": [
+  14.0,
+  16.7,
+  12.7,
+  12.9,
+  13.3,
+  14.4,
+  17.2,
+  14.0
+ ],
+ "warnings": [
+  "s7: 17.2 chars/s (normal 10-14) - possible leaked instruction or truncation, LISTEN",
+  "duration 53s: over the 40 s ceiling (target 18-35 s)"
+ ],
+ "ok": false
+}

@@ -1,0 +1,72 @@
+{
+ "starts": [
+  0.0,
+  6.21,
+  10.64,
+  18.97,
+  27.3,
+  33.48,
+  39.36,
+  46.24
+ ],
+ "ends": [
+  6.21,
+  10.64,
+  18.97,
+  27.3,
+  33.48,
+  39.36,
+  46.24,
+  52.82
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s1.wav",
+   "at": -0.19,
+   "on": 0.25,
+   "off": 6.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s2.wav",
+   "at": 6.04,
+   "on": 0.35000000000000003,
+   "off": 4.3
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s3.wav",
+   "at": 10.52,
+   "on": 0.30000000000000004,
+   "off": 8.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s4.wav",
+   "at": 18.85,
+   "on": 0.30000000000000004,
+   "off": 8.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s5.wav",
+   "at": 27.18,
+   "on": 0.30000000000000004,
+   "off": 6.0
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s6.wav",
+   "at": 33.31,
+   "on": 0.35000000000000003,
+   "off": 5.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s7.wav",
+   "at": 39.19,
+   "on": 0.35000000000000003,
+   "off": 6.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-delimitation-bill/vo_fast_1.06/s8.wav",
+   "at": 46.12,
+   "on": 0.30000000000000004,
+   "off": 5.800000000000001
+  }
+ ]
+}

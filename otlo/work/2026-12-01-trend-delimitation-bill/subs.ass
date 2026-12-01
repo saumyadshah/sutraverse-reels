@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.15,Sub,,0,0,0,,Gujarat's 26 MPs could become
+Dialogue: 0,0:00:02.18,0:00:02.37,Sub,,0,0,0,,39!
+Dialogue: 0,0:00:02.40,0:00:04.56,Sub,,0,0,0,,Today the Lok Sabha passed the
+Dialogue: 0,0:00:04.59,0:00:05.91,Sub,,0,0,0,,Delimitation Bill.
+Dialogue: 0,0:00:06.39,0:00:08.06,Sub,,0,0,0,,Delimitation means redrawing
+Dialogue: 0,0:00:08.09,0:00:09.64,Sub,,0,0,0,,constituency boundaries by
+Dialogue: 0,0:00:09.67,0:00:10.34,Sub,,0,0,0,,population.
+Dialogue: 0,0:00:10.82,0:00:13.37,Sub,,0,0,0,,363 MPs voted yes, 166 no:
+Dialogue: 0,0:00:13.40,0:00:15.86,Sub,,0,0,0,,the two-thirds majority a
+Dialogue: 0,0:00:15.89,0:00:18.67,Sub,,0,0,0,,constitutional change needs.
+Dialogue: 0,0:00:19.15,0:00:22.34,Sub,,0,0,0,,Every state's seats grow by 50%:
+Dialogue: 0,0:00:22.37,0:00:25.56,Sub,,0,0,0,,Lok Sabha from 543 to about 816,
+Dialogue: 0,0:00:25.59,0:00:27.00,Sub,,0,0,0,,capped at 850.
+Dialogue: 0,0:00:27.48,0:00:30.96,Sub,,0,0,0,,And Gujarat? Lok Sabha 26 to 39,
+Dialogue: 0,0:00:30.99,0:00:33.18,Sub,,0,0,0,,Assembly 182 to 273.
+Dialogue: 0,0:00:33.66,0:00:35.90,Sub,,0,0,0,,But why? To bring in 33%
+Dialogue: 0,0:00:35.93,0:00:36.95,Sub,,0,0,0,,reservation
+Dialogue: 0,0:00:36.98,0:00:39.06,Sub,,0,0,0,,for women before 2029.
+Dialogue: 0,0:00:39.54,0:00:41.23,Sub,,0,0,0,,The opposition, especially
+Dialogue: 0,0:00:41.26,0:00:43.20,Sub,,0,0,0,,southern states, feared losing
+Dialogue: 0,0:00:43.23,0:00:43.86,Sub,,0,0,0,,influence.
+Dialogue: 0,0:00:43.89,0:00:45.94,Sub,,0,0,0,,A similar bill failed in April.
+Dialogue: 0,0:00:46.42,0:00:48.14,Sub,,0,0,0,,Next stop: the Rajya Sabha.
+Dialogue: 0,0:00:48.17,0:00:50.21,Sub,,0,0,0,,Should your city get a new seat?
+Dialogue: 0,0:00:50.24,0:00:51.92,Sub,,0,0,0,,Full story in the caption.
