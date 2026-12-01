@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.73,Sub,,0,0,0,,Aavjo means goodbye?
+Dialogue: 0,0:00:01.76,0:00:03.96,Sub,,0,0,0,,No! It means the opposite!
+Dialogue: 0,0:00:04.44,0:00:06.48,Sub,,0,0,0,,Literally: please come again.
+Dialogue: 0,0:00:06.51,0:00:07.48,Sub,,0,0,0,,We invite back
+Dialogue: 0,0:00:07.51,0:00:09.44,Sub,,0,0,0,,even the one who's leaving!
+Dialogue: 0,0:00:09.92,0:00:11.19,Sub,,0,0,0,,It's the polite form
+Dialogue: 0,0:00:11.22,0:00:12.36,Sub,,0,0,0,,of aavvu, to come:
+Dialogue: 0,0:00:12.39,0:00:12.97,Sub,,0,0,0,,aav + jo.
+Dialogue: 0,0:00:13.45,0:00:15.12,Sub,,0,0,0,,GujaratiLexicon notes:
+Dialogue: 0,0:00:15.15,0:00:17.44,Sub,,0,0,0,,saying 'go' while taking leave
+Dialogue: 0,0:00:17.47,0:00:19.55,Sub,,0,0,0,,is considered inauspicious.
+Dialogue: 0,0:00:20.03,0:00:21.67,Sub,,0,0,0,,So even the one leaving says
+Dialogue: 0,0:00:21.70,0:00:22.93,Sub,,0,0,0,,aavu chhu, I'll come.
+Dialogue: 0,0:00:22.96,0:00:24.48,Sub,,0,0,0,,Leaving, with a promise to
+Dialogue: 0,0:00:24.51,0:00:24.93,Sub,,0,0,0,,return!
+Dialogue: 0,0:00:25.41,0:00:27.26,Sub,,0,0,0,,An invitation, even in goodbye.
+Dialogue: 0,0:00:27.29,0:00:28.26,Sub,,0,0,0,,That's Gujarati!
+Dialogue: 0,0:00:28.74,0:00:30.00,Sub,,0,0,0,,What does your family say
+Dialogue: 0,0:00:30.03,0:00:30.62,Sub,,0,0,0,,at the door?
+Dialogue: 0,0:00:30.65,0:00:31.89,Sub,,0,0,0,,Tell us in the comments!
