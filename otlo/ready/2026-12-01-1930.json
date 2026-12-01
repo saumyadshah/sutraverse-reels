@@ -8,7 +8,10 @@
  "why_send": "Every Gujarati learnt '1,600 km' at school; this corrects it with an official number and a simple 'same sea, new ruler' reason, the Pol-maze 'what you learnt is wrong, here's why' pattern that earned our 2nd-best shares.",
  "hooks": {
   "picked": "ગુજરાતનો દરિયાકિનારો સાતસો કિલોમીટર લાંબો થયો, એક ઇંચ ખસ્યા વગર!",
-  "others": ["સ્કૂલમાં ભણેલો 1,600 કિમીનો જવાબ હવે જૂનો છે!", "દરિયો એ જ છે, પણ ગુજરાતનો કિનારો હવે 2,340 કિમી છે."],
+  "others": [
+   "સ્કૂલમાં ભણેલો 1,600 કિમીનો જવાબ હવે જૂનો છે!",
+   "દરિયો એ જ છે, પણ ગુજરાતનો કિનારો હવે 2,340 કિમી છે."
+  ],
   "why": "a paradox (longer without moving) + a number in frame two; the school answer comes in line 2 as the felt 'remember?' moment"
  },
  "quality_review": {
@@ -27,5 +30,13 @@
   "facts_sources_copyright": "yes: Gujarat 2,340.62 km, India 7,516.6 → 11,098.81 km, TN 1,068.69, AP 1,053.07, A&N 3,083.5, NHO with Survey of India (PIB/MoES Parliament reply Dec 2025 + Survey of India note, both read today); 1970s maps at ~1:4,500,000 vs ENCs at 1:250,000 and 'difference due to scale and method' (Survey of India + DeshGujarat 5 May 2025); 1,600 km as the commonly learnt figure (DeshGujarat 2025 + school GK material); circular of 29 April 2025 (PIB + DeshGujarat). Attributed single-source: old table figure 1,214.7 km and 'no CRZ change' (PIB/MoES itself). Dropped: '10-year review', DeshGujarat's 7,561.6 typo, Mandelbrot/coastline paradox. Not sponsored, no film material.",
   "would_someone_share": "yes: 'send it to whoever still says 1,600' is a built-in family-group share; GK save value"
  },
- "qa": {"duration": 36.2, "lufs": -13.8, "bit_rate": 12022928, "ok": true, "warnings": []}
+ "qa": {
+  "duration": 36.2,
+  "lufs": -13.8,
+  "bit_rate": 12022928,
+  "ok": true,
+  "warnings": []
+ },
+ "upload": "c46248aa-7eee-4665-9d41-48e4e24cfa6b",
+ "container": "17895218256478630"
 }
