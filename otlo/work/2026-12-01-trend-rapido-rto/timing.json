@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  3.46,
+  9.39,
+  15.27,
+  21.1,
+  27.53
+ ],
+ "ends": [
+  3.46,
+  9.39,
+  15.27,
+  21.1,
+  27.53,
+  34.81
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-rapido-rto/vo_fast_1.04/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 3.1
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-rapido-rto/vo_fast_1.04/s2.wav",
+   "at": 3.29,
+   "on": 0.35000000000000003,
+   "off": 5.800000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-rapido-rto/vo_fast_1.04/s3.wav",
+   "at": 9.32,
+   "on": 0.25,
+   "off": 5.65
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-rapido-rto/vo_fast_1.04/s4.wav",
+   "at": 15.2,
+   "on": 0.25,
+   "off": 5.6000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-rapido-rto/vo_fast_1.04/s5.wav",
+   "at": 20.98,
+   "on": 0.30000000000000004,
+   "off": 6.25
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-trend-rapido-rto/vo_fast_1.04/s6.wav",
+   "at": 27.41,
+   "on": 0.30000000000000004,
+   "off": 6.5
+  }
+ ]
+}
