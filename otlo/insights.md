@@ -76,3 +76,4 @@ Account 22–28 Nov: 3,792 views, 3,269 reached, 4 followers. Lessons for w/c 30
 - 25–35 s, one story, faster first scene (first cut by ~2 s).
 - Comment CTA = a specific, easy-to-answer choice ("Team green or red?", "Which city?"), not "share your thoughts".
 - Shareable framing: "send this to the friend who…" where it fits.
+- 2026-12-01 TREND morning: nothing posted (best candidate 26/40). No analytics read (vidIQ balance 3 credits; renews 17 Dec): latest numbers above still stand. Notes: (1) early-morning scans mostly find yesterday's crime/civic digests, which fail the gates; the evening run has fresher cinema/sport news. (2) Web search rarely surfaces <24 h Gujarat items: start from DeshGujarat homepage + TV9/Sandesh daily digests. (3) Watch for Dholera aircraft plant follow-ups (official MoU/site, Gujarat govt statement) — that would lift it past the restatement gate.
