@@ -84,3 +84,5 @@ the first 2 seconds stop a scroll?) · **discussion potential** (a real question
 Authorization (Saumya, 30 Nov 2026, in chat): she asked for these extra Reels to be researched, built and **published
 immediately** when they meet the standards above. Uploading the Reel's own reel.mp4 to vidIQ and publishing it to
 @otlo.gujarat are the approved steps; nothing beyond them.
+
+See "Skills to use at each step" at the end of otlo/RUNBOOK.md: use the same skills here, especially trend-spotter, viral-hook-writer, ab-hook-tester and on-screen-text-writer.

@@ -373,3 +373,22 @@ Before writing, read the last 3 published posts' insights (`vidiq_instagram_owne
 free): skip rate, average watched %, watch time, shares, saves, comments. Append one line per post to
 `otlo/insights.md` (date, title, format, hook type, length, skip %, watched %, shares/saves/comments) and one
 lesson. Apply it: repeat hook types and formats that beat the running average; drop ones that trail it.
+
+
+## Skills to use at each step (Saumya, 1 Dec 2026)
+Load the skill (Skill tool, or read its SKILL.md) at the step it serves. They sharpen the work; this RUNBOOK and
+otlo/toolkit/BRAND.md still win on any conflict (brand, caption v4, hard rules).
+| Step | Skill | Use it for |
+|---|---|---|
+| Topic choice | `anthropic-skills:trend-spotter`, `anthropic-skills:going-viral`, `anthropic-skills:virality` | Is it timely, which emotion drives it, sit-out or go |
+| Research / outliers | `anthropic-skills:content-research`, `anthropic-skills:reel-analyzer`, `anthropic-skills:competitor-teardown` | What already works on Gujarati/Indian pages; patterns, never copying |
+| Hook | `anthropic-skills:viral-hook-writer`, then `anthropic-skills:ab-hook-tester` | 5 hooks → pick 2 → choose the one with the number/name/conflict in frame one |
+| Script | `anthropic-skills:reel-scripter` | 25–35 s beat structure; Gujarati VO stays ours |
+| On-screen text | `anthropic-skills:on-screen-text-writer` | Short, silent-viewer-proof overlays |
+| Motion / build | `remotion-best-practices` (+ `remotion-elements`, `remotion-captions`, `remotion-maps`, `remotion-multimedia`) in `.claude/skills/` | Only when a scene is built in the Remotion template (otlo/toolkit/remotion); the GSAP brand engine stays the default |
+| Cover | `anthropic-skills:cover-thumbnail-brief` | Cover text and visual before writing cover.html |
+| Caption, CTA, keywords | `anthropic-skills:caption-and-hashtags`, `anthropic-skills:cta-writer`, `anthropic-skills:hashtag-keyword-research` | Inputs only; output must follow caption v4 and exactly 5 hashtags |
+| After posting | `anthropic-skills:analytics-readout`, `anthropic-skills:comment-mining`, `anthropic-skills:content-audit` (weekly) | Turn numbers and comments into the next changes in insights.md |
+| Series / calendar | `anthropic-skills:series-planner`, `anthropic-skills:content-calendar` | Weekly plan |
+| Collabs | `anthropic-skills:collab-outreach`, `anthropic-skills:influencer-partnerships` | Drafts only; never send DMs without Saumya |
+Remotion licence: free for individuals and companies of up to 3 people; check `remotion-license` before any company use.
