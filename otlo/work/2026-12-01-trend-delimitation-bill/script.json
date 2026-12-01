@@ -1,0 +1,93 @@
+{
+ "voice": "Sulafat",
+ "direction": "Clear, confident Gujarati explainer voice; energetic but neutral, like a good news anchor explaining to young viewers. Not partisan.",
+ "speed": 1.06,
+ "images": [
+  {
+   "id": "parl1",
+   "source": "commons",
+   "query": "New Parliament House New Delhi",
+   "min_width": 1000
+  },
+  {
+   "id": "parl2",
+   "source": "commons",
+   "query": "Parliament House India 2023 building",
+   "min_width": 1000
+  },
+  {
+   "id": "ls1",
+   "source": "commons",
+   "query": "Lok Sabha chamber new Parliament",
+   "min_width": 1000
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ગુજરાતના છવ્વીસ સાંસદ, હવે ઓગણચાલીસ થઈ શકે! આજે લોકસભામાં ડિલિમિટેશન બિલ પાસ થયું.",
+   "en": [
+    "Gujarat's 26 MPs could become 39!",
+    "Today the Lok Sabha passed the Delimitation Bill."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ડિલિમિટેશન એટલે, વસ્તી પ્રમાણે ચૂંટણી ક્ષેત્રોની સીમા ફરીથી દોરવી.",
+   "en": [
+    "Delimitation means redrawing",
+    "constituency boundaries by population."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "આજે ત્રણસો ત્રેસઠ સાંસદોએ હા કહી, એકસો છાસઠે ના. બંધારણ સુધારા માટે જરૂરી બે તૃતીયાંશ બહુમતી મળી ગઈ.",
+   "en": [
+    "363 MPs voted yes, 166 no:",
+    "the two-thirds majority a constitutional change needs."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "દરેક રાજ્યની બેઠકો પચાસ ટકા વધશે. લોકસભા પાંચસો તેતાલીસથી આશરે આઠસો સોળ, ને મહત્તમ મર્યાદા આઠસો પચાસ.",
+   "en": [
+    "Every state's seats grow by 50%:",
+    "Lok Sabha from 543 to about 816, capped at 850."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને ગુજરાતમાં? લોકસભા છવ્વીસથી ઓગણચાલીસ, ને વિધાનસભા એકસો બ્યાસીથી બસો તોતેર.",
+   "en": [
+    "And Gujarat? Lok Sabha 26 to 39,",
+    "Assembly 182 to 273."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પણ કેમ? મહિલાઓ માટે તેત્રીસ ટકા અનામત, બે હજાર ઓગણત્રીસ પહેલાં લાગુ કરવા માટે.",
+   "en": [
+    "But why? To bring in 33% reservation",
+    "for women before 2029."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "વિપક્ષે, ખાસ કરીને દક્ષિણનાં રાજ્યોએ, પ્રભાવ ઘટવાની ચિંતા વ્યક્ત કરી હતી. એપ્રિલમાં આવું બિલ નિષ્ફળ ગયું હતું.",
+   "en": [
+    "The opposition, especially southern states, feared losing influence.",
+    "A similar bill failed in April."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "હવે બિલ રાજ્યસભામાં જશે. તમારા શહેરને નવી બેઠક મળવી જોઈએ? પૂરી વાત કેપ્શનમાં.",
+   "en": [
+    "Next stop: the Rajya Sabha.",
+    "Should your city get a new seat? Full story in the caption."
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
