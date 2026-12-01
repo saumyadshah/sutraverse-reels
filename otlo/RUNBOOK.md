@@ -341,6 +341,11 @@ Not sponsored.                              (when the subject could look promoti
   containerId every ~10 s until `PUBLISHED`; write `permalink` into the ready file. Stop on errors; never start a
   second container for the same post. If access expired, log "RECONNECT NEEDED".
 
+### Voice split check (1 Dec 2026)
+- A QA warning "sN: chars/s high/low" means the single take was split in the wrong place (a sentence lands in the next
+  scene). Map the pauses in vo/take.wav (≥ 0.3 s, < −40 dB), match them to the script's sentences, re-cut s1…sN at
+  the right pauses, delete vo_fast_*, re-render. Never publish with that warning unexplained.
+
 ### 8-CONNECTION. Instagram connection check (every PREP run, first thing; Saumya, 29 Nov 2026)
 - Call `vidiq_social_account_list` (platform INSTAGRAM). If account 29167885212872260 has `canPublish` false or
   `connectionActive` false, start the run's final reply with "OTLO ACTION NEEDED: reconnect Instagram in vidIQ"

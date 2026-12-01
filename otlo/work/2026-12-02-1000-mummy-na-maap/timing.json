@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  9.36,
+  15.44,
+  20.67,
+  26.2,
+  31.78
+ ],
+ "ends": [
+  9.36,
+  15.44,
+  20.67,
+  26.2,
+  31.78,
+  36.91
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-1000-mummy-na-maap/vo_fast_1.05/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 9.0
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-1000-mummy-na-maap/vo_fast_1.05/s2.wav",
+   "at": 9.24,
+   "on": 0.30000000000000004,
+   "off": 5.9
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-1000-mummy-na-maap/vo_fast_1.05/s3.wav",
+   "at": 15.32,
+   "on": 0.30000000000000004,
+   "off": 5.050000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-1000-mummy-na-maap/vo_fast_1.05/s4.wav",
+   "at": 20.45,
+   "on": 0.4,
+   "off": 5.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-1000-mummy-na-maap/vo_fast_1.05/s5.wav",
+   "at": 26.13,
+   "on": 0.25,
+   "off": 5.3500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-1000-mummy-na-maap/vo_fast_1.05/s6.wav",
+   "at": 31.56,
+   "on": 0.4,
+   "off": 4.45
+  }
+ ]
+}
