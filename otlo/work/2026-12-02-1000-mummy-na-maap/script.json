@@ -1,0 +1,58 @@
+{
+ "voice": "Sulafat",
+ "direction": "Playful, warm Gujarati storyteller with comic timing: slight mock-serious tone on the 'units', a smile in the voice, softening into warmth on the last unit (andaaj).",
+ "speed": 1.05,
+ "images": [],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "મમ્મી, મીઠું કેટલું નાખું? જવાબ: અંદાજથી! ચાલો, મમ્મીના ચાર માપ સમજીએ. ચોથું કોઈ ચમચીથી નહીં મપાય.",
+   "en": [
+    "\"Mummy, how much salt?\" \"Andaaj!\"",
+    "Mummy's 4 units. The 4th can't be measured with any spoon."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "એક: ચપટી. બે આંગળીમાં આવે એટલું. પણ મમ્મીની ચપટી, આપણી આખી ચમચી!",
+   "en": [
+    "1: Chapti. Whatever fits in two fingers.",
+    "But Mummy's pinch is our whole spoon!"
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "બે: મુઠ્ઠી. મમ્મીની, પપ્પાની, ને બાની, ત્રણેયની મુઠ્ઠી અલગ!",
+   "en": [
+    "2: Mutthi. Mummy's, Papa's and Ba's fistfuls",
+    "are all different sizes!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ત્રણ: થોડુંક. એટલે અડધી વાટકી. ને બસ જરાક? એટલે આખી વાટકી ભરીને!",
+   "en": [
+    "3: Thodu. Half a bowl.",
+    "And 'bas jarak'? A full bowl!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને ચાર: અંદાજ. એ માપ નથી. એ વરસોનો અનુભવ છે, ને થોડો પ્રેમ.",
+   "en": [
+    "And 4: Andaaj. It's not a measurement.",
+    "It's years of experience, and a little love."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમારા ઘરે કયું માપ ચાલે? કમેન્ટમાં લખો, ને આ રીલ મમ્મીને મોકલો!",
+   "en": [
+    "Which unit rules your kitchen? Comment it,",
+    "and send this Reel to Mummy!"
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
