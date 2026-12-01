@@ -1,0 +1,46 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.05,
+ "single_take": true,
+ "score": "otlo",
+ "images": [
+  {"id": "door", "source": "commons", "query": "Ahmedabad pol house carved wooden door", "min_width": 900},
+  {"id": "door", "source": "commons", "query": "Pol house Ahmedabad", "min_width": 900},
+  {"id": "door", "source": "commons", "query": "Carved wooden door Gujarat haveli", "min_width": 900},
+  {"id": "otla", "source": "commons", "query": "Ahmedabad pol houses street", "min_width": 900},
+  {"id": "otla", "source": "commons", "query": "Pols of Ahmedabad", "min_width": 900},
+  {"id": "toran", "source": "commons", "query": "Toran door decoration Gujarat", "min_width": 800},
+  {"id": "toran", "source": "commons", "query": "Toran Gujarati embroidery", "min_width": 800},
+  {"id": "toran", "source": "commons", "query": "Toran doorway hanging India", "min_width": 800},
+  {"id": "house2", "source": "commons", "query": "Kutch village house entrance", "min_width": 900},
+  {"id": "house2", "source": "commons", "query": "Bhunga house Kutch", "min_width": 900},
+  {"id": "logo_gl", "source": "og", "url": "https://www.gujaratilexicon.com/", "credit": "GujaratiLexicon"}
+ ],
+ "thumb": {
+  "chip_gu": "ગુજલિશ શબ્દકોશ",
+  "chip_en": "Gujlish Shabdkosh",
+  "gu": "આવજો = ગુડબાય?",
+  "en": "It means the opposite.",
+  "ribbon_gu": "",
+  "ribbon_en": "",
+  "art_t": 2.0,
+  "art_clip": [40, 640, 1000, 700]
+ },
+ "lines": [
+  {"id": "s1", "gu": "આવજો એટલે ગુડબાય? ના! એનો અર્થ તો સાવ ઊલટો છે!",
+   "en": ["Aavjo means goodbye?", "No! It means the opposite!"]},
+  {"id": "s2", "gu": "આવજો એટલે શબ્દશઃ, ફરી આવજો. જનારને પણ આપણે પાછા બોલાવીએ છીએ!",
+   "en": ["Literally: please come again.", "We invite back", "even the one who's leaving!"]},
+  {"id": "s3", "gu": "એ આવવું ક્રિયાપદનું માનભર્યું રૂપ છે: આવ, વત્તા જો.",
+   "en": ["It's the polite form", "of aavvu, to come:", "aav + jo."]},
+  {"id": "s4", "gu": "ગુજરાતીલેક્સિકોન નોંધે છે: રજા લેતી વખતે, જવું બોલવું અપશુકન મનાય છે.",
+   "en": ["GujaratiLexicon notes:", "saying 'go' while taking leave", "is considered inauspicious."]},
+  {"id": "s5", "gu": "એટલે જનાર પણ કહે, આવું છું. જાય છે, પણ પાછા આવવાના વાયદા સાથે!",
+   "en": ["So even the one leaving says", "aavu chhu, I'll come.", "Leaving, with a promise to return!"]},
+  {"id": "s6", "gu": "વિદાયમાં પણ આમંત્રણ. એ જ તો આપણી ગુજરાતી!",
+   "en": ["An invitation, even in goodbye.", "That's Gujarati!"]},
+  {"id": "s7", "gu": "તમારા ઘરે દરવાજે શું બોલાય છે? કમેન્ટમાં લખો!",
+   "en": ["What does your family say", "at the door?", "Tell us in the comments!"]}
+ ]
+}
