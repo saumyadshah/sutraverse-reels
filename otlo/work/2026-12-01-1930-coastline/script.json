@@ -1,0 +1,193 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.04,
+ "images": [
+  {
+   "id": "khambhat",
+   "source": "commons",
+   "query": "Gulf of Khambhat satellite",
+   "min_width": 1000
+  },
+  {
+   "id": "kutch",
+   "source": "commons",
+   "query": "Gulf of Kutch satellite",
+   "min_width": 1000
+  },
+  {
+   "id": "somnath",
+   "source": "commons",
+   "query": "Somnath temple sea shore",
+   "min_width": 1000
+  },
+  {
+   "id": "mandvi",
+   "source": "commons",
+   "query": "Mandvi beach Kutch",
+   "min_width": 1000
+  },
+  {
+   "id": "mangrove",
+   "source": "commons",
+   "query": "Marine National Park Gulf of Kutch mangroves",
+   "min_width": 1000
+  },
+  {
+   "id": "dwarka",
+   "source": "commons",
+   "query": "Dwarka coast Gujarat sea",
+   "min_width": 1000
+  },
+  {
+   "id": "shivrajpur",
+   "source": "commons",
+   "query": "Shivrajpur beach",
+   "min_width": 1000
+  },
+  {
+   "id": "logo_soi",
+   "source": "wiki_logo",
+   "page": "Survey of India"
+  },
+  {
+   "id": "logo_nho",
+   "source": "wiki_logo",
+   "page": "Indian Naval Hydrographic Department"
+  },
+  {
+   "id": "khambhat",
+   "source": "commons",
+   "query": "Gulf of Cambay",
+   "min_width": 900
+  },
+  {
+   "id": "kutch",
+   "source": "commons",
+   "query": "Gulf of Kutch",
+   "min_width": 900
+  },
+  {
+   "id": "gujsat",
+   "source": "commons",
+   "query": "Gujarat satellite image NASA",
+   "min_width": 1000
+  },
+  {
+   "id": "gujsat",
+   "source": "commons",
+   "query": "Kathiawar peninsula satellite",
+   "min_width": 900
+  },
+  {
+   "id": "mandvi",
+   "source": "commons",
+   "query": "Mandvi beach",
+   "min_width": 900
+  },
+  {
+   "id": "dwarka",
+   "source": "commons",
+   "query": "Dwarka sea",
+   "min_width": 900
+  },
+  {
+   "id": "mangrove",
+   "source": "commons",
+   "query": "Gulf of Kutch mangrove",
+   "min_width": 900
+  },
+  {
+   "id": "porbandar",
+   "source": "commons",
+   "query": "Porbandar chowpatty beach",
+   "min_width": 1000
+  },
+  {
+   "id": "diu",
+   "source": "commons",
+   "query": "Tithal beach Valsad",
+   "min_width": 1000
+  },
+  {
+   "id": "logo_nho",
+   "source": "wiki_logo",
+   "page": "National Hydrographic Office"
+  }
+ ],
+ "thumb": {
+  "chip_gu": "એ કેમ?",
+  "chip_en": "Ae Kem?",
+  "gu": "કિનારો વધ્યો!",
+  "en": "1,600 km? Not any more.",
+  "ribbon_gu": "",
+  "ribbon_en": "",
+  "art_t": 2.0,
+  "art_clip": [
+   40,
+   640,
+   1000,
+   700
+  ]
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ગુજરાતનો દરિયાકિનારો સાતસો કિલોમીટર લાંબો થયો, એક ઇંચ ખસ્યા વગર!",
+   "en": [
+    "Gujarat's coastline got 740 km longer,",
+    "without moving an inch!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "સ્કૂલમાં આપણે ભણ્યા હતા: સોળસો કિલોમીટર. યાદ છે?",
+   "en": [
+    "At school we learnt: 1,600 km.",
+    "Remember?"
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "એ જૂનો હિસાબ સિત્તેરના દાયકાના, ઓછી વિગતવાળા નકશા પરથી થયો હતો.",
+   "en": [
+    "That old count came from",
+    "low-detail maps of the 1970s."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "હવે સર્વે ઓફ ઇન્ડિયા ને નેવીની હાઇડ્રોગ્રાફિક ઓફિસે, ઝીણા નકશા પર ફરી માપ્યો.",
+   "en": [
+    "Now Survey of India and the Navy's",
+    "hydrographic office re-measured it on detailed charts."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "નવો સત્તાવાર આંકડો: બે હજાર ત્રણસો ચાલીસ કિલોમીટર! રાજ્યોમાં હજુય નંબર વન.",
+   "en": [
+    "The new official figure: 2,340 km!",
+    "Still number one among India's states."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આખા ભારતનો કિનારો પણ સાડા સાત હજારથી વધીને, અગિયાર હજાર કિલોમીટર થયો.",
+   "en": [
+    "India's whole coastline went",
+    "from 7,516 km to 11,098 km."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "દરિયો એ જ, માપ નવું. જે હજુ સોળસો કહે છે, એને આ મોકલો!",
+   "en": [
+    "Same sea, new ruler.",
+    "Send this to whoever still says 1,600!"
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
