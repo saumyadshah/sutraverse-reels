@@ -1,1 +1,2 @@
 
+recut by PREP run 1 Dec: cuts [5.33, 9.48, 14.64, 20.65, 27.7, 33.35] (s4/s5 and s6/s7 moved to the long sentence pauses after a 18.3 chars/s QA flag)

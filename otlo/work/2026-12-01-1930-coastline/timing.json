@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  4.86,
+  8.49,
+  13.12,
+  18.55,
+  24.78,
+  29.71
+ ],
+ "ends": [
+  4.86,
+  8.49,
+  13.12,
+  18.55,
+  24.78,
+  29.71,
+  36.19
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s1.wav",
+   "at": 0.01,
+   "on": 0.05,
+   "off": 4.55
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s2.wav",
+   "at": 4.74,
+   "on": 0.30000000000000004,
+   "off": 3.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s3.wav",
+   "at": 8.32,
+   "on": 0.35000000000000003,
+   "off": 4.5
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s4.wav",
+   "at": 13.1,
+   "on": 0.2,
+   "off": 5.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s5.wav",
+   "at": 18.43,
+   "on": 0.30000000000000004,
+   "off": 6.050000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s6.wav",
+   "at": 24.61,
+   "on": 0.35000000000000003,
+   "off": 4.800000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-01-1930-coastline/vo_fast_1.10/s7.wav",
+   "at": 29.54,
+   "on": 0.35000000000000003,
+   "off": 5.75
+  }
+ ]
+}

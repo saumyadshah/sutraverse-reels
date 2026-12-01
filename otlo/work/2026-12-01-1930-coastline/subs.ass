@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.50,Sub,,0,0,0,,Gujarat's coast grew 740 km,
+Dialogue: 0,0:00:02.53,0:00:04.56,Sub,,0,0,0,,without moving an inch!
+Dialogue: 0,0:00:05.04,0:00:07.43,Sub,,0,0,0,,At school we learnt: 1,600 km.
+Dialogue: 0,0:00:07.46,0:00:08.19,Sub,,0,0,0,,Remember?
+Dialogue: 0,0:00:08.67,0:00:10.52,Sub,,0,0,0,,That old count came from
+Dialogue: 0,0:00:10.55,0:00:12.82,Sub,,0,0,0,,low-detail maps of the 1970s.
+Dialogue: 0,0:00:13.30,0:00:14.64,Sub,,0,0,0,,Now Survey of India and
+Dialogue: 0,0:00:14.67,0:00:16.43,Sub,,0,0,0,,the Navy's hydrographic office
+Dialogue: 0,0:00:16.46,0:00:18.25,Sub,,0,0,0,,re-measured it in fine detail.
+Dialogue: 0,0:00:18.73,0:00:20.93,Sub,,0,0,0,,The new official figure:
+Dialogue: 0,0:00:20.96,0:00:21.76,Sub,,0,0,0,,2,340 km!
+Dialogue: 0,0:00:21.79,0:00:24.48,Sub,,0,0,0,,Still No. 1 among the states.
+Dialogue: 0,0:00:24.96,0:00:27.20,Sub,,0,0,0,,India's whole coastline went
+Dialogue: 0,0:00:27.23,0:00:29.41,Sub,,0,0,0,,from 7,516 km to 11,098 km.
+Dialogue: 0,0:00:29.89,0:00:31.66,Sub,,0,0,0,,Same sea, new ruler.
+Dialogue: 0,0:00:31.69,0:00:33.37,Sub,,0,0,0,,Send this to anyone
+Dialogue: 0,0:00:33.40,0:00:35.29,Sub,,0,0,0,,who still says 1,600!

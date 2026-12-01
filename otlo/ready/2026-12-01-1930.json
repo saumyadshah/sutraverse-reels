@@ -1,0 +1,31 @@
+{
+ "dir": "otlo/work/2026-12-01-1930-coastline",
+ "time": "2026-12-01T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-01-1930-coastline/caption.txt",
+ "row": 29,
+ "title": "Ae Kem?: Gujarat's coastline grew 740 km without moving (1,600 → 2,340.62 km)",
+ "concept": "OTLO brand standard v1.1 (Kankotri Press, modelled on amul-manthan-v2): hook frame with a real public-domain satellite photo of Gujarat, '+740 કિમી' seal and '1,600 → 2,340 km' chip; a lined GK notebook card ('Q. How long is Gujarat's coast? A. 1,600 km ✓') with a Shivrajpur beach plate; night card with the coarse 1970s straight-line coast drawn over the DataMeet map ('scale 1:45,00,000', 'OLD' seal); the detailed coast tracing itself in vermilion with every creek, Survey of India + National Hydrographic Office logos and a '1:2,50,000 ENC' chip; night-card infographic: count-up 1,600 → 2,340, bars for Gujarat / Tamil Nadu / Andhra Pradesh, 'No. 1 among states' seal; India total 7,516.6 struck through → 11,098 count-up with a Tithal beach plate and the A&N figure; night end slate 'send it to whoever still says 1,600' + caption cue. Aim: shares to family groups (correcting a fact everyone learnt), comments on favourite beaches, saves for GK.",
+ "why_send": "Every Gujarati learnt '1,600 km' at school; this corrects it with an official number and a simple 'same sea, new ruler' reason, the Pol-maze 'what you learnt is wrong, here's why' pattern that earned our 2nd-best shares.",
+ "hooks": {
+  "picked": "ગુજરાતનો દરિયાકિનારો સાતસો કિલોમીટર લાંબો થયો, એક ઇંચ ખસ્યા વગર!",
+  "others": ["સ્કૂલમાં ભણેલો 1,600 કિમીનો જવાબ હવે જૂનો છે!", "દરિયો એ જ છે, પણ ગુજરાતનો કિનારો હવે 2,340 કિમી છે."],
+  "why": "a paradox (longer without moving) + a number in frame two; the school answer comes in line 2 as the felt 'remember?' moment"
+ },
+ "quality_review": {
+  "interesting_and_original": "yes: a myth-buster on a fact every Gujarati knows, explained with the actual method (scale of maps), not a repost of the news",
+  "hook_stops_scroll": "yes: frame two shows 'દરિયાકિનારો +740 કિમી!' over Gujarat from space with the +740 seal; voice from 0.06 s. Hook line is ~63 Gujarati characters (guideline 60), kept because the paradox needs both halves",
+  "reveals_something": "yes: the new 2,340.62 km figure, why it changed (1970s 1:4.5 million maps vs 1:250,000 charts), who measured it, India's 11,098.81 km, Gujarat still No. 1 among states; the caption adds the 1,214.7 km old table figure and the CRZ point",
+  "script_concise": "yes: 7 lines, 36.2 s, one idea per line",
+  "images_real_and_relevant": "yes: real public-domain satellite photo of Gujarat; real Commons photos of Shivrajpur beach and Tithal beach (credited on plates); official Survey of India and NHO logos (identification only); DataMeet map with our own coast tracing. A mangrove photo of unconfirmed location was rejected; no AI images",
+  "motion_professional": "yes: toran sting, cinematic dissolves, kinetic headlines, Ken Burns press plates with parallax, coarse-vs-detailed coastline draw-ons, count-ups (1,600→2,340, 7,516→11,098), animated bar chart, strike-through, seals, logo discs, badge stamp",
+  "voice_natural_consistent": "yes: single take, Sulafat, speed 1.1; take re-cut at the long sentence pauses (s4/s5, s6/s7) after an 18.3 chars/s flag; now 10.0-15.6 chars/s, no warnings",
+  "subtitles_in_safe_zones": "yes: qa ok, no warnings, safezone.json empty; subtitle chunks rewritten to ≤32 chars so no orphan words",
+  "correct_in_9x16_and_3x4": "yes: contact_safezones checked; all headlines and the hook inside the 3:4 frame; only photo edges reach the right-hand UI column",
+  "thumbnail_appealing": "yes: designed cover.html: 'ગુજરાતનો દરિયો વધ્યો?' + '1,600 km? Not any more.' + satellite plate + beach plate + '+740 કિમી' seal + '1,600 → 2,340 km' strip + badge",
+  "caption_structured": "yes: formula v4, 2,171 chars (2,182 UTF-16), sections, every source and credit on its own line, keywords block, exactly 5 hashtags",
+  "handles_verified": "yes: no tags needed (no business or person featured); none guessed",
+  "facts_sources_copyright": "yes: Gujarat 2,340.62 km, India 7,516.6 → 11,098.81 km, TN 1,068.69, AP 1,053.07, A&N 3,083.5, NHO with Survey of India (PIB/MoES Parliament reply Dec 2025 + Survey of India note, both read today); 1970s maps at ~1:4,500,000 vs ENCs at 1:250,000 and 'difference due to scale and method' (Survey of India + DeshGujarat 5 May 2025); 1,600 km as the commonly learnt figure (DeshGujarat 2025 + school GK material); circular of 29 April 2025 (PIB + DeshGujarat). Attributed single-source: old table figure 1,214.7 km and 'no CRZ change' (PIB/MoES itself). Dropped: '10-year review', DeshGujarat's 7,561.6 typo, Mandelbrot/coastline paradox. Not sponsored, no film material.",
+  "would_someone_share": "yes: 'send it to whoever still says 1,600' is a built-in family-group share; GK save value"
+ },
+ "qa": {"duration": 36.2, "lufs": -13.8, "bit_rate": 12022928, "ok": true, "warnings": []}
+}
