@@ -1,0 +1,27 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.04,
+ "images": [
+  {"id": "logo_amc", "source": "wiki_logo", "page": "Ahmedabad Municipal Corporation"},
+  {"id": "amd", "source": "commons", "query": "Ahmedabad Municipal Corporation building", "min_width": 900},
+  {"id": "amd", "source": "commons", "query": "Ahmedabad residential buildings", "min_width": 1000},
+  {"id": "homes", "source": "commons", "query": "Ahmedabad apartment buildings", "min_width": 1000}
+ ],
+ "lines": [
+  {"id": "s1", "gu": "અમદાવાદમાં પ્રોપર્ટી ટેક્સના વ્યાજમાં નેવું ટકા સુધી માફી!",
+   "en": ["Ahmedabad: up to 90% of the interest", "on property tax, waived."]},
+  {"id": "s2", "gu": "એ.એમ.સી.ની વ્યાજમાફી યોજના, પંદર ડિસેમ્બરથી એકત્રીસ માર્ચ સુધી, બાકી ટેક્સ પર.",
+   "en": ["AMC's interest waiver scheme runs", "from 15 December to 31 March, on pending tax."]},
+  {"id": "s3", "gu": "નવી ફોર્મ્યુલામાં, રહેણાંક મિલકતને નેવું ટકા, ને કોમર્શિયલને સિત્તેર ટકા સુધી માફી.",
+   "en": ["New formula: homes get up to 90% waived,", "commercial properties up to 70%."]},
+  {"id": "s4", "gu": "જૂની ફોર્મ્યુલાવાળા ઘરો માટે, બાકી ટેક્સ ભરો, તો વ્યાજ સો ટકા માફ.",
+   "en": ["Old-formula homes: pay the pending tax,", "and the interest is waived 100%."]},
+  {"id": "s5", "gu": "આશરે સાડા ઓગણીસ લાખ રહેણાંક, ને છ લાખથી વધુ કોમર્શિયલ મિલકતધારકોને લાભ મળી શકે.",
+   "en": ["About 19.5 lakh residential and 6 lakh+", "commercial property holders can benefit."]},
+  {"id": "s6", "gu": "ઘરમાં ટેક્સ કોણ ભરે છે? એમને આ મોકલો! પૂરી વાત કેપ્શનમાં.",
+   "en": ["Who pays the property tax at home?", "Send this to them! Full story in the caption."]}
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
