@@ -1,0 +1,44 @@
+{
+ "dir": "otlo/work/2026-12-02-trend-amc-tax-waiver",
+ "time": "2026-12-02T08:30+05:30",
+ "caption_file": "otlo/work/2026-12-02-trend-amc-tax-waiver/caption.txt",
+ "title": "OTLO News: AMC property-tax interest waiver, up to 90% (15 Dec–31 Mar)",
+ "series": "OTLO News",
+ "extra_slot": true,
+ "why": "Money-relevant civic news for ~26 lakh Ahmedabad property holders; people forward it to whoever pays the tax at home and answer an easy 1/2 comment.",
+ "concept": "Neutral 'what we know' civic news: number (90%) + AMC in frame one, dates, residential vs commercial bars, old-formula 100%, beneficiaries count; month-wise slabs left out because outlets conflict; 'news, not financial advice' in caption.",
+ "hooks": {
+  "chosen": "અમદાવાદમાં, પ્રોપર્ટી ટેક્સના વ્યાજમાં, નેવું ટકા સુધી માફી!",
+  "alt": [
+   "Pending property tax in Ahmedabad? AMC will waive up to 90% of the interest.",
+   "15 December to 31 March: AMC's interest waiver is back, and it starts earlier this year."
+  ]
+ },
+ "scores": {
+  "relevance": 4,
+  "freshness": 3,
+  "audience_interest": 4,
+  "shareability": 5,
+  "emotional_impact": 2,
+  "relatability": 4,
+  "hook_strength": 4,
+  "discussion_potential": 3,
+  "total": 29
+ },
+ "sources": [
+  "Gujarat Samachar English 30 Nov 2026 https://english.gujaratsamachar.com/news/ahmedabad/amc-launches-property-tax-rebate-scheme-from-december-15-offers-up-to-90percent-interest-waiver-55678055988",
+  "Gujarat Samachar 30 Nov 2026 https://www.gujaratsamachar.com/news/ahmedabad/amc-property-tax-rebate-scheme-2026-90-percent-interest-waiver-61454549642",
+  "GSTV 30 Nov 2026 https://www.gstv.in/news/gujarat/ahmedabad/major-relief-from-amc-for-property-owners-in-ahmedabad-up-to-100-waiver-of-interest-on-property-tax",
+  "TV9 Gujarati 1 Dec 2026 https://tv9gujarati.com/videos/gujarat-videos/amc-announces-property-tax-interest-waiver-scheme-implemented-from-december-15-1557043.html",
+  "Sandesh Nov 2026 https://sandesh.com/gujarat/news/ahmedabad/amc-announces-property-tax-interest-waiver-scheme (month-wise rates conflict with GS; not used)",
+  "DeshGujarat 2 Feb 2026 https://deshgujarat.com/?p=273094",
+  "Gujarat Samachar English 2 Feb 2026 https://english.gujaratsamachar.com/news/gujarat/ahmedabad-civic-body-earns-128-crore-from-interest-waiver-scheme-46658053234.html"
+ ],
+ "qa": {
+  "duration": 32.8,
+  "lufs": -14.4,
+  "bit_rate": 11970989,
+  "warnings": [],
+  "caption_chars": 2156
+ }
+}

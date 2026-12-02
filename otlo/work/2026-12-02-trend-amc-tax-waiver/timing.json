@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.06,
+  10.39,
+  16.02,
+  20.9,
+  27.28
+ ],
+ "ends": [
+  4.06,
+  10.39,
+  16.02,
+  20.9,
+  27.28,
+  32.81
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-trend-amc-tax-waiver/vo/s1.wav",
+   "at": -0.14,
+   "on": 0.2,
+   "off": 3.9000000000000004
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-trend-amc-tax-waiver/vo/s2.wav",
+   "at": 3.94,
+   "on": 0.30000000000000004,
+   "off": 6.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-trend-amc-tax-waiver/vo/s3.wav",
+   "at": 10.27,
+   "on": 0.30000000000000004,
+   "off": 5.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-trend-amc-tax-waiver/vo/s4.wav",
+   "at": 15.9,
+   "on": 0.30000000000000004,
+   "off": 4.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-trend-amc-tax-waiver/vo/s5.wav",
+   "at": 20.73,
+   "on": 0.35000000000000003,
+   "off": 6.25
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-02-trend-amc-tax-waiver/vo/s6.wav",
+   "at": 27.16,
+   "on": 0.30000000000000004,
+   "off": 4.75
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.72,Sub,,0,0,0,,Ahmedabad: up to 90% of the
+Dialogue: 0,0:00:01.75,0:00:02.22,Sub,,0,0,0,,interest
+Dialogue: 0,0:00:02.25,0:00:03.76,Sub,,0,0,0,,on property tax, waived.
+Dialogue: 0,0:00:04.24,0:00:06.37,Sub,,0,0,0,,AMC's interest waiver scheme
+Dialogue: 0,0:00:06.40,0:00:06.67,Sub,,0,0,0,,runs
+Dialogue: 0,0:00:06.70,0:00:09.14,Sub,,0,0,0,,from 15 December to 31 March, on
+Dialogue: 0,0:00:09.17,0:00:10.09,Sub,,0,0,0,,pending tax.
+Dialogue: 0,0:00:10.57,0:00:12.86,Sub,,0,0,0,,New formula: homes get up to 90%
+Dialogue: 0,0:00:12.89,0:00:13.37,Sub,,0,0,0,,waived,
+Dialogue: 0,0:00:13.40,0:00:15.72,Sub,,0,0,0,,commercial properties up to 70%.
+Dialogue: 0,0:00:16.20,0:00:17.80,Sub,,0,0,0,,Old-formula homes: pay the
+Dialogue: 0,0:00:17.83,0:00:18.56,Sub,,0,0,0,,pending tax,
+Dialogue: 0,0:00:18.59,0:00:20.60,Sub,,0,0,0,,and the interest is waived 100%.
+Dialogue: 0,0:00:21.08,0:00:23.43,Sub,,0,0,0,,About 19.5 lakh residential and
+Dialogue: 0,0:00:23.46,0:00:23.96,Sub,,0,0,0,,6 lakh+
+Dialogue: 0,0:00:23.99,0:00:26.34,Sub,,0,0,0,,commercial property holders can
+Dialogue: 0,0:00:26.37,0:00:26.98,Sub,,0,0,0,,benefit.
+Dialogue: 0,0:00:27.46,0:00:29.05,Sub,,0,0,0,,Who pays the property tax at
+Dialogue: 0,0:00:29.08,0:00:29.34,Sub,,0,0,0,,home?
+Dialogue: 0,0:00:29.37,0:00:31.19,Sub,,0,0,0,,Send this to them! Full story in
+Dialogue: 0,0:00:31.22,0:00:31.91,Sub,,0,0,0,,the caption.
