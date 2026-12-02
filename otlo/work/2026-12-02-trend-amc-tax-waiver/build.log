@@ -5,7 +5,7 @@ amd exists
 homes exists
 take 0 gemini-2.5-pro-preview-tts 429
 take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 29.8 s, cuts [4.01, 9.67, 14.88, 19.61, 25.18]
+SINGLE TAKE OK gemini-3.8-flash-tts 32.8 s, cuts [4.21, 10.68, 16.43, 21.48, 28.06]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
