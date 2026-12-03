@@ -1,11 +1,10 @@
-maat wiki_poster ERROR KeyError 'page'
-maat og ERROR UnidentifiedImageError cannot identify image file <_io.BytesIO object at 0x72fffc4c9850>
-eetha ok og https://cdn.sacnilk.com/image/news300/1000028229.jpg
-eetha exists
-lakhia ok File:Apoorva Lakhia and Priyamani at CCL match, 2011.jpg CC BY 3.0
+maat ok og https://www.flickonclick.com/wp-content/uploads/2026/11/Maatrubhumi-Release-Date.jpg
+maat exists
+maat exists
+maat exists
 take 0 gemini-2.5-pro-preview-tts 429
 take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 24.4 s, cuts [3.42, 8.22, 13.0, 17.06, 20.33]
+SINGLE TAKE OK gemini-3.8-flash-tts 28.3 s, cuts [5.63, 9.87, 15.18, 19.77, 23.51]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
