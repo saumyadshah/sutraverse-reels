@@ -1,0 +1,85 @@
+{
+ "voice": "Sulafat",
+ "direction": "Upbeat Friday film-update host, energetic and friendly, a little excited about the Ahmedabad connection.",
+ "speed": 1.05,
+ "images": [
+  {
+   "id": "maat",
+   "source": "wiki_poster",
+   "query": "Maatrubhumi: May War Rest in Peace"
+  },
+  {
+   "id": "maat",
+   "source": "og",
+   "url": "https://www.bollywoodhungama.com/videos/movie-promos/maatrubhumi-trailer-salman-khan-chitrangda-singh-apoorva-lakhia-4th-december-2026/"
+  },
+  {
+   "id": "eetha",
+   "source": "og",
+   "url": "https://www.sacnilk.com/news/maddock-films-drops-new-poster-as-shraddha-kapoors-eetha-trailer-arrives-on-october-30"
+  },
+  {
+   "id": "eetha",
+   "source": "og",
+   "url": "https://www.pinkvilla.com/cinema/eetha-trailer-review-shraddha-kapoor-breathes-life-into-the-journey-of-lavani-legend-vithabai-narayangaonkar-1406188"
+  },
+  {
+   "id": "lakhia",
+   "source": "commons",
+   "query": "Apoorva Lakhia",
+   "min_width": 500
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આજે સલમાનની ફિલ્મ આવી, ને એનો ડિરેક્ટર અમદાવાદી છે!",
+   "en": [
+    "Salman's film is out today,",
+    "and its director is from Ahmedabad!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "માતૃભૂમિ: ગલવાનની લડાઈ પર બનેલી વૉર ફિલ્મ, સાથે ચિત્રાંગદા સિંહ.",
+   "en": [
+    "Maatrubhumi: a war film on the Galwan clash,",
+    "with Chitrangda Singh."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ડિરેક્ટર અપૂર્વ લાખિયા, જન્મ ને ઉછેર અમદાવાદમાં.",
+   "en": [
+    "Director Apoorva Lakhia",
+    "was born and raised in Ahmedabad."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને આજે જ ઈથા: શ્રદ્ધા કપૂર બની છે લાવણીની દંતકથા, વિઠાબાઈ.",
+   "en": [
+    "Also today: Eetha. Shraddha Kapoor plays",
+    "Lavani legend Vithabai."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ગુજરાતી ફિલ્મ? અગિયાર ડિસેમ્બરે અંબા આવે છે!",
+   "en": [
+    "A Gujarati film?",
+    "Amba arrives on 11 December!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આ વીકએન્ડ તમે કઈ જોશો? એક કે બે, કમેન્ટમાં લખો.",
+   "en": [
+    "Which one are you watching this weekend?",
+    "Comment 1 or 2."
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
