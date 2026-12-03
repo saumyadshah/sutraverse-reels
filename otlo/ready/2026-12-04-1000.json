@@ -3,5 +3,12 @@
  "time": "2026-12-04T10:00+05:30",
  "caption_file": "otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/caption.txt",
  "title": "Amdavad ma Aa Weekend: Ahmedabad Shopping Festival 2026-27, 6 streets designed by 6 institutes",
- "built_by": "chat session 3 Dec (usage-limit outage recovery)"
+ "built_by": "chat session 3 Dec (usage-limit outage recovery)",
+ "uploadId": "16c6f3c2-4f04-4953-b6c5-8a4e2c44cd92",
+ "vidiq_draft": {
+  "postId": "cc53dc59-cdb2-4afb-b2c3-008c293777f2",
+  "revision": "22c3d45e",
+  "status": "draft, NOT scheduled: awaiting Saumya's approval in chat"
+ },
+ "note": "Unless vidiq_scheduled_post is set, the 09:55 PUBLISH run posts this normally (vidiq_instagram_publish_reel with uploadId's videoUrl)."
 }
