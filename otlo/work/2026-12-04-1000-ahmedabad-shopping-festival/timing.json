@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  5.91,
+  10.69,
+  16.77,
+  21.95,
+  29.98
+ ],
+ "ends": [
+  5.91,
+  10.69,
+  16.77,
+  21.95,
+  29.98,
+  36.91
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/vo_fast_1.05/s1.wav",
+   "at": -0.09,
+   "on": 0.15000000000000002,
+   "off": 5.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/vo_fast_1.05/s2.wav",
+   "at": 5.84,
+   "on": 0.25,
+   "off": 4.55
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/vo_fast_1.05/s3.wav",
+   "at": 10.52,
+   "on": 0.35000000000000003,
+   "off": 5.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/vo_fast_1.05/s4.wav",
+   "at": 16.65,
+   "on": 0.30000000000000004,
+   "off": 5.0
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/vo_fast_1.05/s5.wav",
+   "at": 21.93,
+   "on": 0.2,
+   "off": 7.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1000-ahmedabad-shopping-festival/vo_fast_1.05/s6.wav",
+   "at": 29.96,
+   "on": 0.2,
+   "off": 6.050000000000001
+  }
+ ]
+}
