@@ -352,6 +352,14 @@ Not sponsored.                              (when the subject could look promoti
   (open the chat and ask to reconnect, or app.vidiq.com), then carry on preparing the post. Meta access can expire;
   only Saumya can renew it.
 
+### 8-VIDIQ-SCHEDULED. Posts already scheduled inside vidIQ (3 Dec 2026)
+- If a ready file has `"vidiq_scheduled_post"` (a vidIQ postId), the post was scheduled on vidIQ's own servers so it goes
+  out even when Claude runs are down (usage limits). **PUBLISH and CATCH-UP runs must NOT upload or publish it again.**
+  Instead call `vidiq_social_post_status` with that postId: if completed, write the permalink into the ready file and
+  record as usual; if still scheduled/in progress, log that and stop; only if it FAILED, follow 8-PUBLISH normally.
+- Prefer this for any post built ahead of time: build → `vidiq_video_upload` → `vidiq_social_post_draft_create`
+  (INSTAGRAM, publishAt = slot time) → `vidiq_social_post_publish` → store postId + revision in the ready file.
+
 ### 8-CATCH-UP. No missed slots (Saumya, 29 Nov 2026)
 - Catch-up runs fire at 10:25 and 19:55 IST. If the slot's ready file has no permalink, they publish it late
   (continuing an existing container, never a second one) and record "posted late". If they still can't, they email
