@@ -5,37 +5,31 @@
  "images": [
   {
    "id": "maat",
-   "source": "wiki_poster",
-   "query": "Maatrubhumi: May War Rest in Peace"
+   "source": "og",
+   "url": "https://www.flickonclick.com/maatrubhumi-release-date/"
   },
   {
    "id": "maat",
    "source": "og",
-   "url": "https://www.bollywoodhungama.com/videos/movie-promos/maatrubhumi-trailer-salman-khan-chitrangda-singh-apoorva-lakhia-4th-december-2026/"
+   "url": "https://littleschmidtproductions.com/maatrubhumi-release-date-salman-khan/"
   },
   {
-   "id": "eetha",
+   "id": "maat",
    "source": "og",
-   "url": "https://www.sacnilk.com/news/maddock-films-drops-new-poster-as-shraddha-kapoors-eetha-trailer-arrives-on-october-30"
+   "url": "https://www.newsbytesapp.com/news/entertainment/apoorva-lakhia-addresses-maatrubhumi-release-speculation/story"
   },
   {
-   "id": "eetha",
-   "source": "og",
-   "url": "https://www.pinkvilla.com/cinema/eetha-trailer-review-shraddha-kapoor-breathes-life-into-the-journey-of-lavani-legend-vithabai-narayangaonkar-1406188"
-  },
-  {
-   "id": "lakhia",
-   "source": "commons",
-   "query": "Apoorva Lakhia",
-   "min_width": 500
+   "id": "maat",
+   "source": "wiki_poster",
+   "query": "Maatrubhumi: May War Rest in Peace"
   }
  ],
  "lines": [
   {
    "id": "s1",
-   "gu": "આજે સલમાનની ફિલ્મ આવી, ને એનો ડિરેક્ટર અમદાવાદી છે!",
+   "gu": "કાલે સલમાનની ફિલ્મ આવે છે, ને એનો ડિરેક્ટર અમદાવાદી છે!",
    "en": [
-    "Salman's film is out today,",
+    "Salman's film opens tomorrow,",
     "and its director is from Ahmedabad!"
    ]
   },
@@ -57,9 +51,9 @@
   },
   {
    "id": "s4",
-   "gu": "ને આજે જ ઈથા: શ્રદ્ધા કપૂર બની છે લાવણીની દંતકથા, વિઠાબાઈ.",
+   "gu": "ને કાલે જ ઈથા: શ્રદ્ધા કપૂર બની છે લાવણીની દંતકથા, વિઠાબાઈ.",
    "en": [
-    "Also today: Eetha. Shraddha Kapoor plays",
+    "Also tomorrow: Eetha. Shraddha Kapoor plays",
     "Lavani legend Vithabai."
    ]
   },
