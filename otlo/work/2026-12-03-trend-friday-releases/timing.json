@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.21,
+  9.29,
+  13.17,
+  18.45,
+  21.78
+ ],
+ "ends": [
+  4.21,
+  9.29,
+  13.17,
+  18.45,
+  21.78,
+  27.06
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-03-trend-friday-releases/vo_fast_1.05/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 3.85
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-03-trend-friday-releases/vo_fast_1.05/s2.wav",
+   "at": 4.09,
+   "on": 0.30000000000000004,
+   "off": 4.9
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-03-trend-friday-releases/vo_fast_1.05/s3.wav",
+   "at": 9.17,
+   "on": 0.30000000000000004,
+   "off": 3.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-03-trend-friday-releases/vo_fast_1.05/s4.wav",
+   "at": 13.1,
+   "on": 0.25,
+   "off": 5.050000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-03-trend-friday-releases/vo_fast_1.05/s5.wav",
+   "at": 18.28,
+   "on": 0.35000000000000003,
+   "off": 3.2
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-03-trend-friday-releases/vo_fast_1.05/s6.wav",
+   "at": 21.61,
+   "on": 0.35000000000000003,
+   "off": 4.55
+  }
+ ]
+}

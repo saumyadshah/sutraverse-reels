@@ -1,0 +1,58 @@
+{
+ "voice": "Sulafat",
+ "direction": "Bright, upbeat Amdavadi city-guide voice, excited but clear; save-worthy information.",
+ "speed": 1.05,
+ "images": [],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આ વખતે અમદાવાદની શોપિંગ શેરીઓ ડિઝાઇન કરશે એન.આઈ.ડી., નિફ્ટ ને સેપ્ટ જેવી સંસ્થાઓ!",
+   "en": [
+    "This time, Ahmedabad's shopping streets",
+    "will be designed by NID, NIFT, CEPT and more!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અમદાવાદ શોપિંગ ફેસ્ટિવલ: પચીસ ડિસેમ્બરથી સત્તર જાન્યુઆરી, ચોવીસ દિવસ.",
+   "en": [
+    "Ahmedabad Shopping Festival:",
+    "25 December to 17 January, 24 days."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ફેશન સ્ટ્રીટ સિંધુભવન રોડ પર, એન.આઈ.ડી. ની. ફ્લાવર સ્ટ્રીટ રિવરફ્રન્ટ પર, નિફ્ટની.",
+   "en": [
+    "Fashion Street, Sindhu Bhavan Road, by NID.",
+    "Flower Street, Riverfront, by NIFT."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ક્રાફ્ટ સ્ટ્રીટ નિકોલમાં, સેપ્ટની. સેન્ટ્રલ પાર્ક વસ્ત્રાપુરમાં, નિરમાનું.",
+   "en": [
+    "Craft Street, Nikol, by CEPT.",
+    "Central Park, Vastrapur, by Nirma."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હેરિટેજ પોળ સ્ટ્રીટ માણેકચોક ને રતનપોળમાં, અનંતની. ને જ્વેલરી સ્ટ્રીટ સી.જી. રોડ પર, કર્ણાવતી યુનિવર્સિટીની.",
+   "en": [
+    "Heritage Pol Street, Manek Chowk and Ratanpol, by Anant.",
+    "Jewellery Street, CG Road, by Karnavati University."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "સાથે સાત શોપિંગ હોટસ્પોટ ને લકી ડ્રો. સેવ કરો, ને તમારા શોપિંગ પાર્ટનરને મોકલો!",
+   "en": [
+    "Plus 7 shopping hotspots and lucky draws.",
+    "Save this, and send it to your shopping partner!"
+   ]
+  }
+ ],
+ "single_take": true,
+ "score": "otlo"
+}
