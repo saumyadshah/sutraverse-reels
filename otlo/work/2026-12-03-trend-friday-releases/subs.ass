@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.80,Sub,,0,0,0,,Salman's film opens tomorrow,
+Dialogue: 0,0:00:01.83,0:00:03.27,Sub,,0,0,0,,and its director is from
+Dialogue: 0,0:00:03.30,0:00:03.91,Sub,,0,0,0,,Ahmedabad!
+Dialogue: 0,0:00:04.39,0:00:06.48,Sub,,0,0,0,,Maatrubhumi: a war film on the
+Dialogue: 0,0:00:06.51,0:00:07.40,Sub,,0,0,0,,Galwan clash,
+Dialogue: 0,0:00:07.43,0:00:08.99,Sub,,0,0,0,,with Chitrangda Singh.
+Dialogue: 0,0:00:09.47,0:00:10.86,Sub,,0,0,0,,Director Apoorva Lakhia
+Dialogue: 0,0:00:10.89,0:00:12.22,Sub,,0,0,0,,was born and raised in
+Dialogue: 0,0:00:12.25,0:00:12.87,Sub,,0,0,0,,Ahmedabad.
+Dialogue: 0,0:00:13.35,0:00:15.54,Sub,,0,0,0,,Also tomorrow: Eetha. Shraddha
+Dialogue: 0,0:00:15.57,0:00:16.42,Sub,,0,0,0,,Kapoor plays
+Dialogue: 0,0:00:16.45,0:00:18.15,Sub,,0,0,0,,Lavani legend Vithabai.
+Dialogue: 0,0:00:18.63,0:00:19.64,Sub,,0,0,0,,A Gujarati film?
+Dialogue: 0,0:00:19.67,0:00:21.48,Sub,,0,0,0,,Amba arrives on 11 December!
+Dialogue: 0,0:00:21.96,0:00:24.34,Sub,,0,0,0,,Which one are you watching this
+Dialogue: 0,0:00:24.37,0:00:24.96,Sub,,0,0,0,,weekend?
+Dialogue: 0,0:00:24.99,0:00:26.16,Sub,,0,0,0,,Comment 1 or 2.
