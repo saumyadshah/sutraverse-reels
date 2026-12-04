@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.76,Sub,,0,0,0,,A full Gujarati thali for one
+Dialogue: 0,0:00:01.79,0:00:02.11,Sub,,0,0,0,,rupee!
+Dialogue: 0,0:00:02.14,0:00:03.31,Sub,,0,0,0,,This is the story of
+Dialogue: 0,0:00:03.34,0:00:04.11,Sub,,0,0,0,,Chandravilas.
+Dialogue: 0,0:00:04.59,0:00:06.50,Sub,,0,0,0,,In 1900, Chimanlal Joshi started
+Dialogue: 0,0:00:06.53,0:00:07.90,Sub,,0,0,0,,a small tea cart in old
+Dialogue: 0,0:00:07.93,0:00:08.54,Sub,,0,0,0,,Ahmedabad.
+Dialogue: 0,0:00:09.02,0:00:10.60,Sub,,0,0,0,,It's said 18,000 cups of tea
+Dialogue: 0,0:00:10.63,0:00:12.12,Sub,,0,0,0,,were sold in a single day!
+Dialogue: 0,0:00:12.60,0:00:14.12,Sub,,0,0,0,,The cart became a restaurant,
+Dialogue: 0,0:00:14.15,0:00:15.77,Sub,,0,0,0,,credited with Ahmedabad's first
+Dialogue: 0,0:00:15.80,0:00:16.60,Sub,,0,0,0,,Gujarati thali.
+Dialogue: 0,0:00:17.08,0:00:18.69,Sub,,0,0,0,,Gandhiji, Sardar Patel and Raj
+Dialogue: 0,0:00:18.72,0:00:19.02,Sub,,0,0,0,,Kapoor
+Dialogue: 0,0:00:19.05,0:00:20.58,Sub,,0,0,0,,are said to have eaten here.
+Dialogue: 0,0:00:21.06,0:00:23.36,Sub,,0,0,0,,A fire in 2002, but the Joshi
+Dialogue: 0,0:00:23.39,0:00:24.64,Sub,,0,0,0,,family reopened.
+Dialogue: 0,0:00:24.67,0:00:27.16,Sub,,0,0,0,,Fafda-jalebi, still served hot!
+Dialogue: 0,0:00:27.64,0:00:29.75,Sub,,0,0,0,,Your city's favourite old shop?
+Dialogue: 0,0:00:29.78,0:00:31.44,Sub,,0,0,0,,Tell us in the comments.

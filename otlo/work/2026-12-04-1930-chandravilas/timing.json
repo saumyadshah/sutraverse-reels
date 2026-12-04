@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  4.41,
+  8.84,
+  12.42,
+  16.9,
+  20.88,
+  27.46
+ ],
+ "ends": [
+  4.41,
+  8.84,
+  12.42,
+  16.9,
+  20.88,
+  27.46,
+  32.34
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s1.wav",
+   "at": -0.19,
+   "on": 0.25,
+   "off": 4.3
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s2.wav",
+   "at": 4.24,
+   "on": 0.35000000000000003,
+   "off": 4.3
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s3.wav",
+   "at": 8.77,
+   "on": 0.25,
+   "off": 3.35
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s4.wav",
+   "at": 12.2,
+   "on": 0.4,
+   "off": 4.4
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s5.wav",
+   "at": 16.73,
+   "on": 0.35000000000000003,
+   "off": 3.85
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s6.wav",
+   "at": 20.71,
+   "on": 0.35000000000000003,
+   "off": 6.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-1930-chandravilas/vo_fast_1.05/s7.wav",
+   "at": 27.34,
+   "on": 0.30000000000000004,
+   "off": 4.1000000000000005
+  }
+ ]
+}

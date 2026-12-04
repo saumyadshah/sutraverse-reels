@@ -1,0 +1,28 @@
+{
+ "dir": "otlo/work/2026-12-04-1930-chandravilas",
+ "time": "2026-12-04T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-04-1930-chandravilas/caption.txt",
+ "row": 36,
+ "title": "Otlo Spotlight: Chandravilas, a 1900 tea cart and Ahmedabad's ₹1 thali",
+ "built_by": "14:15 PREP run, 4 Dec 2026",
+ "why_share": "Ahmedabad pride + nostalgia: a 126-year-old place most Amdavadis know, with a ₹1 thali, Gandhi and Sardar as guests; the ask invites everyone to name their own city's old shop.",
+ "hooks": {"chosen": "એક રૂપિયામાં આખી ગુજરાતી થાળી! (₹1 thali)", "logged": ["1900માં એક ચાની લારી. 126 વર્ષ પછી, હજુ ચાલે છે.", "આ ચાની લારીએ એક દિવસમાં 18,000 કપ ચા વેચી!"]},
+ "tags": ["@chandravilas_restuarant (otlo/handles.md, verified registry)"],
+ "qa": {"duration": 32.4, "lufs": -13.8, "bit_rate": 11973112, "warnings": [], "caption_chars": 2154},
+ "quality_review": {
+  "interesting_and_original": "yes: first Otlo Spotlight, a real heritage business with a strong number story (₹1 thali, 18,000 cups)",
+  "hook_stops_scroll": "yes: ₹1 thali on screen and in the voice from frame two, over a real thali photo",
+  "reveals_something": "yes: tea-cart origin, credited first thali, famous guests, 2002 fire and reopening",
+  "script_concise": "yes: 7 lines, 32.4 s",
+  "images_realistic_relevant": "yes: real Commons photo of Chandravilas today, Ahmedabad thali, fafda-jalebi, Ratan Pol, chai; PD portraits of Gandhi and Patel; Raj Kapoor named only (no photo)",
+  "motion_professional": "yes: brand kit v1.1, toran, dissolves, count-up 18,000, stamped 1900, ₹1 seal, timeline strip",
+  "voice_natural_consistent": "yes: single take Sulafat (gemini-3.8-flash-tts), speed 1.05, chars/s 12.5-16.9",
+  "subtitles_safe_zones": "yes: QA no warnings; contact_safezones checked",
+  "correct_9x16_and_3x4": "yes: headline and art inside the 3:4 frame",
+  "thumbnail_appealing": "yes: ₹1માં આખી થાળી + real shop sign + thali",
+  "caption_structured": "yes: v4, sections, one source and one credit per line, keywords, 5 hashtags, 2,154 chars",
+  "handles_verified": "yes: @chandravilas_restuarant from handles.md",
+  "facts_sources_copyright": "yes: 1900 + founder (Knocksense x2, Slurrp x2, i-discover); tea cart (Knocksense, Slurrp x2); 18,000 cups (Knocksense, Slurrp, labelled 'it's said'); ₹1 / first thali (Knocksense, Slurrp, i-discover; 'credited'); Gandhi/Patel/Raj Kapoor (Slurrp, Knocksense, i-discover; 'said to'); 2002 fire + reopening (Knocksense, i-discover); fafda-jalebi bestseller (i-discover, Knocksense). Dropped: thali year 1925 (one source), generation number (sources conflict), riots link. Images CC BY-SA/CC0/PD, credited.",
+  "would_someone_share": "yes: Amdavadi nostalgia and the 'your city's old shop' comment prompt"
+ }
+}
