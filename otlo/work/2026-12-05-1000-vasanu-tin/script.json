@@ -1,0 +1,38 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.05,
+ "single_take": true,
+ "score": "otlo",
+ "thumb": {"chip_gu": "આપડે આવા જ છીએ", "chip_en": "Aapde Aava J Chhie", "gu": "શિયાળાનો ડબ્બો", "en": "One tin, three paks, one rule", "ribbon_gu": "વસાણું", "ribbon_en": "", "art_t": 2.0, "art_clip": [80, 640, 920, 720]},
+ "images": [
+  {"id": "adadiya", "source": "commons", "query": "Adadiya", "min_width": 700},
+  {"id": "adadiya", "source": "commons", "query": "Adadiya pak", "min_width": 700},
+  {"id": "adadiya", "source": "commons", "query": "Gujarati sweet adadiya pak", "min_width": 600},
+  {"id": "methi", "source": "commons", "query": "Methi pak", "min_width": 700},
+  {"id": "methi", "source": "commons", "query": "Methi laddu", "min_width": 700},
+  {"id": "gundar", "source": "commons", "query": "Gond ke laddu", "min_width": 700},
+  {"id": "gundar", "source": "commons", "query": "Gond laddoo", "min_width": 700},
+  {"id": "gundar", "source": "commons", "query": "Gundar pak", "min_width": 600},
+  {"id": "tin", "source": "commons", "query": "Stainless steel dabba", "min_width": 900},
+  {"id": "tin", "source": "commons", "query": "Steel container kitchen India", "min_width": 900},
+  {"id": "tinart", "source": "ai", "prompt": "A round stainless steel kitchen tin (dabba) with its lid lifted, filled with neat square pieces of a brown Indian winter sweet topped with sliced almonds, on a plain ivory background, seen from a three-quarter top angle, warm morning light"},
+  {"id": "urad", "source": "commons", "query": "Urad dal", "min_width": 900},
+  {"id": "fenugreek", "source": "commons", "query": "Fenugreek seeds", "min_width": 900},
+  {"id": "gum", "source": "commons", "query": "Gum arabic", "min_width": 800},
+  {"id": "gum", "source": "commons", "query": "Edible gum gond", "min_width": 700},
+  {"id": "ginger", "source": "commons", "query": "Dried ginger", "min_width": 800},
+  {"id": "jaggery", "source": "commons", "query": "Jaggery", "min_width": 900},
+  {"id": "ghee", "source": "commons", "query": "Ghee", "min_width": 900},
+  {"id": "nuts", "source": "commons", "query": "Almonds cashews dry fruits", "min_width": 900}
+ ],
+ "lines": [
+  {"id": "s1", "gu": "એક ડબ્બો, ત્રણ પાક, ને મમ્મીનો એક નિયમ!", "en": ["One tin, three paks,", "and one rule from Mummy!"]},
+  {"id": "s2", "gu": "ડિસેમ્બર આવે, ને ઘરમાં આ સ્ટીલનો ડબ્બો ખૂલે.", "en": ["December arrives,", "and this steel tin opens at home."]},
+  {"id": "s3", "gu": "પહેલો, અડદિયા: અડદનો લોટ, ઘી, ગુંદર ને સૂંઠ.", "en": ["First, adadiya: urad flour,", "ghee, edible gum and dry ginger."]},
+  {"id": "s4", "gu": "બીજો, મેથીપાક: મેથી, ગોળ ને ઘી. કડવો? હા. છોડાય? ના!", "en": ["Second, methi pak: fenugreek, jaggery, ghee.", "Bitter? Yes. Skip it? No!"]},
+  {"id": "s5", "gu": "ત્રીજો, ગુંદરપાક: ગુંદર, ઘી ને સૂકો મેવો.", "en": ["Third, gundar pak:", "edible gum, ghee and dry fruit."]},
+  {"id": "s6", "gu": "ને નિયમ? રોજ સવારે એક જ ટુકડો. ગણીને!", "en": ["And the rule? One piece every morning.", "Counted!"]},
+  {"id": "s7", "gu": "તમારા ઘરે કયો બને? એક, બે કે ત્રણ? કમેન્ટ કરો, ને મમ્મીને મોકલો!", "en": ["Which one does your home make? 1, 2 or 3?", "Comment, and send this to Mummy!"]}
+ ]
+}
