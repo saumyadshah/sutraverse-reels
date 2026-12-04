@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "id": "logo_rbi",
+  "title": "Official artwork",
+  "author": "",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+ },
+ {
+  "id": "rbi1",
+  "title": "File:General Post Office and Reserve Bank of India, Kolkata, India.jpg",
+  "author": "Vyacheslav Argenberg",
+  "licence": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:General_Post_Office_and_Reserve_Bank_of_India,_Kolkata,_India.jpg"
+ }
+]
