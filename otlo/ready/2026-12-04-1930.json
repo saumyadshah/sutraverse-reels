@@ -6,9 +6,23 @@
  "title": "Otlo Spotlight: Chandravilas, a 1900 tea cart and Ahmedabad's ₹1 thali",
  "built_by": "14:15 PREP run, 4 Dec 2026",
  "why_share": "Ahmedabad pride + nostalgia: a 126-year-old place most Amdavadis know, with a ₹1 thali, Gandhi and Sardar as guests; the ask invites everyone to name their own city's old shop.",
- "hooks": {"chosen": "એક રૂપિયામાં આખી ગુજરાતી થાળી! (₹1 thali)", "logged": ["1900માં એક ચાની લારી. 126 વર્ષ પછી, હજુ ચાલે છે.", "આ ચાની લારીએ એક દિવસમાં 18,000 કપ ચા વેચી!"]},
- "tags": ["@chandravilas_restuarant (otlo/handles.md, verified registry)"],
- "qa": {"duration": 32.4, "lufs": -13.8, "bit_rate": 11973112, "warnings": [], "caption_chars": 2154},
+ "hooks": {
+  "chosen": "એક રૂપિયામાં આખી ગુજરાતી થાળી! (₹1 thali)",
+  "logged": [
+   "1900માં એક ચાની લારી. 126 વર્ષ પછી, હજુ ચાલે છે.",
+   "આ ચાની લારીએ એક દિવસમાં 18,000 કપ ચા વેચી!"
+  ]
+ },
+ "tags": [
+  "@chandravilas_restuarant (otlo/handles.md, verified registry)"
+ ],
+ "qa": {
+  "duration": 32.4,
+  "lufs": -13.8,
+  "bit_rate": 11973112,
+  "warnings": [],
+  "caption_chars": 2154
+ },
  "quality_review": {
   "interesting_and_original": "yes: first Otlo Spotlight, a real heritage business with a strong number story (₹1 thali, 18,000 cups)",
   "hook_stops_scroll": "yes: ₹1 thali on screen and in the voice from frame two, over a real thali photo",
@@ -24,5 +38,7 @@
   "handles_verified": "yes: @chandravilas_restuarant from handles.md",
   "facts_sources_copyright": "yes: 1900 + founder (Knocksense x2, Slurrp x2, i-discover); tea cart (Knocksense, Slurrp x2); 18,000 cups (Knocksense, Slurrp, labelled 'it's said'); ₹1 / first thali (Knocksense, Slurrp, i-discover; 'credited'); Gandhi/Patel/Raj Kapoor (Slurrp, Knocksense, i-discover; 'said to'); 2002 fire + reopening (Knocksense, i-discover); fafda-jalebi bestseller (i-discover, Knocksense). Dropped: thali year 1925 (one source), generation number (sources conflict), riots link. Images CC BY-SA/CC0/PD, credited.",
   "would_someone_share": "yes: Amdavadi nostalgia and the 'your city's old shop' comment prompt"
- }
+ },
+ "upload_id": "466dbf44-3999-4e4e-a763-7b4e305c6b09",
+ "container": "17895898740478630"
 }
