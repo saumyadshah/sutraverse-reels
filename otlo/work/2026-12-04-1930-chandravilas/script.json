@@ -1,0 +1,30 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.05,
+ "single_take": true,
+ "score": "otlo",
+ "thumb": {"chip_gu": "ઓટલો સ્પોટલાઇટ", "chip_en": "OTLO Spotlight", "gu": "₹1ની થાળી", "en": "Old Ahmedabad, since 1900", "ribbon_gu": "ચંદ્રવિલાસ", "ribbon_en": "", "art_t": 2.0, "art_clip": [80, 640, 920, 720]},
+ "images": [
+  {"id": "shop", "source": "commons", "query": "Chandravilas Ahmedabad", "min_width": 800},
+  {"id": "shop", "source": "commons", "query": "Chandra Vilas restaurant Ahmedabad", "min_width": 800},
+  {"id": "listing", "source": "og", "url": "https://www.district.in/dining/ahmedabad/chandravilas-restaurant-since-1900-manek-chowk", "credit": "Chandravilas (listing image via District)"},
+  {"id": "thali", "source": "commons", "query": "Gujarati thali", "min_width": 1200},
+  {"id": "fafda", "source": "commons", "query": "fafda jalebi", "min_width": 900},
+  {"id": "fafda2", "source": "commons", "query": "jalebi", "min_width": 1200},
+  {"id": "chai", "source": "commons", "query": "cutting chai tea glass India", "min_width": 1000},
+  {"id": "oldcity", "source": "commons", "query": "Ratan Pol Ahmedabad", "min_width": 1200},
+  {"id": "oldcity2", "source": "commons", "query": "Manek Chowk Ahmedabad", "min_width": 1200},
+  {"id": "gandhi", "source": "wiki_poster", "page": "Mahatma Gandhi", "credit": "Mahatma Gandhi, public domain (Wikimedia Commons)"},
+  {"id": "patel", "source": "wiki_poster", "page": "Vallabhbhai Patel", "credit": "Sardar Vallabhbhai Patel, public domain (Wikimedia Commons)"}
+ ],
+ "lines": [
+  {"id": "s1", "gu": "એક રૂપિયામાં આખી ગુજરાતી થાળી! આ વાત છે ચંદ્રવિલાસની.", "en": ["A full Gujarati thali for one rupee!", "This is the story of Chandravilas."]},
+  {"id": "s2", "gu": "1900માં ચીમનલાલ જોશીએ જૂના અમદાવાદમાં ચાની એક નાની લારી શરૂ કરી.", "en": ["In 1900, Chimanlal Joshi started", "a small tea cart in old Ahmedabad."]},
+  {"id": "s3", "gu": "કહેવાય છે, એક દિવસમાં અઢાર હજાર કપ ચા વેચાતી!", "en": ["It's said 18,000 cups of tea", "were sold in a single day!"]},
+  {"id": "s4", "gu": "લારી બની રેસ્ટોરન્ટ, ને શ્રેય મળ્યો અમદાવાદની પહેલી ગુજરાતી થાળીનો.", "en": ["The cart became a restaurant,", "credited with Ahmedabad's first Gujarati thali."]},
+  {"id": "s5", "gu": "કહેવાય છે, ગાંધીજી, સરદાર પટેલ ને રાજ કપૂર પણ અહીં જમી ગયા.", "en": ["Gandhiji, Sardar Patel and Raj Kapoor", "are said to have eaten here."]},
+  {"id": "s6", "gu": "2002માં આગ લાગી, પણ જોશી પરિવારે ફરી દુકાન ખોલી. ફાફડા-જલેબી આજે પણ ગરમાગરમ!", "en": ["A fire in 2002, but the Joshi family reopened.", "Fafda-jalebi, still served hot!"]},
+  {"id": "s7", "gu": "તમારા શહેરની સૌથી જૂની મનપસંદ દુકાન કઈ? કમેન્ટમાં લખો.", "en": ["Your city's favourite old shop?", "Tell us in the comments."]}
+ ]
+}
