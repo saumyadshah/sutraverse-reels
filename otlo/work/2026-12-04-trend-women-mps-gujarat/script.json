@@ -1,0 +1,79 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.05,
+ "single_take": true,
+ "score": "otlo",
+ "images": [
+  {
+   "id": "parl1",
+   "source": "commons",
+   "query": "Sansad Bhavan Delhi",
+   "min_width": 1000
+  }
+ ],
+ "thumb": {
+  "chip_gu": "સંસદે પાસ કર્યું",
+  "chip_en": "WOMEN'S QUOTA",
+  "gu": "4 → 13 મહિલા સાંસદ?",
+  "en": "What Parliament's vote means for Gujarat"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ગુજરાતમાં આજે ફક્ત ચાર મહિલા સાંસદ. હવે આશરે તેર થઈ શકે!",
+   "en": [
+    "Gujarat has only 4 women MPs today.",
+    "It could soon be about 13!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગઈકાલે રાજ્યસભાએ પણ મહિલા અનામત ને ડિલિમિટેશન બિલ પાસ કર્યાં.",
+   "en": [
+    "Yesterday the Rajya Sabha also passed",
+    "the women's quota and delimitation bills."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "દરેક રાજ્યની બેઠકો પચાસ ટકા વધશે. ગુજરાત: છવ્વીસથી ઓગણચાલીસ.",
+   "en": [
+    "Every state's seats rise by 50%.",
+    "Gujarat: 26 to 39."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને દર ત્રણમાંથી એક બેઠક મહિલાઓ માટે અનામત. એટલે આશરે તેર.",
+   "en": [
+    "And one in three seats is reserved for women.",
+    "That's about 13."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "પણ હજુ લાગુ નથી. પહેલાં અડધાં રાજ્યોની વિધાનસભાની મંજૂરી, પછી નવી સીમાઓ.",
+   "en": [
+    "It's not in force yet: first half the state assemblies",
+    "must ratify it, then new boundaries are drawn."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "સરકારનું લક્ષ્ય બે હજાર ઓગણત્રીસ. વિપક્ષે સર્વસંમતિ વિના ઉતાવળનો આરોપ મૂક્યો.",
+   "en": [
+    "The government's target: 2029.",
+    "The opposition says it was rushed, without consensus."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "તમારી લોકસભા બેઠક કઈ? કમેન્ટમાં લખો. પૂરી વાત કેપ્શનમાં.",
+   "en": [
+    "Which Lok Sabha seat is yours? Tell us in the comments.",
+    "Full story in the caption."
+   ]
+  }
+ ]
+}
