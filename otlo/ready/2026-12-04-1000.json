@@ -8,9 +8,13 @@
  "vidiq_draft": {
   "postId": "cc53dc59-cdb2-4afb-b2c3-008c293777f2",
   "revision": "22c3d45e",
-  "status": "draft, NOT scheduled: awaiting Saumya's approval in chat"
+  "status": "draft, never scheduled; superseded by the 09:55 PUBLISH run (posted via vidiq_instagram_publish_reel)"
  },
  "note": "Unless vidiq_scheduled_post is set, the 09:55 PUBLISH run posts this normally (vidiq_instagram_publish_reel with uploadId's videoUrl).",
  "upload_id": "ba011a38-5fef-4713-a3d1-470b80e5496f",
- "container": "17895802122478630"
+ "container": "17895802122478630",
+ "permalink": "https://www.instagram.com/reel/Dgg2a5NTTdg/",
+ "media_id": "18101431076438027",
+ "posted_at": "2026-12-04T10:01+05:30",
+ "row": 35
 }
