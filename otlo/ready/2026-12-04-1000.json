@@ -10,5 +10,7 @@
   "revision": "22c3d45e",
   "status": "draft, NOT scheduled: awaiting Saumya's approval in chat"
  },
- "note": "Unless vidiq_scheduled_post is set, the 09:55 PUBLISH run posts this normally (vidiq_instagram_publish_reel with uploadId's videoUrl)."
+ "note": "Unless vidiq_scheduled_post is set, the 09:55 PUBLISH run posts this normally (vidiq_instagram_publish_reel with uploadId's videoUrl).",
+ "upload_id": "ba011a38-5fef-4713-a3d1-470b80e5496f",
+ "container": "17895802122478630"
 }
