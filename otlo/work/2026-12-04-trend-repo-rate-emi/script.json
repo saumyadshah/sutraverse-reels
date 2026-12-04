@@ -1,0 +1,33 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.0,
+ "single_take": true,
+ "score": "otlo",
+ "images": [
+  {"id": "logo_rbi", "source": "wiki_logo", "page": "Reserve Bank of India"},
+  {"id": "rbi1", "source": "commons", "query": "Reserve Bank of India headquarters Mumbai", "min_width": 1000}
+ ],
+ "thumb": {
+  "chip_gu": "RBI નો નિર્ણય",
+  "chip_en": "REPO RATE 6%",
+  "gu": "EMI +₹940?",
+  "en": "What today's RBI hike means for your loan"
+ },
+ "lines": [
+  {"id": "s1", "gu": "ત્રીસ લાખની હોમ લોન? EMI મહિને આશરે નવસો ચાલીસ રૂપિયા વધી શકે!",
+   "en": ["A ₹30 lakh home loan?", "Your EMI could rise about ₹940 a month!"]},
+  {"id": "s2", "gu": "આજે RBIએ રેપો રેટ અડધો ટકો વધારીને છ ટકા કર્યો.",
+   "en": ["Today the RBI raised the repo rate", "by half a percent, to 6%."]},
+  {"id": "s3", "gu": "ઓક્ટોબર પછી આ સતત બીજો વધારો. કારણ? મોંઘવારી છ ટકાથી ઉપર.",
+   "en": ["The second hike in a row since October.", "Why? Inflation is above 6%."]},
+  {"id": "s4", "gu": "હવે બેંકો હોમ, કાર ને પર્સનલ લોનનું વ્યાજ વધારી શકે.",
+   "en": ["Banks may now raise rates on", "home, car and personal loans."]},
+  {"id": "s5", "gu": "કાં EMI વધે, કાં લોનની મુદત. ત્રીસ લાખ પર આશરે બે વર્ષ વધુ.",
+   "en": ["Either the EMI goes up, or the loan runs longer:", "about two more years on ₹30 lakh."]},
+  {"id": "s6", "gu": "ને FD? નવી FD પર વ્યાજ વધી શકે. જૂની FD એમ જ રહે.",
+   "en": ["And FDs? New FDs may pay more.", "Existing FDs stay as they are."]},
+  {"id": "s7", "gu": "તમારે EMI કે FD? કમેન્ટ કરો, ને ઘરમાં EMI ભરનારને મોકલો!",
+   "en": ["EMI or FD, which is yours? Comment,", "and send this to whoever pays the EMI at home!"]}
+ ]
+}
