@@ -1,0 +1,17 @@
+{
+ "dir": "otlo/work/2026-12-04-trend-repo-rate-emi",
+ "title": "OTLO News: RBI hikes repo rate to 6%. ₹30 lakh home loan EMI about +₹940",
+ "time": "2026-12-04T17:00+05:30",
+ "caption_file": "otlo/work/2026-12-04-trend-repo-rate-emi/caption.txt",
+ "extra_slot": true,
+ "series": "OTLO News",
+ "why_share": "Every family with a home/car loan or FD wants to know what today's RBI move costs them; the ₹ number is sendable to whoever pays the EMI.",
+ "scores": {"relevance": 4, "freshness": 5, "audience_interest": 5, "shareability": 4, "emotion": 3, "relatability": 4, "hook": 4, "discussion": 4, "total": 33},
+ "sources": [
+  "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04",
+  "https://www.dtnext.in/news/business/rbi-hikes-repo-rate-by-50-basis-points-to-6-pc-to-tame-inflation",
+  "https://dailypioneer.com/news/rbi-raises-rate-loans-get-costlier",
+  "https://testbook.com/news/rbi-repo-rate-2026-27-highlights/"
+ ],
+ "qa": {"duration": 35.4, "lufs": -15.0, "bit_rate": 11966579, "warnings": []}
+}

@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  5.26,
+  9.29,
+  15.27,
+  19.35,
+  24.58,
+  29.36
+ ],
+ "ends": [
+  5.26,
+  9.29,
+  15.27,
+  19.35,
+  24.58,
+  29.36,
+  35.39
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 4.9
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s2.wav",
+   "at": 4.94,
+   "on": 0.5,
+   "off": 4.05
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s3.wav",
+   "at": 9.02,
+   "on": 0.45,
+   "off": 5.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s4.wav",
+   "at": 14.95,
+   "on": 0.5,
+   "off": 4.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s5.wav",
+   "at": 19.18,
+   "on": 0.35000000000000003,
+   "off": 5.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s6.wav",
+   "at": 24.46,
+   "on": 0.30000000000000004,
+   "off": 4.6000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-04-trend-repo-rate-emi/vo_fast_1.05/s7.wav",
+   "at": 29.24,
+   "on": 0.30000000000000004,
+   "off": 5.25
+  }
+ ]
+}

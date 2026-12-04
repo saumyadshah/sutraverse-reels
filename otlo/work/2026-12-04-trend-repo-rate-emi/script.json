@@ -1,37 +1,15 @@
 {
  "voice": "Sulafat",
  "direction": "",
- "speed": 1.0,
+ "speed": 1.05,
  "single_take": true,
  "score": "otlo",
  "images": [
-  {
-   "id": "logo_rbi",
-   "source": "wiki_logo",
-   "page": "Reserve Bank of India"
-  },
-  {
-   "id": "logo_rbi",
-   "source": "wiki_poster",
-   "page": "Reserve Bank of India"
-  },
   {
    "id": "rbi1",
    "source": "commons",
    "query": "Reserve Bank of India",
    "min_width": 900
-  },
-  {
-   "id": "rbi1",
-   "source": "commons",
-   "query": "RBI Mumbai building",
-   "min_width": 900
-  },
-  {
-   "id": "rbi1",
-   "source": "commons",
-   "query": "Reserve Bank of India Mumbai",
-   "min_width": 800
   }
  ],
  "thumb": {
