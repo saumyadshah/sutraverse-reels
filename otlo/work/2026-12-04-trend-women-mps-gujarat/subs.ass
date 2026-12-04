@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.18,Sub,,0,0,0,,Gujarat has only 4 women MPs
+Dialogue: 0,0:00:02.21,0:00:02.64,Sub,,0,0,0,,today.
+Dialogue: 0,0:00:02.67,0:00:04.66,Sub,,0,0,0,,It could soon be about 13!
+Dialogue: 0,0:00:05.14,0:00:06.59,Sub,,0,0,0,,Yesterday the Rajya Sabha also
+Dialogue: 0,0:00:06.62,0:00:06.89,Sub,,0,0,0,,passed
+Dialogue: 0,0:00:06.92,0:00:07.92,Sub,,0,0,0,,the women's quota and
+Dialogue: 0,0:00:07.95,0:00:08.89,Sub,,0,0,0,,delimitation bills.
+Dialogue: 0,0:00:09.37,0:00:12.12,Sub,,0,0,0,,Every state's seats rise by 50%.
+Dialogue: 0,0:00:12.15,0:00:13.72,Sub,,0,0,0,,Gujarat: 26 to 39.
+Dialogue: 0,0:00:14.20,0:00:15.77,Sub,,0,0,0,,And one in three seats is
+Dialogue: 0,0:00:15.80,0:00:16.99,Sub,,0,0,0,,reserved for women.
+Dialogue: 0,0:00:17.02,0:00:18.05,Sub,,0,0,0,,That's about 13.
+Dialogue: 0,0:00:18.53,0:00:19.96,Sub,,0,0,0,,It's not in force yet: first
+Dialogue: 0,0:00:19.99,0:00:21.26,Sub,,0,0,0,,half the state assemblies
+Dialogue: 0,0:00:21.29,0:00:22.51,Sub,,0,0,0,,must ratify it, then new
+Dialogue: 0,0:00:22.54,0:00:23.63,Sub,,0,0,0,,boundaries are drawn.
+Dialogue: 0,0:00:24.11,0:00:25.80,Sub,,0,0,0,,The government's target: 2029.
+Dialogue: 0,0:00:25.83,0:00:27.29,Sub,,0,0,0,,The opposition says it was
+Dialogue: 0,0:00:27.32,0:00:28.81,Sub,,0,0,0,,rushed, without consensus.
+Dialogue: 0,0:00:29.29,0:00:30.74,Sub,,0,0,0,,Which Lok Sabha seat is yours?
+Dialogue: 0,0:00:30.77,0:00:31.93,Sub,,0,0,0,,Tell us in the comments.
+Dialogue: 0,0:00:31.96,0:00:33.24,Sub,,0,0,0,,Full story in the caption.
