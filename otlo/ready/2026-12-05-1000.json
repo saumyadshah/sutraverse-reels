@@ -1,0 +1,34 @@
+{
+ "dir": "otlo/work/2026-12-05-1000-vasanu-tin",
+ "time": "2026-12-05T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-05-1000-vasanu-tin/caption.txt",
+ "row": 37,
+ "title": "Aapde Aava J Chhie: the December vasanu tin (adadiya, methi pak, gundar pak) and Mummy's one rule",
+ "built_by": "21:15 PREP run, 4 Dec 2026",
+ "why_share": "Every Gujarati home has this steel tin in December; the 1/2/3 vote is an easy comment and 'send this to Mummy' is a natural share to the family group.",
+ "hooks": {
+  "chosen": "એક ડબ્બો, ત્રણ પાક, ને મમ્મીનો એક નિયમ! (numbers in frame one + an open loop paid off in scene 6)",
+  "logged": [
+   "ડિસેમ્બર આવે, ને ઘરમાં એક ડબ્બો ખૂલે. (the plan's hook: warm but slow, no number)",
+   "મેથીપાક કડવો છે, તો પણ રોજ કેમ? (rejected: leads to health claims)"
+  ]
+ },
+ "tags": [],
+ "qa": {"duration": 34.2, "lufs": -14.0, "bit_rate": 11965358, "warnings": [], "caption_chars": 2140},
+ "quality_review": {
+  "interesting_and_original": "yes: a named, relatable winter ritual (the vasanu tin) with a 1-2-3 structure and a payoff rule; first Otlo post on the three paks together",
+  "hook_stops_scroll": "yes: '૧ ડબ્બો, ૩ પાક' on screen and spoken from frame two, with an open tin and 1-2-3 badges",
+  "reveals_something": "yes: what is actually in each pak (urad + gum + dry ginger; fenugreek + jaggery; gum + dry fruit) and the 'one piece, counted' rule",
+  "script_concise": "yes: 7 lines, 34.2 s, one idea per scene",
+  "images_realistic_relevant": "yes, with a note: real Commons photos of adadiya pak, gond ladoo (pictured for gundar pak, labelled), urad, edible gum, dry ginger, jaggery, almonds. Commons has no free methi pak, ghee or proper fenugreek-seed photo (searches returned a thali, a monk with ghee lamps, soap), so the tin, methi pak, ghee and fenugreek are OTLO vector illustrations, labelled. No AI images.",
+  "motion_professional": "yes: brand kit v1.1, toran, dissolves, lid-opening tin, numbered badges, ingredient pop-ins, stamped seals, 7-day tick strip",
+  "voice_natural_consistent": "yes: single take Sulafat (gemini-3.8-flash-tts), speed 1.05, chars/s 9.3-14.0, no warnings",
+  "subtitles_safe_zones": "yes: QA no warnings; ingredient labels moved above the subtitle band after the first render",
+  "correct_9x16_and_3x4": "yes: headline, hook and art inside the 3:4 frame",
+  "thumbnail_appealing": "yes: 'શિયાળાનો ડબ્બો' big + open steel tin + real adadiya photo + 1-2-3 badges",
+  "caption_structured": "yes: v4, sections per pak + the rule, one source and one credit per line, keywords, 5 hashtags, 2,140 chars",
+  "handles_verified": "yes: no tags needed (no organisation or person in the story)",
+  "facts_sources_copyright": "yes: adadiya ingredients (Bridge Chronicle, Slurrp, ThinkRight); methi pak fenugreek/jaggery/ghee (Slurrp, JustGotoChef); gundar pak gum/ghee/dry fruit/dry ginger/ganthoda (Slurrp, SRISTI Sattvik); 'vasanu' and one piece each morning in winter (Slurrp x2, SRISTI 'daily in winter', framed as tradition). Dropped: 'with warm milk' (one source), Kutch origin (one source), all health claims. Images CC BY-SA/CC0, credited.",
+  "would_someone_share": "yes: 'send this to Mummy' plus a 1/2/3 vote; note: evergreen food has stalled near ~120 plays, the evening Maatrubhumi post is the day's timely slot"
+ }
+}

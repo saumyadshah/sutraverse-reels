@@ -81,60 +81,6 @@
    "min_width": 800
   },
   {
-   "id": "methi",
-   "source": "commons",
-   "query": "Methipak",
-   "min_width": 600
-  },
-  {
-   "id": "methi",
-   "source": "commons",
-   "query": "Methi paak",
-   "min_width": 600
-  },
-  {
-   "id": "methi",
-   "source": "commons",
-   "query": "Methi ladoo",
-   "min_width": 600
-  },
-  {
-   "id": "fenugreek",
-   "source": "commons",
-   "query": "Fenugreek seeds macro",
-   "min_width": 800
-  },
-  {
-   "id": "fenugreek",
-   "source": "commons",
-   "query": "Trigonella foenum-graecum seeds",
-   "min_width": 800
-  },
-  {
-   "id": "fenugreek",
-   "source": "commons",
-   "query": "Methi seeds",
-   "min_width": 700
-  },
-  {
-   "id": "ghee",
-   "source": "commons",
-   "query": "Ghee jar",
-   "min_width": 800
-  },
-  {
-   "id": "ghee",
-   "source": "commons",
-   "query": "Ghee in bowl",
-   "min_width": 800
-  },
-  {
-   "id": "ghee",
-   "source": "commons",
-   "query": "Clarified butter",
-   "min_width": 800
-  },
-  {
    "id": "nuts",
    "source": "commons",
    "query": "Almonds",

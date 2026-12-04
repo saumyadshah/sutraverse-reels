@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.39,Sub,,0,0,0,,One tin, three paks,
+Dialogue: 0,0:00:01.42,0:00:03.06,Sub,,0,0,0,,and one rule from Mummy!
+Dialogue: 0,0:00:03.54,0:00:05.14,Sub,,0,0,0,,December arrives,
+Dialogue: 0,0:00:05.17,0:00:07.73,Sub,,0,0,0,,and this steel tin opens at
+Dialogue: 0,0:00:07.76,0:00:08.24,Sub,,0,0,0,,home.
+Dialogue: 0,0:00:08.72,0:00:10.61,Sub,,0,0,0,,First, adadiya: urad flour,
+Dialogue: 0,0:00:10.64,0:00:12.92,Sub,,0,0,0,,ghee, edible gum and dry ginger.
+Dialogue: 0,0:00:13.40,0:00:15.46,Sub,,0,0,0,,Second, methi pak: fenugreek,
+Dialogue: 0,0:00:15.49,0:00:16.47,Sub,,0,0,0,,jaggery, ghee.
+Dialogue: 0,0:00:16.50,0:00:18.30,Sub,,0,0,0,,Bitter? Yes. Skip it? No!
+Dialogue: 0,0:00:18.78,0:00:20.20,Sub,,0,0,0,,Third, gundar pak:
+Dialogue: 0,0:00:20.23,0:00:22.73,Sub,,0,0,0,,edible gum, ghee and dry fruit.
+Dialogue: 0,0:00:23.21,0:00:24.89,Sub,,0,0,0,,And the rule? One piece every
+Dialogue: 0,0:00:24.92,0:00:25.36,Sub,,0,0,0,,morning.
+Dialogue: 0,0:00:25.39,0:00:25.86,Sub,,0,0,0,,Counted!
+Dialogue: 0,0:00:26.34,0:00:29.18,Sub,,0,0,0,,Which one does your home make?
+Dialogue: 0,0:00:29.21,0:00:30.14,Sub,,0,0,0,,1, 2 or 3?
+Dialogue: 0,0:00:30.17,0:00:33.24,Sub,,0,0,0,,Comment, and send this to Mummy!
