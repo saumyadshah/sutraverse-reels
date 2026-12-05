@@ -1,0 +1,30 @@
+{
+ "voice": "Sulafat",
+ "direction": "",
+ "speed": 1.0,
+ "single_take": true,
+ "score": "otlo",
+ "images": [
+  {"id": "gseb", "source": "wiki_logo", "page": "Gujarat Secondary and Higher Secondary Education Board"}
+ ],
+ "thumb": {
+  "chip_gu": "બોર્ડ પરીક્ષા 2027",
+  "chip_en": "GSEB TIMETABLE",
+  "gu": "2 માર્ચથી પરીક્ષા",
+  "en": "87 days to go"
+ },
+ "lines": [
+  {"id": "s1", "gu": "બોર્ડની પરીક્ષા બે માર્ચથી. એટલે હવે ફક્ત સિત્યાસી દિવસ!",
+   "en": ["Board exams start on March 2.", "That's just 87 days away!"]},
+  {"id": "s2", "gu": "ગુજરાત બોર્ડે ધોરણ દસ ને બારનું ટાઇમટેબલ જાહેર કરી દીધું છે.",
+   "en": ["The Gujarat Board has released", "the Class 10 and 12 timetable."]},
+  {"id": "s3", "gu": "પહેલાં પચીસ ફેબ્રુઆરીની સંભવિત તારીખ હતી. હવે શરૂઆત બે માર્ચે.",
+   "en": ["The tentative start was February 25.", "Now it begins on March 2."]},
+  {"id": "s4", "gu": "ધોરણ દસ: બે થી સત્તર માર્ચ, સવારે દસ વાગ્યે. પહેલું પેપર પ્રથમ ભાષાનું.",
+   "en": ["Class 10: March 2 to 17, from 10 am.", "First paper: first language."]},
+  {"id": "s5", "gu": "ધોરણ બાર: બે થી વીસ માર્ચ. સાયન્સ બપોરે ત્રણ વાગ્યે, પહેલું ફિઝિક્સ.",
+   "en": ["Class 12: March 2 to 20.", "Science at 3 pm, Physics first."]},
+  {"id": "s6", "gu": "ઘરમાં કોણ આપે છે? કમેન્ટમાં લખો દસ કે બાર, ને એમને આ મોકલો!",
+   "en": ["Who's taking it at home? Comment 10 or 12,", "and send this to them!"]}
+ ]
+}
