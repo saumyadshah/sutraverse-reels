@@ -1,0 +1,67 @@
+{
+ "voice": "Sulafat",
+ "direction": "Warm, quick film-gossip host talking to a friend on the otla. Surprised on the hook, measured and fair on the ratings, playful on the ask. Short natural pauses between sentences.",
+ "speed": 1.0,
+ "single_take": true,
+ "score": "otlo",
+ "images": [
+  {
+   "id": "apoorva",
+   "source": "commons",
+   "query": "Apoorva Lakhia"
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "એક જ ફિલ્મ... ને રિવ્યૂ? ચાર સ્ટાર પણ, ને બે સ્ટાર પણ!",
+   "en": [
+    "Same film. The reviews?",
+    "4 stars… and 2 stars!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "સલમાનની માતૃભૂમિ, ડિરેક્ટર આપણા અમદાવાદના અપૂર્વ લાખિયા.",
+   "en": [
+    "Salman's Maatrubhumi,",
+    "directed by Ahmedabad's Apoorva Lakhia."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "બોલિવૂડ બબલે આપ્યા ચાર, વેરાઇટી ઇન્ડિયા ને ઇટી નાઉએ સાડા ત્રણ.",
+   "en": [
+    "Bollywood Bubble: 4.",
+    "Variety India and ET Now: 3.5."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ટાઇમ્સ નાઉ ને બોલિવૂડ હંગામાએ ત્રણ, ને ઇન્ડિયા ટુડેએ ફક્ત બે.",
+   "en": [
+    "Times Now and Bollywood Hungama: 3.",
+    "India Today: just 2."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "વખાણ શાંતિના મેસેજના, ને ફરિયાદ વાર્તા, ગીતો ને એક્શનની.",
+   "en": [
+    "Praise: the message of peace.",
+    "Complaints: story, songs, action."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમે જોઈ? એક જ શબ્દમાં તમારો રિવ્યૂ લખો!",
+   "en": [
+    "Seen it?",
+    "Your review in one word, below!"
+   ]
+  }
+ ],
+ "thumb": {
+  "gu": "4★ કે 2★?"
+ }
+}
