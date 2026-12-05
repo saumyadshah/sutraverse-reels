@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  5.26,
+  9.19,
+  13.47,
+  18.7,
+  23.78
+ ],
+ "ends": [
+  5.26,
+  9.19,
+  13.47,
+  18.7,
+  23.78,
+  29.01
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-trend-gseb-timetable/vo/s1.wav",
+   "at": 0.01,
+   "on": 0.05,
+   "off": 4.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-trend-gseb-timetable/vo/s2.wav",
+   "at": 5.14,
+   "on": 0.30000000000000004,
+   "off": 3.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-trend-gseb-timetable/vo/s3.wav",
+   "at": 9.17,
+   "on": 0.2,
+   "off": 4.0
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-trend-gseb-timetable/vo/s4.wav",
+   "at": 12.95,
+   "on": 0.7000000000000001,
+   "off": 5.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-trend-gseb-timetable/vo/s5.wav",
+   "at": 18.48,
+   "on": 0.4,
+   "off": 5.0
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-trend-gseb-timetable/vo/s6.wav",
+   "at": 23.36,
+   "on": 0.6000000000000001,
+   "off": 4.75
+  }
+ ]
+}
