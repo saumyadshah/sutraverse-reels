@@ -1,0 +1,19 @@
+{
+ "dir": "otlo/work/2026-12-05-trend-gseb-timetable",
+ "title": "OTLO Trend: Gujarat Board exams from 2 March 2027 (87 days to go)",
+ "time": "2026-12-05T08:15+05:30",
+ "caption_file": "otlo/work/2026-12-05-trend-gseb-timetable/caption.txt",
+ "extra_slot": true,
+ "series": "OTLO Trend",
+ "why_share": "Every family with a Class 10/12 student wants the dates; a countdown + date card is sent straight to the family group and saved.",
+ "hooks": {"picked": "બોર્ડની પરીક્ષા બે માર્ચથી. એટલે હવે ફક્ત સિત્યાસી દિવસ! (date + countdown number)", "others": ["ઘરમાં ધોરણ 10 કે 12 વાળું કોઈ છે? આ તારીખ નોંધી લો.", "બોર્ડ પરીક્ષા હવે 25 ફેબ્રુઆરી નહીં, 2 માર્ચથી!"]},
+ "scores": {"relevance": 5, "freshness": 4, "audience_interest": 4, "shareability": 5, "emotion": 3, "relatability": 4, "hook": 4, "discussion": 3, "total": 32},
+ "sources": [
+  "https://deshgujarat.com/2026/12/04/gujarat-board-releases-class-10-12-exam-timetable-for-2027-exams-from-march-2/",
+  "https://deshgujarat.com/2026/12/03/gujarat-board-exams-2027-schedule-likely-to-change-due-to-census-exercise/",
+  "https://school.careers360.com/articles/gseb-gujarat-board-time-table-2027",
+  "https://www.bozokmedia.com/en/education/2026/12/04/gseb-ssc-and-hsc-board-exam-date-sheet-2027-released-462117/",
+  "https://www.pw.live/news/gujarat-hsc-ssc-exam-dates-2027-out"
+ ],
+ "qa": {"duration": 31.3, "lufs": -14.1, "bit_rate": 12094715, "warnings": []}
+}

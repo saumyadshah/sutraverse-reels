@@ -10,18 +10,18 @@ Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.06,0:00:02.66,Sub,,0,0,0,,Board exams start on March 2.
-Dialogue: 0,0:00:02.69,0:00:04.96,Sub,,0,0,0,,That's just 87 days away!
-Dialogue: 0,0:00:05.44,0:00:07.13,Sub,,0,0,0,,The Gujarat Board has released
-Dialogue: 0,0:00:07.17,0:00:08.89,Sub,,0,0,0,,the Class 10 and 12 timetable.
-Dialogue: 0,0:00:09.37,0:00:11.37,Sub,,0,0,0,,The tentative start was February
-Dialogue: 0,0:00:11.40,0:00:11.56,Sub,,0,0,0,,25.
-Dialogue: 0,0:00:11.59,0:00:13.17,Sub,,0,0,0,,Now it begins on March 2.
-Dialogue: 0,0:00:13.65,0:00:16.03,Sub,,0,0,0,,Class 10: March 2 to 17, from 10
-Dialogue: 0,0:00:16.06,0:00:16.26,Sub,,0,0,0,,am.
-Dialogue: 0,0:00:16.29,0:00:18.40,Sub,,0,0,0,,First paper: first language.
-Dialogue: 0,0:00:18.88,0:00:20.86,Sub,,0,0,0,,Class 12: March 2 to 20.
-Dialogue: 0,0:00:20.89,0:00:23.48,Sub,,0,0,0,,Science at 3 pm, Physics first.
-Dialogue: 0,0:00:23.96,0:00:26.04,Sub,,0,0,0,,Who's taking it at home? Comment
-Dialogue: 0,0:00:26.07,0:00:26.63,Sub,,0,0,0,,10 or 12,
-Dialogue: 0,0:00:26.66,0:00:28.11,Sub,,0,0,0,,and send this to them!
+Dialogue: 0,0:00:00.06,0:00:02.23,Sub,,0,0,0,,Board exams start on March 2.
+Dialogue: 0,0:00:02.26,0:00:04.16,Sub,,0,0,0,,That's just 87 days away!
+Dialogue: 0,0:00:04.64,0:00:06.24,Sub,,0,0,0,,The Gujarat Board has released
+Dialogue: 0,0:00:06.27,0:00:07.89,Sub,,0,0,0,,the Class 10 and 12 timetable.
+Dialogue: 0,0:00:08.37,0:00:11.11,Sub,,0,0,0,,The tentative start was February
+Dialogue: 0,0:00:11.14,0:00:11.37,Sub,,0,0,0,,25.
+Dialogue: 0,0:00:11.40,0:00:13.57,Sub,,0,0,0,,Now it begins on March 2.
+Dialogue: 0,0:00:14.05,0:00:16.53,Sub,,0,0,0,,Class 10: March 2 to 17, from 10
+Dialogue: 0,0:00:16.56,0:00:16.77,Sub,,0,0,0,,am.
+Dialogue: 0,0:00:16.80,0:00:19.00,Sub,,0,0,0,,First paper: first language.
+Dialogue: 0,0:00:19.48,0:00:21.72,Sub,,0,0,0,,Class 12: March 2 to 20.
+Dialogue: 0,0:00:21.75,0:00:24.68,Sub,,0,0,0,,Science at 3 pm, Physics first.
+Dialogue: 0,0:00:25.16,0:00:27.80,Sub,,0,0,0,,Who's taking it at home? Comment
+Dialogue: 0,0:00:27.83,0:00:28.55,Sub,,0,0,0,,10 or 12,
+Dialogue: 0,0:00:28.58,0:00:30.41,Sub,,0,0,0,,and send this to them!
