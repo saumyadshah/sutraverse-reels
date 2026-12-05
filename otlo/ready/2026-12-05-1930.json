@@ -1,0 +1,21 @@
+{
+ "dir": "otlo/work/2026-12-05-1930-maatrubhumi-critics",
+ "time": "2026-12-05T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-05-1930-maatrubhumi-critics/caption.txt",
+ "title": "Loko Shu Kahe Chhe?: Maatrubhumi, same film 4★ and 2★ (six critics side by side)",
+ "built_by": "chat session 5 Dec 09:10–10:20 IST at Saumya's request (first Reel to the 5 Dec QUALITY BAR)",
+ "tags": [
+  "@skfilmsofficial",
+  "@lakhiaapoorva"
+ ],
+ "quality_bar": {
+  "topic_test": "6/6: cinema pillar; opening-weekend peg; Salman Khan + Ahmedabad-born director; 4★ vs 2★ conflict; official poster; comment ask (one-word review)",
+  "frame0": "blurred official poster push-in + '4★' and '2★' slamming in + 'એક જ ફિલ્મ, બે ચુકાદા!'",
+  "art_direction": "cinema: dark, poster-led, film grain, vignette, star meters, letterbox band",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 27.6,
+  "lufs": -14.4
+ }
+}

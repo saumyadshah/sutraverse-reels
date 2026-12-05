@@ -1,0 +1,141 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO "Loko Shu Kahe Chhe?" · Maatrubhumi critics · 5 Dec 2026 19:30. CINEMA art direction (STRATEGY.md §7): dark, poster-led, film grain, star meters. -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<style>
+body{background:#09090C}
+#stage{background:#09090C}
+.scene{top:0!important;height:1920px!important}
+.scene{background:#0B0B0F}
+.bg{position:absolute;inset:-60px;z-index:0;overflow:hidden}
+.bg img{width:100%;height:100%;object-fit:cover;filter:blur(7px) brightness(.32) saturate(.9)}
+.vig{position:absolute;inset:0;z-index:8;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,rgba(0,0,0,0) 45%,rgba(0,0,0,.72) 100%)}
+.grain{position:absolute;inset:-40px;z-index:9;pointer-events:none;opacity:.09;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.kick{position:absolute;z-index:5;left:110px;top:258px;font:700 26px 'Fira Sans',sans-serif;letter-spacing:6px;color:#E3A21A;text-transform:uppercase}
+.kick .g{font:700 32px 'Anek Gujarati',sans-serif;letter-spacing:0;color:#F4EAD7}
+.h1{position:absolute;z-index:5;left:110px;right:140px;top:352px;font:800 104px/1.04 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.h1 em{font-style:normal;color:#E3A21A}
+.h2{position:absolute;z-index:5;left:110px;right:140px;top:356px;font:800 86px/1.06 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.h2 em{font-style:normal;color:#E3A21A}
+.sub{position:absolute;z-index:5;left:110px;font:500 30px 'Fira Sans',sans-serif;color:#BDB4A2}
+.big{position:absolute;z-index:6;font:800 300px/1 'Fraunces',serif;letter-spacing:-8px}
+.big small{font-size:150px;vertical-align:28px;margin-left:6px}
+.crack{position:absolute;z-index:5;left:528px;top:640px}
+.band{position:absolute;z-index:4;left:0;width:1080px;top:600px;height:520px;overflow:hidden;box-shadow:0 0 0 2px rgba(227,162,26,.35)}
+.band img{width:100%;height:100%;object-fit:cover;object-position:30% 38%}
+.band .cr{position:absolute;right:16px;bottom:10px;font:500 18px 'Fira Sans';color:rgba(244,234,215,.75)}
+.lower{position:absolute;z-index:6;left:110px;top:1170px;display:flex;align-items:center;gap:22px}
+.lower .ph{width:150px;height:150px;border-radius:50%;overflow:hidden;border:5px solid #E3A21A;background:#1c1c22}
+.lower .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.lower .n{font:800 58px/1 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.lower .r{font:700 22px 'Fira Sans',sans-serif;letter-spacing:4px;color:#E3A21A;margin-top:8px}
+.row{position:absolute;z-index:5;left:110px;width:820px;display:flex;gap:26px;align-items:center}
+.rv{width:150px;font:800 92px/1 'Fraunces',serif;text-align:right}
+.ro{font:700 40px 'Fira Sans',sans-serif;color:#F4EAD7}
+.rl{display:flex;align-items:center;gap:18px;margin-top:8px}
+.rc{font:500 22px 'Fira Sans',sans-serif;color:#9C9381}
+.avg{position:absolute;z-index:6;top:520px;height:470px;width:0;border-left:4px dashed #E3A21A}
+.avgl{position:absolute;z-index:6;top:1010px;font:700 34px 'Fira Sans','Anek Gujarati',sans-serif;color:#E3A21A}
+.src{position:absolute;z-index:5;left:110px;top:1060px;font:500 22px 'Fira Sans',sans-serif;color:#8F8775}
+.pc{position:absolute;z-index:5;left:110px;width:760px;border-radius:22px;padding:30px 36px;background:rgba(20,20,26,.88)}
+.pc .t{font:700 26px 'Fira Sans',sans-serif;letter-spacing:5px}
+.pc .g{font:800 64px/1.12 'Anek Gujarati',sans-serif;color:#F4EAD7;margin-top:8px}
+.pc .e{font:500 28px 'Fira Sans',sans-serif;color:#BDB4A2;margin-top:6px}
+.bubble{position:absolute;z-index:6;left:130px;width:760px;top:560px;background:#F4EAD7;border-radius:44px;padding:44px 50px}
+.bubble:after{content:"";position:absolute;left:90px;bottom:-40px;border:22px solid transparent;border-top:28px solid #F4EAD7}
+.bubble .g{font:800 78px/1.1 'Anek Gujarati',sans-serif;color:#0B0B0F}
+.bubble .e{font:600 30px 'Fira Sans',sans-serif;color:#5A5346;margin-top:10px}
+.cue{position:absolute;z-index:6;left:110px;right:170px;top:1010px;text-align:center;font:600 30px 'Fira Sans','Anek Gujarati',sans-serif;color:#E3A21A}
+</style></head><body>
+<div id="stage">
+
+<!-- S1 HOOK: same film, two verdicts -->
+<div class="scene" data-s="0" data-e="4.6">
+ <div class="bg" id="bg1"><img src="img/maat.jpg"></div><div class="vig"></div><div class="grain"></div>
+ <div class="kick a" data-in="0"><span class="g">લોકો શું કહે છે?</span> · OTLO CINEMA</div>
+ <div class="h1 a" data-in="0">એક જ ફિલ્મ,<br><em>બે ચુકાદા!</em></div>
+ <div class="big a" id="b4" data-in="0" style="left:80px;top:690px;color:#E3A21A">4<small>★</small></div>
+ <div class="big a" id="b2" data-in="0" style="left:600px;top:690px;color:#E0553F">2<small>★</small></div>
+ <svg class="crack" width="40" height="380" viewBox="0 0 40 380"><path id="crk" d="M20 0 L8 70 L30 130 L10 200 L28 270 L14 380" fill="none" stroke="#F4EAD7" stroke-width="5" stroke-linecap="round"/></svg>
+ <div class="sub a" data-in="0" style="top:1110px">Same film. <b style="color:#F4EAD7">Two verdicts.</b></div>
+</div>
+
+<!-- S2 the film + the Ahmedabad link -->
+<div class="scene" data-s="4.6" data-e="9.4">
+ <div class="grain"></div>
+ <div class="kick"><span class="g">ફિલ્મ</span> · IN THEATRES SINCE 4 DEC</div>
+ <div class="h1" style="top:352px"><span data-kinetic="words" data-at="4.7"><em>માતૃભૂમિ</em></span></div>
+ <div class="sub" style="top:478px">Maatrubhumi: May War Rest in Peace · <b style="color:#F4EAD7">Salman Khan, Chitrangda Singh</b></div>
+ <div class="band" id="band"><img id="bandimg" src="img/maat.jpg"><div class="cr">Official poster · Salman Khan Films</div></div>
+ <div class="vig"></div>
+ <div class="lower a" data-in="6.4" data-rise="50"><div class="ph" id="ph"><img src="img/apoorva.jpg" onerror="this.parentNode.style.display='none'"></div><div><div class="n">અપૂર્વ લાખિયા</div><div class="r">DIRECTOR · BORN IN AHMEDABAD</div></div></div>
+</div>
+
+<!-- S3 ratings, the high end -->
+<div class="scene" data-s="9.4" data-e="14.6">
+ <div class="grain"></div>
+ <div class="kick"><span class="g">ક્રિટિક્સ</span> · RATINGS OUT OF 5</div>
+ <div class="h2">કોણે કેટલા <em>સ્ટાર?</em></div>
+ <div class="row a" data-in="10.0" data-rise="40" style="top:540px"><div class="rv" style="color:#7BC67E"><span data-count="4" data-at="10.15" data-dur="0.8" data-dec="1">0</span></div><div class="rt"><div class="ro">Bollywood Bubble</div><div class="rl"><svg class="stars" viewBox="0 0 350 64" width="350" height="64"><defs><clipPath id="cb"><rect class="fillr" id="rb" x="0" y="0" width="0" height="64"/></clipPath></defs><g fill="none" stroke="#6E6658" stroke-width="3"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g><g fill="#E3A21A" clip-path="url(#cb)"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g></svg><span class="rc">unsigned review</span></div></div></div><div class="row a" data-in="11.2" data-rise="40" style="top:700px"><div class="rv" style="color:#C9D46A"><span data-count="3.5" data-at="11.35" data-dur="0.8" data-dec="1">0</span></div><div class="rt"><div class="ro">Variety India</div><div class="rl"><svg class="stars" viewBox="0 0 350 64" width="350" height="64"><defs><clipPath id="cv"><rect class="fillr" id="rv" x="0" y="0" width="0" height="64"/></clipPath></defs><g fill="none" stroke="#6E6658" stroke-width="3"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g><g fill="#E3A21A" clip-path="url(#cv)"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g></svg><span class="rc">Sarita A Tanwar</span></div></div></div><div class="row a" data-in="12.4" data-rise="40" style="top:860px"><div class="rv" style="color:#C9D46A"><span data-count="3.5" data-at="12.55" data-dur="0.8" data-dec="1">0</span></div><div class="rt"><div class="ro">ET Now</div><div class="rl"><svg class="stars" viewBox="0 0 350 64" width="350" height="64"><defs><clipPath id="ce"><rect class="fillr" id="re" x="0" y="0" width="0" height="64"/></clipPath></defs><g fill="none" stroke="#6E6658" stroke-width="3"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g><g fill="#E3A21A" clip-path="url(#ce)"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g></svg><span class="rc">Eshita Bhargava</span></div></div></div>
+ <div class="vig"></div>
+</div>
+
+<!-- S4 ratings, the low end + average -->
+<div class="scene" data-s="14.6" data-e="19.8">
+ <div class="grain"></div>
+ <div class="kick"><span class="g">ક્રિટિક્સ</span> · RATINGS OUT OF 5</div>
+ <div class="h2">ને સૌથી <em style="color:#E0553F">ઓછા?</em></div>
+ <div class="row a" data-in="15.2" data-rise="40" style="top:540px"><div class="rv" style="color:#E3A21A"><span data-count="3" data-at="15.35" data-dur="0.8" data-dec="1">0</span></div><div class="rt"><div class="ro">Times Now</div><div class="rl"><svg class="stars" viewBox="0 0 350 64" width="350" height="64"><defs><clipPath id="ct"><rect class="fillr" id="rt" x="0" y="0" width="0" height="64"/></clipPath></defs><g fill="none" stroke="#6E6658" stroke-width="3"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g><g fill="#E3A21A" clip-path="url(#ct)"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g></svg><span class="rc">Mudit Bhatnagar</span></div></div></div><div class="row a" data-in="16.4" data-rise="40" style="top:700px"><div class="rv" style="color:#E3A21A"><span data-count="3" data-at="16.549999999999997" data-dur="0.8" data-dec="1">0</span></div><div class="rt"><div class="ro">Bollywood Hungama</div><div class="rl"><svg class="stars" viewBox="0 0 350 64" width="350" height="64"><defs><clipPath id="ch"><rect class="fillr" id="rh" x="0" y="0" width="0" height="64"/></clipPath></defs><g fill="none" stroke="#6E6658" stroke-width="3"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g><g fill="#E3A21A" clip-path="url(#ch)"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g></svg><span class="rc">BH News Network</span></div></div></div><div class="row a" data-in="17.8" data-rise="40" style="top:860px"><div class="rv" style="color:#E0553F"><span data-count="2" data-at="17.95" data-dur="0.8" data-dec="1">0</span></div><div class="rt"><div class="ro">India Today</div><div class="rl"><svg class="stars" viewBox="0 0 350 64" width="350" height="64"><defs><clipPath id="ci"><rect class="fillr" id="ri" x="0" y="0" width="0" height="64"/></clipPath></defs><g fill="none" stroke="#6E6658" stroke-width="3"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g><g fill="#E3A21A" clip-path="url(#ci)"><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(0,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(70,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(140,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(210,0)"/><polygon points="32,4 40,24 62,25 45,39 51,60 32,48 13,60 19,39 2,25 24,24" transform="translate(280,0)"/></g></svg><span class="rc">Sana Farzeen</span></div></div></div>
+ <div class="avgl a" data-in="18.8" style="left:110px;top:1010px">સરેરાશ / average of 6: <span data-count="3.2" data-at="18.9" data-dur="0.6" data-dec="1">0</span>★</div>
+ <div class="src a" data-in="18.8" style="top:1070px">Ratings as published, 3–4 Dec 2026</div>
+ <div class="vig"></div>
+</div>
+
+<!-- S5 what they liked / didn't -->
+<div class="scene" data-s="19.8" data-e="24.4">
+ <div class="bg" id="bg5"><img src="img/maat.jpg"></div><div class="grain"></div>
+ <div class="kick"><span class="g">સાર</span> · WHAT CRITICS SAID</div>
+ <div class="pc a" id="pc1" data-in="19.9" style="top:380px;border-left:12px solid #7BC67E"><div class="t" style="color:#7BC67E">👍 PRAISE</div><div class="g">શાંતિનો મેસેજ</div><div class="e">the message of peace, Salman's emotional turn</div></div>
+ <div class="pc a" id="pc2" data-in="21.6" style="top:760px;border-left:12px solid #E0553F"><div class="t" style="color:#E0553F">👎 COMPLAINTS</div><div class="g">વાર્તા · ગીતો · એક્શન</div><div class="e">uneven story, too many songs, weak action</div></div>
+ <div class="src" style="top:1140px">Summary of the reviews above (Sacnilk round-up, 4 Dec)</div>
+ <div class="vig"></div>
+</div>
+
+<!-- S6 ask -->
+<div class="scene" data-s="24.4" data-e="29.4">
+ <div class="grain"></div>
+ <div class="kick" style="left:0;right:0;text-align:center"><span class="g">તમારો વારો</span> · YOUR TURN</div>
+ <div class="bubble a" id="bub" data-in="24.5" data-pop="1"><div class="g">તમે જોઈ?<br><span style="color:#B8322A">એક શબ્દમાં</span> રિવ્યૂ!</div><div class="e">Seen it? One word, in the comments 👇</div></div>
+ <div class="cue a" data-in="25.2">📖 પૂરી વાત કેપ્શનમાં · Full story in the caption</div>
+ <div class="o-badge-end" data-in="25.6" style="position:absolute;left:470px;top:1160px;z-index:6"><svg viewBox="0 0 400 400" width="140" height="140"><circle cx="200" cy="200" r="200" fill="#1B2A4A"/><circle cx="200" cy="200" r="184" fill="none" stroke="#E3A21A" stroke-width="6"/><line x1="90" y1="110" x2="310" y2="110" stroke="#E3A21A" stroke-width="6"/><g><polygon points="98,110 128,110 113,140" fill="#C2185B"/><polygon points="128,110 158,110 143,140" fill="#E3A21A"/><polygon points="158,110 188,110 173,140" fill="#C2185B"/><polygon points="188,110 218,110 203,140" fill="#E3A21A"/><polygon points="218,110 248,110 233,140" fill="#C2185B"/><polygon points="248,110 278,110 263,140" fill="#E3A21A"/><polygon points="278,110 308,110 293,140" fill="#C2185B"/></g><text x="200" y="252" text-anchor="middle" font-family="Anek Gujarati" font-weight="700" font-size="104" fill="#F3E9D6">ઓટલો</text><text x="200" y="316" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="56" letter-spacing="8" style="font-stretch:75%" fill="#E3A21A">OTLO</text></svg></div>
+ <div class="vig"></div>
+</div>
+
+</div>
+<script>
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push((tl, g) => {
+  tl.fromTo('#bg1', {scale: 1.18}, {scale: 1.0, duration: 4.6, ease: 'none'}, 0);
+  tl.fromTo('#b4', {x: -260, scale: 1.35}, {x: 0, scale: 1, duration: .35, ease: 'power4.out'}, 0.05);
+  tl.fromTo('#b2', {x: 260, scale: 1.35}, {x: 0, scale: 1, duration: .35, ease: 'power4.out'}, 0.45);
+  tl.fromTo('#crk', {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.in'}, 0.8);
+  tl.fromTo('#b4', {rotation: 0}, {rotation: -3, duration: 3.4, ease: 'sine.inOut'}, 1.2);
+  tl.fromTo('#b2', {rotation: 0}, {rotation: 3, duration: 3.4, ease: 'sine.inOut'}, 1.2);
+  tl.fromTo('#band', {clipPath: 'inset(50% 0 50% 0)'}, {clipPath: 'inset(0% 0 0% 0)', duration: .55, ease: 'power3.inOut'}, 4.6);
+  tl.fromTo('#bandimg', {scale: 1.0, x: 0}, {scale: 1.16, x: -40, duration: 4.8, ease: 'none'}, 4.6);
+  const V = {'b': 4, 'v': 3.5, 'e': 3.5, 't': 3, 'h': 3, 'i': 2};
+  Object.entries(V).forEach(([k, v]) => { const r = document.getElementById('r' + k); const row = r.closest('.row');
+    tl.fromTo(r, {attr: {width: 0}}, {attr: {width: 350 * v / 5}, duration: .8, ease: 'power2.out'}, +row.dataset.in + 0.15); });
+    tl.fromTo('#bg5', {scale: 1.05, x: 30}, {scale: 1.15, x: -30, duration: 4.6, ease: 'none'}, 19.8);
+  tl.fromTo('#pc1', {x: -120}, {x: 0, duration: .45, ease: 'power3.out'}, 19.9);
+  tl.fromTo('#pc2', {x: 120}, {x: 0, duration: .45, ease: 'power3.out'}, 21.6);
+  tl.fromTo('#bub', {y: 30}, {y: -10, duration: 4.8, ease: 'sine.inOut'}, 24.5);
+});
+window.extra = t => { const f = Math.floor(t * 24); document.querySelectorAll('.grain').forEach(e => e.style.transform = `translate(${(Math.sin(f * 12.9898) * 43758.5453 % 1) * 30}px,${(Math.sin(f * 78.233) * 12345.678 % 1) * 30}px)`); };
+</script>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/SplitText.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script>gsap.registerPlugin(DrawSVGPlugin)</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+</body></html>

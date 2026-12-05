@@ -1,0 +1,10 @@
+On-screen text by scene (proofread every word: spelling, names, numbers, dates):
+scene 1: · OTLO CINEMA · લોકો શું કહે છે? · એક જ ફિલ્મ, · બે ચુકાદા! · 4 · 2 · Same film. · Two verdicts.
+scene 2: · IN THEATRES SINCE 4 DEC · ફિલ્મ · માતૃભૂમિ · Maatrubhumi: May War Rest in Peace · · Salman Khan, Chitrangda Singh · Official poster · Salman Khan Films · અપૂર્વ લાખિયા · DIRECTOR · BORN IN AHMEDABAD
+scene 3: · RATINGS OUT OF 5 · ક્રિટિક્સ · કોણે કેટલા · સ્ટાર? · 3.7 · Bollywood Bubble · unsigned review · 4.0 · 3.5 · Variety India · Sarita A Tanwar · ET Now · Eshita Bhargava
+scene 4: · RATINGS OUT OF 5 · ક્રિટિક્સ · ને સૌથી · ઓછા? · 2.7 · Times Now · Mudit Bhatnagar · 3.0 · Bollywood Hungama · BH News Network · 2.0 · India Today · Sana Farzeen · સરેરાશ / average of 6: ★ · 3.2 · Ratings as published, 3–4 Dec 2026
+scene 5: · WHAT CRITICS SAID · સાર · 👍 PRAISE · શાંતિનો મેસેજ · the message of peace, Salman's emotional turn · Summary of the reviews above (Sacnilk round-up, 4 Dec) · 👎 COMPLAINTS · વાર્તા · ગીતો · એક્શન · uneven story, too many songs, weak action
+scene 6: · YOUR TURN · તમારો વારો · તમે જોઈ? રિવ્યૂ! · એક શબ્દમાં · Seen it? One word, in the comments 👇 · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
+
+Look at these (seen in one sample only, may be mid-animation):
+none

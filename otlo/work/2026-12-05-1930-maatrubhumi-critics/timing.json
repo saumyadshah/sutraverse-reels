@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.81,
+  9.09,
+  13.57,
+  18.25,
+  22.93
+ ],
+ "ends": [
+  4.81,
+  9.09,
+  13.57,
+  18.25,
+  22.93,
+  27.61
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-1930-maatrubhumi-critics/vo/s1.wav",
+   "at": 0.06,
+   "on": 0.0,
+   "off": 4.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-1930-maatrubhumi-critics/vo/s2.wav",
+   "at": 4.59,
+   "on": 0.4,
+   "off": 4.2
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-1930-maatrubhumi-critics/vo/s3.wav",
+   "at": 8.82,
+   "on": 0.45,
+   "off": 4.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-1930-maatrubhumi-critics/vo/s4.wav",
+   "at": 13.5,
+   "on": 0.25,
+   "off": 4.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-1930-maatrubhumi-critics/vo/s5.wav",
+   "at": 17.78,
+   "on": 0.65,
+   "off": 4.8500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-05-1930-maatrubhumi-critics/vo/s6.wav",
+   "at": 22.66,
+   "on": 0.45,
+   "off": 4.05
+  }
+ ]
+}

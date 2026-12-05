@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.36,Sub,,0,0,0,,Same film. The reviews?
+Dialogue: 0,0:00:02.39,0:00:04.51,Sub,,0,0,0,,4 stars… and 2 stars!
+Dialogue: 0,0:00:04.99,0:00:06.31,Sub,,0,0,0,,Salman's Maatrubhumi,
+Dialogue: 0,0:00:06.34,0:00:08.31,Sub,,0,0,0,,directed by Ahmedabad's Apoorva
+Dialogue: 0,0:00:08.34,0:00:08.79,Sub,,0,0,0,,Lakhia.
+Dialogue: 0,0:00:09.27,0:00:10.84,Sub,,0,0,0,,Bollywood Bubble: 4.
+Dialogue: 0,0:00:10.87,0:00:13.27,Sub,,0,0,0,,Variety India and ET Now: 3.5.
+Dialogue: 0,0:00:13.75,0:00:16.21,Sub,,0,0,0,,Times Now and Bollywood Hungama:
+Dialogue: 0,0:00:16.24,0:00:16.36,Sub,,0,0,0,,3.
+Dialogue: 0,0:00:16.39,0:00:17.95,Sub,,0,0,0,,India Today: just 2.
+Dialogue: 0,0:00:18.43,0:00:20.40,Sub,,0,0,0,,Praise: the message of peace.
+Dialogue: 0,0:00:20.43,0:00:22.12,Sub,,0,0,0,,Complaints: story, songs,
+Dialogue: 0,0:00:22.15,0:00:22.63,Sub,,0,0,0,,action.
+Dialogue: 0,0:00:23.11,0:00:23.82,Sub,,0,0,0,,Seen it?
+Dialogue: 0,0:00:23.85,0:00:26.71,Sub,,0,0,0,,Your review in one word, below!
