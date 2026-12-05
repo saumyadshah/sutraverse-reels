@@ -1,0 +1,37 @@
+{
+ "dir": "otlo/work/2026-12-06-1000-garba-unesco",
+ "time": "2026-12-06T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-06-1000-garba-unesco/caption.txt",
+ "row": 39,
+ "title": "Utsav Guide: Garba, 3 years on UNESCO's list today (6 Dec 2023, Kasane, Botswana; India's 15th)",
+ "built_by": "21:15 PREP run, 5 Dec 2026",
+ "why_share": "Anniversary pride on the day itself; the 'real garbo is the pot' twist is a fact most people haven't thought about; 'name your favourite garba' is an easy, nostalgic comment.",
+ "hooks": {
+  "chosen": "ત્રણ વર્ષ પહેલાં આજે, દુનિયાએ ગરબાને વારસો માન્યો! (on screen: ગરબા = વિશ્વ વારસો · 3 વર્ષ, આજે!) with the re-hook 'પણ ખરો ગરબો તો આ છે' at ~13 s",
+  "logged": [
+   "ગરબાનો નિર્ણય ગુજરાતમાં નહીં, આફ્રિકામાં થયો! (surprise, but buries the anniversary)",
+   "ગરબો એ ડાન્સ નથી, એક માટલું છે! (strong reveal, used as the mid-Reel re-hook instead)"
+  ]
+ },
+ "tags": [],
+ "qa": {"duration": 27.0, "lufs": -14.1, "bit_rate": 12006396, "warnings": [], "caption_chars": 2103},
+ "quality_bar": {
+  "topic_test": "5/6: culture pillar with a peg (3rd anniversary today); named UNESCO + Garba; number '3 years' / '15th' for frame one; strong real visual (aerial of a garba ground); one action (comment a garba name). Weak spot: not cinema/city, so expect a culture-level reach",
+  "frame0": "cover = real aerial garba photo + 'ગરબા વિશ્વ વારસો · 3 વર્ષ!'; from 0.1 s the same photo is rotating/pushing in with embers rising and 'ગરબા = વિશ્વ વારસો · 3 વર્ષ, આજે!'",
+  "art_direction": "culture: night, lamp-light warm grade, film grain, rising embers; brand in kicker, badge and haldi accents (no cream toran)",
+  "motion": "no static image > 2 s (all photos rotate/push/pan); transitions: whip (S1→S2), zoom-through (S2→S3), iris from the pot (S3→S4), match cut pot→ring (S4→S5), rise (S5→S6); DrawSVG route + MotionPath traveller, count-up 15 + 15 dots, glowing pot holes and flickering flame, 14 dancers orbiting the lamp",
+  "sound": "OTLO score ducked under voice, whoosh on every cut, pops on reveals, stamp on the date seal and badge; -14.1 LUFS",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "images": "Commons CC BY-SA 4.0: 'Garba Folk Dance' (Saurabh sirohiya), Vadodara garba crowd (Johnrobert99). Rejected: a close-up selfie of two private individuals. Pot = OTLO illustration, labelled on screen."
+ },
+ "facts": {
+  "6 Dec 2023, Kasane, Botswana, 18th session": "PIB 6 Dec 2023; UN India 8 Dec 2023",
+  "India's 15th element": "PIB; UN India",
+  "perforated earthen pot with an oil lamp; circle": "UNESCO ICH page; Selvedge; Outlook Traveller",
+  "garba from Sanskrit garbha, womb": "Outlook Traveller; Selvedge",
+  "Deepavali inscribed Dec 2025, 20th session, Red Fort (caption only)": "PIB 10 Dec 2025; All India Radio",
+  "dropped": "counter-clockwise direction (UNESCO only), 8 ICCR dancers and 24-member committee (PIB only), 'first from Gujarat' (unverified)"
+ }
+}

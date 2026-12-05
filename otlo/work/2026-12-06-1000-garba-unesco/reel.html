@@ -15,9 +15,9 @@ body{background:#0E0806}
 .vig{position:absolute;inset:0;z-index:8;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 48%,rgba(0,0,0,.7) 100%)}
 .grain{position:absolute;inset:-40px;z-index:9;pointer-events:none;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
 canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;pointer-events:none}
-.kick{position:absolute;z-index:5;left:110px;top:258px;font:700 26px 'Fira Sans',sans-serif;letter-spacing:6px;color:#E3A21A;text-transform:uppercase}
+.kick{position:absolute;z-index:5;left:110px;top:264px;font:700 26px 'Fira Sans',sans-serif;letter-spacing:6px;color:#E3A21A;text-transform:uppercase}
 .kick .g{font:700 32px 'Anek Gujarati',sans-serif;letter-spacing:0;color:#F4EAD7}
-.h1{position:absolute;z-index:5;left:110px;right:120px;top:330px;font:800 112px/1.05 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.h1{position:absolute;z-index:5;left:110px;right:120px;top:352px;font:800 112px/1.05 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 4px 30px rgba(0,0,0,.6)}
 .h1 em,.h2 em{font-style:normal;color:#E3A21A}
 .h2{position:absolute;z-index:5;left:110px;right:120px;top:340px;font:800 90px/1.08 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 4px 26px rgba(0,0,0,.6)}
 .sub{position:absolute;z-index:5;left:110px;right:170px;font:500 32px/1.3 'Fira Sans',sans-serif;color:#D8CDB8}
@@ -28,12 +28,12 @@ canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;p
 .cr{position:absolute;z-index:6;font:500 19px 'Fira Sans',sans-serif;color:rgba(244,234,215,.7)}
 .pin{position:absolute;z-index:6;display:flex;align-items:center;gap:16px}
 .pin .d{width:34px;height:34px;border-radius:50%;background:#E3A21A;box-shadow:0 0 0 10px rgba(227,162,26,.25),0 0 40px rgba(227,162,26,.8)}
-.pin .n{font:800 54px/1 'Anek Gujarati',sans-serif;color:#F4EAD7}
-.pin .r{font:700 22px 'Fira Sans',sans-serif;letter-spacing:4px;color:#E3A21A;margin-top:6px}
-.seal{position:absolute;z-index:6;width:250px;height:250px;border-radius:50%;border:6px solid #B8322A;color:#F4EAD7;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(184,50,42,.18);transform:rotate(-8deg)}
-.seal .a1{font:800 92px/1 'Fraunces',serif;color:#F4EAD7}
-.seal .a2{font:800 40px/1 'Anek Gujarati',sans-serif;color:#E3A21A;margin-top:4px}
-.seal .a3{font:700 24px 'Fira Sans',sans-serif;letter-spacing:4px;color:#F4EAD7;margin-top:6px}
+.pin .n{font:800 54px/1.25 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.pin .r{font:700 22px/1.2 'Fira Sans',sans-serif;letter-spacing:4px;color:#E3A21A;margin-top:10px}
+.seal{position:absolute;z-index:6;width:290px;height:290px;gap:10px;border-radius:50%;border:6px solid #B8322A;color:#F4EAD7;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(184,50,42,.18);transform:rotate(-8deg)}
+.seal .a1{font:800 84px/1 'Fraunces',serif;color:#F4EAD7}
+.seal .a2{font:800 38px/1.15 'Anek Gujarati',sans-serif;color:#E3A21A}
+.seal .a3{font:700 22px/1.1 'Fira Sans',sans-serif;letter-spacing:3px;color:#F4EAD7}
 .dots{position:absolute;z-index:6;left:110px;top:1000px;width:780px;display:flex;flex-wrap:wrap;gap:22px}
 .dots i{width:70px;height:70px;border-radius:50%;background:rgba(244,234,215,.16);border:3px solid rgba(244,234,215,.35);display:block}
 .dots i.g{background:#E3A21A;border-color:#F4EAD7;box-shadow:0 0 40px rgba(227,162,26,.9)}
@@ -58,7 +58,7 @@ canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;p
 <!-- S1 HOOK: real garba photo already moving + claim -->
 <div class="scene" data-s="0" data-e="4.4">
  <div class="wrap" id="w1">
- <div class="bg" id="bg1"><img src="img/circle.jpg" style="object-position:50% 45%;filter:brightness(.62) saturate(1.15) sepia(.12)"></div><div class="warm"></div><div class="tint"></div>
+ <div class="bg" id="bg1"><img src="img/wide.jpg" style="object-position:50% 45%;filter:brightness(.6) saturate(1.1) sepia(.1)"></div><div class="warm"></div><div class="tint"></div>
  <div class="kick a" data-in="0"><span class="g">ઉત્સવ</span> · OTLO CULTURE · 6 DEC</div>
  <div class="h1 a" data-in="0">ગરબા =<br><em>વિશ્વ વારસો</em></div>
  <div class="big a" id="b3" data-in="0" style="left:96px;top:640px">3</div>
@@ -82,7 +82,7 @@ canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;p
  </svg>
  <div class="pin a" data-in="4.6" data-pop="1" style="left:763px;top:550px;flex-direction:row-reverse;transform-origin:right center" data-origin="right center"><div class="d"></div><div style="text-align:right"><div class="n">ગુજરાત</div><div class="r">INDIA</div></div></div>
  <div class="pin a" data-in="6.2" data-pop="1" style="left:283px;top:1003px"><div class="d"></div><div><div class="n">કસાને</div><div class="r">BOTSWANA</div></div></div>
- <div class="seal a o-seal" id="seal2" data-in="7.0" data-pop="1" style="left:560px;top:1050px;transform-origin:center"><div class="a1">6</div><div class="a2">ડિસે. 2023</div><div class="a3">18TH SESSION</div></div>
+ <div class="seal a o-seal" id="seal2" data-in="7.0" data-pop="1" style="left:540px;top:1030px;transform-origin:center"><div class="a1">6</div><div class="a2">ડિસે. 2023</div><div class="a3">18TH SESSION</div></div>
  <div class="sub a" data-in="7.6" style="top:1340px;font-size:26px;color:#BDB4A2">UNESCO Intergovernmental Committee, Intangible Cultural Heritage</div>
  </div>
  <div class="vig"></div><div class="grain"></div>
@@ -133,11 +133,11 @@ canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;p
 <!-- S5 garbha = womb; dancers circle the pot (match cut: same pot, smaller) -->
 <div class="scene" data-s="19.0" data-e="24.5">
  <div class="wrap" id="w5">
- <div class="bg" id="bg5"><img src="img/circle.jpg" style="object-position:50% 50%;filter:brightness(.28) saturate(1.1) sepia(.25)"></div><div class="tint"></div>
+ <div class="bg" id="bg5"><img src="img/wide.jpg" style="object-position:50% 50%;filter:brightness(.28) saturate(1.1) sepia(.25)"></div><div class="tint"></div>
  <div class="kick"><span class="g">શબ્દ</span> · WHERE THE WORD COMES FROM</div>
- <div class="kin" style="top:330px"><span data-kinetic="words" data-at="19.15">ગર્ભ</span></div>
- <div class="eq a" data-in="19.9" style="top:660px">Sanskrit <b>garbha</b> = womb</div>
- <svg style="position:absolute;left:190px;top:760px;z-index:5;overflow:visible" width="700" height="560" viewBox="0 0 700 560">
+ <div class="kin" style="top:330px;font-size:230px;line-height:1.3"><span data-kinetic="words" data-at="19.15">ગર્ભ</span></div>
+ <div class="eq a" data-in="19.9" style="top:690px">Sanskrit <b>garbha</b> = womb</div>
+ <svg style="position:absolute;left:190px;top:770px;z-index:5;overflow:visible" width="700" height="560" viewBox="0 0 700 560">
   <defs><radialGradient id="glow5" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE7A3"/><stop offset=".4" stop-color="#FFB547" stop-opacity=".6"/><stop offset="1" stop-color="#FF8A00" stop-opacity="0"/></radialGradient></defs>
   <ellipse cx="350" cy="280" rx="200" ry="160" fill="url(#glow5)" opacity=".55"/>
   <ellipse cx="350" cy="280" rx="300" ry="190" fill="none" stroke="#E3A21A" stroke-width="3" stroke-dasharray="4 14" opacity=".7"/>
@@ -152,7 +152,7 @@ canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;p
 <!-- S6 ASK -->
 <div class="scene" data-s="24.5" data-e="29.0">
  <div class="wrap" id="w6">
- <div class="bg" id="bg6"><img src="img/circle.jpg" style="object-position:60% 50%;filter:blur(8px) brightness(.32) saturate(1.1) sepia(.2)"></div><div class="tint"></div>
+ <div class="bg" id="bg6"><img src="img/wide.jpg" style="object-position:60% 50%;filter:blur(8px) brightness(.32) saturate(1.1) sepia(.2)"></div><div class="tint"></div>
  <div class="kick" style="left:0;right:0;text-align:center"><span class="g">તમારો વારો</span> · YOUR TURN</div>
  <div class="bubble a" id="bub" data-in="24.6" data-pop="1"><div class="g">તમારો ફેવરિટ<br><em>ગરબો</em> કયો?</div><div class="e">Just the name, in the comments 👇</div></div>
  <div class="cue a" data-in="25.3">📖 પૂરી વાત કેપ્શનમાં · Full story in the caption</div>
@@ -168,7 +168,7 @@ canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;p
 (function(){const g=document.getElementById('ring');let h='';for(let i=0;i<14;i++){h+=`<g class="dn" data-i="${i}"><circle r="15" fill="${i%2?'#C2185B':'#E3A21A'}"/><circle r="7" cy="-26" fill="#F4EAD7"/></g>`;}g.innerHTML=h;})();
 (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push((tl, g) => {
   // S1: photo already moving at frame 0 (push-in + drift), the 3 breathes
-  tl.fromTo('#bg1', {scale: 1.22, x: 30}, {scale: 1.04, x: -30, duration: 4.4, ease: 'none'}, 0);
+  tl.fromTo('#bg1', {scale: 1.3, rotation: -4}, {scale: 1.1, rotation: 3, duration: 4.4, ease: 'none'}, 0);
   tl.fromTo('#b3', {scale: 1.0}, {scale: 1.06, duration: 4.2, ease: 'sine.inOut'}, 0.2);
   // S1→S2 WHIP: S2 content whips in from the right with motion blur
   tl.fromTo('#w2', {x: 700, filter: 'blur(18px)'}, {x: 0, filter: 'blur(0px)', duration: .38, ease: 'power3.out'}, 4.4);
