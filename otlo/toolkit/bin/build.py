@@ -99,6 +99,45 @@ async def wait_ready(pg):
         await pg.wait_for_function("window.OTLO3D_READY === true", timeout=20000)
         await pg.evaluate("window.render(0)")
 
+DEEP_JS = r"""() => {
+  const out = [], inv = [];
+  const scenes = [...document.querySelectorAll('.scene')].filter(s => s.style.display !== 'none' && parseFloat(getComputedStyle(s).opacity) > 0.05);
+  const txt = [];
+  for (const s of scenes) for (const e of s.querySelectorAll('*')) {
+    const cs = getComputedStyle(e);
+    if (cs.display === 'none' || cs.visibility === 'hidden') continue;
+    let op = 1, a = e; while (a) { op *= parseFloat(getComputedStyle(a).opacity || 1); a = a.parentElement; }
+    if (op < 0.15) continue;
+    if (e.closest('.badge,.toran,.o-toran,[data-deco]')) continue;
+    const tn = [...e.childNodes].filter(n => n.nodeType === 3 && n.textContent.trim());
+    const own = tn.map(n => n.textContent).join('').trim();
+    let r = e.getBoundingClientRect();
+    if (own) { const rg = document.createRange(); rg.setStartBefore(tn[0]); rg.setEndAfter(tn[tn.length - 1]); r = rg.getBoundingClientRect(); }
+    if (r.width < 2 || r.height < 2) continue;
+    if (own && own.length < 2 && !/[0-9]/.test(own)) continue;
+    if (/^(OTLO|ઓટલો)$/.test(own)) continue;   // the brand mark is designed as stacked text
+    const isLogo = e.tagName === 'IMG' && (e.classList.contains('logo') || e.hasAttribute('data-keep'));
+    if (!own && !isLogo) continue;
+    const label = own ? own.slice(0, 28) : ('logo ' + (e.getAttribute('alt') || e.src.split('/').pop()).slice(0, 24));
+    if (own && !e.closest('.endcard')) { inv.push(own); txt.push({e, r, label}); }
+    if (r.left < -1 || r.right > 1081 || r.top < -1 || r.bottom > 1921) out.push('off-screen: ' + label);
+    if (own && e.scrollWidth > e.clientWidth + 3 && /hidden|clip/.test(cs.overflowX)) out.push('text cut (too wide for its box): ' + label);
+    if (own && e.scrollHeight > e.clientHeight + 3 && /hidden|clip/.test(cs.overflowY)) out.push('text cut (too tall for its box): ' + label);
+    let p = e.parentElement;
+    while (p && !p.classList.contains('scene')) {
+      if (getComputedStyle(p).overflow !== 'visible') { const q = p.getBoundingClientRect();
+        if (r.left < q.left - 2 || r.right > q.right + 2 || r.top < q.top - 2 || r.bottom > q.bottom + 2) { out.push('cut off by its container: ' + label); break; } }
+      p = p.parentElement;
+    }
+  }
+  for (let i = 0; i < txt.length; i++) for (let j = i + 1; j < txt.length; j++) {
+    const A = txt[i], B = txt[j]; if (A.e.contains(B.e) || B.e.contains(A.e)) continue;
+    const w = Math.min(A.r.right, B.r.right) - Math.max(A.r.left, B.r.left), h = Math.min(A.r.bottom, B.r.bottom) - Math.max(A.r.top, B.r.top);
+    if (w > 4 && h > 4 && w * h > 0.2 * Math.min(A.r.width * A.r.height, B.r.width * B.r.height)) out.push('text overlaps text: ' + A.label + ' / ' + B.label);
+  }
+  return {issues: [...new Set(out)], text: [...new Set(inv)]};
+}"""
+
 async def frames(d, T, only=None):
     from playwright.async_api import async_playwright
     out = d/'frames'; out.mkdir(exist_ok=True)
@@ -122,6 +161,18 @@ async def frames(d, T, only=None):
                   .flatMap(s => [...s.querySelectorAll('.art svg, .art img, img.photo, .art canvas')]).map(e => { const r = (e.closest('.kbframe') || e).getBoundingClientRect(); return {c: 'art', t: 'art/image', b: r.bottom, r: r.right, top: r.top}; })
                   .filter(o => o.b > 1366 && o.top < 1480))''')
                 for o in bad[:3]: warn.append(f"scene {k+1}: '{o['t']}' " + ('runs into the subtitle band (art must end above y 1,366)' if o['c'] == 'art' else 'outside safe zone') + f" (top {o['top']:.0f}, bottom {o['b']:.0f}, right {o['r']:.0f})")
+            # deep check (5 Dec 2026): text/logos cut off, off-screen or overlapping, sampled when each scene has settled
+            # (start+1.2 s) and just before it ends. A problem seen in both samples is a QA failure; in one, "look at it".
+            inv = []; maybe = []
+            for k, (os_, oe) in enumerate(orig_scenes(d)):
+                got = []
+                for t in sorted({min(os_+1.2, oe-0.4), oe-0.4}):
+                    await pg.evaluate(f"window.render({t})"); got.append(await pg.evaluate(DEEP_JS))
+                both = set(got[0]['issues']).intersection(*[set(g['issues']) for g in got[1:]])
+                once = set().union(*[set(g['issues']) for g in got]) - both
+                warn += [f"scene {k+1}: {x}" for x in sorted(both)]; maybe += [f"scene {k+1}: {x}" for x in sorted(once)]
+                inv.append(f"scene {k+1}: " + " · ".join(dict.fromkeys(sum([g['text'] for g in got], []))))
+            (d/'text_inventory.txt').write_text("On-screen text by scene (proofread every word: spelling, names, numbers, dates):\n" + "\n".join(inv) + "\n\nLook at these (seen in one sample only, may be mid-animation):\n" + ("\n".join(maybe) or "none") + "\n")
             (d/'safezone.json').write_text(json.dumps(warn))
             for i in range(int(FPS*T['ends'][-1])):
                 await pg.evaluate(f"window.renderTimed({i/FPS},{T['starts']},{T['ends']})")
@@ -250,9 +301,16 @@ async def thumbnail(d, S):
         async with async_playwright() as p:
             b = await p.chromium.launch(args=CHROME_ARGS); pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
             await pg.goto(page_url(d/'cover.html')); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(900)
+            # cover check: every text/logo must sit inside the profile-grid 3:4 crop (x 34-1046, y 240-1680) and not be cut
+            cw = await pg.evaluate("""() => [...document.querySelectorAll('body *')].filter(e => { const cs = getComputedStyle(e); return cs.display !== 'none' && cs.visibility !== 'hidden' && parseFloat(cs.opacity) > 0.05; })
+              .filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) || (e.tagName === 'IMG' && e.classList.contains('logo')))
+              .filter(e => !e.closest('.badge,.toran,.o-toran,[data-deco]')).map(e => { const tn = [...e.childNodes].filter(n => n.nodeType === 3 && n.textContent.trim()); let r = e.getBoundingClientRect(); if (tn.length) { const rg = document.createRange(); rg.setStartBefore(tn[0]); rg.setEndAfter(tn[tn.length-1]); r = rg.getBoundingClientRect(); } const t = ([...e.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim() || 'logo').slice(0, 28);
+                const cut = e.scrollWidth > e.clientWidth + 3 && /hidden|clip/.test(getComputedStyle(e).overflowX);
+                return (r.left < 34 || r.right > 1046 || r.top < 240 || r.bottom > 1680) ? 'cover: outside the 3:4 grid crop: ' + t : (cut ? 'cover: text cut: ' + t : null); }).filter(Boolean)""")
+            (d/'cover_check.json').write_text(json.dumps(sorted(set(cw))))
             await pg.screenshot(path=str(d/'thumb.png'), type='png'); await b.close()
         from PIL import Image
-        Image.open(d/'thumb.png').convert('RGB').save(d/'thumb.jpg', quality=95, subsampling=0); return
+        Image.open(d/'thumb.png').convert('RGB').save(d/'thumb.jpg', quality=95, subsampling=0); previews(d); return
     async with async_playwright() as p:
         b = await p.chromium.launch(args=CHROME_ARGS); pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
         await pg.goto(page_url(d/'reel.html')); await wait_ready(pg)
@@ -265,6 +323,23 @@ async def thumbnail(d, S):
         await b.close()
     from PIL import Image
     Image.open(d/'thumb.png').convert('RGB').save(d/'thumb.jpg', quality=95, subsampling=0)
+
+def previews(d):
+    """previews.jpg: how the Reel looks in the three places people see it, side by side at phone scale:
+    full screen (9:16) with Instagram's UI zones shaded, the feed card (4:5 centre crop) and the profile grid tile (3:4 centre crop)."""
+    from PIL import Image, ImageDraw
+    src = d/'thumb.jpg'
+    if not src.exists(): return
+    im = Image.open(src).convert('RGB'); ff = d/'first_frame.jpg'
+    full = im.resize((360, 640)); ov = Image.new('RGBA', full.size, (0, 0, 0, 0)); dr = ImageDraw.Draw(ov); f = 360/1080
+    dr.rectangle([0, 0, 360, int(220*f)], fill=(0, 0, 0, 90)); dr.rectangle([0, int(1480*f), 360, 640], fill=(0, 0, 0, 110)); dr.rectangle([int(912*f), int(1000*f), 360, 640], fill=(0, 0, 0, 110))
+    full = Image.alpha_composite(full.convert('RGBA'), ov).convert('RGB')
+    feed = im.crop((0, 285, 1080, 1635)).resize((360, 450))
+    grid = im.crop((34, 240, 1046, 1680)).resize((150, 213))   # actual phone grid tile size (~1/3 screen width)
+    sheet = Image.new('RGB', (950, 680), (245, 241, 232)); dd = ImageDraw.Draw(sheet)
+    sheet.paste(full, (20, 30)); sheet.paste(feed, (400, 30)); sheet.paste(grid, (780, 30))
+    for x, t in [(20, 'full screen 9:16 (UI shaded)'), (400, 'feed 4:5'), (780, 'grid 3:4 (real size)')]: dd.text((x, 8), t, fill=(30, 30, 30))
+    sheet.save(d/'previews.jpg', quality=90)
 
 def encode(d):
     """Highest-quality master for Instagram: 1080x1920, 30 fps, H.264 High@4.2 at ~12 Mb/s (Instagram re-encodes, so a rich master keeps its copy crisp),
@@ -309,6 +384,9 @@ def qa(d, T, S):
     if dur > 40: warn.append(f"duration {dur:.0f}s: over the 40 s ceiling (target 18-35 s)")
     sz = d/'safezone.json'
     if sz.exists(): warn += json.loads(sz.read_text())
+    cc = d/'cover_check.json'
+    if cc.exists(): warn += json.loads(cc.read_text())
+    previews(d)
     rep = {"video": vs, "duration": round(dur, 1), "lufs": float(I[-1]) if I else None, "chars_per_sec": rate, "warnings": warn, "ok": not warn and 15 <= dur <= 90}
     (d/'qa.json').write_text(json.dumps(rep, indent=1)); print(json.dumps(rep, indent=1)); return rep
 

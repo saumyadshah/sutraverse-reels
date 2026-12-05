@@ -16,6 +16,20 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
 > the backup, don't publish a weaker look. Chat Reels and static carousels stay discontinued. Never publish
 > `otlo/work/2026-11-28-1930-*` (the superseded draft).
 
+## QUALITY BAR (Saumya, 5 Dec 2026: overrides older look rules where they conflict)
+Read `otlo/STRATEGY.md` first (positioning, series, retention recipe, production standard, targets). In short:
+- Topic passes 5 of the 6 questions in STRATEGY.md §10, otherwise replace it with a reserve or a better-pegged topic.
+- Frame 0 is a real image already moving + the claim in ≤ 5 big words; no title card before the hook. 20–32 s.
+- Art direction per series/topic (cinema dark and poster-led, city map/photo-led, culture textured); the cream toran
+  look is no longer the default for every Reel. Brand lives in the badge, type and accents.
+- No static image > 2 s (parallax cutouts with rembg, push-ins, reveals); vary transitions (match cut, whip, zoom);
+  SplitText/DrawSVG/MotionPath/Lottie are in `otlo/toolkit/runtime/vendor/`.
+- Sound design layer (whoosh, tick, riser, ducking) on every Reel.
+- QA must pass with **zero** warnings, now including the deep check (text/logos cut off, off-screen or overlapping)
+  and the cover grid-crop check. Then: proofread `text_inventory.txt` word by word (spelling, names, numbers, dates),
+  open `previews.jpg` (full screen / feed 4:5 / grid 3:4) and fix anything unreadable at grid size. Record in the ready
+  file: `"quality_bar": {"topic_test": "5/6 …", "frame0": "…", "proofread": true, "previews_checked": true}`.
+
 ## Schedule (Saumya, 26 Nov 2026 overhaul): prepared in advance, two posts every day
 
 Two posts every day, weekends included: **Morning 10:00 IST** and **Evening 19:30 IST**. Days alternate

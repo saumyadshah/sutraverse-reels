@@ -14,6 +14,17 @@ Every tool below was cloned, its licence checked and tested in this environment 
 | **Claude Video Effects** | MIT | Vendored in `toolkit/video-effects/` | Scripts need real footage (face tracking); not run on Otlo's animated Reels | Partner footage features: comment-box, receipt, punch-in, grade |
 | **Brag** (`/brag-slim`) | MIT | Docs read; it is a workflow skill that renders with whatever is installed | n/a as an engine; its website-to-promo workflow fits Remotion/our engine | 15–20 s promo films for a partner business made from its website (only for confirmed partnerships) |
 
+## Added 5 Dec 2026 (verified working in the cloud workspace)
+- `runtime/vendor/lottie_light.min.js` (lottie-web 5.13.0): play Lottie JSON animations (icons, arrows, confetti) in
+  reel.html; drive by frame with `anim.goToAndStop(frame, true)` inside the frame clock. Fetch .json assets via the
+  GitHub Actions asset step (LottieFiles free animations, Lottie Simple License; credit in the caption).
+- `rembg` 2.0.89 (`pip install --break-system-packages "rembg[cpu]"`, model `u2netp` downloads from GitHub): cut people
+  or posters out of photos for 2.5D parallax layers. `from rembg import remove, new_session; remove(img, session=new_session('u2netp'))`.
+- GSAP 3.15 plugins already vendored: SplitText (kinetic type), DrawSVGPlugin (maps/lines), MotionPathPlugin, CustomEase.
+- build.py QA: deep check (cut-off / off-screen / overlapping text and logos, sampled twice per scene),
+  `text_inventory.txt` (all on-screen text for proofreading), `cover_check.json` (cover inside the 3:4 grid crop),
+  `previews.jpg` (full screen with UI shaded, feed 4:5, grid 3:4 at real size).
+
 ## Image sources (img/get_images.py, runs in GitHub Actions)
 Order of preference, written into `script.json` `"images"`:
 1. **Official artwork** for films and events: `wiki_poster` (reads the film's Wikipedia infobox poster), `og` (the share image of an official, District or BookMyShow page), `url` (a direct official image URL). Credit goes in the caption.
