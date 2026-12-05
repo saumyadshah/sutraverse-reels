@@ -1,0 +1,218 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO Utsav · Garba: 3 years on UNESCO's list · Sun 6 Dec 2026 10:00. CULTURE art direction (STRATEGY.md §7):
+     night, lamp-light, warm textured paper grain, ember particles; real Commons photos; brand in badge, type, haldi accents.
+     Transitions vary: S1→S2 whip, S2→S3 zoom-through, S3→S4 iris (circle) reveal, S4→S5 match cut on the pot, S5→S6 rise. -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<style>
+body{background:#0E0806}
+#stage{background:#0E0806}
+.scene{top:0!important;height:1920px!important;background:#120A07;overflow:hidden}
+.wrap{position:absolute;inset:0}
+.bg{position:absolute;inset:-80px;z-index:0;overflow:hidden}
+.bg img{width:100%;height:100%;object-fit:cover}
+.warm{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(14,8,6,.88) 0%,rgba(14,8,6,.25) 30%,rgba(14,8,6,.35) 60%,rgba(14,8,6,.94) 82%);mix-blend-mode:normal}
+.tint{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 50% 55%,rgba(227,162,26,.18),rgba(0,0,0,0) 60%)}
+.vig{position:absolute;inset:0;z-index:8;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 48%,rgba(0,0,0,.7) 100%)}
+.grain{position:absolute;inset:-40px;z-index:9;pointer-events:none;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+canvas.emb{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:7;pointer-events:none}
+.kick{position:absolute;z-index:5;left:110px;top:258px;font:700 26px 'Fira Sans',sans-serif;letter-spacing:6px;color:#E3A21A;text-transform:uppercase}
+.kick .g{font:700 32px 'Anek Gujarati',sans-serif;letter-spacing:0;color:#F4EAD7}
+.h1{position:absolute;z-index:5;left:110px;right:120px;top:330px;font:800 112px/1.05 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.h1 em,.h2 em{font-style:normal;color:#E3A21A}
+.h2{position:absolute;z-index:5;left:110px;right:120px;top:340px;font:800 90px/1.08 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 4px 26px rgba(0,0,0,.6)}
+.sub{position:absolute;z-index:5;left:110px;right:170px;font:500 32px/1.3 'Fira Sans',sans-serif;color:#D8CDB8}
+.sub b{color:#F4EAD7}
+.big{position:absolute;z-index:6;font:800 420px/1 'Fraunces',serif;letter-spacing:-10px;color:#E3A21A;text-shadow:0 10px 60px rgba(227,162,26,.35)}
+.lab{position:absolute;z-index:6;font:800 74px/1.05 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.lab small{display:block;font:700 26px 'Fira Sans',sans-serif;letter-spacing:5px;color:#E3A21A;margin-top:10px}
+.cr{position:absolute;z-index:6;font:500 19px 'Fira Sans',sans-serif;color:rgba(244,234,215,.7)}
+.pin{position:absolute;z-index:6;display:flex;align-items:center;gap:16px}
+.pin .d{width:34px;height:34px;border-radius:50%;background:#E3A21A;box-shadow:0 0 0 10px rgba(227,162,26,.25),0 0 40px rgba(227,162,26,.8)}
+.pin .n{font:800 54px/1 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.pin .r{font:700 22px 'Fira Sans',sans-serif;letter-spacing:4px;color:#E3A21A;margin-top:6px}
+.seal{position:absolute;z-index:6;width:250px;height:250px;border-radius:50%;border:6px solid #B8322A;color:#F4EAD7;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(184,50,42,.18);transform:rotate(-8deg)}
+.seal .a1{font:800 92px/1 'Fraunces',serif;color:#F4EAD7}
+.seal .a2{font:800 40px/1 'Anek Gujarati',sans-serif;color:#E3A21A;margin-top:4px}
+.seal .a3{font:700 24px 'Fira Sans',sans-serif;letter-spacing:4px;color:#F4EAD7;margin-top:6px}
+.dots{position:absolute;z-index:6;left:110px;top:1000px;width:780px;display:flex;flex-wrap:wrap;gap:22px}
+.dots i{width:70px;height:70px;border-radius:50%;background:rgba(244,234,215,.16);border:3px solid rgba(244,234,215,.35);display:block}
+.dots i.g{background:#E3A21A;border-color:#F4EAD7;box-shadow:0 0 40px rgba(227,162,26,.9)}
+.tag{position:absolute;z-index:6;font:800 40px 'Anek Gujarati',sans-serif;color:#0E0806;background:#E3A21A;border-radius:14px;padding:6px 18px}
+.plate{position:absolute;z-index:5;overflow:hidden;border:8px solid #F4EAD7;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.plate img{width:100%;height:100%;object-fit:cover}
+.call{position:absolute;z-index:6;display:flex;align-items:center;gap:14px;font:800 46px/1.1 'Anek Gujarati',sans-serif;color:#F4EAD7}
+.call small{display:block;font:600 26px 'Fira Sans',sans-serif;color:#E3A21A}
+.call .ln{width:70px;height:4px;background:#E3A21A}
+.kin{position:absolute;z-index:6;left:0;right:0;text-align:center;font:800 300px/1 'Anek Gujarati',sans-serif;color:#E3A21A;text-shadow:0 10px 70px rgba(227,162,26,.45)}
+.eq{position:absolute;z-index:6;left:0;right:0;text-align:center;font:700 44px 'Fira Sans',sans-serif;color:#F4EAD7}
+.eq b{color:#E3A21A}
+.bubble{position:absolute;z-index:6;left:120px;width:780px;top:470px;background:#F4EAD7;border-radius:44px;padding:46px 52px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.bubble:after{content:"";position:absolute;left:90px;bottom:-40px;border:22px solid transparent;border-top:28px solid #F4EAD7}
+.bubble .g{font:800 86px/1.12 'Anek Gujarati',sans-serif;color:#120A07}
+.bubble .g em{font-style:normal;color:#B8322A}
+.bubble .e{font:600 32px 'Fira Sans',sans-serif;color:#5A5346;margin-top:12px}
+.cue{position:absolute;z-index:6;left:110px;right:170px;top:960px;text-align:center;font:600 32px 'Fira Sans','Anek Gujarati',sans-serif;color:#E3A21A}
+</style></head><body>
+<div id="stage">
+
+<!-- S1 HOOK: real garba photo already moving + claim -->
+<div class="scene" data-s="0" data-e="4.4">
+ <div class="wrap" id="w1">
+ <div class="bg" id="bg1"><img src="img/circle.jpg" style="object-position:50% 45%;filter:brightness(.62) saturate(1.15) sepia(.12)"></div><div class="warm"></div><div class="tint"></div>
+ <div class="kick a" data-in="0"><span class="g">ઉત્સવ</span> · OTLO CULTURE · 6 DEC</div>
+ <div class="h1 a" data-in="0">ગરબા =<br><em>વિશ્વ વારસો</em></div>
+ <div class="big a" id="b3" data-in="0" style="left:96px;top:640px">3</div>
+ <div class="lab a" data-in="0" style="left:420px;top:760px">વર્ષ, આજે!<small>3 YEARS TODAY</small></div>
+ <div class="sub a" data-in="0" style="top:1110px">UNESCO · 6 Dec 2023 → <b>6 Dec 2026</b></div>
+ <div class="cr" style="left:110px;top:1170px" id="cr1">Photo: Wikimedia Commons (credits in caption)</div>
+ </div>
+ <canvas class="emb" id="e1" width="1080" height="1920"></canvas><div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- S2 Where: Gujarat → Kasane, Botswana (drawn route) -->
+<div class="scene" data-s="4.4" data-e="9.2">
+ <div class="wrap" id="w2">
+ <div class="bg" id="bg2"><img src="img/circle.jpg" style="object-position:50% 50%;filter:blur(6px) brightness(.3) saturate(.9) sepia(.3)"></div><div class="tint"></div>
+ <div class="kick"><span class="g">ક્યાં?</span> · WHERE IT WAS DECIDED</div>
+ <div class="h2"><span data-kinetic="words" data-at="4.5">આફ્રિકામાં <em>નિર્ણય</em></span></div>
+ <svg style="position:absolute;left:0;top:0;z-index:5" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <path id="route" d="M780 640 C 720 760, 420 760, 300 1020" fill="none" stroke="#E3A21A" stroke-width="6" stroke-dasharray="2 16" stroke-linecap="round"/>
+  <path id="route2" d="M780 640 C 720 760, 420 760, 300 1020" fill="none" stroke="#E3A21A" stroke-width="3" opacity=".5"/>
+  <circle id="trav" r="14" fill="#F4EAD7" cx="780" cy="640"/>
+ </svg>
+ <div class="pin a" data-in="4.6" data-pop="1" style="left:763px;top:550px;flex-direction:row-reverse;transform-origin:right center" data-origin="right center"><div class="d"></div><div style="text-align:right"><div class="n">ગુજરાત</div><div class="r">INDIA</div></div></div>
+ <div class="pin a" data-in="6.2" data-pop="1" style="left:283px;top:1003px"><div class="d"></div><div><div class="n">કસાને</div><div class="r">BOTSWANA</div></div></div>
+ <div class="seal a o-seal" id="seal2" data-in="7.0" data-pop="1" style="left:560px;top:1050px;transform-origin:center"><div class="a1">6</div><div class="a2">ડિસે. 2023</div><div class="a3">18TH SESSION</div></div>
+ <div class="sub a" data-in="7.6" style="top:1340px;font-size:26px;color:#BDB4A2">UNESCO Intergovernmental Committee, Intangible Cultural Heritage</div>
+ </div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- S3 India's 15th: count-up + 15 dots, the 15th lights up -->
+<div class="scene" data-s="9.2" data-e="13.8">
+ <div class="wrap" id="w3">
+ <div class="bg" id="bg3"><img src="img/circle.jpg" style="object-position:30% 50%;filter:brightness(.34) saturate(1.1) sepia(.2)"></div><div class="tint"></div>
+ <div class="kick"><span class="g">ભારતનો</span> · INDIA'S ELEMENT No.</div>
+ <div class="big" style="left:96px;top:330px;font-size:380px"><span data-count="15" data-at="9.35" data-dur="1.0">0</span><span style="font-size:150px;vertical-align:150px">મો</span></div>
+ <div class="lab a" data-in="10.0" data-rise="40" style="left:110px;top:740px">અમૂર્ત સાંસ્કૃતિક વારસો<small>INTANGIBLE CULTURAL HERITAGE · UNESCO</small></div>
+ <div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g" id="d15"></i></div>
+ <div class="tag a" data-in="12.4" data-pop="1" style="left:770px;top:1150px;transform-origin:center" data-origin="center">ગરબા</div>
+ </div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- S4 RE-HOOK: the real garbo = perforated pot with a lamp (iris reveal) -->
+<div class="scene" data-s="13.8" data-e="19.0">
+ <div class="wrap" id="w4">
+ <div class="bg" style="background:radial-gradient(ellipse at 50% 58%,#3A1A0C 0%,#170B07 55%,#0E0806 100%)"></div>
+ <div class="kick"><span class="g">પણ ખરો ગરબો?</span> · THE REAL GARBO</div>
+ <div class="h2"><span data-kinetic="words" data-at="13.9">ખરો ‘ગરબો’ <em>આ છે!</em></span></div>
+ <svg id="pot4" style="position:absolute;left:290px;top:560px;z-index:5;overflow:visible" width="500" height="560" viewBox="0 0 500 560">
+  <defs><radialGradient id="pg" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#B5562A"/><stop offset=".6" stop-color="#7A3418"/><stop offset="1" stop-color="#3E190C"/></radialGradient>
+   <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE7A3" stop-opacity="1"/><stop offset=".35" stop-color="#FFB547" stop-opacity=".75"/><stop offset="1" stop-color="#FF8A00" stop-opacity="0"/></radialGradient></defs>
+  <ellipse id="halo" cx="250" cy="330" rx="330" ry="300" fill="url(#glow)" opacity=".35"/>
+  <path d="M150 120 Q150 95 175 92 L325 92 Q350 95 350 120 L338 150 Q470 205 462 340 Q452 480 330 530 Q250 556 170 530 Q48 480 38 340 Q30 205 162 150 Z" fill="url(#pg)" stroke="#2A1008" stroke-width="5"/>
+  <ellipse cx="250" cy="96" rx="78" ry="16" fill="#2A1008"/>
+  <path d="M70 300 Q250 340 430 300" fill="none" stroke="#E3A21A" stroke-width="7" opacity=".85"/>
+  <path d="M60 380 Q250 420 440 380" fill="none" stroke="#E3A21A" stroke-width="5" opacity=".7"/>
+  <g id="holes" fill="#FFD36B">
+   <circle cx="120" cy="240" r="11"/><circle cx="170" cy="225" r="12"/><circle cx="222" cy="218" r="12"/><circle cx="278" cy="218" r="12"/><circle cx="330" cy="225" r="12"/><circle cx="380" cy="240" r="11"/>
+   <circle cx="95" cy="345" r="11"/><circle cx="145" cy="352" r="12"/><circle cx="198" cy="358" r="13"/><circle cx="250" cy="360" r="13"/><circle cx="302" cy="358" r="13"/><circle cx="355" cy="352" r="12"/><circle cx="405" cy="345" r="11"/>
+   <circle cx="130" cy="445" r="10"/><circle cx="180" cy="462" r="11"/><circle cx="230" cy="470" r="11"/><circle cx="280" cy="470" r="11"/><circle cx="330" cy="462" r="11"/><circle cx="378" cy="445" r="10"/>
+   <path d="M250 268 l12 22 l-12 22 l-12 -22 z" />
+  </g>
+  <g id="flame"><ellipse cx="250" cy="60" rx="20" ry="40" fill="#FFB547"/><ellipse cx="250" cy="68" rx="10" ry="24" fill="#FFF1C4"/></g>
+ </svg>
+ <div class="call a" data-in="15.6" data-rise="40" style="left:110px;top:1150px"><span class="ln"></span><div>કાણાંવાળું માટલું<small>a perforated earthen pot</small></div></div>
+ <div class="call a" data-in="16.9" data-rise="40" style="left:110px;top:1270px"><span class="ln"></span><div>અંદર દીવો<small>an oil lamp inside</small></div></div>
+ <div class="cr" style="left:760px;top:1180px">Illustration: OTLO</div>
+ </div>
+ <canvas class="emb" id="e4" width="1080" height="1920"></canvas><div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- S5 garbha = womb; dancers circle the pot (match cut: same pot, smaller) -->
+<div class="scene" data-s="19.0" data-e="24.5">
+ <div class="wrap" id="w5">
+ <div class="bg" id="bg5"><img src="img/circle.jpg" style="object-position:50% 50%;filter:brightness(.28) saturate(1.1) sepia(.25)"></div><div class="tint"></div>
+ <div class="kick"><span class="g">શબ્દ</span> · WHERE THE WORD COMES FROM</div>
+ <div class="kin" style="top:330px"><span data-kinetic="words" data-at="19.15">ગર્ભ</span></div>
+ <div class="eq a" data-in="19.9" style="top:660px">Sanskrit <b>garbha</b> = womb</div>
+ <svg style="position:absolute;left:190px;top:760px;z-index:5;overflow:visible" width="700" height="560" viewBox="0 0 700 560">
+  <defs><radialGradient id="glow5" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE7A3"/><stop offset=".4" stop-color="#FFB547" stop-opacity=".6"/><stop offset="1" stop-color="#FF8A00" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="350" cy="280" rx="200" ry="160" fill="url(#glow5)" opacity=".55"/>
+  <ellipse cx="350" cy="280" rx="300" ry="190" fill="none" stroke="#E3A21A" stroke-width="3" stroke-dasharray="4 14" opacity=".7"/>
+  <g transform="translate(290,205) scale(.24)"><path d="M150 120 Q150 95 175 92 L325 92 Q350 95 350 120 L338 150 Q470 205 462 340 Q452 480 330 530 Q250 556 170 530 Q48 480 38 340 Q30 205 162 150 Z" fill="#8A3C1A" stroke="#2A1008" stroke-width="10"/><g fill="#FFD36B"><circle cx="170" cy="225" r="16"/><circle cx="250" cy="218" r="16"/><circle cx="330" cy="225" r="16"/><circle cx="145" cy="352" r="16"/><circle cx="250" cy="360" r="17"/><circle cx="355" cy="352" r="16"/><circle cx="200" cy="462" r="15"/><circle cx="300" cy="462" r="15"/></g><ellipse cx="250" cy="60" rx="26" ry="48" fill="#FFB547"/></g>
+  <g id="ring"></g>
+ </svg>
+ <div class="sub a" data-in="21.6" style="top:1330px;text-align:center;left:110px;right:170px">ગોળ, ગોળ, ગોળ… <b>around the lamp</b></div>
+ </div>
+ <div class="vig"></div><div class="grain"></div>
+</div>
+
+<!-- S6 ASK -->
+<div class="scene" data-s="24.5" data-e="29.0">
+ <div class="wrap" id="w6">
+ <div class="bg" id="bg6"><img src="img/circle.jpg" style="object-position:60% 50%;filter:blur(8px) brightness(.32) saturate(1.1) sepia(.2)"></div><div class="tint"></div>
+ <div class="kick" style="left:0;right:0;text-align:center"><span class="g">તમારો વારો</span> · YOUR TURN</div>
+ <div class="bubble a" id="bub" data-in="24.6" data-pop="1"><div class="g">તમારો ફેવરિટ<br><em>ગરબો</em> કયો?</div><div class="e">Just the name, in the comments 👇</div></div>
+ <div class="cue a" data-in="25.3">📖 પૂરી વાત કેપ્શનમાં · Full story in the caption</div>
+ <div class="o-badge-end" data-in="25.7" style="position:absolute;left:400px;top:1080px;z-index:6"><svg viewBox="0 0 400 400" width="150" height="150"><circle cx="200" cy="200" r="200" fill="#1B2A4A"/><circle cx="200" cy="200" r="184" fill="none" stroke="#E3A21A" stroke-width="6"/><line x1="90" y1="110" x2="310" y2="110" stroke="#E3A21A" stroke-width="6"/><g><polygon points="98,110 128,110 113,140" fill="#C2185B"/><polygon points="128,110 158,110 143,140" fill="#E3A21A"/><polygon points="158,110 188,110 173,140" fill="#C2185B"/><polygon points="188,110 218,110 203,140" fill="#E3A21A"/><polygon points="218,110 248,110 233,140" fill="#C2185B"/><polygon points="248,110 278,110 263,140" fill="#E3A21A"/><polygon points="278,110 308,110 293,140" fill="#C2185B"/></g><text x="200" y="252" text-anchor="middle" font-family="Anek Gujarati" font-weight="700" font-size="104" fill="#F3E9D6">ઓટલો</text><text x="200" y="316" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="56" letter-spacing="8" style="font-stretch:75%" fill="#E3A21A">OTLO</text></svg></div>
+ <div class="sub a" data-in="25.9" style="top:1260px;text-align:center;font:700 26px 'Fira Sans';letter-spacing:4px;color:#D8CDB8">@OTLO.GUJARAT · <span style="font:700 30px 'Anek Gujarati';letter-spacing:0">ગુજરાતની વાતો, ઓટલા પર</span></div>
+ </div>
+ <canvas class="emb" id="e6" width="1080" height="1920"></canvas><div class="vig"></div><div class="grain"></div>
+</div>
+
+</div>
+<script>
+// dancers on the ring (S5): 14 small figures-as-dots placed on an ellipse, rotated by window.extra
+(function(){const g=document.getElementById('ring');let h='';for(let i=0;i<14;i++){h+=`<g class="dn" data-i="${i}"><circle r="15" fill="${i%2?'#C2185B':'#E3A21A'}"/><circle r="7" cy="-26" fill="#F4EAD7"/></g>`;}g.innerHTML=h;})();
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push((tl, g) => {
+  // S1: photo already moving at frame 0 (push-in + drift), the 3 breathes
+  tl.fromTo('#bg1', {scale: 1.22, x: 30}, {scale: 1.04, x: -30, duration: 4.4, ease: 'none'}, 0);
+  tl.fromTo('#b3', {scale: 1.0}, {scale: 1.06, duration: 4.2, ease: 'sine.inOut'}, 0.2);
+  // S1→S2 WHIP: S2 content whips in from the right with motion blur
+  tl.fromTo('#w2', {x: 700, filter: 'blur(18px)'}, {x: 0, filter: 'blur(0px)', duration: .38, ease: 'power3.out'}, 4.4);
+  tl.fromTo('#bg2', {scale: 1.1, x: 0}, {scale: 1.2, x: -40, duration: 4.8, ease: 'none'}, 4.4);
+  tl.fromTo('#route', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.5, ease: 'power2.inOut'}, 4.8);
+  tl.fromTo('#route2', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.5, ease: 'power2.inOut'}, 4.8);
+  tl.to('#trav', {motionPath: {path: '#route', align: '#route', alignOrigin: [0.5, 0.5]}, duration: 1.5, ease: 'power2.inOut'}, 4.8);
+  // S2→S3 ZOOM-THROUGH
+  tl.fromTo('#w3', {scale: 2.2, filter: 'blur(14px)', opacity: 0}, {scale: 1, filter: 'blur(0px)', opacity: 1, duration: .45, ease: 'power3.out'}, 9.2);
+  tl.fromTo('#bg3', {scale: 1.05, x: -30}, {scale: 1.18, x: 30, duration: 4.6, ease: 'none'}, 9.2);
+  document.querySelectorAll('#dots i').forEach((el, i) => { tl.fromTo(el, {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .18, ease: 'back.out(2)'}, 9.4 + i * 0.12); });
+  tl.fromTo('#d15', {scale: 1}, {scale: 1.35, duration: .3, ease: 'power2.out', yoyo: true, repeat: 1}, 12.3);
+  // S3→S4 IRIS: circle opens from the pot's centre
+  tl.fromTo('#w4', {clipPath: 'circle(0% at 50% 47%)'}, {clipPath: 'circle(80% at 50% 47%)', duration: .6, ease: 'power2.inOut'}, 13.8);
+  tl.fromTo('#pot4', {scale: .85, y: 40}, {scale: 1.04, y: 0, duration: 5.2, ease: 'power1.out', transformOrigin: '50% 60%'}, 13.8);
+  tl.fromTo('#holes', {opacity: .15}, {opacity: 1, duration: 1.2, ease: 'power2.in'}, 14.4);
+  tl.fromTo('#halo', {opacity: 0, scale: .6, transformOrigin: '50% 50%'}, {opacity: .55, scale: 1.1, duration: 1.4, ease: 'power2.out'}, 14.4);
+  // S4→S5 MATCH CUT: the big pot shrinks into the ring's centre
+  tl.fromTo('#w5', {scale: 1.6, opacity: 0}, {scale: 1, opacity: 1, duration: .4, ease: 'power3.out'}, 19.0);
+  tl.fromTo('#bg5', {scale: 1.08, y: 20}, {scale: 1.2, y: -30, duration: 5.5, ease: 'none'}, 19.0);
+  // S5→S6 RISE
+  tl.fromTo('#w6', {y: 500, opacity: 0}, {y: 0, opacity: 1, duration: .45, ease: 'power3.out'}, 24.5);
+  tl.fromTo('#bg6', {scale: 1.05}, {scale: 1.16, duration: 4.5, ease: 'none'}, 24.5);
+  tl.fromTo('#bub', {y: 20}, {y: -12, duration: 4.4, ease: 'sine.inOut'}, 24.6);
+});
+// embers (rising lamp sparks), deterministic per frame; dancers rotate; flame flickers; grain jitters
+const EMB = [...Array(70)].map((_, i) => ({x: (Math.sin(i * 91.7) * 0.5 + 0.5) * 1080, s: 2 + (i % 5), v: 60 + (i * 37 % 90), o: (i * 0.137) % 1, w: (i % 7) * 0.4}));
+function embers(id, t) { const c = document.getElementById(id); if (!c || c.closest('.scene').style.display === 'none') return; const x = c.getContext('2d'); x.clearRect(0, 0, 1080, 1920);
+  EMB.forEach(e => { const y = 1920 - ((t * e.v + e.o * 1920) % 1920); const xx = e.x + Math.sin(t * 1.3 + e.w * 5) * 30; const a = Math.min(1, y / 600) * 0.75;
+    x.beginPath(); x.fillStyle = `rgba(255,${170 + e.s * 10},80,${a})`; x.shadowColor = 'rgba(255,170,60,.9)'; x.shadowBlur = 14; x.arc(xx, y, e.s, 0, 6.283); x.fill(); }); }
+window.extra = t => {
+  const f = Math.floor(t * 24);
+  document.querySelectorAll('.grain').forEach(e => e.style.transform = `translate(${(Math.sin(f * 12.9898) * 43758.5453 % 1) * 30}px,${(Math.sin(f * 78.233) * 12345.678 % 1) * 30}px)`);
+  embers('e1', t); embers('e4', t); embers('e6', t);
+  document.querySelectorAll('#ring .dn').forEach(el => { const i = +el.dataset.i; const a = -t * 0.9 + i * 2 * Math.PI / 14; const x = 350 + Math.cos(a) * 300, y = 280 + Math.sin(a) * 190; const k = 0.75 + 0.25 * (Math.sin(a) + 1) / 2; el.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)}) scale(${k.toFixed(3)})`); });
+  const fl = document.getElementById('flame'); if (fl) { const s = 1 + Math.sin(t * 19) * 0.06 + Math.sin(t * 7.3) * 0.05; fl.setAttribute('transform', `translate(250,100) scale(${(1 / s).toFixed(3)},${s.toFixed(3)}) translate(-250,-100)`); }
+};
+</script>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/SplitText.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script src="../../toolkit/runtime/vendor/MotionPathPlugin.min.js"></script>
+<script>gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin)</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+</body></html>
