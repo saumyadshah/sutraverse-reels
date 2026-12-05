@@ -55,9 +55,13 @@ Read by every Otlo run that picks a topic or builds a Reel. Newest section wins 
 | **OTLO Trend** (approved proposals only) | as approved | today's story, the Gujarat angle | shares + comments |
 Each series gets its own opening sting (0.4 s), colour accent and cover layout, so the grid reads as shows, not posts.
 
-## 5. Cadence (quality over volume)
-Recommended: **1 calendar Reel a day (19:30) + at most 1 approved Trend Reel**, instead of 2 + 2. Saumya decides; until
-she changes the calendar, the calendar runs keep 10:00 and 19:30.
+## 5. Cadence and approvals (Saumya, 5 Dec 2026)
+- **Two calendar Reels a day, 10:00 and 19:30**, under this quality bar (put the strongest-pegged topic at 19:30),
+  plus at most one Trend Reel that Saumya approves.
+- **The weekly plan is approved once a week.** The Saturday 16:45 run saves `otlo/plans/<monday>.md` with
+  `Status: PROPOSED` and emails it. Saumya replies `Approve plan <monday>` (with any changes) in the run's chat or any
+  Otlo chat; that session applies her changes, sets `Status: APPROVED (<date>, Saumya)`, updates the calendar and
+  pushes. PREP runs build only from an approved plan. Plans for weeks starting before 7 Dec 2026 count as approved.
 
 ## 6. Retention recipe (every Reel, 20–32 s)
 - **Frame 0 (t = 0):** a real image already moving (poster push-in, photo parallax, map zoom, number counting) + the
@@ -77,8 +81,8 @@ she changes the calendar, the calendar runs keep 10:00 and 19:30.
   whip/zoom transitions instead of repeated dissolves.
 - **Sound design**: a beat-matched bed, whoosh on transitions, tick on count-ups, riser before the reveal, music ducked
   under voice, −14 LUFS.
-- **Voice**: Saumya's own voice is the single biggest trust upgrade (even only the hook line). If TTS: natural pace
-  (10–14 chars/s), pauses between beats, one take.
+- **Voice** (Saumya, 5 Dec: keep the AI voice): Gemini TTS tuned to sound human: natural pace 10–14 chars/s, a short
+  pause between beats, warm conversational wording ("તમને ખબર છે?"), one single take, never read lists of numbers.
 - **Covers**: 3–4 Gujarati words at ≥ 140 px, inside the 3:4 crop, real image behind, readable at 150 px wide.
 - **QA (automatic, must pass)**: safe zones; no text/logo cut off, off-screen or overlapping (deep check); proofread
   `text_inventory.txt` word by word; look at `previews.jpg` (full screen, feed 4:5, grid 3:4) and the cover at grid size.

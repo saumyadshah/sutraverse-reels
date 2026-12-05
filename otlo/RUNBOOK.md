@@ -16,6 +16,11 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
 > the backup, don't publish a weaker look. Chat Reels and static carousels stay discontinued. Never publish
 > `otlo/work/2026-11-28-1930-*` (the superseded draft).
 
+## WEEKLY PLAN APPROVAL (Saumya, 5 Dec 2026)
+PREP runs build only from a plan file whose first lines say `Status: APPROVED`. If the plan covering the slot is not
+approved, build nothing and start the final reply with "OTLO ACTION NEEDED: approve the weekly plan <monday>". Plans
+for weeks starting before 7 Dec 2026 count as approved. Details: otlo/STRATEGY.md §5.
+
 ## QUALITY BAR (Saumya, 5 Dec 2026: overrides older look rules where they conflict)
 Read `otlo/STRATEGY.md` first (positioning, series, retention recipe, production standard, targets). In short:
 - Topic passes 5 of the 6 questions in STRATEGY.md §10, otherwise replace it with a reserve or a better-pegged topic.
