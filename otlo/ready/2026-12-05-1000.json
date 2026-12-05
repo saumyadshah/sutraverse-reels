@@ -14,7 +14,13 @@
   ]
  },
  "tags": [],
- "qa": {"duration": 34.2, "lufs": -14.0, "bit_rate": 11965358, "warnings": [], "caption_chars": 2140},
+ "qa": {
+  "duration": 34.2,
+  "lufs": -14.0,
+  "bit_rate": 11965358,
+  "warnings": [],
+  "caption_chars": 2140
+ },
  "quality_review": {
   "interesting_and_original": "yes: a named, relatable winter ritual (the vasanu tin) with a 1-2-3 structure and a payoff rule; first Otlo post on the three paks together",
   "hook_stops_scroll": "yes: '૧ ડબ્બો, ૩ પાક' on screen and spoken from frame two, with an open tin and 1-2-3 badges",
@@ -30,5 +36,7 @@
   "handles_verified": "yes: no tags needed (no organisation or person in the story)",
   "facts_sources_copyright": "yes: adadiya ingredients (Bridge Chronicle, Slurrp, ThinkRight); methi pak fenugreek/jaggery/ghee (Slurrp, JustGotoChef); gundar pak gum/ghee/dry fruit/dry ginger/ganthoda (Slurrp, SRISTI Sattvik); 'vasanu' and one piece each morning in winter (Slurrp x2, SRISTI 'daily in winter', framed as tradition). Dropped: 'with warm milk' (one source), Kutch origin (one source), all health claims. Images CC BY-SA/CC0, credited.",
   "would_someone_share": "yes: 'send this to Mummy' plus a 1/2/3 vote; note: evergreen food has stalled near ~120 plays, the evening Maatrubhumi post is the day's timely slot"
- }
+ },
+ "upload_id": "d3b8efaa-d7fb-4cd4-b4a1-3d5e28b1afa9",
+ "container": "17896036053478630"
 }
