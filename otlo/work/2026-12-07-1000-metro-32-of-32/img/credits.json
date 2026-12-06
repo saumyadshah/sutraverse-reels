@@ -19,5 +19,26 @@
   "author": "Gannu03",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Sabarmati_Junction_railway_station.jpg"
+ },
+ {
+  "id": "logo",
+  "title": "Official artwork",
+  "author": "",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://en.wikipedia.org/wiki/Gujarat_Metro_Rail_Corporation_Limited"
+ },
+ {
+  "id": "train",
+  "title": "File:Ahmedabad Metro.png",
+  "author": "Dilip kabiraj",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ahmedabad_Metro.png"
+ },
+ {
+  "id": "train2",
+  "title": "File:Thaltej metro station.jpg",
+  "author": "Sanjeev4125",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Thaltej_metro_station.jpg"
  }
 ]
