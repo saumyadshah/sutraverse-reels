@@ -213,6 +213,17 @@ def music(d, T):
     if brand:   # OTLO brand standard: the composed score (bin/score.py) replaces the generic bed
         import sys as _s; _s.path.insert(0, str(HERE)); from score import score as _score
         sc_ = _score(T, SR); sc_ = sc_[:N] if len(sc_) >= N else np.pad(sc_, (0, N-len(sc_))); out = sc_*.5
+    mus = json.loads((d/'script.json').read_text()).get('music') or {}
+    if mus.get('track'):   # OTLO STUDIO v2: a curated library bed (otlo/work/_library/music/<track>.wav, Lyria-generated)
+        lib = HERE.parent.parent/'work'/'_library'/'music'/f"{mus['track']}.wav"
+        if lib.exists():
+            x, sr0 = rd(lib); x = x.mean(1) if x.ndim > 1 else x
+            x = np.interp(np.arange(int(len(x)*SR/sr0))/SR, np.arange(len(x))/sr0, x)
+            off = int(float(mus.get('start', 0))*SR); x = x[off:]
+            if len(x) < N: x = np.concatenate([x, np.zeros(N-len(x))])
+            x = x[:N]; fade = np.minimum(1, np.minimum(t/.08, (DUR-t)/1.4)); x = x*fade
+            out = x/(np.max(np.abs(x))+1e-9)*.55; brand = True
+        else: print('music track missing:', lib)
     for kind, at in sfx_events(d, T):                    # sound design: whoosh on cuts, pop on reveals, ping on messages
         s0 = int(at*SR)
         if s0 >= N: continue
@@ -229,6 +240,13 @@ def music(d, T):
         elif kind == 'stamp':      # letterpress thump: low sine drop + short noise click
             n = min(int(.28*SR), N-s0); x = np.arange(n)/SR
             out[s0:s0+n] += .55*np.sin(2*np.pi*(140-260*x)*x)*np.exp(-x*18) + .12*rng.standard_normal(n)*np.exp(-x*120)
+        elif kind == 'sting':      # OTLO sonic logo: santoor S-G-P-S' rising + soft low 'dhum' + shimmer (always identical)
+            for k_, (f_, dt) in enumerate([(293.66, 0), (369.99, .11), (440.0, .22), (587.33, .36)]):
+                s1 = s0+int(dt*SR); n = min(int(1.8*SR), N-s1)
+                if n <= 0: continue
+                x = np.arange(n)/SR; out[s1:s1+n] += .22*sum(np.sin(2*np.pi*f_*h*x)*(.55**h) for h in (1, 2, 3))*np.exp(-x*(3.2-k_*.4))*np.minimum(x/.003, 1)
+            n = min(int(.9*SR), N-s0); x = np.arange(n)/SR
+            out[s0:s0+n] += .45*np.sin(2*np.pi*(95-40*x)*x)*np.exp(-x*5)
         elif kind == 'ping':
             n = min(int(.35*SR), N-s0); x = np.arange(n)/SR
             out[s0:s0+n] += .30*(np.sin(2*np.pi*1568*x)+.5*np.sin(2*np.pi*2093*x))*np.exp(-x*14)
@@ -252,6 +270,13 @@ def sfx_events(d, T):
             at = T['starts'][i] + (float(tin)-os_)*k
             if at < T['starts'][i] + 0.12 and i > 0: continue
             ev.append(('stamp' if re.search(r'o-(seal|badge-end|logo)\b', cls) else 'paper', max(0.0, at)))
+        # OTLO STUDIO v2 elements (data-at): paper for frames/cutouts, stamp for numbers/logos/dates, pop for chips, sting for the ident
+        for cls, tin in re.findall(r'class="([^"]*\bst-(?:frame|cut|logo|date|num|chips|ident)\b[^"]*)"[^>]*data-at="([\d.]+)"', seg):
+            at = T['starts'][i] + (float(tin)-os_)*k
+            kind = 'sting' if 'st-ident' in cls else 'stamp' if re.search(r'st-(num|logo|date)', cls) else 'pop' if 'st-chips' in cls else 'paper'
+            ev.append((kind, max(0.0, at)))
+        if 'st-end' in seg[:0] or re.search(r'class="scene[^"]*\bst-end', m.group(0)):
+            ev.append(('sting', T['ends'][i] - 2.0))
     return ev
 
 def mix(d, T, m):
@@ -263,6 +288,16 @@ def mix(d, T, m):
         if i < 0: y = y[-i:]; i = 0
         n = max(0, min(len(y), N-i)); v[i:i+n] += y[:n]
     v /= np.max(np.abs(v))+1e-9
+    if json.loads((d/'script.json').read_text()).get('studio'):   # broadcast voice chain: clean low end, warmth, presence, control, air, a touch of room
+        import subprocess, tempfile
+        with tempfile.TemporaryDirectory() as td:
+            a, b = f"{td}/v.wav", f"{td}/o.wav"; w = wave.open(a, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((v*32000).astype(np.int16).tobytes()); w.close()
+            chain = ("highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=420:t=q:w=1.4:g=-2.5,equalizer=f=3300:t=q:w=1.2:g=3,"
+                     "equalizer=f=10000:t=h:w=1:g=2.5,deesser=i=0.35,acompressor=threshold=-21dB:ratio=3.2:attack=6:release=140:makeup=3,"
+                     "aecho=0.85:0.6:18|31:0.07|0.04,alimiter=limit=0.95")
+            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, "-af", chain, "-ar", str(SR), "-ac", "1", b])
+            if r.returncode == 0:
+                y, _ = rd(b); y = y if y.ndim == 1 else y.mean(1); v = np.zeros(N, np.float32); v[:min(N, len(y))] = y[:N]; v /= np.max(np.abs(v))+1e-9
     envl = np.convolve(np.abs(v), np.ones(4410)/4410, 'same'); envl = np.clip(envl/.05, 0, 1); envl = np.convolve(envl, np.ones(8820)/8820, 'same')
     out = m*(1-.65*envl)[:, None]*.6+v[:, None]*.9; out /= np.max(np.abs(out))*1.05
     w = wave.open(str(d/'mix.wav'), 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out*32767).astype(np.int16).tobytes()); w.close()
@@ -287,6 +322,8 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1\n\n[Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"""
     if is_slideshow(d): hdr = hdr.replace(",2,90,170,450,1", ",2,90,170,440,1")
+    if S.get('studio'): hdr = hdr.replace("Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1",
+                                          "Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1")
     (d/'subs.ass').write_text(hdr+"\n".join(f"Dialogue: 0,{f(a)},{f(b)},Sub,,0,0,0,,{x}" for a, b, x in ev)+"\n")
 
 THUMB_LEAD = 1/30  # the designed thumbnail is the very first frame only (Instagram's API cover = first frame); the hook starts on frame 2

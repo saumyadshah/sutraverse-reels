@@ -26,6 +26,7 @@
           const zoom=(1+0.06*(1-p))*(1+0.035*clamp(local/Math.max(len,0.5)));
           sc.style.transform=`scale(${zoom.toFixed(4)})`;sc.style.transformOrigin='50% 40%';
           if(si>0&&local<D)leak=Math.sin(Math.PI*clamp(local/D));}
+      }else if(document.body.classList.contains('studio')){sc.style.opacity=1;sc.style.transform='none';
       }else{
       const slide=si===0?0:(1-ease(local/0.22))*120;                 // quick slide-in on the cut
       const zoom=1+0.035*clamp(local/Math.max(len,0.5));             // slow push-in
@@ -46,7 +47,7 @@
     if(window.OTLOFX) window.OTLOFX.update(t);
     if(window.extra) window.extra(t);
   };
-  window.renderTimed=function(t,starts,ends){let i=starts.length-1;for(let k=0;k<starts.length;k++){if(t>=starts[k]&&t<ends[k]){i=k;break}}
+  window.renderTimed=function(t,starts,ends){window.ST_REAL={t:t,starts:starts,ends:ends};let i=starts.length-1;for(let k=0;k<starts.length;k++){if(t>=starts[k]&&t<ends[k]){i=k;break}}
     const [os,oe]=window.ORIG[i];const local=t-starts[i];const nl=ends[i]-starts[i];const ol=oe-os;
     let tp;
     if(nl<ol){tp=os+local*(ol/nl);}                                  // compress: everything still appears

@@ -1,6 +1,6 @@
 take 0 gemini-2.5-pro-preview-tts 429
 take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 14.7 s, cuts [3.96, 9.48]
+SINGLE TAKE OK gemini-3.8-flash-tts 13.8 s, cuts [4.78, 8.11]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)

@@ -1,0 +1,91 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v2 · Culture · "Garba is a clay pot" · 6 Dec 2026 (3 years on UNESCO's list) -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+.ring{position:absolute;z-index:8;left:140px;top:560px}
+.glow{position:absolute;z-index:5;left:240px;top:560px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(255,190,80,.55),rgba(232,163,23,.18) 45%,rgba(0,0,0,0) 70%)}
+.potc{position:absolute;z-index:7;left:300px;top:600px;width:480px;height:520px;object-fit:contain}
+.eq{position:absolute;z-index:10;left:96px;right:150px;top:470px;font:800 84px/1 'Anek Gujarati',sans-serif;font-stretch:80%;color:var(--ivory)}
+.eq em{font-style:normal;color:var(--accent)}
+.lab{font:600 26px 'Fira Sans',sans-serif;letter-spacing:3px;color:var(--mute);display:block;margin-top:10px}
+</style></head>
+<body class="studio" data-series="culture"><div id="stage">
+
+<!-- S1 HOOK: the pot -->
+<div class="scene" data-s="0" data-e="5">
+ <div class="st-photo" data-kb="in"><img id="potimg" src="img/pot.jpg" onerror="this.src='img/wide.jpg'"></div>
+ <div class="st-shade-top"></div><div class="st-shade-bot" style="height:600px"></div>
+ <div class="st-kick"><span class="tag">ગરબા</span>OTLO CULTURE · 6 DEC</div>
+ <div class="st-head"><span class="ln">તમે જેને ગરબા</span><span class="ln">કહો છો...</span></div>
+ <div class="st-serif" data-at="2.4" style="top:600px">એ ખરેખર તો<br>એક <em>માટલું</em> છે!</div>
+ <div class="st-step" data-at="2.9" style="left:96px;top:800px"><b></b><i></i></div>
+</div>
+
+<!-- S2 the name: garbha + deep -->
+<div class="scene" data-s="5" data-e="10.5">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">શબ્દ</span>WHERE THE NAME COMES FROM</div>
+ <div class="st-head md"><span class="ln">ગર્ભ <em>દીપ</em></span></div>
+ <div class="st-en" style="top:440px"><b>garba</b> ← Sanskrit <b>garbha</b>, womb · the pot is the <b>“womb lamp”</b></div>
+ <div class="glow st-fade" data-at="6.2"></div>
+ <img class="potc st-cut" data-at="6.0" src="img/pot_cut.png" onerror="this.style.display='none'">
+ <div class="st-serif" data-at="8.0" style="top:1180px;text-align:center;left:96px;right:96px">કાણાંવાળું માટલું, અંદર <em>દીવો</em></div>
+</div>
+
+<!-- S3 the circle -->
+<div class="scene" data-s="10.5" data-e="16">
+ <div class="st-photo" data-kb="out"><img src="img/circle.jpg"></div>
+ <div class="st-shade-top" style="height:760px"></div><div class="st-shade-all" style="background:rgba(14,13,18,.25)"></div>
+ <div class="st-kick"><span class="tag">વર્તુળ</span>COUNTER-CLOCKWISE</div>
+ <div class="st-head md"><span class="ln">એની ફરતે,</span><span class="ln"><em>ગોળ-ગોળ</em></span></div>
+ <svg class="ring" width="800" height="800" viewBox="0 0 800 800"><circle cx="400" cy="400" r="330" fill="none" stroke="rgba(244,234,215,.25)" stroke-width="6"/>
+  <path id="arc" d="M400 70 A330 330 0 1 0 730 400" fill="none" stroke="#E8A317" stroke-width="12" stroke-linecap="round"/>
+  <path id="arrow" d="M714 372 L730 412 L752 374" fill="none" stroke="#E8A317" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="st-chips" data-at="13.4" style="top:1190px"><span class="st-chip">ધીમી શરૂઆત</span><span class="st-chip on">પછી ઝડપ!</span></div>
+ <div class="st-credit" style="left:96px;top:1300px">Photo: Johnrobert99 / Wikimedia Commons, CC BY-SA 4.0</div>
+</div>
+
+<!-- S4 UNESCO -->
+<div class="scene" data-s="16" data-e="23">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">વિશ્વ</span>UNESCO · 18.COM · KASANE</div>
+ <div class="st-logo" data-at="16.3" style="left:96px;top:330px;width:360px;height:200px"><img src="img/unesco.png" onerror="this.parentNode.style.display='none'"></div>
+ <div class="st-date" data-at="17.0" style="left:96px;top:580px">06 · 12 · 2023 &nbsp;·&nbsp; BOTSWANA</div>
+ <div class="st-num" data-at="19.4" style="left:80px;top:690px"><span data-count="15" data-at="19.4" data-dur="0.9">0</span><sup>મો</sup></div>
+ <div class="st-head sm" data-at="20.0" style="top:1010px"><span class="ln">ભારતનો <em>અમૂર્ત</em></span><span class="ln">સાંસ્કૃતિક વારસો</span></div>
+ <div class="st-en" data-at="20.6" style="top:1200px">Representative List of the Intangible Cultural Heritage of Humanity</div>
+</div>
+
+<!-- S5 everyone is equal -->
+<div class="scene" data-s="23" data-e="28.5">
+ <div class="st-photo" data-kb="left"><img src="img/dancers.jpg" onerror="this.src='img/wide.jpg'"></div>
+ <div class="st-shade-top" style="height:900px"></div><div class="st-shade-bot" style="height:1000px"></div>
+ <div class="st-kick"><span class="tag">કારણ</span>WHY IT MATTERS</div>
+ <div class="st-serif" style="top:320px">આ વર્તુળમાં<br><em>સૌ સરખા</em></div>
+ <div class="st-chips" data-at="24.6" data-stagger="0.5" style="top:1000px"><span class="st-chip">દરેક ધર્મ</span><span class="st-chip">દરેક વર્ગ</span><span class="st-chip on">સ્ત્રી-પુરુષ સૌ</span></div>
+ <div class="st-en" data-at="26.4" style="top:1200px;font-size:26px">“…people of all genders, religions and socio-economic backgrounds.” <b>UNESCO</b></div>
+</div>
+
+<!-- S6 payoff + share + ident -->
+<div class="scene st-end" data-s="28.5" data-e="34.5" data-ident-at="31.8" data-cue-at="32.2">
+ <div class="st-photo" data-kb="in"><img src="img/wide.jpg"></div><div class="st-shade-all" style="background:rgba(14,13,18,.72)"></div>
+ <div class="st-head"><span class="ln"><em>3</em> વર્ષ પૂરા!</span></div>
+ <div class="st-en" data-at="29.4" style="top:470px;font-size:36px;color:var(--ivory)">Send this to your <b style="color:var(--accent)">garba group</b> 💬</div>
+</div>
+
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script>gsap.registerPlugin(DrawSVGPlugin);
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  tl.fromTo('#arc', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.6, ease: 'power2.inOut'}, 11.0);
+  tl.fromTo('#arrow', {opacity: 0}, {opacity: 1, duration: .2}, 12.5);
+  tl.fromTo('.ring', {rotation: 0, transformOrigin: '50% 50%'}, {rotation: -40, duration: 5.5, ease: 'power1.in'}, 10.5);
+  tl.fromTo('.glow', {scale: .9}, {scale: 1.08, duration: 2, ease: 'sine.inOut', yoyo: true, repeat: 2}, 6.2);
+});</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+</body></html>

@@ -1,0 +1,87 @@
+/* OTLO STUDIO v2 (6 Dec 2026): the house look for every OTLO Reel. Use with <body class="studio" data-series="…">.
+   Idea: "ઓટલો: the stage where Gujarat talks." One ink-black stage, ivory type, one accent colour per series, the
+   signature OTLA STEP (a two-tier haldi bar) under headlines, in lower thirds and as the scene transition.
+   Type: Anek Gujarati condensed for headlines, Noto Serif Gujarati for emotional/editorial lines, Fraunces for numbers,
+   Fira Sans tracked caps for labels. Read otlo/toolkit/STUDIO.md before building. */
+@font-face{font-family:'Noto Serif Gujarati';src:url('../node_modules/@fontsource/noto-serif-gujarati/files/noto-serif-gujarati-gujarati-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Noto Serif Gujarati';src:url('../node_modules/@fontsource/noto-serif-gujarati/files/noto-serif-gujarati-gujarati-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2') format('woff2');font-weight:100 900}
+
+body.studio{--ink:#0E0D12;--ink2:#17151C;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--peacock:#1F8A8A;--accent:var(--haldi)}
+body.studio[data-series="culture"]{--accent:#E8A317;--accent2:#C7362B}
+body.studio[data-series="cinema"]{--accent:#E8A317;--accent2:#F4EAD7}
+body.studio[data-series="city"]{--accent:#2BB3A6;--accent2:#E8A317}
+body.studio[data-series="news"]{--accent:#E8A317;--accent2:#C7362B}
+body.studio{background:var(--ink)}
+body.studio #stage{background:var(--ink);color:var(--ivory)}
+body.studio .scene{top:0;height:1920px;padding:0;background:var(--ink);overflow:hidden}
+
+/* atmosphere (added to every scene by studio.js) */
+.st-grain{position:absolute;inset:-40px;z-index:30;pointer-events:none;opacity:.08;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.st-vig{position:absolute;inset:0;z-index:29;pointer-events:none;background:radial-gradient(ellipse 85% 70% at 50% 45%,rgba(0,0,0,0) 50%,rgba(0,0,0,.65) 100%)}
+.st-tex{position:absolute;inset:0;z-index:0;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23E8A317' stroke-width='2'><path d='M60 6 L114 60 L60 114 L6 60 Z'/><circle cx='60' cy='60' r='22'/><path d='M60 38 L82 60 L60 82 L38 60 Z'/></g></svg>")}
+
+/* photos: graded, Ken Burns (data-kb="in|out|left|right|up"), optional shade for type */
+.st-photo{position:absolute;inset:0;z-index:1;overflow:hidden}
+.st-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.06) brightness(.92)}
+.st-shade-top{position:absolute;left:0;right:0;top:0;height:900px;z-index:2;background:linear-gradient(180deg,rgba(14,13,18,.92) 0%,rgba(14,13,18,.7) 45%,rgba(14,13,18,0) 100%)}
+.st-shade-bot{position:absolute;left:0;right:0;bottom:0;height:900px;z-index:2;background:linear-gradient(0deg,rgba(14,13,18,.96) 0%,rgba(14,13,18,.75) 40%,rgba(14,13,18,0) 100%)}
+.st-shade-all{position:absolute;inset:0;z-index:2;background:rgba(14,13,18,.55)}
+
+/* type */
+.st-kick{position:absolute;z-index:10;left:96px;top:250px;display:flex;align-items:center;gap:16px;font:700 24px 'Fira Sans',sans-serif;letter-spacing:6px;text-transform:uppercase;color:var(--mute)}
+.st-kick .tag{font:800 30px 'Anek Gujarati',sans-serif;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+.st-head{position:absolute;z-index:10;left:96px;right:150px;top:312px;font-family:'Anek Gujarati',sans-serif;font-stretch:78%;font-weight:800;font-size:118px;line-height:1.02;color:var(--ivory)}
+.st-head .ln{display:block;overflow:hidden;padding:6px 0 10px;margin:-6px 0 -10px}
+.st-head .ln>span{display:inline-block;will-change:transform}
+.st-head em{font-style:normal;color:var(--accent)}
+.st-head.md{font-size:96px}.st-head.sm{font-size:78px}
+.st-serif{position:absolute;z-index:10;left:96px;right:150px;font:700 70px/1.22 'Noto Serif Gujarati',serif;color:var(--ivory)}
+.st-serif em{font-style:normal;color:var(--accent)}
+.st-en{position:absolute;z-index:10;left:96px;right:150px;font:500 30px/1.35 'Fira Sans',sans-serif;color:var(--mute)}
+.st-en b{color:var(--ivory);font-weight:600}
+.st-num{position:absolute;z-index:10;font:900 330px/0.9 'Fraunces',serif;letter-spacing:-10px;color:var(--accent)}
+.st-num sup{font-size:.32em;letter-spacing:0;vertical-align:.9em;margin-left:6px;font-family:'Anek Gujarati';font-weight:800}
+
+/* the signature OTLA STEP: two-tier bar; draws left→right (studio.js) */
+.st-step{position:absolute;z-index:11;height:26px;width:340px}
+.st-step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.st-step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+
+/* framed photo card (paper border), cutout sticker, logo plate */
+.st-frame{position:absolute;z-index:6;background:var(--ivory);padding:14px 14px 46px;box-shadow:0 30px 60px rgba(0,0,0,.55);transform-origin:50% 60%}
+.st-frame img{display:block;width:100%;height:100%;object-fit:cover}
+.st-frame .cr{position:absolute;left:16px;right:16px;bottom:10px;font:500 17px 'Fira Sans';color:#5d564b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st-cut{position:absolute;z-index:7;filter:drop-shadow(0 0 0 var(--ivory)) drop-shadow(6px 0 0 var(--ivory)) drop-shadow(-6px 0 0 var(--ivory)) drop-shadow(0 6px 0 var(--ivory)) drop-shadow(0 -6px 0 var(--ivory)) drop-shadow(0 26px 30px rgba(0,0,0,.6))}
+.st-logo{position:absolute;z-index:9;background:#fff;border-radius:18px;padding:22px 28px;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.st-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.st-credit{position:absolute;z-index:12;font:500 18px 'Fira Sans',sans-serif;color:rgba(244,234,215,.62);letter-spacing:.3px}
+
+/* chips / facts */
+.st-chips{position:absolute;z-index:10;left:96px;right:150px;display:flex;flex-wrap:wrap;gap:16px}
+.st-chip{font:800 50px/1 'Anek Gujarati',sans-serif;font-stretch:85%;color:var(--ivory);border:3px solid var(--accent);border-radius:999px;padding:16px 30px 12px}
+.st-chip.on{background:var(--accent);color:var(--ink)}
+.st-date{position:absolute;z-index:10;font:700 26px 'Fira Sans',sans-serif;letter-spacing:5px;color:var(--ink);background:var(--ivory);padding:10px 18px 8px;border-radius:6px}
+
+/* lower third */
+.st-lower{position:absolute;z-index:12;left:96px;display:flex;flex-direction:column;gap:6px}
+.st-lower .n{font:800 56px/1 'Anek Gujarati',sans-serif;color:var(--ivory)}
+.st-lower .r{font:700 22px 'Fira Sans',sans-serif;letter-spacing:5px;text-transform:uppercase;color:var(--accent)}
+
+/* end ident (studio.js builds it into the scene with class st-end) */
+.st-ident{position:absolute;z-index:20;left:0;right:0;top:880px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.st-ident .mark{font:800 150px/1 'Anek Gujarati',sans-serif;color:var(--ivory)}
+.st-ident .mark span{color:var(--accent)}
+.st-ident .tl{font:700 24px 'Fira Sans',sans-serif;letter-spacing:9px;color:var(--mute)}
+.st-cue{position:absolute;z-index:20;left:96px;right:150px;top:1250px;text-align:center;font:600 30px 'Fira Sans','Anek Gujarati',sans-serif;color:var(--accent)}
+
+/* the transition wipe */
+#st-wipe{position:absolute;left:-20px;right:-20px;height:2300px;top:0;z-index:60;pointer-events:none;display:none}
+#st-wipe .a1{position:absolute;left:0;right:0;top:120px;bottom:0;background:var(--accent)}
+#st-wipe .a2{position:absolute;left:0;width:62%;top:0;height:140px;background:var(--accent)}
+#st-wipe .wm{position:absolute;left:0;right:0;top:980px;text-align:center;font:800 110px 'Anek Gujarati',sans-serif;color:var(--ink);opacity:.9}
+/* legibility on photos (6 Dec review): type always carries a soft shadow; chips sit on solid ink */
+.st-head,.st-serif,.st-num,.st-lower .n{text-shadow:0 4px 28px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.5)}
+.st-en,.st-kick{text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.st-chip{background:rgba(14,13,18,.86)}
+.st-chip.on{background:var(--accent)}
