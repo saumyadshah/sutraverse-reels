@@ -18,36 +18,43 @@
 .tt .r{display:flex;justify-content:space-between;align-items:center;background:rgba(14,13,18,.86);border-left:8px solid var(--accent);border-radius:8px;padding:16px 26px 12px;font:800 46px/1 'Anek Gujarati',sans-serif;color:var(--ivory)}
 .tt .r span{font:800 46px 'Fira Sans',sans-serif;color:var(--accent)}
 .tt .r.first{background:var(--accent);color:var(--ink)}.tt .r.first span{color:var(--ink)}
+.nodes{position:absolute;z-index:10;left:0;right:0;top:0}
+.nd{position:absolute;left:140px;display:flex;align-items:center;gap:34px}
+.nd i{width:80px;height:80px;border-radius:50%;border:8px solid var(--accent);background:var(--ink);flex:none}
+.nd i.r{border-color:var(--ivory)}.nd i.b{background:var(--accent)}
+.nd span{font:800 64px/1 'Anek Gujarati',sans-serif;color:var(--ivory);display:flex;flex-direction:column;gap:10px}
+.nd span em{font-style:normal;color:var(--accent)}
+.nd small{font:700 22px 'Fira Sans',sans-serif;letter-spacing:4px;color:var(--mute)}
 </style></head>
 <body class="studio" data-series="city"><div id="stage">
 
 <!-- S1 HOOK: the last station -->
-<div class="scene" data-s="0" data-e="4.8">
- <div class="st-photo" data-kb="in"><img src="img/train.jpg" onerror="this.onerror=null;this.src='img/train2.jpg'"></div>
+<div class="scene" data-s="0" data-e="4.66">
+ <div class="st-photo" data-kb="in"><img src="img/station.jpg" style="object-position:50% 30%"></div>
  <div class="st-shade-top" style="height:820px"></div><div class="st-shade-bot" style="height:900px"></div>
  <div class="st-kick"><span class="tag">મેટ્રો</span>AHMEDABAD METRO · PHASE 1</div>
  <div class="st-head"><span class="ln">છેલ્લું સ્ટેશન,</span><span class="ln"><em>ખુલી ગયું!</em></span></div>
  <div class="slab" data-at="0.6">STATIONS OPEN: <b><span data-count="32" data-from="31" data-at="2.3" data-dur="0.3">31</span> / 32</b></div>
  <div class="strip" id="strip"></div>
- <div class="st-credit" id="cr-train" style="left:96px;top:1290px">Photo: Wikimedia Commons (credit in caption)</div>
+ <div class="st-credit" style="left:96px;top:1290px">Vijay Nagar metro station · Photo: Nizil Shah / Wikimedia Commons, CC BY-SA 4.0</div>
 </div>
 
 <!-- S2 Sabarmati, since 28 Nov -->
-<div class="scene" data-s="4.8" data-e="10">
- <div class="st-photo" data-kb="left"><img src="img/station.jpg" onerror="this.onerror=null;this.src='img/platform.jpg'"></div>
- <div class="st-shade-top" style="height:860px"></div><div class="st-shade-bot" style="height:760px"></div>
+<div class="scene" data-s="4.66" data-e="9.44">
+ <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">૨૮ નવેમ્બર</span>SINCE 28 NOV 2026</div>
  <div class="st-head md"><span class="ln">સાબરમતી</span><span class="ln"><em>રેલવે સ્ટેશન</em></span></div>
- <div class="st-date" data-at="6.6" style="left:96px;top:600px">METRO STOP NO. 32 · NORTH–SOUTH LINE</div>
- <div class="st-lower" data-at="7.4" style="top:1120px"><span class="n">હવે મેટ્રો અહીં ઊભી રહે છે</span><span class="r">Metro ⇄ Indian Railways</span></div>
- <div class="st-step" data-at="7.8" style="left:96px;top:1240px"><b></b><i></i></div>
+ <div class="st-frame" id="railcard" data-at="5.0" data-rot="-2" style="left:96px;top:580px;width:860px;height:500px"><img src="img/rail_top.jpg" style="object-position:50% 30%"><span class="cr">Sabarmati Junction · Photo: Gannu03 / Wikimedia Commons, CC BY-SA 4.0</span></div>
+ <div class="st-date" data-at="6.2" style="left:130px;top:1050px;z-index:12">METRO STOP NO. 32</div>
+ <div class="st-lower" data-at="7.0" style="top:1205px"><span class="n">હવે મેટ્રો અહીં ઊભી રહે છે</span><span class="r">Metro ⇄ Indian Railways</span></div>
 </div>
 
 <!-- S3 Phase 1 complete: the network -->
-<div class="scene" data-s="10" data-e="15.4">
+<div class="scene" data-s="9.44" data-e="15.92">
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">ફેઝ ૧</span>THE NETWORK · 2 LINES</div>
  <div class="st-head md"><span class="ln">ફેઝ ૧ <em>પૂરો</em></span></div>
+ <div class="st-logo" data-at="9.9" style="left:700px;top:310px;width:180px;height:180px;padding:14px"><img src="img/logo.png"></div>
  <svg class="map" viewBox="0 0 1080 1920" id="map">
   <path id="ns" d="M470 560 L470 1220" fill="none" stroke="#2BB3A6" stroke-width="12" stroke-linecap="round"/>
   <path id="ew" d="M120 937 L880 937" fill="none" stroke="#F4EAD7" stroke-width="12" stroke-linecap="round" opacity=".85"/>
@@ -59,18 +66,17 @@
   <g id="sab"><circle cx="470" cy="701" r="26" fill="none" stroke="#2BB3A6" stroke-width="6"/>
    <text class="hi" x="512" y="712">સાબરમતી</text><text class="hien" x="512" y="742">STATION 32</text></g>
  </svg>
- <div class="st-chips" data-at="12.4" data-stagger="0.5" style="top:1270px"><span class="st-chip on"><span data-count="32" data-at="12.4" data-dur="0.8">0</span>/32 સ્ટેશન</span><span class="st-chip">40 કિમી</span></div>
- <div class="st-credit" style="left:96px;top:1235px;opacity:0">.</div>
-</div>
+ <div class="st-chips" data-at="12.6" data-stagger="0.5" style="top:1270px"><span class="st-chip on"><span data-count="32" data-at="12.6" data-dur="0.8">0</span>/32 સ્ટેશન</span><span class="st-chip">40 કિમી</span></div>
+ </div>
 
 <!-- S4 re-hook: the early train -->
-<div class="scene" data-s="15.4" data-e="21" data-trans="cut">
+<div class="scene" data-s="15.92" data-e="21.7" data-trans="cut">
  <div class="st-photo" data-kb="right"><img src="img/platform.jpg" onerror="this.onerror=null;this.src='img/station.jpg'"></div>
  <div class="st-shade-all" style="background:rgba(14,13,18,.68)"></div>
  <div class="st-kick"><span class="tag">સમય</span>FIRST TRAINS FROM SABARMATI</div>
  <div class="st-head md"><span class="ln">વહેલી <em>ટ્રેન?</em></span></div>
- <div class="clock st-fade" data-at="17.6">6:27<small>AM</small></div>
- <div class="tt" data-at="18.6" id="tt">
+ <div class="clock st-fade" data-at="18.6">6:27<small>AM</small></div>
+ <div class="tt" data-at="19.5" id="tt">
   <div class="r first">→ APMC <span>6:27</span></div>
   <div class="r">→ મહાત્મા મંદિર <span>6:45</span></div>
   <div class="r">→ GIFT સિટી <span>7:11</span></div>
@@ -78,21 +84,27 @@
  <div class="st-credit" style="left:96px;top:1300px">GMRC timetable, as reported 27 Nov 2026</div>
 </div>
 
-<!-- S5 bullet train next door -->
-<div class="scene" data-s="21" data-e="25.2">
- <div class="st-photo" data-kb="up"><img src="img/hub.jpg" onerror="this.onerror=null;this.src='img/hub2.jpg'"></div>
- <div class="st-shade-top" style="height:880px"></div><div class="st-shade-bot" style="height:700px"></div>
+<!-- S5 bullet train next door: designed connection diagram -->
+<div class="scene" data-s="21.7" data-e="25.43">
+ <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">બાજુમાં</span>RIGHT NEXT DOOR</div>
- <div class="st-serif" style="top:330px">ને બાજુમાં જ,<br><em>બુલેટ ટ્રેન</em><br>સ્ટેશન!</div>
- <div class="st-chips" data-at="23.2" style="top:1130px"><span class="st-chip on">નિર્માણ ચાલુ</span><span class="st-chip">MUMBAI ⇄ AHMEDABAD</span></div>
- <div class="st-credit" id="cr-hub" style="left:96px;top:1290px">Photo: Wikimedia Commons (credit in caption)</div>
+ <div class="st-serif" style="top:330px">ને બાજુમાં જ,<br><em>બુલેટ ટ્રેન</em> સ્ટેશન!</div>
+ <svg class="map" viewBox="0 0 1080 1920">
+  <path id="link" d="M180 760 L180 1210" fill="none" stroke="#2BB3A6" stroke-width="10" stroke-dasharray="2 22" stroke-linecap="round"/>
+ </svg>
+ <div class="nodes">
+  <div class="nd" id="n1" style="top:720px"><i class="m"></i><span>મેટ્રો સ્ટેશન<small>OPEN · 28 NOV 2026</small></span></div>
+  <div class="nd" id="n2" style="top:945px"><i class="r"></i><span>સાબરમતી રેલવે<small>INDIAN RAILWAYS</small></span></div>
+  <div class="nd" id="n3" style="top:1170px"><i class="b"></i><span><em>બુલેટ ટ્રેન</em><small>MUMBAI ⇄ AHMEDABAD · UPCOMING</small></span></div>
+ </div>
+ <div class="st-credit" style="left:96px;top:1300px">Linked by a walkway (GMRC, as reported) · diagram: OTLO</div>
 </div>
 
 <!-- S6 payoff + save/share + ident -->
-<div class="scene st-end" data-s="25.2" data-e="31" data-ident-at="28.4" data-cue-at="28.8">
- <div class="st-photo" data-kb="in"><img src="img/train2.jpg" onerror="this.onerror=null;this.src='img/train.jpg'"></div><div class="st-shade-all" style="background:rgba(14,13,18,.74)"></div>
+<div class="scene st-end" data-s="25.43" data-e="29.51" data-ident-at="27.3" data-cue-at="27.6">
+ <div class="st-photo" data-kb="in"><img src="img/train2.jpg" style="object-position:45% 50%"></div><div class="st-shade-all" style="background:rgba(14,13,18,.84)"></div>
  <div class="st-head"><span class="ln"><em>સેવ</em> કરો!</span></div>
- <div class="st-en" data-at="26.0" style="top:520px;font-size:36px;color:var(--ivory)">Send it to the friend who's <b style="color:var(--accent)">always catching a train</b> 🚆</div>
+ <div class="st-en" data-at="25.9" style="top:520px;font-size:36px;color:var(--ivory)">Send it to the friend who's <b style="color:var(--accent)">always catching a train</b>&nbsp;🚆</div>
 </div>
 
 </div>
@@ -115,15 +127,19 @@ g.insertAdjacentHTML('beforeend', '<circle id="sabdot" cx="470" cy="701" r="14" 
   tl.fromTo('#strip .d:not(.last)', {scale: 0, opacity: 0}, {scale: 1, opacity: .9, duration: .25, stagger: .03, ease: 'back.out(2)'}, 0.15);
   tl.fromTo('#strip .last', {scale: 0, opacity: 0}, {scale: 1.25, opacity: 1, duration: .35, ease: 'back.out(3)'}, 2.3);
   tl.to('#strip .last', {scale: 1, boxShadow: '0 0 0 22px rgba(43,179,166,0)', duration: .9, ease: 'power2.out'}, 2.65);
-  tl.fromTo('#ew', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, 10.3);
-  tl.fromTo('#ns', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, 10.7);
-  tl.fromTo('#map .dt', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .2, stagger: .025, ease: 'back.out(2)'}, 11.0);
-  tl.fromTo('#map text:not(.hi):not(.hien)', {opacity: 0}, {opacity: 1, duration: .4}, 11.4);
-  tl.fromTo('#sabdot', {scale: 0, transformOrigin: '50% 50%'}, {scale: 1.4, duration: .35, ease: 'back.out(3)'}, 12.0);
-  tl.to('#sabdot', {scale: 1, duration: .4}, 12.35);
-  tl.fromTo('#sab', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out'}, 12.1);
-  tl.fromTo('#sab circle', {scale: .6, transformOrigin: '470px 701px'}, {scale: 1.25, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: 1}, 12.4);
-  tl.fromTo('#tt .r', {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: .4, stagger: .35, ease: 'power3.out'}, 18.6);
+  tl.fromTo('#ew', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, 9.7);
+  tl.fromTo('#ns', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, 10.1);
+  tl.fromTo('#map .dt', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .2, stagger: .025, ease: 'back.out(2)'}, 10.4);
+  tl.fromTo('#map text:not(.hi):not(.hien)', {opacity: 0}, {opacity: 1, duration: .4}, 10.8);
+  tl.fromTo('#sabdot', {scale: 0, transformOrigin: '50% 50%'}, {scale: 1.4, duration: .35, ease: 'back.out(3)'}, 11.4);
+  tl.to('#sabdot', {scale: 1, duration: .4}, 11.75);
+  tl.fromTo('#sab', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out'}, 11.5);
+  tl.fromTo('#sab circle', {scale: .6, svgOrigin: '470 701'}, {scale: 1.25, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: 1}, 11.8);
+  tl.fromTo('#railcard img', {scale: 1.0}, {scale: 1.1, duration: 5, ease: 'none'}, 4.66);
+  tl.fromTo('#link', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.6, ease: 'power2.inOut'}, 22.0);
+  ['#n1','#n2','#n3'].forEach((n, k) => tl.fromTo(n, {x: -50, opacity: 0}, {x: 0, opacity: 1, duration: .45, ease: 'power3.out'}, [21.9, 22.5, 23.1][k]));
+  tl.fromTo('#n3 i', {scale: 1, transformOrigin: '50% 50%'}, {scale: 1.18, duration: .5, yoyo: true, repeat: 3, ease: 'sine.inOut'}, 23.5);
+  tl.fromTo('#tt .r', {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: .4, stagger: .35, ease: 'power3.out'}, 19.5);
 });</script>
 <script src="../../toolkit/runtime/brand.js"></script>
 <script src="../../toolkit/runtime/otlo-fx.js"></script>
