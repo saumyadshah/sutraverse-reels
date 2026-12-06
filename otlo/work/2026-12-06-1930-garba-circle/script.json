@@ -10,49 +10,9 @@
  "images": [
   {
    "id": "pot",
-   "source": "commons",
-   "query": "Garbo earthen pot lamp Navratri",
-   "min_width": 900
-  },
-  {
-   "id": "pot",
-   "source": "commons",
-   "query": "Garba pot with diya",
-   "min_width": 900
-  },
-  {
-   "id": "pot",
-   "source": "commons",
-   "query": "Garbi pot Gujarat Navratri",
-   "min_width": 800
-  },
-  {
-   "id": "dancers",
-   "source": "commons",
-   "query": "Garba dancers chaniya choli Gujarat",
-   "min_width": 1200
-  },
-  {
-   "id": "dancers",
-   "source": "commons",
-   "query": "Navratri garba women dancing Ahmedabad",
-   "min_width": 1200
-  },
-  {
-   "id": "unesco",
-   "source": "wiki_logo",
-   "page": "UNESCO"
-  },
-  {
-   "id": "ich",
-   "source": "wiki_logo",
-   "page": "Intangible cultural heritage"
-  },
-  {
-   "id": "kasane",
-   "source": "commons",
-   "query": "Kasane Botswana Chobe river",
-   "min_width": 1200
+   "source": "ai",
+   "style": "photo",
+   "prompt": "a traditional Gujarati Navratri garbo: a round terracotta earthen pot covered in many small punched holes in neat rows of dots and triangles, painted with simple white and red folk motifs, an oil lamp burning inside so warm golden light shines out through every hole into a dark room, placed on a small brass plate on a mud floor, low camera angle, deep black background, warm candlelit glow, vertical 9:16 framing with the pot in the centre and empty dark space above, no people, no text"
   }
  ],
  "lines": [
