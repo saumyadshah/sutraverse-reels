@@ -2,18 +2,15 @@ logo exists
 plane exists
 plane exists
 airport exists
-take 0 gemini-3.1-flash-tts-preview 200
-SPEAKER MISMATCH, retaking: ['s1: expected m, heard f', 's2: expected f, heard m', 's3: expected m, heard f', 's5: expected m, heard f']
-take 0 gemini-2.5-pro-preview-tts 429
-take 1 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 33.0 s, cuts [1.8, 5.63, 13.01, 15.11, 21.11, 23.99, 29.03]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-s7 kept (existing clip)
-s8 kept (existing clip)
-
+s1 ok via gemini-3.8-flash-tts
+s2 ok via gemini-3.8-flash-tts
+s3 ok via gemini-3.8-flash-tts
+s4 gemini-3.8-flash-tts HTTP 503
+s4 ok via gemini-3.1-flash-tts-preview
+s5 gemini-3.8-flash-tts HTTP 429
+s5 ok via gemini-3.1-flash-tts-preview
+s6 ok via gemini-3.8-flash-tts
+s7 ok via gemini-3.8-flash-tts
+s8 gemini-3.8-flash-tts HTTP 429
+s8 ok via gemini-3.1-flash-tts-preview
 ASSETS OK
