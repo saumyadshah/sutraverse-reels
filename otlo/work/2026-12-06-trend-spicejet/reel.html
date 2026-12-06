@@ -1,0 +1,121 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v2 · News · dialogue Riya (Aoede) + Kavan (Charon) · SpiceJet pause 5–10 Dec 2026 -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+.board{position:absolute;z-index:6;left:70px;right:70px;top:690px;background:#111015;border:3px solid #2a2730;border-radius:14px;padding:22px 24px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.board .hd{display:flex;justify-content:space-between;font:700 24px 'Fira Sans';letter-spacing:5px;color:#E8A317;margin-bottom:14px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:2px solid #24212a;font:700 36px 'Fira Sans',monospace;color:#F4EAD7}
+.row .fl{width:150px;color:#A79F8F;font-size:28px}.row .to{flex:1}
+.row .st{font:800 26px 'Fira Sans';letter-spacing:3px;color:#fff;background:#C7362B;border-radius:6px;padding:8px 12px 6px}
+.cal{position:absolute;z-index:6;left:96px;width:780px;top:650px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.cal .d{height:128px;border-radius:14px;background:#1b1920;border:2px solid #2c2933;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 58px 'Fraunces',serif;color:#F4EAD7}
+.cal .d small{font:700 17px 'Fira Sans';letter-spacing:3px;color:#A79F8F;margin-top:4px}
+.cal .d.x{background:#3a1715;border-color:#C7362B;color:#ff9b8f}
+.cal .d.z{background:#E8A317;border-color:#E8A317;color:#0E0D12}.cal .d.z small{color:#0E0D12}
+.cal .d.ok{border-color:#2BB3A6;color:#7fe0d6}
+.pass{position:absolute;z-index:6;left:120px;width:740px;top:640px;height:330px;background:#F4EAD7;border-radius:24px;color:#0E0D12;padding:34px 40px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.pass .a{font:700 22px 'Fira Sans';letter-spacing:5px;color:#6b6457}
+.pass .r{font:900 92px/1 'Fraunces',serif;margin-top:14px}.pass .r span{color:#C7362B}
+.pass .m{font:600 26px 'Fira Sans';color:#5d564b;margin-top:16px}
+.stamp{position:absolute;z-index:8;left:420px;top:830px;font:900 64px 'Fira Sans';letter-spacing:6px;color:#C7362B;border:8px solid #C7362B;border-radius:14px;padding:6px 22px;transform:rotate(-12deg);background:rgba(244,234,215,.4)}
+</style></head>
+<body class="studio" data-series="news"><div id="stage">
+
+<!-- S1 Kavan: the fact -->
+<div class="scene" data-s="0" data-e="4.6">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">ઉડાન</span>SPICEJET · 5–10 DEC</div>
+ <div class="st-head"><span class="ln">6 દિવસ,</span><span class="ln"><em>0</em> ફ્લાઇટ</span></div>
+ <div class="board st-frame" data-at="0.5" data-rot="0">
+  <div class="hd"><span>DEPARTURES · DUBAI (DXB)</span><span>2 DEC</span></div>
+  <div class="row"><span class="fl">SPICEJET</span><span class="to">AHMEDABAD</span><span class="st">CANCELLED</span></div>
+  <div class="row"><span class="fl">SPICEJET</span><span class="to">NEW DELHI</span><span class="st">CANCELLED</span></div>
+  <div class="row"><span class="fl">SPICEJET</span><span class="to">KOCHI</span><span class="st">CANCELLED</span></div>
+  <div class="row"><span class="fl">SPICEJET</span><span class="to">AMRITSAR</span><span class="st">CANCELLED</span></div>
+ </div>
+ <div class="st-credit" style="left:96px;top:1220px">Cancellations at Dubai, 2 Dec, as reported by Gulf News · board: OTLO graphic</div>
+ <div class="st-host b"><i></i>કવન</div>
+</div>
+
+<!-- S2 Riya: wedding season -->
+<div class="scene" data-s="4.6" data-e="7.4">
+ <div class="st-photo" data-kb="in"><img src="img/plane.jpg" onerror="this.onerror=null;this.src='img/airport.jpg'"></div><div class="st-shade-all" style="background:rgba(14,13,18,.62)"></div>
+ <div class="st-kick"><span class="tag">ડિસેમ્બર</span>WEDDING SEASON</div>
+ <div class="st-head"><span class="ln">અરે!</span></div>
+ <div class="st-serif" data-at="5.3" style="top:520px">ને આ તો<br><em>લગ્નની સિઝન</em> છે!</div>
+ <div class="st-host"><i></i>રિયા</div>
+</div>
+
+<!-- S3 Kavan: 3 Dec, zero -->
+<div class="scene" data-s="7.4" data-e="12.6">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">ડિસેમ્બર</span>SCHEDULED FLIGHTS, ALL INDIA</div>
+ <div class="st-head md"><span class="ln">૩ ડિસેમ્બર: <em>શૂન્ય</em></span></div>
+ <div class="cal st-fade" data-at="7.7">
+  <div class="d">1<small>TUE</small></div><div class="d">2<small>WED</small></div><div class="d z">3<small>0 FLIGHTS</small></div><div class="d">4<small>FRI</small></div><div class="d x">5<small>PAUSED</small></div>
+  <div class="d x">6<small>PAUSED</small></div><div class="d x">7<small>PAUSED</small></div><div class="d x">8<small>PAUSED</small></div><div class="d x">9<small>PAUSED</small></div><div class="d x">10<small>PAUSED</small></div>
+ </div>
+ <div class="st-en" data-at="9.6" style="top:980px">On 3 Dec no scheduled SpiceJet flight took off in India (flight trackers, via Reuters). <b>5–10 Dec: all scheduled flights paused.</b></div>
+ <div class="st-host b"><i></i>કવન</div>
+</div>
+
+<!-- S4 Riya: when back? -->
+<div class="scene" data-s="12.6" data-e="14.8" data-trans="cut">
+ <div class="st-photo" data-kb="left"><img src="img/airport.jpg" onerror="this.onerror=null;this.src='img/plane.jpg'"></div><div class="st-shade-all" style="background:rgba(14,13,18,.6)"></div>
+ <div class="st-serif" style="top:440px;font-size:110px;line-height:1.15">પાછી<br><em>ક્યારે?</em></div>
+ <div class="st-host"><i></i>રિયા</div>
+</div>
+
+<!-- S5 Kavan: 11 Dec -->
+<div class="scene" data-s="14.8" data-e="20.6">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">ફરી શરૂ</span>RESTART, PER THE AIRLINE</div>
+ <div class="st-logo" data-at="15.0" style="left:96px;top:330px;width:380px;height:150px"><img src="img/logo.png" onerror="this.parentNode.style.display='none'"></div>
+ <div class="st-num" data-at="15.6" style="left:80px;top:540px"><span data-count="11" data-at="15.6" data-dur="0.6">0</span><sup>ડિસે.</sup></div>
+ <div class="st-chips" data-at="17.4" style="top:880px"><span class="st-chip on">નવું ટાઇમટેબલ</span><span class="st-chip">ત્યાં સુધી: ફક્ત ચાર્ટર</span></div>
+ <div class="st-en" data-at="18.4" style="top:1100px">SpiceJet's stock-exchange filing, 4 Dec. Flights to be added gradually.</div>
+ <div class="st-host b"><i></i>કવન</div>
+</div>
+
+<!-- S6 Riya: cancelled? -->
+<div class="scene" data-s="20.6" data-e="23.6" data-trans="cut">
+ <div class="st-tex"></div>
+ <div class="st-serif" style="top:330px">ફ્લાઇટ<br><em>કેન્સલ</em> થઈ?</div>
+ <div class="pass st-frame" data-at="20.8" data-rot="-2"><div class="a">BOARDING PASS · DECEMBER</div><div class="r">AMD <span>✈</span> ?</div><div class="m">Passenger: you · Airline: SpiceJet</div></div>
+ <div class="stamp st-fade" data-at="21.7">CANCELLED</div>
+ <div class="st-host"><i></i>રિયા</div>
+</div>
+
+<!-- S7 Kavan: your right -->
+<div class="scene" data-s="23.6" data-e="29.6">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">તમારો હક</span>DGCA RULES</div>
+ <div class="st-head md"><span class="ln">બીજી ફ્લાઇટ</span><span class="ln">કે <em>પૂરું રિફંડ</em></span></div>
+ <div class="st-chips" data-at="26.6" style="top:680px"><span class="st-chip on">પસંદગી તમારી</span></div>
+ <div class="st-en" data-at="27.2" style="top:820px">DGCA CAR Section 3, Series M, Part IV: alternate flight or refund, <b>as acceptable to the passenger</b>. Told less than 24 h before? Compensation may apply too.</div>
+ <div class="st-step" data-at="26.9" style="left:96px;top:1060px"><b></b><i></i></div>
+ <div class="st-host b"><i></i>કવન</div>
+</div>
+
+<!-- S8 Riya: share + ident -->
+<div class="scene st-end" data-s="29.6" data-e="35.8" data-ident-at="33.0" data-cue-at="33.4">
+ <div class="st-tex"></div>
+ <div class="st-serif" style="top:330px">આ વીડિયો <em>એને</em> મોકલો,</div>
+ <div class="st-en" data-at="30.4" style="top:440px;font-size:40px;color:var(--ivory)">જેણે લગ્નની ટિકિટ બુક કરી છે 💌</div>
+ <div class="st-host"><i></i>રિયા</div>
+</div>
+
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script>(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  tl.fromTo('.board .row', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: .35, stagger: .22, ease: 'power3.out'}, 0.9);
+  tl.fromTo('.board .st', {scale: 1.6, opacity: 0}, {scale: 1, opacity: 1, duration: .25, stagger: .22, ease: 'back.out(2)'}, 1.3);
+  tl.fromTo('.cal .d', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .3, stagger: .08, ease: 'power3.out'}, 7.7);
+  tl.fromTo('.stamp', {scale: 2.2}, {scale: 1, duration: .3, ease: 'power4.in'}, 21.7);
+});</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+</body></html>

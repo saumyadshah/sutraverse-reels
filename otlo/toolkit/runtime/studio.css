@@ -85,3 +85,8 @@ body.studio .scene{top:0;height:1920px;padding:0;background:var(--ink);overflow:
 .st-en,.st-kick{text-shadow:0 2px 12px rgba(0,0,0,.7)}
 .st-chip{background:rgba(14,13,18,.86)}
 .st-chip.on{background:var(--accent)}
+/* dialogue host tag (6 Dec 2026): who is speaking; host A ivory, host B accent (matches the subtitle colours) */
+.st-host{position:absolute;z-index:12;left:96px;top:1300px;display:flex;align-items:center;gap:12px;font:800 34px 'Anek Gujarati',sans-serif;color:var(--ivory);background:rgba(14,13,18,.78);border:2px solid rgba(244,234,215,.35);border-radius:999px;padding:8px 22px 6px 12px}
+.st-host i{width:30px;height:30px;border-radius:50%;background:var(--ivory);display:inline-block}
+.st-host.b{color:var(--accent);border-color:var(--accent)}.st-host.b i{background:var(--accent)}
+.st-host small{font:600 18px 'Fira Sans',sans-serif;letter-spacing:3px;color:var(--mute);margin-left:4px}
