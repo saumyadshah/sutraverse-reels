@@ -6,23 +6,23 @@
   "height": 1920,
   "pix_fmt": "yuv420p",
   "r_frame_rate": "30/1",
-  "bit_rate": "11959742"
+  "bit_rate": "11980255"
  },
- "duration": 29.4,
- "lufs": -13.8,
+ "duration": 59.4,
+ "lufs": -14.1,
  "chars_per_sec": [
-  14.7,
-  14.4,
-  15.5,
-  18.4,
-  16.3,
-  20.5,
-  13.9,
-  18.2
+  2.2,
+  10.0,
+  11.9,
+  13.5,
+  11.3,
+  14.5,
+  11.2,
+  13.0
  ],
  "warnings": [
-  "s6: 20.5 chars/s (normal 10-14) - possible leaked instruction or truncation, LISTEN",
-  "s8: 18.2 chars/s (normal 10-14) - possible leaked instruction or truncation, LISTEN"
+  "s1: 2.2 chars/s (normal 10-14) - possible leaked instruction or truncation, LISTEN",
+  "duration 59s: over the 40 s ceiling (target 18-35 s)"
  ],
  "ok": false
 }

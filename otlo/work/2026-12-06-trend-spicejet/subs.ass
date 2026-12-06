@@ -10,20 +10,20 @@ Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.06,0:00:01.37,Sub,,0,0,0,,{\c&H17A3E8&}5 to 10 December:
-Dialogue: 0,0:00:01.40,0:00:03.43,Sub,,0,0,0,,{\c&H17A3E8&}not one scheduled SpiceJet
-Dialogue: 0,0:00:03.46,0:00:04.01,Sub,,0,0,0,,{\c&H17A3E8&}flight!
-Dialogue: 0,0:00:04.49,0:00:06.44,Sub,,0,0,0,,What? It's wedding season!
-Dialogue: 0,0:00:06.92,0:00:09.08,Sub,,0,0,0,,{\c&H17A3E8&}On 3 December, not one scheduled
-Dialogue: 0,0:00:09.11,0:00:10.93,Sub,,0,0,0,,{\c&H17A3E8&}SpiceJet flight took off in
-Dialogue: 0,0:00:10.96,0:00:11.37,Sub,,0,0,0,,{\c&H17A3E8&}India.
-Dialogue: 0,0:00:11.85,0:00:13.10,Sub,,0,0,0,,So when does it restart?
-Dialogue: 0,0:00:13.58,0:00:15.55,Sub,,0,0,0,,{\c&H17A3E8&}The airline says: 11 December,
-Dialogue: 0,0:00:15.58,0:00:17.22,Sub,,0,0,0,,{\c&H17A3E8&}new timetable. Till then,
-Dialogue: 0,0:00:17.25,0:00:18.18,Sub,,0,0,0,,{\c&H17A3E8&}charters only.
-Dialogue: 0,0:00:18.66,0:00:19.73,Sub,,0,0,0,,And if your flight
-Dialogue: 0,0:00:19.76,0:00:20.61,Sub,,0,0,0,,got cancelled?
-Dialogue: 0,0:00:21.09,0:00:22.92,Sub,,0,0,0,,{\c&H17A3E8&}DGCA rule: another flight
-Dialogue: 0,0:00:22.95,0:00:25.19,Sub,,0,0,0,,{\c&H17A3E8&}or a full refund. Your choice.
-Dialogue: 0,0:00:25.67,0:00:26.85,Sub,,0,0,0,,Send this to whoever
-Dialogue: 0,0:00:26.88,0:00:28.52,Sub,,0,0,0,,booked the wedding tickets!
+Dialogue: 0,0:00:00.06,0:00:08.97,Sub,,0,0,0,,{\c&H17A3E8&}5 to 10 December:
+Dialogue: 0,0:00:09.00,0:00:22.65,Sub,,0,0,0,,{\c&H17A3E8&}not one scheduled SpiceJet
+Dialogue: 0,0:00:22.68,0:00:26.36,Sub,,0,0,0,,{\c&H17A3E8&}flight!
+Dialogue: 0,0:00:26.84,0:00:29.64,Sub,,0,0,0,,What? It's wedding season!
+Dialogue: 0,0:00:30.12,0:00:32.95,Sub,,0,0,0,,{\c&H17A3E8&}On 3 December, not one scheduled
+Dialogue: 0,0:00:32.98,0:00:35.35,Sub,,0,0,0,,{\c&H17A3E8&}SpiceJet flight took off in
+Dialogue: 0,0:00:35.38,0:00:35.92,Sub,,0,0,0,,{\c&H17A3E8&}India.
+Dialogue: 0,0:00:36.40,0:00:38.10,Sub,,0,0,0,,So when does it restart?
+Dialogue: 0,0:00:38.58,0:00:41.44,Sub,,0,0,0,,{\c&H17A3E8&}The airline says: 11 December,
+Dialogue: 0,0:00:41.47,0:00:43.85,Sub,,0,0,0,,{\c&H17A3E8&}new timetable. Till then,
+Dialogue: 0,0:00:43.88,0:00:45.23,Sub,,0,0,0,,{\c&H17A3E8&}charters only.
+Dialogue: 0,0:00:45.71,0:00:47.23,Sub,,0,0,0,,And if your flight
+Dialogue: 0,0:00:47.26,0:00:48.46,Sub,,0,0,0,,got cancelled?
+Dialogue: 0,0:00:48.94,0:00:51.23,Sub,,0,0,0,,{\c&H17A3E8&}DGCA rule: another flight
+Dialogue: 0,0:00:51.26,0:00:54.04,Sub,,0,0,0,,{\c&H17A3E8&}or a full refund. Your choice.
+Dialogue: 0,0:00:54.52,0:00:56.19,Sub,,0,0,0,,Send this to whoever
+Dialogue: 0,0:00:56.22,0:00:58.52,Sub,,0,0,0,,booked the wedding tickets!

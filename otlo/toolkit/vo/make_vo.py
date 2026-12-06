@@ -83,7 +83,18 @@ def single_take(cfg, out, key):
 if cfg.get("single_take") and not all((out / f"{l['id']}.wav").exists() for l in cfg["lines"]):
     for l in cfg["lines"]:
         (out / f"{l['id']}.wav").unlink(missing_ok=True)
-    single_take(cfg, out, key)
+    if cfg.get("speakers") and cfg.get("dialogue_mode", "per_host") == "per_host":
+        # 6 Dec 2026: multi-speaker takes mixed up the hosts in 3 of 4 tries. Default: one single take PER HOST (that host's
+        # lines in order, same brief), split at its pauses; build.py then plays the lines in script order, so every line
+        # is in the right voice by construction.
+        for k, v in cfg["speakers"].items():
+            sub = {kk: vv for kk, vv in cfg.items() if kk != "speakers"}
+            sub["voice"] = v; sub["lines"] = [l for l in cfg["lines"] if l.get("speaker") == k]
+            sub["direction"] = (cfg.get("direction") or "") + " These are this host's lines from a two-host chat; deliver each as a reply in that conversation."
+            single_take(sub, out, key)
+            (out / "take.wav").rename(out / f"take_{k}.wav") if (out / "take.wav").exists() else None
+    else:
+        single_take(cfg, out, key)
 
 for ln in cfg["lines"]:
     if (out / f"{ln['id']}.wav").exists(): print(ln["id"], "kept (existing clip)", flush=True); continue
@@ -93,7 +104,7 @@ for ln in cfg["lines"]:
       if rnd: time.sleep(35)
       for m in MODELS:
           vname = ln.get("voice") or (cfg.get("speakers") or {}).get(ln.get("speaker")) or cfg["voice"]
-          if cfg.get("persona", True):   # same director's brief as single takes, for this line's host (6 Dec 2026)
+          if cfg.get("persona_per_line"):   # long briefs leaked into a per-line take on 6 Dec; opt-in only
               CAST = {"Sulafat": "Jhanvi, female host, warm and heartfelt", "Aoede": "Riya, female host, bright and breezy",
                       "Charon": "Kavan, male host, calm and authoritative"}
               brief = pathlib.Path(__file__).with_name("persona.md").read_text().replace("{HOSTS}", f"This line's host: {CAST.get(vname, vname)}.").replace(
