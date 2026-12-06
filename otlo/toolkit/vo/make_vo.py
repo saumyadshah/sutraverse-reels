@@ -36,7 +36,8 @@ def single_take(cfg, out, key):
         speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": name[k], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for k, v in spk.items()]}}
     else:
         speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cfg["voice"]}}}
-    models = cfg.get("models") or ["gemini-2.5-pro-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+    models = cfg.get("models") or (["gemini-2.5-pro-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]   # 3.8 flash reads the brief aloud (6 Dec)
+                                   if cfg.get("persona", True) else ["gemini-2.5-pro-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"])
     for rnd in range(5):
         for m in models:
             body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech}}
@@ -63,6 +64,9 @@ def single_take(cfg, out, key):
                     i = j
                 else: i += 1
             tot = len(pcm) / rate
+            chars = sum(len(l["gu"]) for l in lines)
+            if tot > chars / 7.0 + 3:   # far slower than any natural read (≈10-14 chars/s): the brief was read aloud, take again
+                print("TAKE TOO LONG (instruction leak?)", m, round(tot, 1), "s for", chars, "chars", flush=True); continue
             sys.path.insert(0, str(pathlib.Path(__file__).parent)); import splitter
             cuts = splitter.cuts(pcm, rate, lines, gaps) or []
             if spk:   # dialogue: each line must sound like its host, otherwise the model mixed speakers: take again
