@@ -1,0 +1,114 @@
+{
+ "speakers": {
+  "A": "Aoede",
+  "B": "Charon"
+ },
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "Useful news, told as a quick chat. Kavan (B) brings the facts calmly and clearly; Riya (A) reacts like a real person whose family has wedding travel planned: surprised, then practical. Brisk, warm, never alarmist. The last line is a smiling nudge to share.",
+ "music": {
+  "track": "otlo-explainer"
+ },
+ "images": [
+  {
+   "id": "logo",
+   "source": "wiki_logo",
+   "page": "SpiceJet"
+  },
+  {
+   "id": "plane",
+   "source": "commons",
+   "query": "SpiceJet Boeing 737 aircraft",
+   "min_width": 1200
+  },
+  {
+   "id": "plane",
+   "source": "commons",
+   "query": "SpiceJet aircraft airport",
+   "min_width": 1200
+  },
+  {
+   "id": "airport",
+   "source": "commons",
+   "query": "Sardar Vallabhbhai Patel International Airport Ahmedabad terminal",
+   "min_width": 1200
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "B",
+   "gu": "પાંચથી દસ ડિસેમ્બર: સ્પાઇસજેટની એક પણ શેડ્યૂલ ફ્લાઇટ નહીં!",
+   "en": [
+    "5 to 10 December:",
+    "not one scheduled SpiceJet flight!"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "A",
+   "gu": "અરે! ને આ તો લગ્નની સિઝન છે!",
+   "en": [
+    "What? It's wedding season!"
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "B",
+   "gu": "હા. ત્રણ ડિસેમ્બરે તો આખા દેશમાં એની એક પણ શેડ્યૂલ ફ્લાઇટ ઊડી જ નહીં.",
+   "en": [
+    "On 3 December, not one scheduled",
+    "SpiceJet flight took off in India."
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "A",
+   "gu": "તો પાછી ક્યારે શરૂ થશે?",
+   "en": [
+    "So when does it restart?"
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "B",
+   "gu": "કંપની કહે છે: અગિયાર ડિસેમ્બરથી, નવા ટાઇમટેબલ સાથે. ત્યાં સુધી ફક્ત ચાર્ટર.",
+   "en": [
+    "The airline says: 11 December,",
+    "new timetable. Till then, charters only."
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "A",
+   "gu": "ને જેની ફ્લાઇટ કેન્સલ થઈ, એણે શું કરવું?",
+   "en": [
+    "And if your flight",
+    "got cancelled?"
+   ]
+  },
+  {
+   "id": "s7",
+   "speaker": "B",
+   "gu": "ડીજીસીએનો નિયમ: બીજી ફ્લાઇટ કે પૂરું રિફંડ. પસંદગી તમારી.",
+   "en": [
+    "DGCA rule: another flight",
+    "or a full refund. Your choice."
+   ]
+  },
+  {
+   "id": "s8",
+   "speaker": "A",
+   "gu": "તો આ વીડિયો એને મોકલો, જેણે લગ્નની ટિકિટ બુક કરી છે!",
+   "en": [
+    "Send this to whoever",
+    "booked the wedding tickets!"
+   ]
+  }
+ ],
+ "thumb": {
+  "gu": "6 દિવસ, 0 ફ્લાઇટ"
+ }
+}
