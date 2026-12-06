@@ -1,0 +1,23 @@
+[
+ {
+  "id": "logo",
+  "title": "Official artwork",
+  "author": "",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://en.wikipedia.org/wiki/SpiceJet"
+ },
+ {
+  "id": "plane",
+  "title": "File:VT-SYT SpiceJet Boeing 737-700 VGHS.jpg",
+  "author": "Md Shaifuzzaman Ayon",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:VT-SYT_SpiceJet_Boeing_737-700_VGHS.jpg"
+ },
+ {
+  "id": "airport",
+  "title": "File:SVPI Airport, Ahmedabad.jpg",
+  "author": "Rupturestriker",
+  "licence": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SVPI_Airport,_Ahmedabad.jpg"
+ }
+]
