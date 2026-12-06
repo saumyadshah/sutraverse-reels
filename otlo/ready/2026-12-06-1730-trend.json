@@ -1,0 +1,22 @@
+{
+ "dir": "otlo/work/2026-12-06-trend-spicejet",
+ "time": "2026-12-06T17:30+05:30",
+ "caption_file": "otlo/work/2026-12-06-trend-spicejet/caption.txt",
+ "proposal_id": "P1205P-1 (rebuilt; Saumya asked in chat 14:15 for a post today)",
+ "title": "OTLO Trend · dialogue Riya + Kavan: SpiceJet, 6 days 0 flights, your refund rights",
+ "quality_bar": {
+  "studio_v2": true,
+  "voice": "dialogue: Riya (Aoede) + Kavan (Charon), one take per host",
+  "music": "otlo-explainer",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 36.6,
+  "lufs": -13.9
+ },
+ "review": [
+  "Weakest 1: the departure board shows the 2 Dec Dubai cancellations (the reported ones), not the 5–10 Dec pause itself; labelled on screen with the date and source.",
+  "Weakest 2: refunds for this pause were not announced; the Reel states the DGCA rule, not a promise, and the caption says so.",
+  "Weakest 3: three voice attempts were rejected (mixed speakers, rushed pace, brief read aloud); final = one natural take per host. Pipeline fixed for all future dialogues."
+ ]
+}
