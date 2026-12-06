@@ -320,8 +320,9 @@ def subs(d, T, S):
                 else: cur = (cur+' '+word).strip()
             if cur: ch.append(cur)
         tot = sum(len(x) for x in ch) or 1; t = s0
+        tag = '{\\c&H17A3E8&}' if (S.get('speakers') and ln.get('speaker') == 'B') else ''   # dialogue: host B in haldi
         for x in ch:
-            dd = (s1-s0)*len(x)/tot; ev.append([t, t+dd, x.replace('\n', ' ')]); t += dd
+            dd = (s1-s0)*len(x)/tot; ev.append([t, t+dd, tag + x.replace('\n', ' ')]); t += dd
     for a, b in zip(ev, ev[1:]): a[1] = min(a[1], b[0]-.03)
     hdr = """[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding

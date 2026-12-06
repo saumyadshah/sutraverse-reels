@@ -11,18 +11,35 @@ def single_take(cfg, out, key):
     """Brand standard: the whole script as ONE take (one model, one voice, one performance), then cut into lines at
     the pauses nearest each line's expected position, so tone and timbre never jump between lines."""
     import numpy as np
-    lines = cfg["lines"]; text = "\n\n".join(l["gu"] for l in lines)
-    # 6 Dec 2026: the take is performed from a director's brief (persona.md + this Reel's direction), in Google's
-    # recommended audio-profile / scene / director's-notes / transcript structure. Before this, single takes got no direction.
+    lines = cfg["lines"]
+    # 6 Dec 2026: OTLO voice cast (Saumya). Hosts by tone; a dialogue Reel uses two hosts in ONE multi-speaker take.
+    CAST = {"Sulafat": ("Jhanvi", "female host, warm and heartfelt: culture, heritage, festivals, emotional and nostalgic stories"),
+            "Aoede": ("Riya", "female host, bright and breezy: city guides, food, entertainment buzz, playful and trending topics"),
+            "Charon": ("Kavan", "male host, calm and authoritative: news explainers, numbers and box office, civic and serious topics")}
+    spk = cfg.get("speakers")            # e.g. {"A": "Aoede", "B": "Charon"}; each line then has "speaker": "A" | "B"
+    if spk:
+        name = {k: CAST.get(v, (k, ""))[0] for k, v in spk.items()}
+        text = "\n".join(f"{name[l['speaker']]}: {l['gu']}" for l in lines)
+        hosts = "\n".join(f"- {CAST[v][0]} ({v}): {CAST[v][1]}" for v in spk.values() if v in CAST)
+        scene = "Two hosts chat with each other in front of friends: quick, natural back-and-forth, they react to each other, tease a little, and finish each other's point."
+    else:
+        text = "\n\n".join(l["gu"] for l in lines)
+        v = cfg["voice"]; hosts = f"This episode's host: {CAST[v][0]} ({v}), {CAST[v][1]}." if v in CAST else ""
+        scene = "The host is telling friends something she or he just found out and can't wait to share."
+    # performed from a director's brief (persona.md + this Reel's direction), in Google's recommended
+    # audio-profile / scene / director's-notes / transcript structure. Before 6 Dec, single takes got no direction.
     if cfg.get("persona", True):
-        brief = (pathlib.Path(__file__).with_name("persona.md").read_text() + "\n" +
+        brief = (pathlib.Path(__file__).with_name("persona.md").read_text().replace("{HOSTS}", hosts).replace("{SCENE}", scene) + "\n" +
                  ("## THIS EPISODE\n" + cfg["direction"] + "\n" if cfg.get("direction") else ""))
-        text = brief + "\n#### TRANSCRIPT (read only this, in Gujarati)\n" + text
+        text = brief + "\n#### TRANSCRIPT (read only this, in Gujarati" + (", each speaker in their own voice" if spk else "") + ")\n" + text
+    if spk:
+        speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": name[k], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for k, v in spk.items()]}}
+    else:
+        speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cfg["voice"]}}}
     models = cfg.get("models") or ["gemini-2.5-pro-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
     for rnd in range(5):
         for m in models:
-            body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"],
-                    "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cfg["voice"]}}}}}
+            body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech}}
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                               headers={"x-goog-api-key": key, "Content-Type": "application/json"}, json=body, timeout=300)
             print("take", rnd, m, r.status_code, flush=True)

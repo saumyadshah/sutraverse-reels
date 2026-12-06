@@ -1,0 +1,46 @@
+{
+ "speakers": {
+  "A": "Aoede",
+  "B": "Charon"
+ },
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "direction": "Friday ni Film teaser: Riya is excited about the new release, Kavan is the numbers guy who adds the twist. Playful, quick back-and-forth, then a fun question to the audience.",
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "A",
+   "gu": "કવન, આ શુક્રવારે અંબા આવે છે, ખબર છે?",
+   "en": [
+    "Kavan, Amba releases this Friday!"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "B",
+   "gu": "હા રિયા, ને યાદ છે? લાલો પહેલા દિવસે ફક્ત બે લાખ લાવી હતી.",
+   "en": [
+    "And remember? Laalo made",
+    "just ₹2 lakh on day one."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "A",
+   "gu": "ને પછી? સો કરોડ પાર!",
+   "en": [
+    "And then? Past ₹100 crore!"
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "B",
+   "gu": "તો તમે કહો: અંબાનો પહેલો દિવસ, કેટલો?",
+   "en": [
+    "So you tell us:",
+    "Amba's day one, how much?"
+   ]
+  }
+ ]
+}
