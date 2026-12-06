@@ -1,0 +1,132 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v2 · City · Riya (Aoede) · "Ahmedabad Metro: 32 of 32" · 7 Dec 2026 (Sabarmati Railway Station metro opened 28 Nov) -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+.strip{position:absolute;z-index:10;left:96px;top:1190px;width:800px;height:40px}
+.strip .d{position:absolute;top:10px;width:16px;height:16px;border-radius:50%;background:var(--ivory);opacity:.9}
+.strip .d.last{width:30px;height:30px;top:3px;margin-left:-7px;background:var(--accent);box-shadow:0 0 0 0 rgba(43,179,166,.6)}
+.slab{position:absolute;z-index:10;left:96px;top:1135px;font:700 24px 'Fira Sans',sans-serif;letter-spacing:5px;color:var(--ivory)}
+.slab b{color:var(--accent)}
+.map{position:absolute;z-index:6;left:0;top:0;width:1080px;height:1920px}
+.map text{font:700 22px 'Fira Sans',sans-serif;letter-spacing:3px;fill:#A79F8F}
+.map text.hi{font:800 40px 'Anek Gujarati',sans-serif;letter-spacing:0;fill:#F4EAD7}
+.map text.hien{font:700 20px 'Fira Sans',sans-serif;letter-spacing:4px;fill:#2BB3A6}
+.clock{position:absolute;z-index:10;left:80px;top:560px;font:900 300px/0.9 'Fraunces',serif;letter-spacing:-8px;color:var(--accent);text-shadow:0 4px 28px rgba(0,0,0,.55)}
+.clock small{font:800 64px 'Fira Sans',sans-serif;letter-spacing:2px;margin-left:12px;color:var(--ivory)}
+.tt{position:absolute;z-index:10;left:96px;width:760px;top:900px;display:flex;flex-direction:column;gap:14px}
+.tt .r{display:flex;justify-content:space-between;align-items:center;background:rgba(14,13,18,.86);border-left:8px solid var(--accent);border-radius:8px;padding:16px 26px 12px;font:800 46px/1 'Anek Gujarati',sans-serif;color:var(--ivory)}
+.tt .r span{font:800 46px 'Fira Sans',sans-serif;color:var(--accent)}
+.tt .r.first{background:var(--accent);color:var(--ink)}.tt .r.first span{color:var(--ink)}
+</style></head>
+<body class="studio" data-series="city"><div id="stage">
+
+<!-- S1 HOOK: the last station -->
+<div class="scene" data-s="0" data-e="4.8">
+ <div class="st-photo" data-kb="in"><img src="img/train.jpg" onerror="this.onerror=null;this.src='img/train2.jpg'"></div>
+ <div class="st-shade-top" style="height:820px"></div><div class="st-shade-bot" style="height:900px"></div>
+ <div class="st-kick"><span class="tag">મેટ્રો</span>AHMEDABAD METRO · PHASE 1</div>
+ <div class="st-head"><span class="ln">છેલ્લું સ્ટેશન,</span><span class="ln"><em>ખુલી ગયું!</em></span></div>
+ <div class="slab" data-at="0.6">STATIONS OPEN: <b><span data-count="32" data-from="31" data-at="2.3" data-dur="0.3">31</span> / 32</b></div>
+ <div class="strip" id="strip"></div>
+ <div class="st-credit" id="cr-train" style="left:96px;top:1290px">Photo: Wikimedia Commons (credit in caption)</div>
+</div>
+
+<!-- S2 Sabarmati, since 28 Nov -->
+<div class="scene" data-s="4.8" data-e="10">
+ <div class="st-photo" data-kb="left"><img src="img/station.jpg" onerror="this.onerror=null;this.src='img/platform.jpg'"></div>
+ <div class="st-shade-top" style="height:860px"></div><div class="st-shade-bot" style="height:760px"></div>
+ <div class="st-kick"><span class="tag">૨૮ નવેમ્બર</span>SINCE 28 NOV 2026</div>
+ <div class="st-head md"><span class="ln">સાબરમતી</span><span class="ln"><em>રેલવે સ્ટેશન</em></span></div>
+ <div class="st-date" data-at="6.6" style="left:96px;top:600px">METRO STOP NO. 32 · NORTH–SOUTH LINE</div>
+ <div class="st-lower" data-at="7.4" style="top:1120px"><span class="n">હવે મેટ્રો અહીં ઊભી રહે છે</span><span class="r">Metro ⇄ Indian Railways</span></div>
+ <div class="st-step" data-at="7.8" style="left:96px;top:1240px"><b></b><i></i></div>
+</div>
+
+<!-- S3 Phase 1 complete: the network -->
+<div class="scene" data-s="10" data-e="15.4">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">ફેઝ ૧</span>THE NETWORK · 2 LINES</div>
+ <div class="st-head md"><span class="ln">ફેઝ ૧ <em>પૂરો</em></span></div>
+ <svg class="map" viewBox="0 0 1080 1920" id="map">
+  <path id="ns" d="M470 560 L470 1220" fill="none" stroke="#2BB3A6" stroke-width="12" stroke-linecap="round"/>
+  <path id="ew" d="M120 937 L880 937" fill="none" stroke="#F4EAD7" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+  <g id="dots"></g>
+  <text x="490" y="552">MOTERA</text>
+  <text x="490" y="1250">APMC</text>
+  <text x="120" y="900">THALTEJ GAM</text>
+  <text x="880" y="985" text-anchor="end">VASTRAL GAM</text>
+  <g id="sab"><circle cx="470" cy="701" r="26" fill="none" stroke="#2BB3A6" stroke-width="6"/>
+   <text class="hi" x="512" y="712">સાબરમતી</text><text class="hien" x="512" y="742">STATION 32</text></g>
+ </svg>
+ <div class="st-chips" data-at="12.4" data-stagger="0.5" style="top:1270px"><span class="st-chip on"><span data-count="32" data-at="12.4" data-dur="0.8">0</span>/32 સ્ટેશન</span><span class="st-chip">40 કિમી</span></div>
+ <div class="st-credit" style="left:96px;top:1235px;opacity:0">.</div>
+</div>
+
+<!-- S4 re-hook: the early train -->
+<div class="scene" data-s="15.4" data-e="21" data-trans="cut">
+ <div class="st-photo" data-kb="right"><img src="img/platform.jpg" onerror="this.onerror=null;this.src='img/station.jpg'"></div>
+ <div class="st-shade-all" style="background:rgba(14,13,18,.68)"></div>
+ <div class="st-kick"><span class="tag">સમય</span>FIRST TRAINS FROM SABARMATI</div>
+ <div class="st-head md"><span class="ln">વહેલી <em>ટ્રેન?</em></span></div>
+ <div class="clock st-fade" data-at="17.6">6:27<small>AM</small></div>
+ <div class="tt" data-at="18.6" id="tt">
+  <div class="r first">→ APMC <span>6:27</span></div>
+  <div class="r">→ મહાત્મા મંદિર <span>6:45</span></div>
+  <div class="r">→ GIFT સિટી <span>7:11</span></div>
+ </div>
+ <div class="st-credit" style="left:96px;top:1300px">GMRC timetable, as reported 27 Nov 2026</div>
+</div>
+
+<!-- S5 bullet train next door -->
+<div class="scene" data-s="21" data-e="25.2">
+ <div class="st-photo" data-kb="up"><img src="img/hub.jpg" onerror="this.onerror=null;this.src='img/hub2.jpg'"></div>
+ <div class="st-shade-top" style="height:880px"></div><div class="st-shade-bot" style="height:700px"></div>
+ <div class="st-kick"><span class="tag">બાજુમાં</span>RIGHT NEXT DOOR</div>
+ <div class="st-serif" style="top:330px">ને બાજુમાં જ,<br><em>બુલેટ ટ્રેન</em><br>સ્ટેશન!</div>
+ <div class="st-chips" data-at="23.2" style="top:1130px"><span class="st-chip on">નિર્માણ ચાલુ</span><span class="st-chip">MUMBAI ⇄ AHMEDABAD</span></div>
+ <div class="st-credit" id="cr-hub" style="left:96px;top:1290px">Photo: Wikimedia Commons (credit in caption)</div>
+</div>
+
+<!-- S6 payoff + save/share + ident -->
+<div class="scene st-end" data-s="25.2" data-e="31" data-ident-at="28.4" data-cue-at="28.8">
+ <div class="st-photo" data-kb="in"><img src="img/train2.jpg" onerror="this.onerror=null;this.src='img/train.jpg'"></div><div class="st-shade-all" style="background:rgba(14,13,18,.74)"></div>
+ <div class="st-head"><span class="ln"><em>સેવ</em> કરો!</span></div>
+ <div class="st-en" data-at="26.0" style="top:520px;font-size:36px;color:var(--ivory)">Send it to the friend who's <b style="color:var(--accent)">always catching a train</b> 🚆</div>
+</div>
+
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script>gsap.registerPlugin(DrawSVGPlugin);
+// S1 strip: 32 stations, the 32nd lights up
+const strip = document.getElementById('strip');
+for (let i = 0; i < 32; i++) strip.insertAdjacentHTML('beforeend', `<i class="d${i === 31 ? ' last' : ''}" style="left:${i * 25}px"></i>`);
+// S3 schematic: N–S 15 stations (Motera → APMC), E–W 17 stations (Thaltej Gam → Vastral Gam), interchange at Old High Court
+const g = document.getElementById('dots'), NS = [], EW = [];
+for (let i = 0; i < 15; i++) NS.push([470, 560 + i * (660 / 14)]);
+for (let i = 0; i < 17; i++) EW.push([i <= 7 ? 120 + i * 50 : 470 + (i - 7) * (410 / 9), 937]);
+const dot = (x, y, c) => { g.insertAdjacentHTML('beforeend', `<circle class="dt" cx="${x}" cy="${y}" r="11" fill="#0E0D12" stroke="${c}" stroke-width="6"/>`); };
+NS.forEach(([x, y], i) => { if (i !== 3) dot(x, y, '#2BB3A6'); });
+EW.forEach(([x, y], i) => { if (i !== 7) dot(x, y, '#F4EAD7'); });
+g.insertAdjacentHTML('beforeend', '<circle cx="470" cy="937" r="17" fill="#F4EAD7" stroke="#2BB3A6" stroke-width="6" class="dt"/>');
+g.insertAdjacentHTML('beforeend', '<circle id="sabdot" cx="470" cy="701" r="14" fill="#2BB3A6"/>');
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  tl.fromTo('#strip .d:not(.last)', {scale: 0, opacity: 0}, {scale: 1, opacity: .9, duration: .25, stagger: .03, ease: 'back.out(2)'}, 0.15);
+  tl.fromTo('#strip .last', {scale: 0, opacity: 0}, {scale: 1.25, opacity: 1, duration: .35, ease: 'back.out(3)'}, 2.3);
+  tl.to('#strip .last', {scale: 1, boxShadow: '0 0 0 22px rgba(43,179,166,0)', duration: .9, ease: 'power2.out'}, 2.65);
+  tl.fromTo('#ew', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, 10.3);
+  tl.fromTo('#ns', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, 10.7);
+  tl.fromTo('#map .dt', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .2, stagger: .025, ease: 'back.out(2)'}, 11.0);
+  tl.fromTo('#map text:not(.hi):not(.hien)', {opacity: 0}, {opacity: 1, duration: .4}, 11.4);
+  tl.fromTo('#sabdot', {scale: 0, transformOrigin: '50% 50%'}, {scale: 1.4, duration: .35, ease: 'back.out(3)'}, 12.0);
+  tl.to('#sabdot', {scale: 1, duration: .4}, 12.35);
+  tl.fromTo('#sab', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out'}, 12.1);
+  tl.fromTo('#sab circle', {scale: .6, transformOrigin: '470px 701px'}, {scale: 1.25, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: 1}, 12.4);
+  tl.fromTo('#tt .r', {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: .4, stagger: .35, ease: 'power3.out'}, 18.6);
+});</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+</body></html>

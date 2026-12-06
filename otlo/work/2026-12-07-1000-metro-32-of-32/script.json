@@ -4,24 +4,157 @@
  "persona": true,
  "studio": true,
  "direction": "Riya, bright and breezy city host sharing good news with a friend on the otla. Hook: happy surprise ('finally!'). Clear and steady on the date and the numbers. A curious, playful lift on the early-train question. Excited on the bullet-train reveal. A smiling, friendly nudge to save and share at the end. Relaxed conversational pace, about ten characters a second, a short natural pause between sentences.",
- "music": {"track": "otlo-city"},
+ "music": {
+  "track": "otlo-city"
+ },
  "images": [
-  {"id": "logo", "source": "wiki_logo", "page": "Ahmedabad Metro"},
-  {"id": "train", "source": "commons", "query": "Ahmedabad Metro train", "min_width": 1200},
-  {"id": "train2", "source": "commons", "query": "Ahmedabad Metro rake elevated", "min_width": 1200},
-  {"id": "station", "source": "commons", "query": "Ahmedabad Metro station", "min_width": 1200},
-  {"id": "platform", "source": "commons", "query": "Ahmedabad Metro platform", "min_width": 1200},
-  {"id": "hub", "source": "commons", "query": "Sabarmati multimodal hub bullet train station", "min_width": 1000},
-  {"id": "hub2", "source": "commons", "query": "Sabarmati high speed rail station Ahmedabad", "min_width": 1000},
-  {"id": "rail", "source": "commons", "query": "Sabarmati Junction railway station", "min_width": 1000}
+  {
+   "id": "logo",
+   "source": "wiki_logo",
+   "page": "Gujarat Metro Rail Corporation"
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "Ahmedabad Metro train",
+   "min_width": 800
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "Ahmedabad metro rail",
+   "min_width": 800
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "Gujarat Metro train",
+   "min_width": 800
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "Ahmedabad Metro",
+   "min_width": 800
+  },
+  {
+   "id": "train2",
+   "source": "commons",
+   "query": "Ahmedabad metro coach",
+   "min_width": 800
+  },
+  {
+   "id": "train2",
+   "source": "commons",
+   "query": "Ahmedabad Metro Thaltej",
+   "min_width": 800
+  },
+  {
+   "id": "train2",
+   "source": "commons",
+   "query": "Ahmedabad Metro viaduct",
+   "min_width": 800
+  },
+  {
+   "id": "station",
+   "source": "commons",
+   "query": "Ahmedabad Metro station",
+   "min_width": 1200
+  },
+  {
+   "id": "platform",
+   "source": "commons",
+   "query": "Ahmedabad Metro platform",
+   "min_width": 1200
+  },
+  {
+   "id": "rail",
+   "source": "commons",
+   "query": "Sabarmati Junction railway station",
+   "min_width": 1000
+  },
+  {
+   "id": "hub",
+   "source": "commons",
+   "query": "Sabarmati multimodal",
+   "min_width": 800
+  },
+  {
+   "id": "hub",
+   "source": "commons",
+   "query": "Mumbai Ahmedabad high speed rail Sabarmati",
+   "min_width": 800
+  },
+  {
+   "id": "hub",
+   "source": "commons",
+   "query": "Mumbai Ahmedabad bullet train station construction",
+   "min_width": 800
+  },
+  {
+   "id": "hub",
+   "source": "og",
+   "url": "https://nhsrcl.in/en/project/sabarmatihub",
+   "credit": "Sabarmati Multimodal Transport Hub: NHSRCL, official"
+  },
+  {
+   "id": "hub2",
+   "source": "og",
+   "url": "https://housing.com/news/bullet-train-station-at-sabarmati-multimodal-transport-hub-unveiled/",
+   "credit": "housing.com"
+  }
  ],
  "lines": [
-  {"id": "s1", "gu": "અમદાવાદ મેટ્રોનું છેલ્લું ખૂટતું સ્ટેશન, આખરે ખુલી ગયું!", "en": ["Ahmedabad Metro's last missing station", "is finally open!"]},
-  {"id": "s2", "gu": "અઠ્ઠાવીસ નવેમ્બરથી, મેટ્રો સાબરમતી રેલવે સ્ટેશને ઊભી રહે છે.", "en": ["Since 28 November, the metro stops", "at Sabarmati Railway Station."]},
-  {"id": "s3", "gu": "એટલે ફેઝ વન પૂરો: બત્રીસમાંથી બત્રીસ સ્ટેશન, ચાલીસ કિલોમીટર.", "en": ["So Phase 1 is complete:", "32 of 32 stations, 40 km."]},
-  {"id": "s4", "gu": "વહેલી ટ્રેન પકડવી છે? અહીંથી પહેલી મેટ્રો, સવારે છ ને સત્તાવીસે.", "en": ["Catching an early train?", "The first metro from here leaves at 6:27 am."]},
-  {"id": "s5", "gu": "ને બાજુમાં જ બની રહ્યું છે, બુલેટ ટ્રેનનું સ્ટેશન!", "en": ["And right next door,", "the bullet-train terminal is coming up!"]},
-  {"id": "s6", "gu": "સેવ કરો, ને રોજ ટ્રેન પકડતા દોસ્તને મોકલો!", "en": ["Save this, and send it to the friend", "who's always catching a train!"]}
+  {
+   "id": "s1",
+   "gu": "અમદાવાદ મેટ્રોનું છેલ્લું ખૂટતું સ્ટેશન, આખરે ખુલી ગયું!",
+   "en": [
+    "Ahmedabad Metro's last missing station",
+    "is finally open!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અઠ્ઠાવીસ નવેમ્બરથી, મેટ્રો સાબરમતી રેલવે સ્ટેશને ઊભી રહે છે.",
+   "en": [
+    "Since 28 November, the metro stops",
+    "at Sabarmati Railway Station."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "એટલે ફેઝ વન પૂરો: બત્રીસમાંથી બત્રીસ સ્ટેશન, ચાલીસ કિલોમીટર.",
+   "en": [
+    "So Phase 1 is complete:",
+    "32 of 32 stations, 40 km."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "વહેલી ટ્રેન પકડવી છે? અહીંથી પહેલી મેટ્રો, સવારે છ ને સત્તાવીસે.",
+   "en": [
+    "Catching an early train?",
+    "The first metro from here leaves at 6:27 am."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને બાજુમાં જ બની રહ્યું છે, બુલેટ ટ્રેનનું સ્ટેશન!",
+   "en": [
+    "And right next door,",
+    "the bullet-train terminal is coming up!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "સેવ કરો, ને રોજ ટ્રેન પકડતા દોસ્તને મોકલો!",
+   "en": [
+    "Save this, and send it to the friend",
+    "who's always catching a train!"
+   ]
+  }
  ],
- "thumb": {"gu": "૩૨માંથી ૩૨"}
+ "thumb": {
+  "gu": "૩૨માંથી ૩૨"
+ }
 }
