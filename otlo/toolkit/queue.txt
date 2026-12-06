@@ -3,3 +3,4 @@ otlo/work/_casting/aoede assets
 otlo/work/_casting/achernar assets
 otlo/work/_casting/charon assets
 otlo/work/_library/music music
+otlo/work/2026-12-06-1930-garba-circle assets

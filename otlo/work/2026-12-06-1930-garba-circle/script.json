@@ -1,0 +1,111 @@
+{
+ "voice": "Sulafat",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "A proud, warm cultural moment on the anniversary. Hook: playful surprise ('it's actually a clay pot!'). Tender and glowing on the lamp. Rising excitement on the whirl. Quiet pride on UNESCO. Heartfelt on 'everyone is equal'. A smiling, celebratory close.",
+ "music": {
+  "track": "otlo-garba"
+ },
+ "images": [
+  {
+   "id": "pot",
+   "source": "commons",
+   "query": "Garbo earthen pot lamp Navratri",
+   "min_width": 900
+  },
+  {
+   "id": "pot",
+   "source": "commons",
+   "query": "Garba pot with diya",
+   "min_width": 900
+  },
+  {
+   "id": "pot",
+   "source": "commons",
+   "query": "Garbi pot Gujarat Navratri",
+   "min_width": 800
+  },
+  {
+   "id": "dancers",
+   "source": "commons",
+   "query": "Garba dancers chaniya choli Gujarat",
+   "min_width": 1200
+  },
+  {
+   "id": "dancers",
+   "source": "commons",
+   "query": "Navratri garba women dancing Ahmedabad",
+   "min_width": 1200
+  },
+  {
+   "id": "unesco",
+   "source": "wiki_logo",
+   "page": "UNESCO"
+  },
+  {
+   "id": "ich",
+   "source": "wiki_logo",
+   "page": "Intangible cultural heritage"
+  },
+  {
+   "id": "kasane",
+   "source": "commons",
+   "query": "Kasane Botswana Chobe river",
+   "min_width": 1200
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "તમે જેને ગરબા કહો છો... એ ખરેખર તો એક માટલું છે!",
+   "en": [
+    "What you call garba…",
+    "is actually a clay pot!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગરબો, એટલે ગર્ભ દીપ: કાણાંવાળું માટલું, ને અંદર ઝગમગતો દીવો.",
+   "en": [
+    "Garbo means 'garbha deep':",
+    "a perforated pot, a lamp glowing inside."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "એની ફરતે આપણે ગોળ ફરીએ: ધીમી શરૂઆત, ને પછી ગોળ-ગોળ ઝડપ!",
+   "en": [
+    "We circle it, counter-clockwise:",
+    "slow at first, then a whirl!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "છ ડિસેમ્બર, 2023. બોત્સ્વાનામાં યુનેસ્કોએ ગરબાને માનવતાનો અમૂર્ત વારસો જાહેર કર્યો: ભારતનો પંદરમો.",
+   "en": [
+    "6 Dec 2023, Botswana: UNESCO inscribes Garba,",
+    "India's 15th intangible heritage."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "કારણ? આ વર્તુળમાં સૌ સરખા: દરેક ધર્મ, દરેક વર્ગ, સ્ત્રી હોય કે પુરુષ.",
+   "en": [
+    "Why? In this circle, everyone is equal:",
+    "every faith, every class, every gender."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આજે ત્રણ વર્ષ પૂરા! તમારા ગરબા ગ્રુપને આ મોકલો.",
+   "en": [
+    "Three years today!",
+    "Send this to your garba group."
+   ]
+  }
+ ],
+ "thumb": {
+  "gu": "ગરબો = માટલું?"
+ }
+}
