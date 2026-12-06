@@ -22,7 +22,7 @@ Every Reel is built on the studio system. Read `otlo/toolkit/STUDIO.md` in full 
   `runtime/studio.js` after otlo.js; build scenes only from the `st-*` components (kicker, head, serif, num, photo with
   data-kb, frame, cut, logo, chips, date, step, lower, credit) and end with `.scene.st-end` (ident + cue + sonic logo).
   Reference build: `otlo/work/2026-12-06-1930-garba-circle`.
-- `script.json`: `"studio": true, "persona": true, "single_take": true, "voice": "<the OTLO voice in STUDIO.md>",
+- `script.json`: `"studio": true, "persona": true, "single_take": true, "voice": "<Sulafat|Aoede|Charon per the plan>" (or "speakers" for a dialogue Reel),
   "music": {"track": "otlo-culture|otlo-garba|otlo-cinema|otlo-city|otlo-explainer"}`, a `direction` for the episode's
   emotional arc. Script in spoken Amdavadi Gujarati, ~10 chars/s.
 - The **ready gate** (STUDIO.md §7) must be all yes, with the critical `"review"` written into the ready file.

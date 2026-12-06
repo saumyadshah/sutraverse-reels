@@ -48,9 +48,16 @@ Where Gujarati Instagram today means cluttered TV-news reels or personality come
 - **Rhythm:** something meaningful changes every 2–3 s; each scene matches one spoken sentence.
 
 ## 5. Sound
-- **Voice:** one recognisable host, "Otlo" (`vo/persona.md`), single take, performed from the director's brief.
-  Gemini voice chosen by Saumya from the casting (`otlo/work/_casting/`), then fixed for every Reel. The broadcast chain
-  in build.py (warmth, presence, de-ess, compression, a touch of room) runs on every studio Reel.
+- **Voice cast (Saumya, 6 Dec 2026):** three recognisable OTLO hosts, picked by the story's tone, performed from
+  `vo/persona.md` in one single take, then run through the broadcast chain in build.py:
+  - **Jhanvi = Sulafat** (female): warm and heartfelt. Culture, heritage, festivals, emotional and nostalgic stories.
+  - **Riya = Aoede** (female): bright and breezy. City guides, food, entertainment buzz, playful and trending topics.
+  - **Kavan = Charon** (male): calm and authoritative. News explainers, numbers and box office, civic and serious topics.
+  - **Dialogue Reels:** two hosts in ONE multi-speaker take: `"speakers": {"A": "Aoede", "B": "Charon"}` and
+    `"speaker": "A"|"B"` on every line (4–8 short lines, natural back-and-forth: one asks or reacts, the other
+    reveals). Subtitles colour host B in haldi. Use dialogues for Q&A explainers (Ae Kem?), Friday ni Film debates and
+    guess-the-number games. Aim for a mix every week: female-host, male-host and 2–3 dialogue Reels.
+  - The weekly plan assigns a voice to every Reel; never use a voice outside this cast.
 - **Music:** library beds only (`otlo/work/_library/music/`, original Lyria tracks), chosen per series and mood:
   culture/garba, cinema, city, explainer. The music ducks under the voice and swells on reveals.
 - **Sound design:** whoosh on the step wipe, paper on cards, thump on numbers/logos, pop on chips, the OTLO sonic logo
@@ -68,7 +75,7 @@ Where Gujarati Instagram today means cluttered TV-news reels or personality come
 2. Is the story clear with the sound off, and does the first frame make you stop?
 3. Is every frame on the studio system (stage, accent, kicker, step, ident), with no hand-rolled look?
 4. Is every visual authentic or a real illustration, with credits in the caption?
-5. Does the voice sound like the OTLO host (warm, natural Gujarati, expressive), with no robotic line?
+5. Is the voice the right OTLO host for the tone (Jhanvi / Riya / Kavan, or a dialogue), warm, natural Gujarati, with no robotic line?
 6. QA zero warnings; `text_inventory.txt` proofread; `previews.jpg` checked (full screen, feed 4:5, grid 3:4).
 7. A critical review written into the ready file under `"review"`: the 3 weakest moments, and what was done about them.
 If any answer is no, fix it or replace the topic. Never ship below this bar to fill a slot.

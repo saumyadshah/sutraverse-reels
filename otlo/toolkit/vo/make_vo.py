@@ -62,13 +62,14 @@ def single_take(cfg, out, key):
                     if j - i >= 8: gaps.append(((i + j) / 2 * 0.02, (j - i) * 0.02))
                     i = j
                 else: i += 1
-            tot = len(pcm) / rate; L = [len(l["gu"]) for l in lines]; cum = np.cumsum(L)[:-1] / sum(L) * tot
-            cuts = []
-            for c in cum:   # nearest substantial pause to each expected boundary, weighted by its length
-                cand = [g for g in gaps if all(abs(g[0] - x) > 0.3 for x in cuts)]
-                if not cand: break
-                best = min(cand, key=lambda g: abs(g[0] - c) / (0.5 + g[1]))
-                cuts.append(best[0])
+            tot = len(pcm) / rate
+            sys.path.insert(0, str(pathlib.Path(__file__).parent)); import splitter
+            cuts = splitter.cuts(pcm, rate, lines, gaps) or []
+            if spk:   # dialogue: each line must sound like its host, otherwise the model mixed speakers: take again
+                gender = {k: ('m' if v == 'Charon' else 'f') for k, v in spk.items()}
+                if len(set(gender.values())) > 1 and len(cuts) == len(lines) - 1:
+                    bad = splitter.verify(pcm, rate, lines, cuts, gender)
+                    if bad: print("SPEAKER MISMATCH, retaking:", bad, flush=True); continue
             if len(cuts) != len(lines) - 1: print("SPLIT FAILED", len(cuts)); continue
             cuts = sorted(cuts); edges = [0.0] + cuts + [tot]
             for k, l in enumerate(lines):
