@@ -1,0 +1,33 @@
+{
+ "title": "PepLove godadi concept film VO",
+ "voice": "Sulafat",
+ "single_take": false,
+ "persona": false,
+ "direction": "Say this in a natural Indian English accent, as a warm, confident Indian woman in her thirties from Ahmedabad, telling a close friend about a clothing brand she loves. Polished and conversational, gently smiling, unhurried, with a little lift of energy on the word Pep and real warmth on the word Love. Not American, not British, no exaggerated accent, no sing-song, no drama. Read only the words after the colon:",
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "Every Gujarati home has a godadi."
+  },
+  {
+   "id": "s2",
+   "gu": "Little pieces of cloth, stitched together by hand."
+  },
+  {
+   "id": "s3",
+   "gu": "The bright pieces are Pep: energy, colour, the spark of youth."
+  },
+  {
+   "id": "s4",
+   "gu": "And the stitches that hold them close? That's Love: warmth, affection, care."
+  },
+  {
+   "id": "s5",
+   "gu": "Look closely. The seams spell P, then L."
+  },
+  {
+   "id": "s6",
+   "gu": "PepLove. Made with care, worn with joy."
+  }
+ ]
+}

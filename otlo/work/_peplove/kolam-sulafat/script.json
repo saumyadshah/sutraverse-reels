@@ -1,0 +1,33 @@
+{
+ "title": "PepLove kolam concept film VO",
+ "voice": "Sulafat",
+ "single_take": false,
+ "persona": false,
+ "direction": "Say this in a natural Indian English accent, as a warm, confident Indian woman in her thirties from Ahmedabad, telling a close friend about a clothing brand she loves. Polished and conversational, gently smiling, unhurried, with a little lift of energy on the word Pep and real warmth on the word Love. Not American, not British, no exaggerated accent, no sing-song, no drama. Read only the words after the colon:",
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "Every morning, at a doorstep, a few dots appear."
+  },
+  {
+   "id": "s2",
+   "gu": "Bright little dots, full of energy. That's Pep."
+  },
+  {
+   "id": "s3",
+   "gu": "Then one line wraps around every dot, without the hand ever lifting."
+  },
+  {
+   "id": "s4",
+   "gu": "That gentle embrace is Love: warmth and affection."
+  },
+  {
+   "id": "s5",
+   "gu": "Dot by dot, line by line, they become P and L."
+  },
+  {
+   "id": "s6",
+   "gu": "PepLove. Every day, drawn with care."
+  }
+ ]
+}

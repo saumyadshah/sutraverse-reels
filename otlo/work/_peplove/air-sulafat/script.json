@@ -1,0 +1,29 @@
+{
+ "title": "PepLove air concept film VO",
+ "voice": "Sulafat",
+ "single_take": false,
+ "persona": false,
+ "direction": "Say this in a natural Indian English accent, as a warm, confident Indian woman in her thirties from Ahmedabad, telling a close friend about a clothing brand she loves. Polished and conversational, gently smiling, unhurried, with a little lift of energy on the word Pep and real warmth on the word Love. Not American, not British, no exaggerated accent, no sing-song, no drama. Read only the words after the colon:",
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "Every morning starts with a breeze."
+  },
+  {
+   "id": "s2",
+   "gu": "Light, quick, young and full of energy. That's Pep."
+  },
+  {
+   "id": "s3",
+   "gu": "It curves around you, warm and close, but never too tight. That's Love."
+  },
+  {
+   "id": "s4",
+   "gu": "Together, the air writes P, then L."
+  },
+  {
+   "id": "s5",
+   "gu": "PepLove. Room to breathe."
+  }
+ ]
+}

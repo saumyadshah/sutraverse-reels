@@ -1,0 +1,29 @@
+{
+ "title": "PepLove oneline concept film VO",
+ "voice": "Sulafat",
+ "single_take": false,
+ "persona": false,
+ "direction": "Say this in a natural Indian English accent, as a warm, confident Indian woman in her thirties from Ahmedabad, telling a close friend about a clothing brand she loves. Polished and conversational, gently smiling, unhurried, with a little lift of energy on the word Pep and real warmth on the word Love. Not American, not British, no exaggerated accent, no sing-song, no drama. Read only the words after the colon:",
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "Your signature belongs only to you."
+  },
+  {
+   "id": "s2",
+   "gu": "One quick, confident stroke, full of energy. That's Pep."
+  },
+  {
+   "id": "s3",
+   "gu": "A little p, and inside it, you."
+  },
+  {
+   "id": "s4",
+   "gu": "Then an l that wraps it all in warmth. That's Love."
+  },
+  {
+   "id": "s5",
+   "gu": "PepLove. Loving your everyday self."
+  }
+ ]
+}

@@ -1,1 +1,5 @@
-otlo/work/_casting/dialogue-riya-kavan assets
+otlo/work/_peplove/godadi-sulafat assets
+otlo/work/_peplove/godadi-aoede assets
+otlo/work/_peplove/kolam-sulafat assets
+otlo/work/_peplove/air-sulafat assets
+otlo/work/_peplove/oneline-sulafat assets
