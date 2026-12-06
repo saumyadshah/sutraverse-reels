@@ -119,7 +119,11 @@ DEEP_JS = r"""() => {
     const isLogo = e.tagName === 'IMG' && (e.classList.contains('logo') || e.hasAttribute('data-keep'));
     if (!own && !isLogo) continue;
     const label = own ? own.slice(0, 28) : ('logo ' + (e.getAttribute('alt') || e.src.split('/').pop()).slice(0, 24));
-    if (own && !e.closest('.endcard')) { inv.push(own); txt.push({e, r, label}); }
+    if (own && !e.closest('.endcard')) { inv.push(own);
+      const fs = parseFloat(cs.fontSize) || 40, rg2 = document.createRange(); rg2.setStartBefore(tn[0]); rg2.setEndAfter(tn[tn.length - 1]);
+      const lines = [...rg2.getClientRects()].filter(q => q.width > 2 && q.height > 2).map(q => { const cy = (q.top + q.bottom) / 2, ch = Math.min(q.height, fs * 0.92);
+        return {left: q.left, right: q.right, top: cy - ch / 2, bottom: cy + ch / 2, width: q.width, height: ch}; });   // each line's letter body
+      txt.push({e, lines, label}); }
     if (r.left < -1 || r.right > 1081 || r.top < -1 || r.bottom > 1921) out.push('off-screen: ' + label);
     if (own && e.scrollWidth > e.clientWidth + 3 && /hidden|clip/.test(cs.overflowX)) out.push('text cut (too wide for its box): ' + label);
     if (own && e.scrollHeight > e.clientHeight + 3 && /hidden|clip/.test(cs.overflowY)) out.push('text cut (too tall for its box): ' + label);
@@ -132,8 +136,10 @@ DEEP_JS = r"""() => {
   }
   for (let i = 0; i < txt.length; i++) for (let j = i + 1; j < txt.length; j++) {
     const A = txt[i], B = txt[j]; if (A.e.contains(B.e) || B.e.contains(A.e)) continue;
-    const w = Math.min(A.r.right, B.r.right) - Math.max(A.r.left, B.r.left), h = Math.min(A.r.bottom, B.r.bottom) - Math.max(A.r.top, B.r.top);
-    if (w > 4 && h > 4 && w * h > 0.2 * Math.min(A.r.width * A.r.height, B.r.width * B.r.height)) out.push('text overlaps text: ' + A.label + ' / ' + B.label);
+    let hit = false;
+    for (const a of A.lines) for (const b of B.lines) { const w = Math.min(a.right, b.right) - Math.max(a.left, b.left), h = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+      if (w > 4 && h > 4 && w * h > 0.12 * Math.min(a.width * a.height, b.width * b.height)) hit = true; }
+    if (hit) out.push('text overlaps text: ' + A.label + ' / ' + B.label);
   }
   return {issues: [...new Set(out)], text: [...new Set(inv)]};
 }"""

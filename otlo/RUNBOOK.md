@@ -16,6 +16,18 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
 > the backup, don't publish a weaker look. Chat Reels and static carousels stay discontinued. Never publish
 > `otlo/work/2026-11-28-1930-*` (the superseded draft).
 
+## OTLO STUDIO v2 (Saumya, 6 Dec 2026: complete quality upgrade; overrides every older look rule, including the brand banner below)
+Every Reel is built on the studio system. Read `otlo/toolkit/STUDIO.md` in full before writing anything.
+- `reel.html`: `<body class="studio" data-series="culture|cinema|city|news">`, load `runtime/studio.css` after otlo.css and
+  `runtime/studio.js` after otlo.js; build scenes only from the `st-*` components (kicker, head, serif, num, photo with
+  data-kb, frame, cut, logo, chips, date, step, lower, credit) and end with `.scene.st-end` (ident + cue + sonic logo).
+  Reference build: `otlo/work/2026-12-06-1930-garba-circle`.
+- `script.json`: `"studio": true, "persona": true, "single_take": true, "voice": "<the OTLO voice in STUDIO.md>",
+  "music": {"track": "otlo-culture|otlo-garba|otlo-cinema|otlo-city|otlo-explainer"}`, a `direction` for the episode's
+  emotional arc. Script in spoken Amdavadi Gujarati, ~10 chars/s.
+- The **ready gate** (STUDIO.md §7) must be all yes, with the critical `"review"` written into the ready file.
+  Below the bar = not ready: improve it, or replace it with a reserve. Never ship to fill a slot.
+
 ## WEEKLY PLAN APPROVAL (Saumya, 5 Dec 2026)
 PREP runs build only from a plan file whose first lines say `Status: APPROVED`. If the plan covering the slot is not
 approved, build nothing and start the final reply with "OTLO ACTION NEEDED: approve the weekly plan <monday>". Plans

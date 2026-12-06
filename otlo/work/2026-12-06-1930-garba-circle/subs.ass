@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.31,Sub,,0,0,0,,What you call garba…
+Dialogue: 0,0:00:02.34,0:00:04.96,Sub,,0,0,0,,is actually a clay pot!
+Dialogue: 0,0:00:05.44,0:00:07.39,Sub,,0,0,0,,Garbo means 'garbha deep':
+Dialogue: 0,0:00:07.42,0:00:09.83,Sub,,0,0,0,,a perforated pot, a lamp glowing
+Dialogue: 0,0:00:09.86,0:00:10.39,Sub,,0,0,0,,inside.
+Dialogue: 0,0:00:10.87,0:00:13.37,Sub,,0,0,0,,We circle it, counter-clockwise:
+Dialogue: 0,0:00:13.40,0:00:15.62,Sub,,0,0,0,,slow at first, then a whirl!
+Dialogue: 0,0:00:16.10,0:00:18.69,Sub,,0,0,0,,6 Dec 2023, Botswana:
+Dialogue: 0,0:00:18.72,0:00:21.55,Sub,,0,0,0,,UNESCO inscribes Garba,
+Dialogue: 0,0:00:21.58,0:00:24.70,Sub,,0,0,0,,India's 15th on the list.
+Dialogue: 0,0:00:25.18,0:00:26.96,Sub,,0,0,0,,Why? In this circle,
+Dialogue: 0,0:00:26.99,0:00:28.59,Sub,,0,0,0,,everyone is equal:
+Dialogue: 0,0:00:28.62,0:00:31.33,Sub,,0,0,0,,every faith, class and gender.
+Dialogue: 0,0:00:31.81,0:00:33.24,Sub,,0,0,0,,Three years today!
+Dialogue: 0,0:00:33.27,0:00:35.71,Sub,,0,0,0,,Send this to your garba group.

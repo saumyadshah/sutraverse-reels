@@ -1,3 +1,5 @@
+> **Superseded for look and sound by `otlo/toolkit/STUDIO.md` (OTLO STUDIO v2, 6 Dec 2026).** Keep this file for history, caption rules and voice-of-brand notes only.
+
 # OTLO brand standard v1.1: "Kankotri Press" (approved by Saumya, 28 Nov 2026)
 
 Pilot: `otlo/work/2026-11-28-amul-manthan-v2/` (Manthan / Amul). Kit: `runtime/brand.css` + `runtime/brand.js`.

@@ -1,0 +1,34 @@
+{
+ "dir": "otlo/work/2026-12-06-1930-garba-circle",
+ "time": "2026-12-06T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-06-1930-garba-circle/caption.txt",
+ "title": "OTLO Culture: Garba is a clay pot (3 years on UNESCO's list) — first OTLO STUDIO v2 Reel",
+ "built_by": "chat session 6 Dec 08:30–11:00 IST (Saumya: complete quality upgrade)",
+ "replaces": "6 Dec 10:00 Garba v1 (held) and 19:30 Surti locho (dropped: no peg)",
+ "quality_bar": {
+  "topic_test": "6/6: culture pillar; anniversary peg today; Garba + UNESCO; surprise hook; strong visuals; share action",
+  "frame0": "3D lit garbo on ink stage + 'તમે જેને ગરબા કહો છો...'",
+  "studio_v2": true,
+  "voice": "Sulafat, persona brief, broadcast chain",
+  "music": "otlo-garba (library)",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 36.6,
+  "lufs": -14.2
+ },
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "yes (Commons photos, UNESCO emblem); the garbo itself is a labelled OTLO 3D illustration because no free licensed photo of a lit garbo exists",
+  "voice": true,
+  "qa": true
+ },
+ "review": [
+  "Weakest 1: no licensed photo of a lit garbo exists, so the hero is an OTLO 3D render; labelled on screen ('3D illustration: OTLO') and in the caption.",
+  "Weakest 2: the UNESCO scene was sparse and its '15' landed 4 s before the word; re-timed every element to its spoken word and added the big editorial date.",
+  "Weakest 3: 36.6 s is above the 32 s target; kept because each of the 6 beats carries the story and the pace is natural (10–12 chars/s). Watch the retention curve.",
+  "Fixed during review: hook headline/serif collision, matra-clipping risk in the masked reveal, an irrelevant Kasane photo removed, orphaned subtitle words."
+ ]
+}

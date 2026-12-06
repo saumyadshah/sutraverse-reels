@@ -27,7 +27,8 @@
     const first = el => { const [s] = sOf(el); return s === +scenes[0].dataset.s; };
     document.querySelectorAll('.st-head').forEach(h => {
       const at = atOf(h), sp = h.querySelectorAll('.ln>span');
-      tl.fromTo(sp, {yPercent: 115}, {yPercent: 0, duration: .55, ease: 'power4.out', stagger: .09}, first(h) && h.dataset.at === undefined ? 0.02 : at);
+      const hook = first(h) && h.dataset.at === undefined;   // the hook headline is readable within ~0.3 s of frame one
+      tl.fromTo(sp, {yPercent: 165, opacity: 0}, {yPercent: 0, opacity: 1, duration: hook ? .3 : .55, ease: 'power4.out', stagger: hook ? .05 : .09}, hook ? 0 : at);
     });
     document.querySelectorAll('.st-step').forEach(st => {
       const at = st.closest('.st-ident') ? atOf(st.closest('.st-ident')) + .25 : atOf(st);

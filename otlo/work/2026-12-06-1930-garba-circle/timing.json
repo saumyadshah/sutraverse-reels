@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  5.26,
+  10.69,
+  15.92,
+  25.0,
+  31.63
+ ],
+ "ends": [
+  5.26,
+  10.69,
+  15.92,
+  25.0,
+  31.63,
+  36.61
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-06-1930-garba-circle/vo/s1.wav",
+   "at": 0.01,
+   "on": 0.05,
+   "off": 4.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-06-1930-garba-circle/vo/s2.wav",
+   "at": 5.29,
+   "on": 0.15000000000000002,
+   "off": 5.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-06-1930-garba-circle/vo/s3.wav",
+   "at": 10.22,
+   "on": 0.65,
+   "off": 5.4
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-06-1930-garba-circle/vo/s4.wav",
+   "at": 15.65,
+   "on": 0.45,
+   "off": 9.05
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-06-1930-garba-circle/vo/s5.wav",
+   "at": 24.83,
+   "on": 0.35000000000000003,
+   "off": 6.5
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-06-1930-garba-circle/vo/s6.wav",
+   "at": 31.51,
+   "on": 0.30000000000000004,
+   "off": 4.2
+  }
+ ]
+}
