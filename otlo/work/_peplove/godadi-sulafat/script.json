@@ -1,9 +1,8 @@
 {
  "title": "PepLove godadi concept film VO",
  "voice": "Sulafat",
- "single_take": false,
+ "single_take": true,
  "persona": false,
- "direction": "Say this in a natural Indian English accent, as a warm, confident Indian woman in her thirties from Ahmedabad, telling a close friend about a clothing brand she loves. Polished and conversational, gently smiling, unhurried, with a little lift of energy on the word Pep and real warmth on the word Love. Not American, not British, no exaggerated accent, no sing-song, no drama. Read only the words after the colon:",
  "lines": [
   {
    "id": "s1",
@@ -29,5 +28,7 @@
    "id": "s6",
    "gu": "PepLove. Made with care, worn with joy."
   }
- ]
+ ],
+ "brief": "# AUDIO PROFILE: Meera, the voice of PepLove\nA warm, confident Indian woman in her early thirties from Ahmedabad: stylish, educated, friendly and relatable.\nPepLove is a premium women's daywear brand. Pep means energy and youth; Love means warmth and affection.\n\n## THE SCENE\nA sunlit morning. Meera is telling a close friend about a clothing brand she genuinely loves. Close microphone,\nrelaxed but bright, every word meant.\n\n## DIRECTOR'S NOTES\n- Natural Indian English: an educated, urban Indian accent and rhythm, the way a young professional in Ahmedabad or\n  Mumbai speaks English. Never American, never British, never an exaggerated or comic accent.\n- Polished, expressive and conversational, smiling through the voice. Not a news anchor, never robotic.\n- Say \"Pep\" with a bright lift of energy and youth; say \"Love\" with real warmth and affection.\n- Say the brand name PepLove as one word, \"pep-luv\", stress on the first syllable.\n- Pace: medium and unhurried; a short breath after each sentence and a slightly longer pause before the last line.\n- No sing-song, no drama, no whispering. The last line is warm and inviting.",
+ "language": "Indian English"
 }

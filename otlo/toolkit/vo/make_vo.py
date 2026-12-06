@@ -28,7 +28,9 @@ def single_take(cfg, out, key):
         scene = "The host is telling friends something she or he just found out and can't wait to share."
     # performed from a director's brief (persona.md + this Reel's direction), in Google's recommended
     # audio-profile / scene / director's-notes / transcript structure. Before 6 Dec, single takes got no direction.
-    if cfg.get("persona", True):
+    if cfg.get("brief"):   # a non-OTLO brand (e.g. PepLove) supplies its own director's brief and language
+        text = cfg["brief"].strip() + "\n\n#### TRANSCRIPT (read only this" + (", in " + cfg["language"] if cfg.get("language") else "") + ")\n" + text
+    elif cfg.get("persona", True):
         brief = (pathlib.Path(__file__).with_name("persona.md").read_text().replace("{HOSTS}", hosts).replace("{SCENE}", scene) + "\n" +
                  ("## THIS EPISODE\n" + cfg["direction"] + "\n" if cfg.get("direction") else ""))
         text = brief + "\n#### TRANSCRIPT (read only this, in Gujarati" + (", each speaker in their own voice" if spk else "") + ")\n" + text
