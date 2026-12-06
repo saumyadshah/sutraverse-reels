@@ -92,9 +92,18 @@ for ln in cfg["lines"]:
       if ok: break
       if rnd: time.sleep(35)
       for m in MODELS:
-          body = {"contents": [{"parts": [{"text": ((cfg.get("direction") or "") + "\n\n" if cfg.get("direction") else "") + ln["gu"]}]}],
+          vname = ln.get("voice") or (cfg.get("speakers") or {}).get(ln.get("speaker")) or cfg["voice"]
+          if cfg.get("persona", True):   # same director's brief as single takes, for this line's host (6 Dec 2026)
+              CAST = {"Sulafat": "Jhanvi, female host, warm and heartfelt", "Aoede": "Riya, female host, bright and breezy",
+                      "Charon": "Kavan, male host, calm and authoritative"}
+              brief = pathlib.Path(__file__).with_name("persona.md").read_text().replace("{HOSTS}", f"This line's host: {CAST.get(vname, vname)}.").replace(
+                  "{SCENE}", "The host is in a lively chat with the other OTLO host and says this one line in that conversation." if cfg.get("speakers") else "The host is telling friends something worth sharing.")
+              txt = brief + ("\n## THIS EPISODE\n" + cfg["direction"] + "\n" if cfg.get("direction") else "") + "\n#### TRANSCRIPT (read only this line, in Gujarati)\n" + ln["gu"]
+          else:
+              txt = ((cfg.get("direction") or "") + "\n\n" if cfg.get("direction") else "") + ln["gu"]
+          body = {"contents": [{"parts": [{"text": txt}]}],
                   "generationConfig": {"responseModalities": ["AUDIO"],
-                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": (ln.get("voice") or cfg["voice"])}}}}}
+                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": vname}}}}}
           r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                             headers={"x-goog-api-key": key, "Content-Type": "application/json"}, json=body, timeout=180)
           if r.status_code != 200:

@@ -4,7 +4,7 @@
   "B": "Charon"
  },
  "voice": "Aoede",
- "single_take": true,
+ "single_take": false,
  "persona": true,
  "studio": true,
  "direction": "Useful news, told as a quick chat. Kavan (B) brings the facts calmly and clearly; Riya (A) reacts like a real person whose family has wedding travel planned: surprised, then practical. Brisk, warm, never alarmist. The last line is a smiling nudge to share. Pace: relaxed and conversational, about two words per second; leave a natural half-second pause each time the other host starts speaking, like real friends taking turns.",
@@ -44,7 +44,8 @@
    "en": [
     "5 to 10 December:",
     "not one scheduled SpiceJet flight!"
-   ]
+   ],
+   "voice": "Charon"
   },
   {
    "id": "s2",
@@ -52,7 +53,8 @@
    "gu": "અરે! ને આ તો લગ્નની સિઝન છે!",
    "en": [
     "What? It's wedding season!"
-   ]
+   ],
+   "voice": "Aoede"
   },
   {
    "id": "s3",
@@ -61,7 +63,8 @@
    "en": [
     "On 3 December, not one scheduled",
     "SpiceJet flight took off in India."
-   ]
+   ],
+   "voice": "Charon"
   },
   {
    "id": "s4",
@@ -69,7 +72,8 @@
    "gu": "તો પાછી ક્યારે શરૂ થશે?",
    "en": [
     "So when does it restart?"
-   ]
+   ],
+   "voice": "Aoede"
   },
   {
    "id": "s5",
@@ -78,7 +82,8 @@
    "en": [
     "The airline says: 11 December,",
     "new timetable. Till then, charters only."
-   ]
+   ],
+   "voice": "Charon"
   },
   {
    "id": "s6",
@@ -87,7 +92,8 @@
    "en": [
     "And if your flight",
     "got cancelled?"
-   ]
+   ],
+   "voice": "Aoede"
   },
   {
    "id": "s7",
@@ -96,7 +102,8 @@
    "en": [
     "DGCA rule: another flight",
     "or a full refund. Your choice."
-   ]
+   ],
+   "voice": "Charon"
   },
   {
    "id": "s8",
@@ -105,14 +112,11 @@
    "en": [
     "Send this to whoever",
     "booked the wedding tickets!"
-   ]
+   ],
+   "voice": "Aoede"
   }
  ],
  "thumb": {
   "gu": "6 દિવસ, 0 ફ્લાઇટ"
- },
- "models": [
-  "gemini-3.1-flash-tts-preview",
-  "gemini-2.5-pro-preview-tts"
- ]
+ }
 }

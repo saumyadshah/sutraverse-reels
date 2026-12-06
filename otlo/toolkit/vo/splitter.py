@@ -69,6 +69,7 @@ def verify(pcm, rate, lines, cutlist, gender):
     for k, l in enumerate(lines):
         want = gender.get(l.get("speaker"))
         if not want: continue
-        got = voice_class(pcm[int(edges[k] * rate):int(edges[k + 1] * rate)], rate)
-        if got and got != want: bad.append(f"{l['id']}: expected {want}, heard {got}")
+        seg = pcm[int(edges[k] * rate):int(edges[k + 1] * rate)]; got = voice_class(seg, rate)
+        if got != want and (got or len(seg) / rate >= 2.5):   # an unclear verdict on a full-length line is a fail too
+            bad.append(f"{l['id']}: expected {want}, heard {got or 'mixed'}")
     return bad
