@@ -1,6 +1,6 @@
 """Make one Gujarati Gemini TTS clip per line. Usage: python3 make_vo.py tulsi_vo.json outdir
 Needs GEMINI_API_KEY or GOOGLE_API_KEY. Never prints the key."""
-import base64, io, json, os, sys, wave, time, pathlib, requests
+import pathlib, base64, io, json, os, sys, wave, time, pathlib, requests
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 cfg = json.load(open(sys.argv[1])); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
@@ -12,6 +12,12 @@ def single_take(cfg, out, key):
     the pauses nearest each line's expected position, so tone and timbre never jump between lines."""
     import numpy as np
     lines = cfg["lines"]; text = "\n\n".join(l["gu"] for l in lines)
+    # 6 Dec 2026: the take is performed from a director's brief (persona.md + this Reel's direction), in Google's
+    # recommended audio-profile / scene / director's-notes / transcript structure. Before this, single takes got no direction.
+    if cfg.get("persona", True):
+        brief = (pathlib.Path(__file__).with_name("persona.md").read_text() + "\n" +
+                 ("## THIS EPISODE\n" + cfg["direction"] + "\n" if cfg.get("direction") else ""))
+        text = brief + "\n#### TRANSCRIPT (read only this, in Gujarati)\n" + text
     models = cfg.get("models") or ["gemini-2.5-pro-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
     for rnd in range(5):
         for m in models:

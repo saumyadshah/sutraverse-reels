@@ -1,0 +1,5 @@
+otlo/work/_casting/sulafat assets
+otlo/work/_casting/aoede assets
+otlo/work/_casting/achernar assets
+otlo/work/_casting/charon assets
+otlo/work/_library/music music

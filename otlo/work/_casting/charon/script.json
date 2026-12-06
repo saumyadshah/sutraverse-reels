@@ -1,0 +1,32 @@
+{
+ "voice": "Charon",
+ "single_take": true,
+ "persona": true,
+ "direction": "A proud, warm cultural moment: start with playful surprise, turn tender on the lamp, quiet awe on the last line.",
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "તમે જેને ગરબા કહો છો, એ ખરેખર તો એક માટલું છે!",
+   "en": [
+    "What you call garba",
+    "is actually a clay pot!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગર્ભ દીપ: અંદર દીવો, ને બહાર આખું ગુજરાત ગોળ ફરે.",
+   "en": [
+    "Garbha deep: a lamp inside,",
+    "all of Gujarat circling it."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ને ત્રણ વર્ષ પહેલાં આજે, દુનિયાએ કહ્યું: આ અમૂલ્ય છે.",
+   "en": [
+    "And 3 years ago today, the world said:",
+    "this is priceless."
+   ]
+  }
+ ]
+}
