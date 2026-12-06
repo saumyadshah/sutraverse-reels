@@ -1,21 +1,6 @@
-pot COMMONS: no freely licensed match
-pot COMMONS: no freely licensed match
-pot COMMONS: no freely licensed match
-dancers ok File:Traditional Folk dance garba dress.jpg CC BY-SA 4.0
-dancers exists
-unesco wiki page: UNESCO | infobox image: Logo UNESCO 2021.svg
-unesco ok wiki_logo https://upload.wikimedia.org/wikipedia/commons/2/2e/Logo_UNESCO_2021.svg?utm_source=en.wik
-ich wiki page: Intangible cultural heritage | infobox image: None
-ich wiki_logo NO IMAGE FOUND
-kasane ok File:Chobe River Safari, Kasane (20260520-P1076204).jpg CC BY-SA 4.0
-take 0 gemini-2.5-pro-preview-tts 429
-take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 37.4 s, cuts [5.12, 10.93, 16.91, 26.35, 33.14]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+pot gemini-2.5-flash-image HTTP 429
+pot gemini-2.5-flash-image-preview HTTP 404
+pot gemini-3-pro-image-preview HTTP 429
+pot POLLINATIONS HTTP 503
+pot AI IMAGE FAILED
 ASSETS OK
