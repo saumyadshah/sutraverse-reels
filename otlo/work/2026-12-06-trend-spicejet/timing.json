@@ -1,0 +1,72 @@
+{
+ "starts": [
+  0.0,
+  5.11,
+  8.14,
+  14.12,
+  15.8,
+  22.48,
+  26.01,
+  31.69
+ ],
+ "ends": [
+  5.11,
+  8.14,
+  14.12,
+  15.8,
+  22.48,
+  26.01,
+  31.69,
+  36.57
+ ],
+ "vo": [
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s1.wav",
+   "at": -0.34,
+   "on": 0.4,
+   "off": 5.15
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s2.wav",
+   "at": 4.94,
+   "on": 0.35000000000000003,
+   "off": 2.9000000000000004
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s3.wav",
+   "at": 7.92,
+   "on": 0.4,
+   "off": 5.9
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s4.wav",
+   "at": 14.05,
+   "on": 0.25,
+   "off": 1.4500000000000002
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s5.wav",
+   "at": 15.53,
+   "on": 0.45,
+   "off": 6.65
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s6.wav",
+   "at": 22.36,
+   "on": 0.30000000000000004,
+   "off": 3.35
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s7.wav",
+   "at": 25.79,
+   "on": 0.4,
+   "off": 5.6000000000000005
+  },
+  {
+   "file": "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-06-trend-spicejet/vo/s8.wav",
+   "at": 31.62,
+   "on": 0.25,
+   "off": 4.05
+  }
+ ]
+}

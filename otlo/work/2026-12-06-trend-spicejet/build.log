@@ -3,11 +3,11 @@ plane exists
 plane exists
 airport exists
 take 0 gemini-2.5-pro-preview-tts 429
-take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 55.1 s, cuts [10.38, 18.24, 36.47]
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 13.0 s, cuts [3.17, 4.96, 8.56]
 take 0 gemini-2.5-pro-preview-tts 429
-take 0 gemini-3.8-flash-tts 200
-SINGLE TAKE OK gemini-3.8-flash-tts 118.9 s, cuts [27.33, 58.52, 93.29]
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 25.0 s, cuts [5.48, 11.82, 18.96]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
@@ -17,4 +17,30 @@ s6 kept (existing clip)
 s7 kept (existing clip)
 s8 kept (existing clip)
 
-ASSETS OK
+scenes [0.0, 5.11, 8.14, 14.12, 15.8, 22.48, 26.01, 31.69] [5.11, 8.14, 14.12, 15.8, 22.48, 26.01, 31.69, 36.57]
+{
+ "video": {
+  "codec_name": "h264",
+  "profile": "High",
+  "width": 1080,
+  "height": 1920,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "30/1",
+  "bit_rate": "11967709"
+ },
+ "duration": 36.6,
+ "lufs": -13.9,
+ "chars_per_sec": [
+  12.2,
+  11.0,
+  12.5,
+  19.2,
+  12.1,
+  13.1,
+  11.0,
+  13.7
+ ],
+ "warnings": [],
+ "ok": true
+}
+BUILD OK
