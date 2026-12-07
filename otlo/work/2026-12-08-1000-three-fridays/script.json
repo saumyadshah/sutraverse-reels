@@ -1,0 +1,29 @@
+{
+ "speakers": {"A": "Aoede", "B": "Charon"},
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "Friday ni Film, told as a quick, happy chat on the otla. Riya (A) is bright and excited, planning outings with friends; Kavan (B) is the calm film buff who knows every date and says each one clearly. Riya opens with an excited headline, reacts warmly when she recognises a film, and ends with a smiling nudge to save the list and comment a number. Kavan says each date slowly and clearly. Relaxed conversational pace, about two words per second; leave a natural half-second pause each time the other host starts speaking, like real friends taking turns.",
+ "music": {"track": "otlo-cinema"},
+ "images": [
+  {"id": "amba", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg", "credit": "Official poster, Amba (via District)"},
+  {"id": "amba", "source": "og", "url": "https://www.district.in/movies/amba-movie-tickets-MV231709", "credit": "Official poster, Amba (via District)"},
+  {"id": "haa", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/humm-2f220a60-ab41-11f1-bb3c-5974b39c3aba.jpg", "credit": "Official poster, Hun Ane Anand (via District)"},
+  {"id": "haa", "source": "og", "url": "https://www.district.in/movies/hun-ane-anand-movie-tickets-MV232956", "credit": "Official poster, Hun Ane Anand (via District)"},
+  {"id": "sk", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg", "credit": "Official poster, Super Kaand (via District)"},
+  {"id": "sk", "source": "og", "url": "https://www.district.in/movies/super-kaand-movie-tickets-in-ahmedabad-MV231030", "credit": "Official poster, Super Kaand (via District)"},
+  {"id": "lion", "source": "commons", "query": "Asiatic lion Gir National Park", "min_width": 1200},
+  {"id": "lion", "source": "commons", "query": "Asiatic lion Gir forest Gujarat", "min_width": 1000}
+ ],
+ "lines": [
+  {"id": "s1", "speaker": "A", "voice": "Aoede", "gu": "ત્રણ શુક્રવાર, ત્રણ નવી ગુજરાતી ફિલ્મો!", "en": ["Three Fridays,", "three new Gujarati films!"]},
+  {"id": "s2", "speaker": "B", "voice": "Charon", "gu": "પહેલી આ જ શુક્રવારે, અગિયાર ડિસેમ્બરે: 'અંબા'.", "en": ["First, this very Friday,", "11 December: Amba."]},
+  {"id": "s3", "speaker": "A", "voice": "Aoede", "gu": "એ જ ને, જેમાં 'લાલો'ની રીવા રાચ્છ ને ગીરનો સિંહ છે?", "en": ["The one with Laalo's Reeva Rachh", "and a lion from Gir?"]},
+  {"id": "s4", "speaker": "B", "voice": "Charon", "gu": "હા, એ જ. પછી ક્રિસમસે, પચીસ ડિસેમ્બરે: 'હું અને આનંદ'.", "en": ["Yes, that one. Then on Christmas,", "25 December: Hun Ane Anand."]},
+  {"id": "s5", "speaker": "A", "voice": "Aoede", "gu": "મોનલ ગજ્જરવાળી! ને નવું વર્ષ?", "en": ["The Monal Gajjar one!", "And New Year?"]},
+  {"id": "s6", "speaker": "B", "voice": "Charon", "gu": "પહેલી જાન્યુઆરીએ જ: 'સુપર કાંડ'.", "en": ["On 1 January itself:", "Super Kaand."]},
+  {"id": "s7", "speaker": "A", "voice": "Aoede", "gu": "આ લિસ્ટ સેવ કરી લો! પહેલી કઈ જોશો? એક, બે કે ત્રણ લખો.", "en": ["Save this list! Which one first?", "Comment 1, 2 or 3."]}
+ ],
+ "thumb": {"gu": "૩ શુક્રવાર, ૩ ફિલ્મ"}
+}
