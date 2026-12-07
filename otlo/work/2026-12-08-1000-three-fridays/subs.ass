@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.23,Sub,,0,0,0,,Three Fridays,
+Dialogue: 0,0:00:01.26,0:00:03.41,Sub,,0,0,0,,three new Gujarati films!
+Dialogue: 0,0:00:03.89,0:00:06.12,Sub,,0,0,0,,{\c&H17A3E8&}First, this very Friday,
+Dialogue: 0,0:00:06.15,0:00:07.84,Sub,,0,0,0,,{\c&H17A3E8&}11 December: Amba.
+Dialogue: 0,0:00:08.32,0:00:10.72,Sub,,0,0,0,,The one with Laalo's Reeva Rachh
+Dialogue: 0,0:00:10.75,0:00:12.27,Sub,,0,0,0,,and a lion from Gir?
+Dialogue: 0,0:00:12.75,0:00:14.92,Sub,,0,0,0,,{\c&H17A3E8&}Yes, that one. Then on
+Dialogue: 0,0:00:14.95,0:00:15.92,Sub,,0,0,0,,{\c&H17A3E8&}Christmas,
+Dialogue: 0,0:00:15.95,0:00:18.65,Sub,,0,0,0,,{\c&H17A3E8&}25 December: Hun Ane Anand.
+Dialogue: 0,0:00:19.13,0:00:20.95,Sub,,0,0,0,,The Monal Gajjar one!
+Dialogue: 0,0:00:20.98,0:00:22.13,Sub,,0,0,0,,And New Year?
+Dialogue: 0,0:00:22.61,0:00:24.08,Sub,,0,0,0,,{\c&H17A3E8&}On 1 January itself:
+Dialogue: 0,0:00:24.11,0:00:25.01,Sub,,0,0,0,,{\c&H17A3E8&}Super Kaand.
+Dialogue: 0,0:00:25.49,0:00:28.05,Sub,,0,0,0,,Save this list! Which one first?
+Dialogue: 0,0:00:28.08,0:00:29.54,Sub,,0,0,0,,Comment 1, 2 or 3.

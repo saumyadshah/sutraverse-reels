@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  3.71,
+  8.14,
+  12.57,
+  18.95,
+  22.43,
+  25.31
+ ],
+ "ends": [
+  3.71,
+  8.14,
+  12.57,
+  18.95,
+  22.43,
+  25.31,
+  30.94
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s1.wav",
+   "at": -0.14,
+   "on": 0.2,
+   "off": 3.5500000000000003
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s2.wav",
+   "at": 3.64,
+   "on": 0.25,
+   "off": 4.2
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s3.wav",
+   "at": 8.12,
+   "on": 0.2,
+   "off": 4.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s4.wav",
+   "at": 12.3,
+   "on": 0.45,
+   "off": 6.3500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s5.wav",
+   "at": 18.88,
+   "on": 0.25,
+   "off": 3.25
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s6.wav",
+   "at": 22.06,
+   "on": 0.55,
+   "off": 2.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1000-three-fridays/vo_fast_1.06/s7.wav",
+   "at": 25.24,
+   "on": 0.25,
+   "off": 4.3
+  }
+ ]
+}

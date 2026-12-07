@@ -1,0 +1,45 @@
+{
+ "dir": "otlo/work/2026-12-08-1000-three-fridays",
+ "time": "2026-12-08T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-08-1000-three-fridays/caption.txt",
+ "title": "Friday ni Film · Riya + Kavan: 3 Fridays, 3 Gujarati films (Amba 11 Dec, Hun Ane Anand 25 Dec, Super Kaand 1 Jan)",
+ "built_by": "PREP morning run 7 Dec 21:15 IST (plan w/c 7 Dec, package #3, approved)",
+ "why": "A holiday-season date list people save and send to the friend they go to the movies with; three official posters and three Friday dates, plus Laalo's lead and a Gir lion as the re-hook.",
+ "angle_change": "Plan was '5 weeks, 4 films'. Shreeman Sandwich (14 Jan) has only one source for its date (District; OMG Pictures says only 'coming soon'), so it was dropped per the plan's rule. The three remaining films all open on consecutive-holiday Fridays (11 Dec, 25 Dec, 1 Jan), which made '3 Fridays, 3 films' the hook.",
+ "quality_bar": {
+  "topic_test": "6/6: cinema pillar; peg (Amba this Friday + holiday season); named films/stars (Amba, Reeva Rachh, Monal Gajjar); numbers (3 dates); official posters + real Gir lion photo; save + comment 1/2/3",
+  "frame0": "three official posters dropping in and pushing in, '૩ શુક્રવાર, ૩ નવી ફિલ્મો!' rising at t=0 with the dates; cover (frame 0) '૩ શુક્રવાર ૩ ફિલ્મો' over the three posters with 11 DEC / 25 DEC / 1 JAN",
+  "studio_v2": true,
+  "series": "cinema (haldi accent, dark poster-led, letterbox bars, grain)",
+  "voice": "DIALOGUE: Riya (Aoede) A + Kavan (Charon) B, per-host single takes cut at pauses, persona direction, host chips on screen, host B subtitles in haldi",
+  "music": "otlo-cinema (library)",
+  "sound_design": "auto layer: step-wipe whoosh, paper on poster cards, thump on dates, pops on chips, sonic logo on ident",
+  "transitions": "step wipe + hard cuts into the lion re-hook (S3) and the 2026→2027 year roll (S5)",
+  "no_static_over_2s": true,
+  "qa_warnings": 0,
+  "deep_check": "pass",
+  "cover_check": "pass",
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 31.0,
+  "lufs": -14.4,
+  "caption_chars": 2143
+ },
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "yes: three official posters (District, credited), Commons photo of an Asiatic lion at Gir National Park (Rohit Sharma, CC BY-SA 4.0, labelled representative)",
+  "voice": true,
+  "qa": true
+ },
+ "review": [
+  "Weakest 1: posters are small (District serves ~600×800), so they are framed cards, never full-bleed; S2/S4/S6 share one layout (big date + poster) by design, the date side alternates to keep it moving.",
+  "Weakest 2: S5 ('Monal Gajjar one! And New Year?') is a bridge beat with no new information; kept short (3.5 s) and given the 2026→2027 year roll on a hard cut so something changes.",
+  "Weakest 3: 31.0 s is near the 32 s ceiling (speed 1.06 applied, from 32.1 s); the ident gets ~1.6 s after the ask.",
+  "Fixed during review: the year roll was clipped by its container (QA warning) and rebuilt as a two-number swap; S5 had empty space, added the Hun Ane Anand poster; the ident used to fire while Riya was still saying '1, 2 or 3', so the last line got a longer tail (build.py now honours a 'tail' on the last line, default unchanged 0.9 s)."
+ ],
+ "tags_verified": ["@vijaygiribava", "@reeva.rachh", "@neemtree_entertainment"],
+ "tags_source": "otlo/handles.md",
+ "row": 48
+}

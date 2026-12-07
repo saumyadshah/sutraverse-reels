@@ -1,0 +1,24 @@
+{
+ "video": {
+  "codec_name": "h264",
+  "profile": "High",
+  "width": 1080,
+  "height": 1920,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "30/1",
+  "bit_rate": "11961721"
+ },
+ "duration": 31.0,
+ "lufs": -14.4,
+ "chars_per_sec": [
+  11.6,
+  11.6,
+  12.9,
+  9.2,
+  9.7,
+  13.3,
+  13.3
+ ],
+ "warnings": [],
+ "ok": true
+}

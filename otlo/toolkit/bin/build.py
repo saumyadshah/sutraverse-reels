@@ -73,7 +73,7 @@ def timing(d, S):
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-filter:a", f"atempo={sp}", str(q)], check=True)
             p = q
         on, off = speech_bounds(p); lead = 0.06 if i == 0 else float(ln.get('lead', 0.18))
-        L = float(max(1.6, lead + (off-on) + (0.9 if i == n-1 else float(ln.get('tail', 0.3)))))
+        L = float(max(1.6, lead + (off-on) + float(ln.get('tail', 0.9 if i == n-1 else 0.3))))
         starts.append(round(t, 3)); vo.append({"file": str(p), "at": round(t+lead-on, 3), "on": on, "off": off}); t += L; ends.append(round(t, 3))
     T = {"starts": starts, "ends": ends, "vo": vo}; (d/'timing.json').write_text(json.dumps(T, indent=1)); return T
 
