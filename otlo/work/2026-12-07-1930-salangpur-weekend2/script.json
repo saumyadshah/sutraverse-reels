@@ -1,0 +1,26 @@
+{
+ "voice": "Charon",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "Kavan, calm and authoritative box-office host on the otla, quietly impressed. Hook: a slow, deliberate contrast between the small first number and the big one. Steady and clear on each figure. A knowing lift on the twist ('but here's the real story'). Warm satisfaction on the reveal. A friendly, easy question at the end. Relaxed conversational pace, about ten characters a second, a short natural pause between sentences.",
+ "music": {"track": "otlo-cinema"},
+ "images": [
+  {"id": "poster", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/A-story-of-faith-720dcf90-a933-11f1-9309-e97149500d6f.jpg", "credit": "Official poster, King of Salangpur (via District)"},
+  {"id": "poster", "source": "og", "url": "https://www.district.in/movies/king-of-salangpur-movie-tickets-MV232791", "credit": "Official poster, King of Salangpur (via District)"},
+  {"id": "amba", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg", "credit": "Official poster, Amba (via District)"},
+  {"id": "amba", "source": "og", "url": "https://www.district.in/movies/amba-movie-tickets-MV231709", "credit": "Official poster, Amba (via District)"},
+  {"id": "temple", "source": "commons", "query": "Salangpur Hanuman temple", "min_width": 1000},
+  {"id": "temple", "source": "commons", "query": "Kashtabhanjan Hanuman Salangpur", "min_width": 800},
+  {"id": "cinema", "source": "commons", "query": "cinema hall audience India", "min_width": 1200}
+ ],
+ "lines": [
+  {"id": "s1", "gu": "પહેલા દિવસે વીસ લાખ… ને બીજા રવિવારે, એક જ દિવસમાં એક કરોડ!", "en": ["Day one: ₹20 lakh.", "Second Sunday: ₹1 crore in a single day!"]},
+  {"id": "s2", "gu": "'કિંગ ઓફ સાળંગપુર'નો પહેલો વીકએન્ડ, એક કરોડ પંચાવન લાખ.", "en": ["King of Salangpur's first weekend:", "₹1.55 crore."]},
+  {"id": "s3", "gu": "પણ ખરી વાત તો હવે આવે છે.", "en": ["But here's the real story."]},
+  {"id": "s4", "gu": "બીજો વીકએન્ડ પહેલા કરતાં મોટો નીકળ્યો: પૂરા બે કરોડ!", "en": ["The second weekend was bigger", "than the first: ₹2 crore!"]},
+  {"id": "s5", "gu": "દસ દિવસમાં સાડા પાંચ કરોડ. ને શુક્રવારે સામે આવે છે 'અંબા'.", "en": ["₹5.58 crore in ten days.", "And on Friday, Amba arrives."]},
+  {"id": "s6", "gu": "તમે જોઈ? હા હોય તો એક લખો, હજુ બાકી હોય તો બે.", "en": ["Seen it? Comment 1 for yes,", "2 for not yet."]}
+ ],
+ "thumb": {"gu": "બીજો વીકએન્ડ મોટો!"}
+}
