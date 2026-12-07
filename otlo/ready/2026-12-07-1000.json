@@ -1,42 +1,44 @@
 {
- "dir": "otlo/work/2026-12-07-1000-metro-32-of-32",
- "time": "2026-12-07T10:00+05:30",
- "caption_file": "otlo/work/2026-12-07-1000-metro-32-of-32/caption.txt",
- "title": "OTLO Trend (city) · Riya: Ahmedabad Metro is complete, 32 of 32 stations",
- "built_by": "PREP morning run 6 Dec 21:15 IST (plan w/c 7 Dec, package #1, approved)",
- "why": "Every Amdavadi metro/train rider gets a useful, savable fact: Sabarmati metro now connects to the railway, Phase 1 is complete, first train 6:27.",
- "quality_bar": {
-  "topic_test": "5/6: city pillar; peg (station opened 28 Nov, still news); named (Sabarmati, GIFT City, bullet train); number (32/32, 40 km, 6:27); real visuals (Commons station photos + GMRC logo, no train photo exists on Commons); save action",
-  "frame0": "real photo of the elevated Vijay Nagar station pushing in + 'છેલ્લું સ્ટેશન, ખુલી ગયું!'; cover (frame 0) 'મેટ્રો પૂરી! 32માંથી 32'",
-  "studio_v2": true,
-  "series": "city (peacock accent)",
-  "voice": "Aoede (Riya), single take, persona direction",
-  "music": "otlo-city (library)",
-  "sound_design": "auto layer: step-wipe whoosh, paper on the photo card, stamp on numbers/logo/date, pops on chips, sonic logo on ident",
-  "transitions": "step wipe + hard cut into the early-train re-hook (S4)",
-  "no_static_over_2s": true,
-  "qa_warnings": 0,
-  "deep_check": "pass",
-  "cover_check": "pass",
-  "proofread": true,
-  "previews_checked": true,
-  "duration_s": 29.5,
-  "lufs": -14.4,
-  "caption_chars": 2107
- },
- "ready_gate": {
-  "professional": true,
-  "clear_on_mute": true,
-  "studio_system": true,
-  "authentic_visuals": "yes: four Commons photos (credited), the GMRC logo, OTLO network schematic and connection diagram (data graphics, labelled 'diagram: OTLO')",
-  "voice": true,
-  "qa": true
- },
- "review": [
-  "Weakest 1: no freely licensed photo of a moving Ahmedabad Metro train or of the bullet-train hub exists on Commons (NHSRCL site timed out); the hook uses a real elevated-station photo and the bullet-train beat is a designed connection diagram instead of a photo.",
-  "Weakest 2: the hook photo's lower half is a fence and dry ground; covered by the shade and the 31→32 station strip, but it's not a glamour shot. Watch the skip rate.",
-  "Weakest 3: the end ident sits over the Thaltej station sign; shade raised to 84% so the wordmark reads cleanly, sign still faintly visible.",
-  "Fixed during review: photo card overlapped the lower third (moved), the Sabarmati map ring scaled from the wrong origin (svgOrigin), cover digits changed to 32 for instant grid reading, the route-map image Commons returned as 'train' was rejected."
- ],
- "row": 46
+  "dir": "otlo/work/2026-12-07-1000-metro-32-of-32",
+  "time": "2026-12-07T10:00+05:30",
+  "caption_file": "otlo/work/2026-12-07-1000-metro-32-of-32/caption.txt",
+  "title": "OTLO Trend (city) · Riya: Ahmedabad Metro is complete, 32 of 32 stations",
+  "built_by": "PREP morning run 6 Dec 21:15 IST (plan w/c 7 Dec, package #1, approved)",
+  "why": "Every Amdavadi metro/train rider gets a useful, savable fact: Sabarmati metro now connects to the railway, Phase 1 is complete, first train 6:27.",
+  "quality_bar": {
+    "topic_test": "5/6: city pillar; peg (station opened 28 Nov, still news); named (Sabarmati, GIFT City, bullet train); number (32/32, 40 km, 6:27); real visuals (Commons station photos + GMRC logo, no train photo exists on Commons); save action",
+    "frame0": "real photo of the elevated Vijay Nagar station pushing in + 'છેલ્લું સ્ટેશન, ખુલી ગયું!'; cover (frame 0) 'મેટ્રો પૂરી! 32માંથી 32'",
+    "studio_v2": true,
+    "series": "city (peacock accent)",
+    "voice": "Aoede (Riya), single take, persona direction",
+    "music": "otlo-city (library)",
+    "sound_design": "auto layer: step-wipe whoosh, paper on the photo card, stamp on numbers/logo/date, pops on chips, sonic logo on ident",
+    "transitions": "step wipe + hard cut into the early-train re-hook (S4)",
+    "no_static_over_2s": true,
+    "qa_warnings": 0,
+    "deep_check": "pass",
+    "cover_check": "pass",
+    "proofread": true,
+    "previews_checked": true,
+    "duration_s": 29.5,
+    "lufs": -14.4,
+    "caption_chars": 2107
+  },
+  "ready_gate": {
+    "professional": true,
+    "clear_on_mute": true,
+    "studio_system": true,
+    "authentic_visuals": "yes: four Commons photos (credited), the GMRC logo, OTLO network schematic and connection diagram (data graphics, labelled 'diagram: OTLO')",
+    "voice": true,
+    "qa": true
+  },
+  "review": [
+    "Weakest 1: no freely licensed photo of a moving Ahmedabad Metro train or of the bullet-train hub exists on Commons (NHSRCL site timed out); the hook uses a real elevated-station photo and the bullet-train beat is a designed connection diagram instead of a photo.",
+    "Weakest 2: the hook photo's lower half is a fence and dry ground; covered by the shade and the 31→32 station strip, but it's not a glamour shot. Watch the skip rate.",
+    "Weakest 3: the end ident sits over the Thaltej station sign; shade raised to 84% so the wordmark reads cleanly, sign still faintly visible.",
+    "Fixed during review: photo card overlapped the lower third (moved), the Sabarmati map ring scaled from the wrong origin (svgOrigin), cover digits changed to 32 for instant grid reading, the route-map image Commons returned as 'train' was rejected."
+  ],
+  "row": 46,
+  "container": "17896506996478630",
+  "containerId": "17896506996478630"
 }
