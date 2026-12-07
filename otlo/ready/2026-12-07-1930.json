@@ -1,0 +1,44 @@
+{
+ "dir": "otlo/work/2026-12-07-1930-salangpur-weekend2",
+ "time": "2026-12-07T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-07-1930-salangpur-weekend2/caption.txt",
+ "title": "Box Office no Hisaab · Kavan: King of Salangpur's second weekend beat its first (₹1.55 → ₹2.00 cr)",
+ "built_by": "PREP evening run 7 Dec 14:15 IST (plan w/c 7 Dec, package #2, approved)",
+ "why": "A Gujarati film growing in week two is rare and shareable; the number contrast (₹20 lakh day 1 vs ₹1 crore on day 10) works in frame one, and Amba's Friday release sets up the next fight.",
+ "angle_change": "Plan angle was week 1 + 2026 opening-weekend ranking. Today's numbers made weekend 2 (₹2.00 cr) > weekend 1 (₹1.55 cr) the stronger story; the ranking was dropped because outlets mix net/gross/worldwide (Dhabkaaro ₹2.12 cr gross vs Tom & Cherry ₹1.62 cr net) and couldn't be stated cleanly.",
+ "quality_bar": {
+  "topic_test": "6/6: cinema pillar; peg (second weekend, Sun 6 Dec); named film + Amba; number (₹20 L → ₹1.02 cr; ₹1.55 → ₹2.00 cr); official poster; comment action (1/2)",
+  "frame0": "official poster card dropping in and pushing in, haldi glow + '₹20 લાખથી ₹1 કરોડ!' rising at t=0; cover (frame 0) 'બીજો વીકએન્ડ મોટો!' + ₹1.55 → ₹2 Cr + poster",
+  "studio_v2": true,
+  "series": "cinema (haldi accent, dark poster-led, letterbox bars, grain)",
+  "voice": "Charon (Kavan), single take, persona direction",
+  "music": "otlo-cinema (library)",
+  "sound_design": "auto layer: step-wipe whoosh, paper on poster cards, thump on numbers/stamps, pops on chips, ticks on count-ups, sonic logo on ident",
+  "transitions": "step wipe + hard cut into the re-hook (S3, temple photo)",
+  "no_static_over_2s": true,
+  "qa_warnings": 0,
+  "deep_check": "pass",
+  "cover_check": "pass",
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 28.9,
+  "lufs": -14.0,
+  "caption_chars": 2071
+ },
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "yes: official KoS and Amba posters (District, credited), Commons photo of the Kashtabhanjan Dev temple, Salangpur (CC BY-SA 4.0); data graphics by OTLO",
+  "voice": true,
+  "qa": true
+ },
+ "review": [
+  "Weakest 1: the official poster is only 600×800, so it is used as a framed card, never full-bleed; scenes 2 and 4 are designed bar charts on the ink stage rather than photos.",
+  "Weakest 2: the re-hook line s3 is short and fast (16 chars/s over 2.2 s); kept because it is a single breathless 'but here's the real story' beat, on a hard cut.",
+  "Weakest 3: the VO rounds the 10-day total to 'સાડા પાંચ કરોડ' while the screen shows ₹5.58 cr (accurate; rounding is spoken shorthand). The temple photo has crowds and signage; it's shaded to 66–86%.",
+  "Fixed during review: cover headline collided with the numbers (re-laid out, poster moved down), the day-10 stamp covered the poster title (moved under the card), the weekend-2 day chips wrapped into the subtitle band (resized to fit one row)."
+ ],
+ "tags_verified": [],
+ "row": 47
+}

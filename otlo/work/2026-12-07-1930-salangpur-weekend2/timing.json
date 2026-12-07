@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  5.41,
+  11.59,
+  13.62,
+  18.6,
+  23.93
+ ],
+ "ends": [
+  5.41,
+  11.59,
+  13.62,
+  18.6,
+  23.93,
+  28.86
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-1930-salangpur-weekend2/vo/s1.wav",
+   "at": -0.19,
+   "on": 0.25,
+   "off": 5.300000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-1930-salangpur-weekend2/vo/s2.wav",
+   "at": 5.44,
+   "on": 0.15000000000000002,
+   "off": 5.8500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-1930-salangpur-weekend2/vo/s3.wav",
+   "at": 11.37,
+   "on": 0.4,
+   "off": 1.9500000000000002
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-1930-salangpur-weekend2/vo/s4.wav",
+   "at": 13.45,
+   "on": 0.35000000000000003,
+   "off": 4.8500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-1930-salangpur-weekend2/vo/s5.wav",
+   "at": 18.38,
+   "on": 0.4,
+   "off": 5.25
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-1930-salangpur-weekend2/vo/s6.wav",
+   "at": 23.71,
+   "on": 0.4,
+   "off": 4.25
+  }
+ ]
+}
