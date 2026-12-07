@@ -1,0 +1,209 @@
+{
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "Riya, bright and breezy city and food host telling a friend on the otla some big news for food lovers. Hook: a playful 'oh no!' surprise, not alarm. Clear and steady on the dates. A curious lift on 'કારણ?'. Reassuring and warm on the daytime shops line. A fond, mock-sad sigh on the pav bhaji and kulfi line. A smiling nudge to send it to a friend at the end. Relaxed conversational pace, about ten characters a second, a short natural pause between sentences.",
+ "music": {
+  "track": "otlo-city"
+ },
+ "images": [
+  {
+   "id": "night",
+   "source": "commons",
+   "query": "Manek Chowk night",
+   "min_width": 1000
+  },
+  {
+   "id": "night",
+   "source": "commons",
+   "query": "Manek Chowk Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "night",
+   "source": "commons",
+   "query": "Manek Chowk food market",
+   "min_width": 1000
+  },
+  {
+   "id": "night",
+   "source": "commons",
+   "query": "Manek Chowk",
+   "min_width": 1000
+  },
+  {
+   "id": "day",
+   "source": "commons",
+   "query": "Manek Chowk Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "day",
+   "source": "commons",
+   "query": "Manek Chowk market",
+   "min_width": 1000
+  },
+  {
+   "id": "day",
+   "source": "commons",
+   "query": "Manek Chowk jewellery market",
+   "min_width": 1000
+  },
+  {
+   "id": "day",
+   "source": "commons",
+   "query": "Ahmedabad old city market",
+   "min_width": 1000
+  },
+  {
+   "id": "pavbhaji",
+   "source": "commons",
+   "query": "Pav bhaji",
+   "min_width": 800
+  },
+  {
+   "id": "pavbhaji",
+   "source": "commons",
+   "query": "Pav Bhaji Mumbai",
+   "min_width": 800
+  },
+  {
+   "id": "pavbhaji",
+   "source": "commons",
+   "query": "Bhaji pav",
+   "min_width": 800
+  },
+  {
+   "id": "kulfi",
+   "source": "commons",
+   "query": "Kulfi",
+   "min_width": 800
+  },
+  {
+   "id": "kulfi",
+   "source": "commons",
+   "query": "Matka kulfi",
+   "min_width": 800
+  },
+  {
+   "id": "kulfi",
+   "source": "commons",
+   "query": "Kulfi India",
+   "min_width": 800
+  },
+  {
+   "id": "sandwich",
+   "source": "commons",
+   "query": "Bombay sandwich",
+   "min_width": 800
+  },
+  {
+   "id": "sandwich",
+   "source": "commons",
+   "query": "Indian vegetable sandwich",
+   "min_width": 800
+  },
+  {
+   "id": "sandwich",
+   "source": "commons",
+   "query": "Grilled sandwich India",
+   "min_width": 800
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Ahmedabad pol",
+   "min_width": 1000
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Pol house Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Ahmedabad heritage walk",
+   "min_width": 1000
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Ahmedabad walled city",
+   "min_width": 1000
+  },
+  {
+   "id": "tomb",
+   "source": "commons",
+   "query": "Manek Burj",
+   "min_width": 1000
+  },
+  {
+   "id": "tomb",
+   "source": "commons",
+   "query": "Badshah no Hajiro",
+   "min_width": 1000
+  },
+  {
+   "id": "tomb",
+   "source": "commons",
+   "query": "Rani no Hajiro",
+   "min_width": 1000
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આજથી એક મહિનો, માણેકચોકની રાતની ખાણીપીણી બંધ!",
+   "en": [
+    "From today, for a month,",
+    "Manek Chowk's night food market is shut!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પોલીસ કમિશનરના જાહેરનામા મુજબ, સાત જાન્યુઆરી સુધી વાહનોની નો-એન્ટ્રી.",
+   "en": [
+    "Under the police commissioner's notification,",
+    "no vehicles until 7 January."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "કારણ? કોર્પોરેશન અહીં હેરિટેજ રૂટ બનાવી રહ્યું છે.",
+   "en": [
+    "Why? The municipal corporation",
+    "is building a heritage route here."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પણ દિવસે દુકાનો ખુલ્લી છે, બસ ગાડી બહાર મૂકીને ચાલતા જજો.",
+   "en": [
+    "But shops stay open by day,",
+    "just park outside and walk in."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હા, પાઉંભાજી, સેન્ડવિચ ને કુલ્ફી માટે, હવે એક મહિનો રાહ જોવી પડશે.",
+   "en": [
+    "Yes, pav bhaji, sandwiches and kulfi",
+    "will have to wait a month."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "જે દોસ્ત સાથે માણેકચોક જાઓ છો, એને આ મોકલો! તમારો ઓર્ડર શું?",
+   "en": [
+    "Send this to your Manek Chowk buddy!",
+    "What's your order?"
+   ]
+  }
+ ],
+ "thumb": {
+  "gu": "માણેકચોક બંધ"
+ }
+}
