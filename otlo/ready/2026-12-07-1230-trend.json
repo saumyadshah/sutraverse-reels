@@ -1,0 +1,28 @@
+{
+ "dir": "otlo/work/2026-12-07-trend-manek-chowk",
+ "time": "2026-12-07T12:30+05:30",
+ "caption_file": "otlo/work/2026-12-07-trend-manek-chowk/caption.txt",
+ "proposal_id": "P1207A-1 (approved by Saumya in chat, 7 Dec ~07:50 IST)",
+ "title": "OTLO Trend · Riya (Aoede): Manek Chowk's night food market shut for a month, no vehicles 7 Dec to 7 Jan",
+ "quality_bar": {
+  "studio_v2": true,
+  "topic_test": "6/6: pillar 2 city · peg (starts today) · named (Manek Chowk, AMC, police) · conflict/date (1 month, 7 Dec to 7 Jan) · real CC0 photos of Manek Chowk · action (share + comment 1/2/3)",
+  "frame0": "Commons CC0 night photo of Manek Chowk pushing in + 'માણેકચોક ૧ મહિનો બંધ' readable by 0.3 s; cover frame held first",
+  "voice": "Riya (Aoede), one take, gemini-3.1-flash-tts",
+  "music": "otlo-city",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 30.5,
+  "lufs": -14.1
+ },
+ "facts_checked": "food market closed from 7 Dec for a month (Gujarat First 6 Dec, Garvi Gujarat 6 Dec); vehicle ban 7 Dec to 7 Jan under the Police Commissioner's notification (Sandesh, Garvi Gujarat, Indian Opinion/DeshGujarat, Gujarat First); AMC heritage route (Sandesh, Garvi Gujarat, Gujarat First); day shops open, walk in (Gujarat First, Garvi Gujarat). Not stated, because unconfirmed: stall relocation, project cost, the exact reopening date of the food market. A TV9 'Manek Chowk shut for a month' item turned out to be from March 2025 (drainage) and was not used.",
+ "review": [
+  "Weakest 1: the food photos (pav bhaji, sandwich, kulfi) are generic Commons photos, not from Manek Chowk. Each card is labelled 'representative', and the chips double as the comment prompt, so they still earn their place.",
+  "Weakest 2: S2 and S3 are designed scenes (calendar, no-entry icon, a chabutro card) because no photo of the heritage-route work or an official render exists. The calendar flips and the cut on 'કારણ?' keep the motion going. The chabutro is credited as old-city Ahmedabad, not Manek Chowk.",
+  "Weakest 3: the first cover wrapped 'બંધ' onto a third line and the step bar struck through it. Fixed (150 px headline on two lines, step and date moved down) and checked again at grid size. The S3 serif label crowded the card, so it was removed and the AMC lower third alone carries it."
+ ],
+ "vidiq_scheduled_post": "bc09e803-91e3-402c-bb53-d044ceaca041",
+ "vidiq_publication_id": "4bf24809-2454-492c-92aa-3a4c6540e71d",
+ "uploadId": "dd087c65-8184-4ca3-b4fc-4800004c10ef"
+}
