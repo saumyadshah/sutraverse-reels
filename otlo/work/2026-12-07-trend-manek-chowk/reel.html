@@ -1,0 +1,143 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v2 · City · Riya (Aoede) · OTLO Trend P1207A-1 "Manek Chowk's night food market shuts for a month" · 7 Dec 2026 -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+.cal{position:absolute;z-index:10;left:96px;width:888px;top:640px;display:flex;align-items:center;justify-content:space-between}
+.pg{width:330px;height:360px;border-radius:18px;background:var(--ivory);color:var(--ink);overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.55);text-align:center}
+.pg .m{background:var(--accent);color:var(--ink);font:800 40px/1 'Fira Sans',sans-serif;letter-spacing:6px;padding:22px 0 16px}
+.pg .d{font:900 190px/1.05 'Fraunces',serif;letter-spacing:-6px;margin-top:6px}
+.pg .y{font:700 28px 'Fira Sans',sans-serif;letter-spacing:6px;color:#5c564c}
+.arrow{font:900 110px/1 'Fraunces',serif;color:var(--ivory)}
+.noentry{position:absolute;z-index:11;left:96px;top:1080px;display:flex;align-items:center;gap:30px}
+.noentry svg{width:130px;height:130px;flex:none}
+.noentry span{font:800 54px/1.05 'Anek Gujarati',sans-serif;color:var(--ivory);display:flex;flex-direction:column;gap:8px}
+.noentry small{font:700 22px 'Fira Sans',sans-serif;letter-spacing:4px;color:var(--mute)}
+.why{position:absolute;z-index:10;left:96px;top:330px;font:900 200px/1 'Fraunces',serif;color:var(--accent);text-shadow:0 4px 28px rgba(0,0,0,.55)}
+.tt{position:absolute;z-index:10;left:96px;width:888px;top:660px;display:flex;flex-direction:column;gap:22px}
+.tt .r{display:flex;justify-content:space-between;align-items:center;background:rgba(14,13,18,.88);border-left:10px solid var(--mute);border-radius:10px;padding:24px 30px 18px;font:800 58px/1 'Anek Gujarati',sans-serif;color:var(--ivory)}
+.tt .r small{font:700 24px 'Fira Sans',sans-serif;letter-spacing:4px;color:var(--mute);display:block;margin-top:10px}
+.tt .r b{font:800 34px 'Fira Sans',sans-serif;letter-spacing:3px;color:var(--mute)}
+.tt .r.on{background:var(--accent);border-left-color:var(--ivory);color:var(--ink)}
+.tt .r.on small,.tt .r.on b{color:var(--ink)}
+.walk{position:absolute;z-index:10;left:96px;top:1120px;display:flex;align-items:center;gap:26px;font:800 50px/1 'Anek Gujarati',sans-serif;color:var(--ivory)}
+.walk svg{width:84px;height:84px;flex:none}
+.food{position:absolute;z-index:9;left:150px;top:600px;width:780px;height:560px}
+.food .st-frame{left:0;top:0;width:780px;height:560px}
+.fchips{position:absolute;z-index:12;left:96px;right:96px;top:1235px;display:flex;gap:18px;justify-content:center}
+.fchips .st-chip{font-size:44px}
+.fchips .st-chip.lit{background:var(--accent);color:var(--ink)}
+</style></head>
+<body class="studio" data-series="city"><div id="stage">
+
+<!-- S1 HOOK: the famous night street, shut for a month -->
+<div class="scene" data-s="0" data-e="5.54">
+ <div class="st-photo" data-kb="in"><img src="img/day.jpg" style="object-position:40% 55%"></div>
+ <div class="st-shade-top" style="height:860px"></div><div class="st-shade-bot" style="height:900px"></div>
+ <div class="st-kick"><span class="tag">માણેકચોક</span>AHMEDABAD · NIGHT FOOD MARKET</div>
+ <div class="st-head"><span class="ln">માણેકચોક</span><span class="ln"><em>૧ મહિનો બંધ</em></span></div>
+ <div class="st-step" data-at="0.5" style="left:96px;top:640px;width:360px"><b></b><i></i></div>
+ <div class="st-date" data-at="1.4" style="left:96px;top:1150px">FROM TODAY · 7 DEC 2026</div>
+ <div class="st-credit" style="left:96px;top:1300px">Manek Chowk at night · Photo: Pravega / Wikimedia Commons, CC0</div>
+</div>
+
+<!-- S2 the notification: no vehicles 7 Dec → 7 Jan -->
+<div class="scene" data-s="5.54" data-e="11.28">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">જાહેરનામું</span>POLICE COMMISSIONER'S ORDER</div>
+ <div class="st-head md"><span class="ln">વાહનોની</span><span class="ln"><em>નો-એન્ટ્રી</em></span></div>
+ <div class="cal" id="cal">
+  <div class="pg" id="pg1"><div class="m">DEC</div><div class="d">7</div><div class="y">2026</div></div>
+  <div class="arrow" id="arr">→</div>
+  <div class="pg" id="pg2"><div class="m">JAN</div><div class="d">7</div><div class="y">2027</div></div>
+ </div>
+ <div class="noentry" id="ne">
+  <svg viewBox="0 0 130 130"><circle cx="65" cy="65" r="56" fill="none" stroke="#F4EAD7" stroke-width="12"/>
+   <path d="M30 78 L36 60 Q39 52 48 52 L82 52 Q91 52 94 60 L100 78 Z M34 78 L96 78 L96 88 L34 88 Z" fill="#A79F8F"/>
+   <circle cx="47" cy="90" r="7" fill="#A79F8F"/><circle cx="83" cy="90" r="7" fill="#A79F8F"/>
+   <line x1="26" y1="26" x2="104" y2="104" stroke="#2BB3A6" stroke-width="12" stroke-linecap="round"/></svg>
+  <span>ટુ-વ્હીલર, ફોર-વ્હીલર: બધાં<small>ALL VEHICLES · WHOLE MANEK CHOWK AREA</small></span>
+ </div>
+ <div class="st-credit" style="left:96px;top:1300px">Ahmedabad Police Commissioner's notification, as reported (Sandesh, Garvi Gujarat)</div>
+</div>
+
+<!-- S3 re-hook: why? the heritage route -->
+<div class="scene" data-s="11.28" data-e="15.46" data-trans="cut">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">કારણ</span>WHY IS IT SHUT?</div>
+ <div class="why st-fade" data-at="11.3">કારણ?</div>
+ <div class="st-frame" id="polcard" data-at="12.0" data-rot="-2" style="left:130px;top:600px;width:780px;height:560px"><img src="img/pol.jpg" style="object-position:50% 35%"><span class="cr">Chabutro, Ahmedabad old city · B. Gagnon / Commons, CC BY-SA 3.0</span></div>
+ <div class="st-lower" data-at="13.4" style="top:1255px"><span class="n">AMC બનાવે છે હેરિટેજ રૂટ</span><span class="r">AMC Heritage Dept · route development</span></div>
+</div>
+
+<!-- S4 day vs night -->
+<div class="scene" data-s="15.46" data-e="20.46">
+ <div class="st-photo" data-kb="left"><img src="img/night.jpg" style="object-position:50% 40%"></div>
+ <div class="st-shade-all" style="background:rgba(14,13,18,.80)"></div>
+ <div class="st-kick"><span class="tag">દિવસે</span>BY DAY, IT'S OPEN</div>
+ <div class="st-head md"><span class="ln">દિવસે <em>દુકાનો ખુલ્લી</em></span></div>
+ <div class="tt" id="tt">
+  <div class="r on"><span>☀ દિવસે: દુકાનો<small>SHOPS OPEN AS USUAL</small></span><b>OPEN</b></div>
+  <div class="r"><span>☾ રાત્રે: ખાણીપીણી<small>NIGHT FOOD MARKET</small></span><b>SHUT</b></div>
+ </div>
+ <div class="walk" id="walk">
+  <svg viewBox="0 0 84 84"><circle cx="46" cy="12" r="9" fill="#2BB3A6"/><path d="M44 24 L34 50 L22 78 M38 40 L56 48 M40 50 L54 62 L58 80 M42 28 L28 40" stroke="#2BB3A6" stroke-width="8" stroke-linecap="round" fill="none"/></svg>
+  ગાડી બહાર, અંદર ચાલીને
+ </div>
+ <div class="st-credit" style="left:96px;top:1300px">Manek Chowk food stalls · Photo: Pravega / Wikimedia Commons, CC0</div>
+</div>
+
+<!-- S5 payoff: the food that waits a month -->
+<div class="scene" data-s="20.46" data-e="26.62">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">રાહ</span>THE WAIT · ONE MONTH</div>
+ <div class="st-head md"><span class="ln">એક મહિનો <em>રાહ</em></span></div>
+ <div class="food">
+  <div class="st-frame" id="f1" data-at="20.6" data-rot="-2"><img src="img/pavbhaji.jpg" style="object-position:50% 45%"><span class="cr">Pav bhaji (representative) · BHAAGIi / Commons, CC BY-SA 4.0</span></div>
+  <div class="st-frame" id="f2" data-at="22.4" data-rot="2"><img src="img/sandwich.jpg" style="object-position:50% 50%"><span class="cr">Sandwich (representative) · Wind Hashira / Commons, CC BY-SA 4.0</span></div>
+  <div class="st-frame" id="f3" data-at="23.9" data-rot="-1.5"><img src="img/kulfi.jpg" style="object-position:50% 40%"><span class="cr">Kulfi (representative) · Gaurav Dhwaj Khadka / Commons, CC BY-SA 4.0</span></div>
+ </div>
+ <div class="fchips" id="fchips"><span class="st-chip" id="c1">1 પાઉંભાજી</span><span class="st-chip" id="c2">2 સેન્ડવિચ</span><span class="st-chip" id="c3">3 કુલ્ફી</span></div>
+</div>
+
+<!-- S6 share + comment + ident -->
+<div class="scene st-end" data-s="26.62" data-e="31.8" data-ident-at="29.6" data-cue-at="29.9">
+ <div class="st-photo" data-kb="out"><img src="img/day.jpg" style="object-position:40% 55%"></div><div class="st-shade-all" style="background:rgba(14,13,18,.84)"></div>
+ <div class="st-head"><span class="ln">દોસ્તને <em>મોકલો!</em></span></div>
+ <div class="st-en" data-at="27.1" style="top:520px;font-size:36px;color:var(--ivory)">Send it to your <b style="color:var(--accent)">Manek Chowk buddy</b><br>Your order? Comment 1, 2 or 3</div>
+</div>
+
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script>
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  // S2 calendar pages flip in, arrow draws, no-entry sign stamps
+  tl.fromTo('#pg1', {rotationX: -90, opacity: 0, transformOrigin: '50% 0%'}, {rotationX: 0, opacity: 1, duration: .55, ease: 'power4.out'}, 6.4);
+  tl.fromTo('#arr', {x: -40, opacity: 0}, {x: 0, opacity: 1, duration: .45, ease: 'power3.out'}, 7.0);
+  tl.fromTo('#pg2', {rotationX: -90, opacity: 0, transformOrigin: '50% 0%'}, {rotationX: 0, opacity: 1, duration: .55, ease: 'power4.out'}, 7.4);
+  tl.fromTo('#ne', {scale: 1.4, opacity: 0, transformOrigin: '10% 50%'}, {scale: 1, opacity: 1, duration: .4, ease: 'back.out(2)'}, 8.6);
+  // S3 card push-in
+  tl.fromTo('#polcard img', {scale: 1.0}, {scale: 1.12, duration: 4.4, ease: 'none'}, 11.28);
+  // S4 rows + walker
+  tl.fromTo('#tt .r', {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: .45, stagger: .6, ease: 'power3.out'}, 16.0);
+  tl.fromTo('#walk', {x: -40, opacity: 0}, {x: 0, opacity: 1, duration: .45, ease: 'power3.out'}, 18.3);
+  tl.fromTo('#walk svg', {x: 0}, {x: 14, duration: .5, yoyo: true, repeat: 3, ease: 'sine.inOut'}, 18.8);
+  // S5 one food card at a time, matching chip lights up
+  tl.fromTo('#f1 img', {scale: 1}, {scale: 1.1, duration: 2.2, ease: 'none'}, 20.6);
+  tl.to('#f1', {opacity: 0, y: 40, duration: .3, ease: 'power2.in'}, 22.2);
+  tl.fromTo('#f2 img', {scale: 1}, {scale: 1.1, duration: 2, ease: 'none'}, 22.4);
+  tl.to('#f2', {opacity: 0, y: 40, duration: .3, ease: 'power2.in'}, 23.7);
+  tl.fromTo('#f3 img', {scale: 1}, {scale: 1.1, duration: 2.8, ease: 'none'}, 23.9);
+  tl.fromTo('#fchips .st-chip', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .35, stagger: .15, ease: 'power3.out'}, 20.7);
+  [['#c1', 20.9], ['#c2', 22.5], ['#c3', 24.0]].forEach(([c, t], k) => {
+    tl.set(c, {className: 'st-chip lit'}, t);
+    if (k < 2) tl.set(c, {className: 'st-chip'}, [22.5, 24.0][k]);
+  });
+  tl.set('#fchips .st-chip', {className: 'st-chip lit'}, 25.4);
+});
+</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+</body></html>

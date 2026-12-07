@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  5.11,
+  10.54,
+  14.47,
+  19.2,
+  25.08
+ ],
+ "ends": [
+  5.11,
+  10.54,
+  14.47,
+  19.2,
+  25.08,
+  30.51
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-trend-manek-chowk/vo/s1.wav",
+   "at": -0.29,
+   "on": 0.35000000000000003,
+   "off": 5.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-trend-manek-chowk/vo/s2.wav",
+   "at": 4.84,
+   "on": 0.45,
+   "off": 5.4
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-trend-manek-chowk/vo/s3.wav",
+   "at": 10.42,
+   "on": 0.30000000000000004,
+   "off": 3.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-trend-manek-chowk/vo/s4.wav",
+   "at": 14.25,
+   "on": 0.4,
+   "off": 4.65
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-trend-manek-chowk/vo/s5.wav",
+   "at": 18.98,
+   "on": 0.4,
+   "off": 5.800000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-07-trend-manek-chowk/vo/s6.wav",
+   "at": 24.91,
+   "on": 0.35000000000000003,
+   "off": 4.7
+  }
+ ]
+}

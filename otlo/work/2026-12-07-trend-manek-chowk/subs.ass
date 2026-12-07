@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.84,Sub,,0,0,0,,From today, for a month,
+Dialogue: 0,0:00:01.87,0:00:04.18,Sub,,0,0,0,,Manek Chowk's night food market
+Dialogue: 0,0:00:04.21,0:00:04.81,Sub,,0,0,0,,is shut!
+Dialogue: 0,0:00:05.29,0:00:07.39,Sub,,0,0,0,,Under the police commissioner's
+Dialogue: 0,0:00:07.42,0:00:08.29,Sub,,0,0,0,,notification,
+Dialogue: 0,0:00:08.32,0:00:10.24,Sub,,0,0,0,,no vehicles until 7 January.
+Dialogue: 0,0:00:10.72,0:00:12.33,Sub,,0,0,0,,Why? The municipal corporation
+Dialogue: 0,0:00:12.36,0:00:13.87,Sub,,0,0,0,,is building a heritage route
+Dialogue: 0,0:00:13.90,0:00:14.17,Sub,,0,0,0,,here.
+Dialogue: 0,0:00:14.65,0:00:16.63,Sub,,0,0,0,,But shops stay open by day,
+Dialogue: 0,0:00:16.66,0:00:18.90,Sub,,0,0,0,,just park outside and walk in.
+Dialogue: 0,0:00:19.38,0:00:22.01,Sub,,0,0,0,,Yes, pav bhaji, sandwiches and
+Dialogue: 0,0:00:22.04,0:00:22.45,Sub,,0,0,0,,kulfi
+Dialogue: 0,0:00:22.48,0:00:24.78,Sub,,0,0,0,,will have to wait a month.
+Dialogue: 0,0:00:25.26,0:00:27.61,Sub,,0,0,0,,Send this to your Manek Chowk
+Dialogue: 0,0:00:27.64,0:00:28.10,Sub,,0,0,0,,buddy!
+Dialogue: 0,0:00:28.13,0:00:29.61,Sub,,0,0,0,,What's your order?
