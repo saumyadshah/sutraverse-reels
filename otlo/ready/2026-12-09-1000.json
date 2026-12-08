@@ -26,5 +26,14 @@
   "Weakest 1: end-card hold is short (~1.5 s after the question); acceptable, the cue and ident are fully visible.",
   "Weakest 2: film posters are small source files (~280 px wide) shown at 300 px in frames; no upscaling blur visible.",
   "Weakest 3: the first s6 take was rushed (18 chars/s); retaken alone and replaced, now 14.2."
- ]
+ ],
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "yes (Commons portrait of Raam Mori, official posters and trailer still, credited)",
+  "voice": true,
+  "qa": true
+ },
+ "built_by": "chat session 8 Dec 15:20-18:30 IST (Saumya approved Ambaa A1+A2)"
 }
