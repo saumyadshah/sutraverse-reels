@@ -1,0 +1,30 @@
+jn ok File:FLY OVER ON S.G.ROAD.JPG CC BY-SA 3.0
+jn exists
+jn2 COMMONS: no freely licensed match
+jn2 ok File:Ahmedabad Junction Railway Station 2.jpg CC0
+road ok File:Ashram Road, Ahmedabad, Gujarat, India (2015).jpg CC BY 3.0
+road exists
+fly ok File:Flyover on SG Highway.JPG CC BY-SA 3.0
+fly exists
+night COMMONS: no freely licensed match
+night ok File:Ahmedabad–Vadodara Expressway, India (2015).jpg CC0
+cctv ok File:Traffic Lights And Surveillance Camera.jpg Public domain
+cctv exists
+light ok File:UK Red Traffic Light Signal - geograph.org.uk - 5264304.jpg CC BY-SA 2.0
+light exists
+pol COMMONS: no freely licensed match
+pol COMMONS: no freely licensed match
+bike ok File:Three persons riding on a 2 wheeler and talking on mobile in Hyderabad, India.jpg CC BY-SA 2.0
+bike exists
+take 0 gemini-2.5-pro-preview-tts 429
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 35.0 s, cuts [5.27, 9.31, 14.98, 20.31, 26.74, 30.75]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK
