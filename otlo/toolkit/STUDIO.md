@@ -1,3 +1,58 @@
+# OTLO STUDIO v3 (Saumya, 8 Dec 2026): designed scenes, not slides. Applies from 9 Dec 10:00 onwards.
+v3 sits ON TOP of v2 below (identity, voice cast, sound, ready gate all still apply). Reference build:
+`otlo/work/2026-12-09-1000-ambaa-raam-mori` (map, 3D book, medal stamp, sliding timeline, letterbox, bubble).
+Component test page: `otlo/work/_samples/v3-map-test`.
+
+## v3.1 The rule: every scene is a designed set-piece that SHOWS the sentence
+- Before writing HTML, write a one-line **scene plan** per voice line: `line → scene type → the one visual idea`.
+  If the idea is "photo + headline", think again: what object, place, number or moment makes the point?
+- **Scene-type library** (pick by what the line says, never by habit):
+  | The line is about | Build |
+  |---|---|
+  | a place, route, spread, "where" | `.st-map` animated map: Gujarat draws itself, camera flies in, pins + labels, routes |
+  | years, sequence, "then… now" | a sliding timeline (axis draws, items pop at their year, the strip moves) |
+  | a number, rank, money, count | `.st-num` count-up + a scale/meter/comparison object, never a bare number on a card |
+  | a book, film, document, award | a built object: 3D book that opens, poster/ticket/newspaper card, medal that stamps |
+  | a person | real credited photo, framed/polaroid, with a role lower-third; never AI faces |
+  | a belief, idea, sky, festival | custom SVG illustration (zodiac wheel, kites, diya, mandap) with motion paths |
+  | a contrast / myth vs fact | split screen, stamp ("ખોટું" / "સાચું"), strike-through drawn by marker |
+  | the ask | a designed prop (speech bubble, ticket, chat card), then the ident |
+- **Variety:** no two consecutive scenes of the same type; at most 2 photo-led scenes per Reel; at least one map OR
+  timeline OR built object in every Reel; at least one hand-drawn marker moment (`.st-mark`).
+- **Layering (depth):** background texture/photo → midground object → headline → annotation marks → grain.
+  Every scene has a foreground, a subject and a background. Nothing sits flat on an empty field.
+- **Camera:** something on screen is always moving (Ken Burns, map camera, strip slide, object idle drift),
+  and each scene has ONE hero move timed to the key word of its line.
+
+## v3.2 New components (runtime, tested 8 Dec)
+- `runtime/otlo-map.js` + `runtime/geo/gujarat.js` (d3-geo; state outline from datameet, districts 2011 for texture
+  only, never labelled) — `<div class="st-map" data-at>` with `<i class="zoom|pin|route">` children. Pins take
+  `data-ll="lat,lon"`; check every coordinate on two sources; label a village you cannot pin exactly as "near X".
+- `runtime/otlo-rough.js` (rough.js + DrawSVG): `<div class="st-mark" data-shape="ellipse|underline|box|arrow" data-at>`
+  draws an editor's marker around the key word or object.
+- Vendor GSAP 3.15 plugins (all free): DrawSVG, MotionPath, MorphSVG, SplitText (split Gujarati by WORDS/lines only,
+  never chars: it breaks conjuncts), ScrambleText (Latin digits only), Flip, Physics2D, Text, CustomEase. Register
+  any plugin you use: `gsap.registerPlugin(X)`.
+- Display faces with Gujarati glyphs (`runtime/fonts`): **Shrikhand** (cinema poster words, max 2 words per scene),
+  **Rasa Guj** (heritage serif, culture series), **Farsan** (playful, city/food), **Baloo Bhai 2** 800 (bold labels).
+  Anek Gujarati stays the headline face. One display face per Reel.
+- Script `"tail": 2.6` on the last line holds the end card so the ident and tagline settle before the cut.
+- Class names: never reuse `.tl` (the ident tagline uses it); prefix custom classes per Reel.
+
+## v3.3 Story
+- **Arc:** hook question or surprising claim (0–2 s) → who/where (map/person) → the turn (number, object, contrast,
+  8–12 s re-hook) → payoff that answers the hook → one ask. The hook's promise is paid in the last 5 s.
+- **Write for the ear:** short spoken Gujarati, how people talk on the otla; Hindi/English words where Gujaratis say
+  them; numbers said the way people say them. Dialogue Reels: the curious host asks what the viewer is thinking.
+- **Accuracy:** every on-screen fact traceable to the caption's sources; beliefs framed as belief; no invented
+  details about a person's work (if a source doesn't say it, it doesn't go on screen).
+
+## v3.4 Gate additions (all yes, written into the ready file `quality_bar.treatment`)
+1. Scene plan written; no scene is "photo + headline" only; variety rule met.
+2. At least one map/timeline/built object and one marker moment.
+3. Stills at every scene mid-point AND the final frame checked: end card ident, tagline and cue fully settled.
+4. `text_inventory.txt`: only mid-scroll "off-screen" notes allowed (timelines); no overlaps anywhere.
+
 # OTLO STUDIO v2: creative direction (Saumya, 6 Dec 2026; overrides BRAND.md v1.1 wherever they differ)
 
 OTLO is being built into a Gujarati media and entertainment company. Every Reel must look and sound like it came from
