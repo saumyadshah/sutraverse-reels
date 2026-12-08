@@ -1,0 +1,40 @@
+{
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "proposal_id": "P1208P-1",
+ "direction": "Riya, bright and breezy city host giving a friend a useful heads-up on the otla before a trip. Hook: a quick, alert 'listen to this!' energy on the number and the two station names. Clear and steady on the 135 days and the train names, no rushing. A curious lift on the Sabarmati twist. Warm, practical, smiling nudge at the end: check your ticket, send it on. Relaxed conversational pace, about ten characters a second, a short natural pause between sentences.",
+ "music": {"track": "otlo-city"},
+ "images": [
+  {"id": "kalupur", "source": "commons", "query": "Ahmedabad Junction railway station", "min_width": 1000},
+  {"id": "kalupur", "source": "commons", "query": "Ahmedabad railway station Kalupur", "min_width": 1000},
+  {"id": "kalupur", "source": "commons", "query": "Ahmedabad railway station", "min_width": 1000},
+  {"id": "kalupur2", "source": "commons", "query": "Ahmedabad railway station platform", "min_width": 1000},
+  {"id": "kalupur2", "source": "commons", "query": "Ahmedabad Junction platform train", "min_width": 1000},
+  {"id": "asarwa", "source": "commons", "query": "Asarva railway station", "min_width": 800},
+  {"id": "asarwa", "source": "commons", "query": "Asarva Junction", "min_width": 800},
+  {"id": "asarwa", "source": "commons", "query": "Asarwa railway station Ahmedabad", "min_width": 800},
+  {"id": "rail", "source": "commons", "query": "Sabarmati Junction railway station", "min_width": 1000},
+  {"id": "vb", "source": "commons", "query": "Vande Bharat Express Gandhinagar", "min_width": 1000},
+  {"id": "vb", "source": "commons", "query": "Vande Bharat Express Ahmedabad", "min_width": 1000},
+  {"id": "vb", "source": "commons", "query": "Vande Bharat Express", "min_width": 1000},
+  {"id": "train", "source": "commons", "query": "Gujarat Superfast Express", "min_width": 1000},
+  {"id": "train", "source": "commons", "query": "Western Railway WAP-7 Ahmedabad", "min_width": 1000}
+ ],
+ "lines": [
+  {"id": "s1", "gu": "હવેથી તેર ટ્રેન કાલુપુર નહીં, અસારવાથી ઉપડશે!",
+   "en": ["From now, 13 trains won't leave Kalupur,", "they'll leave from Asarwa!"]},
+  {"id": "s2", "gu": "કારણ? અમદાવાદ સ્ટેશન નવું બને છે, એટલે એકસો પાંત્રીસ દિવસનો બ્લોક.",
+   "en": ["Why? Ahmedabad station is being rebuilt,", "so there's a 135-day block."]},
+  {"id": "s3", "gu": "ગુજરાત સુપરફાસ્ટ, નવજીવન ને પ્રેરણા એક્સપ્રેસ, હવે અસારવાથી.",
+   "en": ["Gujarat Superfast, Navjeevan and Prerana Express", "now run from Asarwa."]},
+  {"id": "s4", "gu": "ને લોકશક્તિ જેવી સોળ ટ્રેન, હવે સાબરમતી પણ ઊભી રહેશે.",
+   "en": ["And 16 trains like the Lokshakti", "will now stop at Sabarmati too."]},
+  {"id": "s5", "gu": "વંદે ભારત સહિત ઘણી ટ્રેનના સમય બદલાયા છે, ચોવીસ એપ્રિલ સુધી.",
+   "en": ["Many timings have changed too, Vande Bharat included,", "until 24 April."]},
+  {"id": "s6", "gu": "ટિકિટ પરનું સ્ટેશન ફરી જોજો, ને મુંબઈ જતા દોસ્તને મોકલજો!",
+   "en": ["Check the station on your ticket again,", "and send this to your friend going to Mumbai!"]}
+ ],
+ "thumb": {"gu": "કાલુપુર નહીં, અસારવા"}
+}
