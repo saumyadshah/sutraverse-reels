@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.75,Sub,,0,0,0,,Ambaa's dialogue writer won a
+Dialogue: 0,0:00:01.78,0:00:03.48,Sub,,0,0,0,,Sahitya Akademi award for his
+Dialogue: 0,0:00:03.51,0:00:04.16,Sub,,0,0,0,,first book.
+Dialogue: 0,0:00:04.64,0:00:06.78,Sub,,0,0,0,,Raam Mori, from Mota Surka,
+Dialogue: 0,0:00:06.81,0:00:08.99,Sub,,0,0,0,,a small village near Sihor.
+Dialogue: 0,0:00:09.47,0:00:10.86,Sub,,0,0,0,,At 23, his first story
+Dialogue: 0,0:00:10.89,0:00:12.08,Sub,,0,0,0,,collection, Mahotu.
+Dialogue: 0,0:00:12.11,0:00:13.56,Sub,,0,0,0,,The next year, the Yuva
+Dialogue: 0,0:00:13.59,0:00:14.17,Sub,,0,0,0,,Puraskar.
+Dialogue: 0,0:00:14.65,0:00:17.29,Sub,,0,0,0,,Then to the screen: Montu Ni
+Dialogue: 0,0:00:17.32,0:00:17.87,Sub,,0,0,0,,Bittu,
+Dialogue: 0,0:00:17.90,0:00:20.00,Sub,,0,0,0,,21mu Tiffin, Kasoombo.
+Dialogue: 0,0:00:20.48,0:00:22.48,Sub,,0,0,0,,And now, from 11 December:
+Dialogue: 0,0:00:22.51,0:00:22.98,Sub,,0,0,0,,Ambaa.
+Dialogue: 0,0:00:23.46,0:00:25.52,Sub,,0,0,0,,Your favourite Gujarati film
+Dialogue: 0,0:00:25.55,0:00:26.19,Sub,,0,0,0,,dialogue?
+Dialogue: 0,0:00:26.22,0:00:27.26,Sub,,0,0,0,,Comment below!

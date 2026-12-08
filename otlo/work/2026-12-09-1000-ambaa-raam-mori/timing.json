@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.46,
+  9.29,
+  14.47,
+  20.3,
+  23.28
+ ],
+ "ends": [
+  4.46,
+  9.29,
+  14.47,
+  20.3,
+  23.28,
+  28.16
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s1.wav",
+   "at": -0.34,
+   "on": 0.4,
+   "off": 4.5
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s2.wav",
+   "at": 4.34,
+   "on": 0.30000000000000004,
+   "off": 4.65
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s3.wav",
+   "at": 9.02,
+   "on": 0.45,
+   "off": 5.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s4.wav",
+   "at": 14.25,
+   "on": 0.4,
+   "off": 5.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s5.wav",
+   "at": 20.18,
+   "on": 0.30000000000000004,
+   "off": 2.8000000000000003
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s6.wav",
+   "at": 23.21,
+   "on": 0.25,
+   "off": 4.05
+  }
+ ]
+}
