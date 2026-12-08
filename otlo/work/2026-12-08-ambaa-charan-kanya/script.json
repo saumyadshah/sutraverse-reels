@@ -1,0 +1,107 @@
+{
+ "voice": "Sulafat",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "A goosebumps story told with pride and wonder: start intrigued (a line from a film trailer), turn to quiet conviction ('she was real'), tense and vivid for the lion and the stick, reverent for Meghani and 1928, a lift of joy for the 2016 sisters, warm invitation at the end.",
+ "music": {
+  "track": "otlo-culture"
+ },
+ "images": [
+  {
+   "id": "poster",
+   "source": "og",
+   "url": "https://www.district.in/movies/amba-movie-tickets-MV231709"
+  },
+  {
+   "id": "still",
+   "source": "og",
+   "url": "https://www.youtube.com/watch?v=E4lb0lsbGPU"
+  },
+  {
+   "id": "meghani",
+   "source": "commons",
+   "query": "Jhaverchand Meghani",
+   "min_width": 400
+  },
+  {
+   "id": "lion",
+   "source": "commons",
+   "query": "Asiatic lion male Gir forest",
+   "min_width": 1200
+  },
+  {
+   "id": "gir",
+   "source": "commons",
+   "query": "Gir forest landscape trees",
+   "min_width": 1200
+  },
+  {
+   "id": "herd",
+   "source": "commons",
+   "query": "Maldhari cattle Gir",
+   "min_width": 1000
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "અંબાના ટ્રેલરમાં એક ઓફિસર કહે છે: મેઘાણીની ચારણ કન્યા નજરે જોઈ.",
+   "en": [
+    "In Ambaa's trailer, an officer says:",
+    "“I've seen Meghani's Charan Kanya.”"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પણ એ ચારણ કન્યા કોઈ કલ્પના નહોતી. એ સાચી હતી.",
+   "en": [
+    "But Charan Kanya wasn't fiction.",
+    "She was real."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "તુલસીશ્યામ પાસે, ગીરના એક નેસમાં, સિંહે ચૌદ વર્ષની હીરબાઈની વાછડી મારી.",
+   "en": [
+    "Near Tulsishyam, in a Gir ness,",
+    "a lion killed 14-year-old Hirbai's calf."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને હીરબાઈ ફક્ત એક ડાંગ લઈને સિંહની પાછળ દોડી, ને એને ભગાડી મૂક્યો!",
+   "en": [
+    "Hirbai ran at the lion with just a stick,",
+    "and drove it away!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "મેઘાણી ત્યારે ત્યાં જ હતા. ને ઓગણીસો અઠ્ઠાવીસમાં લખાઈ: ચારણ કન્યા.",
+   "en": [
+    "Meghani was there that day.",
+    "In 1928 he wrote: Charan Kanya."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ને બે હજાર સોળમાં, તુલસીશ્યામ પાસે જ, સંતોક ને મૈયા નામની બે બહેનોએ ફરી એ જ કર્યું.",
+   "en": [
+    "And in 2016, near Tulsishyam again,",
+    "sisters Santok and Maiya did the same."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "અગિયાર ડિસેમ્બરે, પડદા પર અંબા. આ વાર્તા એને મોકલો, જેને ગીર ગમે છે.",
+   "en": [
+    "11 December: Ambaa on screen.",
+    "Send this to someone who loves Gir."
+   ]
+  }
+ ],
+ "thumb": {
+  "gu": "ચારણ કન્યા સાચી હતી"
+ }
+}
