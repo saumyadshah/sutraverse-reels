@@ -1,0 +1,17 @@
+poster og NO IMAGE FOUND
+still og NO IMAGE FOUND
+meghani ok File:Page20-712px-Rasdhar5.jpg CC0
+lion ok File:Asiatic lion 03.jpg CC BY-SA 3.0
+gir COMMONS: no freely licensed match
+herd ok File:Map Guj Gir NatPark Sanctuary.png CC BY-SA 3.0
+take 0 gemini-2.5-pro-preview-tts 429
+take 0 gemini-3.1-flash-tts-preview 200
+Traceback (most recent call last):
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/vo/make_vo.py", line 101, in <module>
+    single_take(cfg, out, key)
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/vo/make_vo.py", line 48, in single_take
+    part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]; raw = base64.b64decode(part["data"])
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+VOICE FAILED OR TIMED OUT
+ASSETS OK
