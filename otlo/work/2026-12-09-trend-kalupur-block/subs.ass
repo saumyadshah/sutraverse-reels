@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.89,Sub,,0,0,0,,From now, 13 trains won't leave
+Dialogue: 0,0:00:01.92,0:00:02.37,Sub,,0,0,0,,Kalupur,
+Dialogue: 0,0:00:02.40,0:00:03.96,Sub,,0,0,0,,they'll leave from Asarva!
+Dialogue: 0,0:00:04.44,0:00:06.64,Sub,,0,0,0,,Why? Ahmedabad station is being
+Dialogue: 0,0:00:06.67,0:00:07.22,Sub,,0,0,0,,rebuilt,
+Dialogue: 0,0:00:07.25,0:00:09.19,Sub,,0,0,0,,so there's a 135-day block.
+Dialogue: 0,0:00:09.67,0:00:11.69,Sub,,0,0,0,,Gujarat Superfast, Navjeevan and
+Dialogue: 0,0:00:11.72,0:00:12.66,Sub,,0,0,0,,Prerana Express
+Dialogue: 0,0:00:12.69,0:00:13.97,Sub,,0,0,0,,now run from Asarva.
+Dialogue: 0,0:00:14.45,0:00:16.30,Sub,,0,0,0,,And 16 trains like the Lokshakti
+Dialogue: 0,0:00:16.33,0:00:18.15,Sub,,0,0,0,,will now stop at Sabarmati too.
+Dialogue: 0,0:00:18.63,0:00:20.48,Sub,,0,0,0,,Many timings have changed too,
+Dialogue: 0,0:00:20.51,0:00:21.86,Sub,,0,0,0,,Vande Bharat included,
+Dialogue: 0,0:00:21.89,0:00:22.83,Sub,,0,0,0,,until 24 April.
+Dialogue: 0,0:00:23.31,0:00:24.74,Sub,,0,0,0,,Check the station on your ticket
+Dialogue: 0,0:00:24.77,0:00:25.02,Sub,,0,0,0,,again,
+Dialogue: 0,0:00:25.05,0:00:26.30,Sub,,0,0,0,,and send this to your friend
+Dialogue: 0,0:00:26.33,0:00:27.06,Sub,,0,0,0,,going to Mumbai!

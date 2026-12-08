@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.26,
+  9.49,
+  14.27,
+  18.45,
+  23.13
+ ],
+ "ends": [
+  4.26,
+  9.49,
+  14.27,
+  18.45,
+  23.13,
+  27.96
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-trend-kalupur-block/vo/s1.wav",
+   "at": -0.29,
+   "on": 0.35000000000000003,
+   "off": 4.25
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-trend-kalupur-block/vo/s2.wav",
+   "at": 4.14,
+   "on": 0.30000000000000004,
+   "off": 5.050000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-trend-kalupur-block/vo/s3.wav",
+   "at": 9.27,
+   "on": 0.4,
+   "off": 4.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-trend-kalupur-block/vo/s4.wav",
+   "at": 14.1,
+   "on": 0.35000000000000003,
+   "off": 4.05
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-trend-kalupur-block/vo/s5.wav",
+   "at": 18.23,
+   "on": 0.4,
+   "off": 4.6000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-trend-kalupur-block/vo/s6.wav",
+   "at": 23.01,
+   "on": 0.30000000000000004,
+   "off": 4.05
+  }
+ ]
+}
