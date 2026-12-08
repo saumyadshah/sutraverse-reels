@@ -1,0 +1,29 @@
+{
+ "dir": "otlo/work/2026-12-08-ambaa-charan-kanya",
+ "time": "2026-12-08T17:00+05:30",
+ "caption_file": "otlo/work/2026-12-08-ambaa-charan-kanya/caption.txt",
+ "proposal_id": "A1 (Ambaa exclusive, approved by Saumya 8 Dec 15:17)",
+ "replaces": "8 Dec 19:30 spot-fines (held)",
+ "title": "OTLO Cinema exclusive: the real Charan Kanya behind Ambaa's trailer line",
+ "tags": [
+  "@vijaygiribava",
+  "@reeva.rachh",
+  "@raammori",
+  "@neemtree_entertainment",
+  "@vijaygirifilmos"
+ ],
+ "quality_bar": {
+  "studio_v2": true,
+  "voice": "Jhanvi (Sulafat), single take, speed 1.1",
+  "music": "otlo-culture",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 35.2
+ },
+ "review": [
+  "Weakest 1: no free photo of Hirbai or the 2016 sisters exists; the Reel uses the map, Meghani's portrait, the poem and real Gir lions, and never shows an unrelated person as them.",
+  "Weakest 2: the official trailer thumbnail carries the makers' own '1M+ views' graphic; kept untouched as their artwork, framed and credited.",
+  "Weakest 3: pace 14-15 chars/s after a 1.1x tighten, at the top of natural; still clear."
+ ]
+}

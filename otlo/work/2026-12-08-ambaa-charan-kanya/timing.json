@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  4.76,
+  8.39,
+  13.62,
+  18.4,
+  23.28,
+  29.11
+ ],
+ "ends": [
+  4.76,
+  8.39,
+  13.62,
+  18.4,
+  23.28,
+  29.11,
+  35.19
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s1.wav",
+   "at": -0.24,
+   "on": 0.30000000000000004,
+   "off": 4.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s2.wav",
+   "at": 4.64,
+   "on": 0.30000000000000004,
+   "off": 3.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s3.wav",
+   "at": 8.02,
+   "on": 0.55,
+   "off": 5.300000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s4.wav",
+   "at": 13.55,
+   "on": 0.25,
+   "off": 4.55
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s5.wav",
+   "at": 18.08,
+   "on": 0.5,
+   "off": 4.9
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s6.wav",
+   "at": 23.01,
+   "on": 0.45,
+   "off": 5.800000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-ambaa-charan-kanya/vo_fast_1.10/s7.wav",
+   "at": 28.89,
+   "on": 0.4,
+   "off": 5.4
+  }
+ ]
+}
