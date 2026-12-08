@@ -1,0 +1,181 @@
+{
+ "voice": "Charon",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "direction": "Kavan, calm and authoritative city-news host on the otla, with a dry, knowing smile. Hook: a direct, slightly teasing question to the listener, then a firm 'right there'. Steady and clear on the news and on 'about two months'. Serious and measured on the police's reason. Crisp and rhythmic on the three offences, one beat each. A small wry twist on 'and the e-challan? that continues too'. A friendly, amused nudge to share at the end. Relaxed conversational pace, about ten characters a second, a short natural pause between sentences.",
+ "music": {
+  "track": "otlo-city"
+ },
+ "images": [
+  {
+   "id": "jn",
+   "source": "commons",
+   "query": "Ahmedabad traffic",
+   "min_width": 1200
+  },
+  {
+   "id": "jn",
+   "source": "commons",
+   "query": "Ahmedabad road traffic",
+   "min_width": 1000
+  },
+  {
+   "id": "jn2",
+   "source": "commons",
+   "query": "Ahmedabad traffic signal",
+   "min_width": 1000
+  },
+  {
+   "id": "jn2",
+   "source": "commons",
+   "query": "Ahmedabad junction",
+   "min_width": 1000
+  },
+  {
+   "id": "road",
+   "source": "commons",
+   "query": "Ashram Road Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "road",
+   "source": "commons",
+   "query": "Ahmedabad road",
+   "min_width": 1000
+  },
+  {
+   "id": "fly",
+   "source": "commons",
+   "query": "Ahmedabad flyover",
+   "min_width": 1000
+  },
+  {
+   "id": "fly",
+   "source": "commons",
+   "query": "Ahmedabad bridge road",
+   "min_width": 1000
+  },
+  {
+   "id": "night",
+   "source": "commons",
+   "query": "Ahmedabad night traffic",
+   "min_width": 1000
+  },
+  {
+   "id": "night",
+   "source": "commons",
+   "query": "Ahmedabad night road",
+   "min_width": 1000
+  },
+  {
+   "id": "cctv",
+   "source": "commons",
+   "query": "traffic surveillance camera",
+   "min_width": 800
+  },
+  {
+   "id": "cctv",
+   "source": "commons",
+   "query": "CCTV camera pole road",
+   "min_width": 800
+  },
+  {
+   "id": "light",
+   "source": "commons",
+   "query": "traffic light red signal",
+   "min_width": 800
+  },
+  {
+   "id": "light",
+   "source": "commons",
+   "query": "traffic signal India",
+   "min_width": 800
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Ahmedabad traffic police",
+   "min_width": 800
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Gujarat traffic police",
+   "min_width": 800
+  },
+  {
+   "id": "bike",
+   "source": "commons",
+   "query": "two wheeler traffic India",
+   "min_width": 1000
+  },
+  {
+   "id": "bike",
+   "source": "commons",
+   "query": "scooter traffic Gujarat",
+   "min_width": 1000
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "રોંગ સાઈડ જાઓ છો? હવે મેમો ઘરે નહીં, ત્યાં જ મળશે.",
+   "en": [
+    "Riding on the wrong side?",
+    "The memo won't come home now. You get it right there."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અમદાવાદમાં સ્થળ પર દંડ, ફરી શરૂ થઈ ગયો છે.",
+   "en": [
+    "Ahmedabad has brought back",
+    "on-the-spot fines."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "લગભગ બે મહિના, દંડ ફક્ત સીસીટીવીના ઈ-ચલણથી જ આવતો.",
+   "en": [
+    "For about two months, fines came",
+    "only as CCTV e-challans."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પોલીસ કહે છે, એ સમયમાં બેદરકારી વધી, ને અકસ્માત પણ.",
+   "en": [
+    "Police say carelessness rose in that time,",
+    "and so did accidents."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હવે ત્રણ ભૂલ પર ત્યાં જ દંડ: રોંગ સાઈડ, ઓવરસ્પીડ, રેડ લાઈટ.",
+   "en": [
+    "Now three offences get an instant fine:",
+    "wrong side, speeding, red light."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ને કેમેરાનું ઈ-ચલણ? એ તો ચાલુ જ છે.",
+   "en": [
+    "And the camera e-challans?",
+    "Those continue too."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "રોજ રોંગ સાઈડ જતા દોસ્તને, આ જરૂર મોકલો!",
+   "en": [
+    "Send this to the friend",
+    "who rides the wrong side every day!"
+   ]
+  }
+ ],
+ "thumb": {
+  "gu": "સ્થળ પર દંડ પાછો!"
+ }
+}
