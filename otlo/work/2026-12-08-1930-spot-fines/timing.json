@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  4.76,
+  8.44,
+  13.57,
+  18.3,
+  23.88,
+  27.56
+ ],
+ "ends": [
+  4.76,
+  8.44,
+  13.57,
+  18.3,
+  23.88,
+  27.56,
+  31.79
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s1.wav",
+   "at": -0.19,
+   "on": 0.25,
+   "off": 4.65
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s2.wav",
+   "at": 4.54,
+   "on": 0.4,
+   "off": 3.6
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s3.wav",
+   "at": 8.22,
+   "on": 0.4,
+   "off": 5.050000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s4.wav",
+   "at": 13.25,
+   "on": 0.5,
+   "off": 4.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s5.wav",
+   "at": 17.98,
+   "on": 0.5,
+   "off": 5.6000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s6.wav",
+   "at": 23.71,
+   "on": 0.35000000000000003,
+   "off": 3.5500000000000003
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-08-1930-spot-fines/vo_fast_1.08/s7.wav",
+   "at": 27.29,
+   "on": 0.45,
+   "off": 3.6
+  }
+ ]
+}

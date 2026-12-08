@@ -1,0 +1,44 @@
+{
+ "dir": "otlo/work/2026-12-08-1930-spot-fines",
+ "time": "2026-12-08T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-08-1930-spot-fines/caption.txt",
+ "title": "OTLO Trend (city) · Kavan: Ahmedabad, on-the-spot fines are back (wrong side, speeding, red light)",
+ "built_by": "PREP evening run 8 Dec 14:15 IST (plan w/c 7 Dec, package #4, approved)",
+ "why": "Every Amdavadi rider who cuts across on the wrong side gets a 'this is you' warning worth forwarding to that one friend; useful, local and current.",
+ "quality_bar": {
+  "topic_test": "6/6: city pillar; peg (decision reported 2–3 Dec, enforcement now); named (Ahmedabad Traffic Police); conflict (U-turn after ~2 months); real Ahmedabad road photos + designed icons; share action",
+  "frame0": "cover (frame 0): real SG Highway flyover photo + 'સ્થળ પર દંડ પાછો!' with the wrong-way arrow; hook (from frame 2): photo pushing in, 'રોંગ સાઈડ? દંડ ત્યાં જ!' rising, ✕ ઘરે / ✓ ત્યાં જ chips, stamp slams 'સ્થળ પર દંડ' as the voice says 'ત્યાં જ'",
+  "studio_v2": true,
+  "series": "city (peacock accent)",
+  "voice": "Charon (Kavan), single take, persona direction, speed 1.08",
+  "music": "otlo-city (library)",
+  "sound_design": "auto layer: step-wipe whoosh, paper on the photo card, stamp thump, pops on chips/icons, sonic logo on ident",
+  "transitions": "step wipe + hard cuts into the 'why' re-hook (S4) and the e-challan twist (S6)",
+  "no_static_over_2s": true,
+  "qa_warnings": 0,
+  "deep_check": "pass",
+  "cover_check": "pass",
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 31.8,
+  "lufs": -14.3,
+  "caption_chars": 1962
+ },
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "yes: two Ahmedabad road photos (SG Highway flyover, Ashram Road) and one more SG Road flyover photo, all Commons and credited; expressway-at-night and traffic-light/CCTV photos labelled 'Representative'; icons, arrows and bars drawn by OTLO",
+  "voice": true,
+  "qa": true
+ },
+ "review": [
+  "Weakest 1: no freely licensed photo of Ahmedabad traffic police at work or of a real Ahmedabad CCTV camera exists on Commons; the CCTV beats use a public-domain traffic light + camera photo from abroad, labelled 'Representative' on screen and in the caption.",
+  "Weakest 2: S4 (why) has no numbers because none were published; it rests on two drawn trend arrows plus a 'POLICE, AS REPORTED · NO FIGURES GIVEN' chip so it doesn't overclaim. Visually the quietest beat.",
+  "Weakest 3: 31.8 s is near the 32 s ceiling (take was 35 s; speed 1.08 applied, chars/s 10.8–13.1).",
+  "Fixed during review: hook arrow crossed the photo credit (redrawn lower, credit moved); the ~2 months number overlapped the CCTV card (card moved down); cover headline wrapped onto the English line (re-broken into 2 lines, re-rendered, grid check passes); end line wrapped the emoji (shortened)."
+ ],
+ "tags_verified": [],
+ "tags_source": "none (no verified Ahmedabad Traffic Police handle in otlo/handles.md)",
+ "row": 49
+}
