@@ -9,38 +9,39 @@
  },
  "images": [
   {
-   "id": "poster",
-   "source": "og",
-   "url": "https://www.district.in/movies/amba-movie-tickets-MV231709"
+   "id": "still",
+   "source": "url",
+   "url": "https://i.ytimg.com/vi/E4lb0lsbGPU/maxresdefault.jpg",
+   "credit": "Amba official trailer, Neemtree Entertainment / Vijaygiri FilmOs"
   },
   {
-   "id": "still",
-   "source": "og",
-   "url": "https://www.youtube.com/watch?v=E4lb0lsbGPU"
+   "id": "meghani",
+   "source": "wiki_poster",
+   "page": "Jhaverchand Meghani"
   },
   {
    "id": "meghani",
    "source": "commons",
-   "query": "Jhaverchand Meghani",
-   "min_width": 400
+   "query": "Zaverchand Meghani portrait",
+   "min_width": 300
+  },
+  {
+   "id": "herd",
+   "source": "commons",
+   "query": "Gir National Park forest",
+   "min_width": 1200
+  },
+  {
+   "id": "herd",
+   "source": "commons",
+   "query": "Sasan Gir forest",
+   "min_width": 1200
   },
   {
    "id": "lion",
    "source": "commons",
    "query": "Asiatic lion male Gir forest",
    "min_width": 1200
-  },
-  {
-   "id": "gir",
-   "source": "commons",
-   "query": "Gir forest landscape trees",
-   "min_width": 1200
-  },
-  {
-   "id": "herd",
-   "source": "commons",
-   "query": "Maldhari cattle Gir",
-   "min_width": 1000
   }
  ],
  "lines": [
@@ -103,5 +104,6 @@
  ],
  "thumb": {
   "gu": "ચારણ કન્યા સાચી હતી"
- }
+ },
+ "speed": 1.1
 }
