@@ -15,11 +15,6 @@
    "min_width": 300
   },
   {
-   "id": "poster",
-   "source": "og",
-   "url": "https://www.district.in/movies/amba-movie-tickets-MV231709"
-  },
-  {
    "id": "montu",
    "source": "wiki_poster",
    "page": "Montu Ni Bittu"
@@ -38,62 +33,54 @@
  "lines": [
   {
    "id": "s1",
-   "gu": "અંબાના સંવાદ લખનાર લેખકે, પહેલી જ ચોપડીથી સાહિત્ય અકાદમીનો એવોર્ડ જીત્યો હતો.",
+   "gu": "અંબાના સંવાદ લખનારને, પહેલી જ ચોપડી પર સાહિત્ય અકાદમી એવોર્ડ!",
    "en": [
-    "The man who wrote Ambaa's dialogue",
-    "won a Sahitya Akademi award with his first book."
+    "Ambaa's dialogue writer won a",
+    "Sahitya Akademi award for his first book."
    ]
   },
   {
    "id": "s2",
-   "gu": "નામ: રામ મોરી. જન્મ ઓગણીસો ત્રાણું, સિહોર પાસેનું નાનકડું ગામ, મોટા સુરકા.",
+   "gu": "નામ: રામ મોરી. સિહોર પાસેના નાનકડા ગામ, મોટા સુરકાના.",
    "en": [
-    "Raam Mori. Born 1993",
-    "in Mota Surka, a small village near Sihor."
+    "Raam Mori, from Mota Surka,",
+    "a small village near Sihor."
    ]
   },
   {
    "id": "s3",
-   "gu": "ત્રેવીસ વર્ષે પહેલો વાર્તાસંગ્રહ, મહોતું. ને બીજા જ વર્ષે, સાહિત્ય અકાદમીનો યુવા પુરસ્કાર.",
+   "gu": "ત્રેવીસ વર્ષે પહેલો વાર્તાસંગ્રહ, મહોતું. ને બીજા જ વર્ષે, યુવા પુરસ્કાર.",
    "en": [
-    "At 23, his first story collection: Mahotu.",
-    "The next year: the Sahitya Akademi Yuva Puraskar."
+    "At 23, his first story collection, Mahotu.",
+    "The next year, the Yuva Puraskar."
    ]
   },
   {
    "id": "s4",
-   "gu": "એની વાર્તાઓ સૌરાષ્ટ્રના ગામડાની. ને પછી, એ શબ્દો પહોંચ્યા પડદા પર.",
+   "gu": "પછી ગામડાની વાર્તાઓ પહોંચી પડદા પર: મોન્ટુ ની બિટ્ટુ, એકવીસમું ટિફિન, કસુંબો.",
    "en": [
-    "His stories: rural Saurashtra.",
-    "Then his words reached the screen."
+    "Then to the screen: Montu Ni Bittu,",
+    "21mu Tiffin, Kasoombo."
    ]
   },
   {
    "id": "s5",
-   "gu": "ડિરેક્ટર વિજયગિરિ બાવા સાથે: મોન્ટુ ની બિટ્ટુ, એકવીસમું ટિફિન, કસુંબો, ને હવે અંબા.",
+   "gu": "ને હવે, અગિયાર ડિસેમ્બરથી, અંબા.",
    "en": [
-    "With director Vijaygiri Bava: Montu Ni Bittu,",
-    "21mu Tiffin, Kasoombo, and now Ambaa."
+    "And now, from 11 December: Ambaa."
    ]
   },
   {
    "id": "s6",
-   "gu": "અગિયાર ડિસેમ્બરથી થિયેટરમાં: અંબાના સંવાદ, રામ મોરીની કલમે.",
-   "en": [
-    "From 11 December in cinemas:",
-    "Ambaa's dialogue, by Raam Mori."
-   ]
-  },
-  {
-   "id": "s7",
-   "gu": "તમારો ફેવરિટ ગુજરાતી ફિલ્મનો ડાયલોગ કયો? કોમેન્ટમાં લખો!",
+   "gu": "તમારો ફેવરિટ ગુજરાતી ફિલ્મ ડાયલોગ કયો? કોમેન્ટમાં લખો!",
    "en": [
     "Your favourite Gujarati film dialogue?",
-    "Write it in the comments!"
+    "Comment below!"
    ]
   }
  ],
  "thumb": {
   "gu": "પહેલી ચોપડી, અકાદમી એવોર્ડ"
- }
+ },
+ "speed": 1.06
 }
