@@ -14,18 +14,6 @@
  "speed": 1.04,
  "images": [
   {
-   "id": "shehnai",
-   "source": "commons",
-   "query": "Shehnai player wedding",
-   "min_width": 900
-  },
-  {
-   "id": "shehnai",
-   "source": "commons",
-   "query": "Shehnai",
-   "min_width": 800
-  },
-  {
    "id": "kites",
    "source": "commons",
    "query": "Uttarayan kites Ahmedabad sky",
@@ -36,30 +24,6 @@
    "source": "commons",
    "query": "International Kite Festival Ahmedabad",
    "min_width": 1200
-  },
-  {
-   "id": "mandap",
-   "source": "commons",
-   "query": "Wedding mandap",
-   "min_width": 1000
-  },
-  {
-   "id": "mandap",
-   "source": "commons",
-   "query": "Indian wedding mandap",
-   "min_width": 1000
-  },
-  {
-   "id": "mandap",
-   "source": "commons",
-   "query": "Hindu wedding ceremony India",
-   "min_width": 1000
-  },
-  {
-   "id": "mandap",
-   "source": "commons",
-   "query": "Gujarati wedding",
-   "min_width": 1000
   }
  ],
  "lines": [

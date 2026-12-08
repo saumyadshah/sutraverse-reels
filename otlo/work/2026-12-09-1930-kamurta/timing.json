@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.91,
+  9.59,
+  14.72,
+  19.65,
+  26.48
+ ],
+ "ends": [
+  4.91,
+  9.59,
+  14.72,
+  19.65,
+  26.48,
+  32.56
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1930-kamurta/vo_fast_1.04/s1.wav",
+   "at": -0.24,
+   "on": 0.30000000000000004,
+   "off": 4.8500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1930-kamurta/vo_fast_1.04/s2.wav",
+   "at": 4.74,
+   "on": 0.35000000000000003,
+   "off": 4.55
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1930-kamurta/vo_fast_1.04/s3.wav",
+   "at": 9.32,
+   "on": 0.45,
+   "off": 5.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1930-kamurta/vo_fast_1.04/s4.wav",
+   "at": 14.6,
+   "on": 0.30000000000000004,
+   "off": 4.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1930-kamurta/vo_fast_1.04/s5.wav",
+   "at": 19.38,
+   "on": 0.45,
+   "off": 6.800000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1930-kamurta/vo_fast_1.04/s6.wav",
+   "at": 26.31,
+   "on": 0.35000000000000003,
+   "off": 3.6500000000000004
+  }
+ ]
+}

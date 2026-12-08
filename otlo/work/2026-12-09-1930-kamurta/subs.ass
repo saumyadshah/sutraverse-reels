@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.84,Sub,,0,0,0,,From 16 December, not one
+Dialogue: 0,0:00:01.87,0:00:02.34,Sub,,0,0,0,,wedding
+Dialogue: 0,0:00:02.37,0:00:04.61,Sub,,0,0,0,,muhurat for a whole month. Why?
+Dialogue: 0,0:00:05.09,0:00:07.11,Sub,,0,0,0,,{\c&H17A3E8&}The reason: kamurta.
+Dialogue: 0,0:00:07.14,0:00:09.29,Sub,,0,0,0,,{\c&H17A3E8&}Many call it kharmas.
+Dialogue: 0,0:00:09.77,0:00:12.19,Sub,,0,0,0,,{\c&H17A3E8&}That day the Sun enters Dhanu,
+Dialogue: 0,0:00:12.22,0:00:14.42,Sub,,0,0,0,,{\c&H17A3E8&}the sign of Guru (Jupiter).
+Dialogue: 0,0:00:14.90,0:00:16.83,Sub,,0,0,0,,And the belief is that new
+Dialogue: 0,0:00:16.86,0:00:18.94,Sub,,0,0,0,,auspicious beginnings should
+Dialogue: 0,0:00:18.97,0:00:19.35,Sub,,0,0,0,,wait?
+Dialogue: 0,0:00:19.83,0:00:22.42,Sub,,0,0,0,,{\c&H17A3E8&}Yes. On the night of 14 January
+Dialogue: 0,0:00:22.45,0:00:23.02,Sub,,0,0,0,,{\c&H17A3E8&}the Sun
+Dialogue: 0,0:00:23.05,0:00:25.73,Sub,,0,0,0,,{\c&H17A3E8&}enters Makar, and the shehnai is
+Dialogue: 0,0:00:25.76,0:00:26.18,Sub,,0,0,0,,{\c&H17A3E8&}back!
+Dialogue: 0,0:00:26.66,0:00:28.75,Sub,,0,0,0,,Planning a wedding at home?
+Dialogue: 0,0:00:28.78,0:00:29.96,Sub,,0,0,0,,Send them this!

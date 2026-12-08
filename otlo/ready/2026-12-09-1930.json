@@ -1,0 +1,33 @@
+{
+ "dir": "otlo/work/2026-12-09-1930-kamurta",
+ "time": "2026-12-09T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-09-1930-kamurta/caption.txt",
+ "title": "Ae Kem?: why weddings stop on 16 Dec (kamurta) — STUDIO v3",
+ "built_by": "chat session 8 Dec 21:20-22:45 IST (STUDIO v3 brief)",
+ "replaces": "none (calendar row 51, package #6)",
+ "tags": [],
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "illustrations built by OTLO (toran, calendar, rashi wheel, cards, kites, chat) + one credited Commons photo (Uttarayan sky lanterns); no AI images",
+  "voice": true,
+  "qa": true
+ },
+ "quality_bar": {
+  "studio_v3": true,
+  "voice": "dialogue: Jhanvi (Sulafat) A + Kavan (Charon) B, per-host takes, speed 1.04",
+  "music": "otlo-culture",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 32.6,
+  "lufs": -14.2,
+  "treatment": "v3: illustrated marigold toran + wedding calendar whose days get crossed out (marker circles 16); serif title word + equation chips; rashi wheel where the Sun moves into Dhanu and Guru's sign lights up; four ceremony cards that pause and go grey + stamp; Uttarayan night photo with kites flying in; family-group chat card ask; ident held 2.6 s"
+ },
+ "review": [
+  "Weakest 1: no freely licensed wedding-mandap photo exists on Commons (two runs), so the hook is illustrated (toran + calendar) instead of a photo; an unrelated temple 'mandapa' photo was rejected as misleading.",
+  "Weakest 2: pace is relaxed (10-13 chars/s) and the Reel runs 32.6 s; within the 40 s ceiling.",
+  "Weakest 3: the Uttarayan photo shows sky lanterns more than kites; the drawn kites carry the kite idea, and the caption credit says 'sky lanterns'."
+ ]
+}

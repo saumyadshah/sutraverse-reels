@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
 <link rel="stylesheet" href="../../toolkit/runtime/studio.css">
 <style>
+.km-bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 30%,#6B1E14 0%,#2A0F12 60%,#140B10 100%)}
+.km-toran{position:absolute;z-index:6;left:0;top:-20px;width:1080px;height:260px;overflow:visible}
 .km-cal{position:absolute;z-index:8;left:90px;top:760px;width:900px;background:#F4EAD7;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.55);padding:26px 30px 34px;box-sizing:border-box}
 .km-cal h3{margin:0 0 14px;font:800 44px 'Anek Gujarati';color:#7a2418;display:flex;justify-content:space-between}
 .km-cal h3 small{font:700 24px 'Fira Sans';letter-spacing:4px;color:#8a7a62;align-self:center}
@@ -25,10 +27,17 @@
 .km-lab{font:700 40px 'Anek Gujarati';fill:#D9CFBD;text-anchor:middle;dominant-baseline:middle}
 .km-sun{position:absolute;z-index:9;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:radial-gradient(circle,#FFE7A0 0,#F2B32A 55%,rgba(242,179,42,0) 72%)}
 .km-tag{position:absolute;z-index:10;font:800 44px 'Anek Gujarati';color:#1a1720;background:var(--accent);padding:6px 20px 2px;border-radius:10px;white-space:nowrap}
-.km-stamp{position:absolute;z-index:12;left:150px;top:1080px;padding:18px 34px 10px;border:8px solid #D2362C;border-radius:16px;color:#D2362C;font:800 96px/1 'Anek Gujarati';transform:rotate(-8deg);background:rgba(20,16,22,.35)}
+.km-stamp{position:absolute;z-index:12;left:300px;top:1180px;padding:18px 34px 10px;border:8px solid #D2362C;border-radius:16px;color:#D2362C;font:800 96px/1 'Anek Gujarati';transform:rotate(-8deg);background:rgba(20,16,22,.35)}
 .km-stamp small{display:block;font:700 28px 'Fira Sans';letter-spacing:4px;margin-top:6px}
+.km-cards{position:absolute;z-index:8;left:90px;top:600px;width:900px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.km-c{position:relative;height:250px;border-radius:24px;background:#F4EAD7;box-shadow:0 20px 40px rgba(0,0,0,.45);padding:40px 34px;box-sizing:border-box}
+.km-c b{display:block;font:800 72px/1.05 'Anek Gujarati';font-stretch:85%;color:#7a2418}
+.km-c small{display:block;margin-top:10px;font:700 22px 'Fira Sans';letter-spacing:4px;color:#8a7a62}
+.km-c i{position:absolute;right:30px;top:30px;width:64px;height:64px;border-radius:50%;background:#D2362C}
+.km-c i:before,.km-c i:after{content:'';position:absolute;top:18px;width:9px;height:28px;background:#fff;border-radius:2px}
+.km-c i:before{left:20px}.km-c i:after{right:20px}
 .km-kite{position:absolute;z-index:11;width:130px;height:130px}
-.km-chat{position:absolute;z-index:8;left:110px;top:520px;width:860px;border-radius:30px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5);overflow:hidden}
+.km-chat{position:absolute;z-index:8;left:110px;top:300px;width:860px;border-radius:30px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5);overflow:hidden}
 .km-chat .hd{background:#2F5D50;color:#F4EAD7;padding:22px 30px;font:800 40px 'Anek Gujarati';display:flex;gap:18px;align-items:center}
 .km-chat .hd i{width:62px;height:62px;border-radius:50%;background:var(--accent);display:inline-block}
 .km-chat .hd small{display:block;font:600 22px 'Fira Sans';letter-spacing:2px;opacity:.8}
@@ -40,8 +49,8 @@
 
 <!-- S1 hook -->
 <div class="scene" data-s="0" data-e="5">
- <div class="st-photo" data-kb="in"><img src="img/mandap.jpg"></div>
- <div class="st-shade-top" style="height:820px"></div><div class="st-shade-bot" style="height:900px"></div>
+ <div class="km-bg"></div><div class="st-tex"></div>
+ <svg class="km-toran" id="toran" viewBox="0 0 1080 260"></svg>
  <div class="st-kick"><span class="tag">એ કેમ?</span>AE KEM? · KAMURTA</div>
  <div class="st-head"><span class="ln">એક મહિનો,</span><span class="ln"><em>લગ્ન</em> બંધ!</span></div>
  <div class="km-cal" id="cal"><h3>ડિસેમ્બર ૨૦૨૬ <small>WEDDING MUHURATS</small></h3><div class="km-grid" id="grid"></div></div>
@@ -65,15 +74,20 @@
  <div class="st-head md"><span class="ln">સૂર્ય <em>ધન</em> રાશિમાં</span></div>
  <div class="km-wheel" id="wheel"></div>
  <div class="km-sun" id="sun"></div>
- <div class="km-tag" id="guru" style="left:610px;top:470px">ગુરુની રાશિ ♃</div>
+ <div class="km-tag" id="guru" style="left:610px;top:470px">ગુરુની રાશિ</div>
 </div>
 
-<!-- S4 belief: the pause -->
+<!-- S4 belief: the pause (built cards, each gets a pause mark) -->
 <div class="scene" data-s="15" data-e="20">
- <div class="st-photo" data-kb="left"><img id="shp" src="img/shehnai.jpg"></div>
- <div class="st-shade-top" style="height:800px"></div><div class="st-shade-bot" style="height:700px"></div>
+ <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">માન્યતા</span>BELIEF · TRADITION</div>
  <div class="st-head md"><span class="ln">નવાં શુભ કામ</span><span class="ln"><em>રાહ</em> જુએ</span></div>
+ <div class="km-cards">
+  <div class="km-c"><b>લગ્ન</b><small>WEDDING</small><i></i></div>
+  <div class="km-c"><b>સગાઈ</b><small>ENGAGEMENT</small><i></i></div>
+  <div class="km-c"><b>ગૃહપ્રવેશ</b><small>HOUSEWARMING</small><i></i></div>
+  <div class="km-c"><b>જનોઈ</b><small>SACRED THREAD</small><i></i></div>
+ </div>
  <div class="km-stamp" id="stamp">⏸ રાહ<small>16 DEC → 14 JAN</small></div>
 </div>
 
@@ -84,7 +98,7 @@
  <div class="st-kick"><span class="tag">ઉત્તરાયણ</span>14 JAN · NIGHT</div>
  <div class="st-head md"><span class="ln">સૂર્ય <em>મકર</em>માં,</span><span class="ln">શરણાઈ પાછી!</span></div>
  <svg class="km-kite" style="left:700px;top:1060px;transform:rotate(-10deg)" viewBox="0 0 100 100"><path d="M50 2 L96 48 L50 94 L4 48Z" fill="#E8A317"/><path d="M50 2 L50 94" stroke="#7a2418" stroke-width="3"/><path d="M4 48 Q50 30 96 48" stroke="#7a2418" stroke-width="3" fill="none"/><path d="M50 94 L44 100 L56 100Z" fill="#7a2418"/></svg><svg class="km-kite" style="left:860px;top:880px;transform:rotate(12deg)" viewBox="0 0 100 100"><path d="M50 2 L96 48 L50 94 L4 48Z" fill="#D2362C"/><path d="M50 2 L50 94" stroke="#F4EAD7" stroke-width="3"/><path d="M4 48 Q50 30 96 48" stroke="#F4EAD7" stroke-width="3" fill="none"/><path d="M50 94 L44 100 L56 100Z" fill="#F4EAD7"/></svg><svg class="km-kite" style="left:560px;top:1190px;transform:rotate(4deg)" viewBox="0 0 100 100"><path d="M50 2 L96 48 L50 94 L4 48Z" fill="#2F8F6E"/><path d="M50 2 L50 94" stroke="#F4EAD7" stroke-width="3"/><path d="M4 48 Q50 30 96 48" stroke="#F4EAD7" stroke-width="3" fill="none"/><path d="M50 94 L44 100 L56 100Z" fill="#F4EAD7"/></svg>
- <div class="st-date" data-at="22.2" style="left:96px;top:1130px">૧૫ જાન્યુ.થી મુહૂર્ત ફરી</div>
+ <div class="st-date" data-at="22.2" style="left:96px;top:1100px;font-size:44px">૧૫ જાન્યુ.થી મુહૂર્ત ફરી</div>
 </div>
 
 <!-- S6 ask -->
@@ -102,6 +116,13 @@
 // calendar: 8 columns x 2 rows = 16..31 Dec; every day crossed by the marker
 (function(){ const g = document.getElementById('grid'); const gu = n => String(n).replace(/\d/g, d => '૦૧૨૩૪૫૬૭૮૯'[d]);
   for (let d = 16; d <= 31; d++) g.insertAdjacentHTML('beforeend', `<div class="km-d x">${gu(d)}</div>`); })();
+// marigold toran: strings of marigolds with mango leaves, swinging
+(function(){ const s = document.getElementById('toran'), NS = 'http://www.w3.org/2000/svg';
+  for (let k = 0; k < 9; k++) { const x = 60 + k * 120, len = 6 + (k % 2) * 2, g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'km-str'); g.style.transformOrigin = `${x}px 0px`;
+    for (let j = 0; j < len; j++) { const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', x); c.setAttribute('cy', 20 + j * 26); c.setAttribute('r', 15);
+      c.setAttribute('fill', j % 3 === 2 ? '#F7C23B' : '#E8741A'); g.appendChild(c); }
+    const l = document.createElementNS(NS, 'path'); l.setAttribute('d', `M${x} ${30 + len * 26} q-16 22 0 52 q16 -30 0 -52`); l.setAttribute('fill', '#3E7D3A'); g.appendChild(l); s.appendChild(g); }
+  const sw = document.createElementNS(NS, 'path'); sw.setAttribute('d', 'M0 20 Q540 70 1080 20'); sw.setAttribute('stroke', '#7a2418'); sw.setAttribute('stroke-width', 8); sw.setAttribute('fill', 'none'); s.prepend(sw); })();
 // rashi wheel (ધન at the top); the Sun is placed by angle
 (function(){ const R = ['મેષ','વૃષભ','મિથુન','કર્ક','સિંહ','કન્યા','તુલા','વૃશ્ચિક','ધન','મકર','કુંભ','મીન'];
   const W = 900, C = 450, r1 = 430, r0 = 250, NS = 'http://www.w3.org/2000/svg';
@@ -121,6 +142,7 @@
   window.KM_S = S; KM_SUN();
 })();
 (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  tl.fromTo('.km-str', {rotation: (i) => i % 2 ? 4 : -4}, {rotation: (i) => i % 2 ? -4 : 4, duration: 2.4, ease: 'sine.inOut', yoyo: true, repeat: 1}, 0);
   // S1 calendar drops, days get crossed one by one
   tl.fromTo('#cal', {y: 260, opacity: 0, rotation: 4}, {y: 0, opacity: 1, rotation: -1.5, duration: .55, ease: 'power4.out'}, 0.25);
   document.querySelectorAll('.km-d.x').forEach((d, i) => tl.fromTo(d, {'--s': 0}, {'--s': 1, duration: .14, ease: 'power2.out'}, 1.3 + i * .16));
@@ -133,7 +155,9 @@
   tl.fromTo('#guru', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .45, ease: 'back.out(2)'}, 12.6);
   tl.to('#ring', {rotation: 90, transformOrigin: '50% 50%', duration: 6, ease: 'none'}, 9.0);
   // S4 colour drains, stamp lands
-  tl.fromTo('#shp', {filter: 'grayscale(0) brightness(1)'}, {filter: 'grayscale(1) brightness(.7)', duration: 1.4, ease: 'power1.inOut'}, 16.0);
+  tl.fromTo('.km-c', {y: 120, opacity: 0}, {y: 0, opacity: 1, duration: .5, ease: 'power4.out', stagger: .18}, 15.3);
+  tl.fromTo('.km-c i', {scale: 0}, {scale: 1, duration: .3, ease: 'back.out(3)', stagger: .2}, 16.4);
+  tl.to('.km-c', {filter: 'grayscale(1) brightness(.75)', duration: .5, stagger: .2}, 16.5);
   tl.fromTo('#stamp', {scale: 2, opacity: 0, rotation: -20}, {scale: 1, opacity: 1, rotation: -8, duration: .32, ease: 'power4.in'}, 17.3);
   // S5 colour returns + kites
   tl.fromTo('#kp', {filter: 'grayscale(1) brightness(.6)'}, {filter: 'grayscale(0) brightness(1)', duration: 1.6, ease: 'power2.out'}, 20.4);
