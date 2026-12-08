@@ -1,0 +1,152 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v3 · Ae Kem? (culture) · Why weddings stop on 16 Dec (kamurta) · dialogue Jhanvi (Sulafat) + Kavan (Charon)
+ Scene plan: s1 hook → mandap photo + calendar whose days get crossed out by a marker | s2 name → big serif word + "= ખરમાસ" chip
+ s3 why → illustrated rashi wheel, the Sun moves into ધન, Guru glows | s4 belief → shehnai photo drains to grey + "રાહ" stamp
+ s5 payoff → wheel: Sun into મકર, kites fly in, colour returns | s6 ask → family-group chat card, then ident -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+.km-cal{position:absolute;z-index:8;left:90px;top:760px;width:900px;background:#F4EAD7;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.55);padding:26px 30px 34px;box-sizing:border-box}
+.km-cal h3{margin:0 0 14px;font:800 44px 'Anek Gujarati';color:#7a2418;display:flex;justify-content:space-between}
+.km-cal h3 small{font:700 24px 'Fira Sans';letter-spacing:4px;color:#8a7a62;align-self:center}
+.km-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.km-d{position:relative;height:84px;border-radius:10px;background:#fff8ea;display:flex;align-items:center;justify-content:center;font:800 40px 'Fraunces',serif;color:#2a2230}
+.km-d.x:after{content:'';position:absolute;left:12%;right:12%;top:50%;height:7px;margin-top:-3px;background:#B3261E;border-radius:4px;transform:rotate(-28deg) scaleX(var(--s,0));transform-origin:0 50%}
+.km-big{position:absolute;z-index:9;left:96px;top:1170px;font:800 60px 'Anek Gujarati';color:#F4EAD7;text-shadow:0 4px 20px #000}
+.km-word{position:absolute;z-index:8;left:0;right:0;top:620px;text-align:center;font:700 230px/1.1 'Rasa Guj';color:#F4EAD7}
+.km-word em{font-style:normal;color:var(--accent)}
+.km-eq{position:absolute;z-index:8;left:0;right:0;top:940px;display:flex;justify-content:center;gap:24px}
+.km-eq span{font:800 54px 'Anek Gujarati';padding:10px 28px 6px;border-radius:14px;background:rgba(244,234,215,.1);border:3px solid rgba(244,234,215,.4);color:#F4EAD7}
+.km-eq span.on{background:var(--accent);border-color:var(--accent);color:#1a1720}
+.km-wheel{position:absolute;z-index:7;left:90px;top:520px;width:900px;height:900px}
+.km-wheel svg{overflow:visible}
+.km-seg{fill:rgba(244,234,215,.05);stroke:rgba(244,234,215,.28);stroke-width:2}
+.km-seg.hot{fill:rgba(232,163,23,.0)}
+.km-lab{font:700 40px 'Anek Gujarati';fill:#D9CFBD;text-anchor:middle;dominant-baseline:middle}
+.km-sun{position:absolute;z-index:9;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:radial-gradient(circle,#FFE7A0 0,#F2B32A 55%,rgba(242,179,42,0) 72%)}
+.km-tag{position:absolute;z-index:10;font:800 44px 'Anek Gujarati';color:#1a1720;background:var(--accent);padding:6px 20px 2px;border-radius:10px;white-space:nowrap}
+.km-stamp{position:absolute;z-index:12;left:150px;top:1080px;padding:18px 34px 10px;border:8px solid #D2362C;border-radius:16px;color:#D2362C;font:800 96px/1 'Anek Gujarati';transform:rotate(-8deg);background:rgba(20,16,22,.35)}
+.km-stamp small{display:block;font:700 28px 'Fira Sans';letter-spacing:4px;margin-top:6px}
+.km-kite{position:absolute;z-index:11;width:130px;height:130px}
+.km-chat{position:absolute;z-index:8;left:110px;top:520px;width:860px;border-radius:30px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5);overflow:hidden}
+.km-chat .hd{background:#2F5D50;color:#F4EAD7;padding:22px 30px;font:800 40px 'Anek Gujarati';display:flex;gap:18px;align-items:center}
+.km-chat .hd i{width:62px;height:62px;border-radius:50%;background:var(--accent);display:inline-block}
+.km-chat .hd small{display:block;font:600 22px 'Fira Sans';letter-spacing:2px;opacity:.8}
+.km-chat .bd{padding:30px;display:flex;flex-direction:column;gap:20px}
+.km-chat .m{max-width:640px;padding:18px 26px 12px;border-radius:22px;font:700 42px/1.25 'Anek Gujarati';color:#1a1720;background:#fff}
+.km-chat .m.me{align-self:flex-end;background:#F2D79A}
+</style></head>
+<body class="studio" data-series="culture"><div id="stage">
+
+<!-- S1 hook -->
+<div class="scene" data-s="0" data-e="5">
+ <div class="st-photo" data-kb="in"><img src="img/mandap.jpg"></div>
+ <div class="st-shade-top" style="height:820px"></div><div class="st-shade-bot" style="height:900px"></div>
+ <div class="st-kick"><span class="tag">એ કેમ?</span>AE KEM? · KAMURTA</div>
+ <div class="st-head"><span class="ln">એક મહિનો,</span><span class="ln"><em>લગ્ન</em> બંધ!</span></div>
+ <div class="km-cal" id="cal"><h3>ડિસેમ્બર ૨૦૨૬ <small>WEDDING MUHURATS</small></h3><div class="km-grid" id="grid"></div></div>
+ <div class="st-mark" data-shape="ellipse" data-at="1.0" style="left:92px;top:842px;width:128px;height:110px"></div>
+</div>
+
+<!-- S2 the name -->
+<div class="scene" data-s="5" data-e="9">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">નામ</span>WHAT IS IT CALLED</div>
+ <div class="km-word st-fade" data-at="5.1">કમુરતાં</div>
+ <div class="st-mark" data-shape="underline" data-at="5.9" style="left:250px;top:880px;width:580px;height:60px"></div>
+ <div class="km-eq st-fade" data-at="6.6"><span>કમુરતાં</span><span>=</span><span class="on">ખરમાસ</span></div>
+ <div class="st-en" data-at="7.0" style="top:1080px;left:0;right:0;text-align:center">Kamurta = kharmas (Dhanurmas)</div>
+</div>
+
+<!-- S3 why: the rashi wheel -->
+<div class="scene" data-s="9" data-e="15">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">કેમ</span>THE SUN ENTERS DHANU · 16 DEC</div>
+ <div class="st-head md"><span class="ln">સૂર્ય <em>ધન</em> રાશિમાં</span></div>
+ <div class="km-wheel" id="wheel"></div>
+ <div class="km-sun" id="sun"></div>
+ <div class="km-tag" id="guru" style="left:610px;top:470px">ગુરુની રાશિ ♃</div>
+</div>
+
+<!-- S4 belief: the pause -->
+<div class="scene" data-s="15" data-e="20">
+ <div class="st-photo" data-kb="left"><img id="shp" src="img/shehnai.jpg"></div>
+ <div class="st-shade-top" style="height:800px"></div><div class="st-shade-bot" style="height:700px"></div>
+ <div class="st-kick"><span class="tag">માન્યતા</span>BELIEF · TRADITION</div>
+ <div class="st-head md"><span class="ln">નવાં શુભ કામ</span><span class="ln"><em>રાહ</em> જુએ</span></div>
+ <div class="km-stamp" id="stamp">⏸ રાહ<small>16 DEC → 14 JAN</small></div>
+</div>
+
+<!-- S5 payoff: Sun into Makar, kites, colour returns -->
+<div class="scene" data-s="20" data-e="26">
+ <div class="st-photo" data-kb="up"><img id="kp" src="img/kites.jpg"></div>
+ <div class="st-shade-top" style="height:820px"></div><div class="st-shade-bot" style="height:700px"></div>
+ <div class="st-kick"><span class="tag">ઉત્તરાયણ</span>14 JAN · NIGHT</div>
+ <div class="st-head md"><span class="ln">સૂર્ય <em>મકર</em>માં,</span><span class="ln">શરણાઈ પાછી!</span></div>
+ <svg class="km-kite" style="left:700px;top:1060px;transform:rotate(-10deg)" viewBox="0 0 100 100"><path d="M50 2 L96 48 L50 94 L4 48Z" fill="#E8A317"/><path d="M50 2 L50 94" stroke="#7a2418" stroke-width="3"/><path d="M4 48 Q50 30 96 48" stroke="#7a2418" stroke-width="3" fill="none"/><path d="M50 94 L44 100 L56 100Z" fill="#7a2418"/></svg><svg class="km-kite" style="left:860px;top:880px;transform:rotate(12deg)" viewBox="0 0 100 100"><path d="M50 2 L96 48 L50 94 L4 48Z" fill="#D2362C"/><path d="M50 2 L50 94" stroke="#F4EAD7" stroke-width="3"/><path d="M4 48 Q50 30 96 48" stroke="#F4EAD7" stroke-width="3" fill="none"/><path d="M50 94 L44 100 L56 100Z" fill="#F4EAD7"/></svg><svg class="km-kite" style="left:560px;top:1190px;transform:rotate(4deg)" viewBox="0 0 100 100"><path d="M50 2 L96 48 L50 94 L4 48Z" fill="#2F8F6E"/><path d="M50 2 L50 94" stroke="#F4EAD7" stroke-width="3"/><path d="M4 48 Q50 30 96 48" stroke="#F4EAD7" stroke-width="3" fill="none"/><path d="M50 94 L44 100 L56 100Z" fill="#F4EAD7"/></svg>
+ <div class="st-date" data-at="22.2" style="left:96px;top:1130px">૧૫ જાન્યુ.થી મુહૂર્ત ફરી</div>
+</div>
+
+<!-- S6 ask -->
+<div class="scene st-end" data-s="26" data-e="33" data-ident-at="29.6" data-cue-at="30.0">
+ <div class="st-tex"></div>
+ <div class="km-chat" id="chat"><div class="hd"><i></i><div>ફેમિલી ગ્રુપ<small>WEDDING PLANNING</small></div></div>
+  <div class="bd"><div class="m" id="m1">લગ્નની તારીખ ક્યારે રાખીએ? 🤔</div><div class="m me" id="m2">પહેલાં આ જોઈ લો 👇 કમુરતાં!</div></div></div>
+</div>
+
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script src="../../toolkit/runtime/vendor/rough.js"></script>
+<script>
+// calendar: 8 columns x 2 rows = 16..31 Dec; every day crossed by the marker
+(function(){ const g = document.getElementById('grid'); const gu = n => String(n).replace(/\d/g, d => '૦૧૨૩૪૫૬૭૮૯'[d]);
+  for (let d = 16; d <= 31; d++) g.insertAdjacentHTML('beforeend', `<div class="km-d x">${gu(d)}</div>`); })();
+// rashi wheel (ધન at the top); the Sun is placed by angle
+(function(){ const R = ['મેષ','વૃષભ','મિથુન','કર્ક','સિંહ','કન્યા','તુલા','વૃશ્ચિક','ધન','મકર','કુંભ','મીન'];
+  const W = 900, C = 450, r1 = 430, r0 = 250, NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', W); svg.setAttribute('viewBox', `0 0 ${W} ${W}`);
+  const ang = i => (-90 + (i - 8) * 30) * Math.PI / 180, P = (a, r) => [C + r * Math.cos(a), C + r * Math.sin(a)];
+  R.forEach((n, i) => { const a0 = ang(i) - Math.PI / 12, a1 = ang(i) + Math.PI / 12;
+    const [x0, y0] = P(a0, r1), [x1, y1] = P(a1, r1), [x2, y2] = P(a1, r0), [x3, y3] = P(a0, r0);
+    const p = document.createElementNS(NS, 'path'); p.setAttribute('d', `M${x0},${y0}A${r1},${r1} 0 0 1 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 0 0 ${x3},${y3}Z`);
+    p.setAttribute('class', 'km-seg'); p.id = 'seg' + i; svg.appendChild(p);
+    const [lx, ly] = P(ang(i), (r0 + r1) / 2); const t = document.createElementNS(NS, 'text'); t.setAttribute('x', lx); t.setAttribute('y', ly);
+    t.setAttribute('class', 'km-lab'); t.id = 'lab' + i; t.textContent = n; svg.appendChild(t); });
+  const ring = document.createElementNS(NS, 'circle'); ring.setAttribute('cx', C); ring.setAttribute('cy', C); ring.setAttribute('r', 160);
+  ring.setAttribute('fill', 'none'); ring.setAttribute('stroke', 'rgba(232,163,23,.5)'); ring.setAttribute('stroke-width', 3); ring.setAttribute('stroke-dasharray', '4 14'); ring.id = 'ring'; svg.appendChild(ring);
+  document.getElementById('wheel').appendChild(svg);
+  const wl = 90, wt = 520, sun = document.getElementById('sun'), S = {a: -120};
+  window.KM_SUN = () => { const a = S.a * Math.PI / 180; sun.style.left = (wl + C + 160 * Math.cos(a)) + 'px'; sun.style.top = (wt + C + 160 * Math.sin(a)) + 'px'; };
+  window.KM_S = S; KM_SUN();
+})();
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  // S1 calendar drops, days get crossed one by one
+  tl.fromTo('#cal', {y: 260, opacity: 0, rotation: 4}, {y: 0, opacity: 1, rotation: -1.5, duration: .55, ease: 'power4.out'}, 0.25);
+  document.querySelectorAll('.km-d.x').forEach((d, i) => tl.fromTo(d, {'--s': 0}, {'--s': 1, duration: .14, ease: 'power2.out'}, 1.3 + i * .16));
+  // S3 wheel
+  tl.fromTo('#wheel', {scale: .7, opacity: 0, rotation: -40}, {scale: 1, opacity: 1, rotation: 0, duration: 1.0, ease: 'power3.out', transformOrigin: '50% 50%'}, 9.0);
+  tl.fromTo('#sun', {opacity: 0, scale: .3}, {opacity: 1, scale: 1, duration: .5, ease: 'back.out(2)'}, 9.7);
+  tl.fromTo(KM_S, {a: -120}, {a: -90, duration: 1.4, ease: 'power2.inOut', onUpdate: KM_SUN}, 10.4);
+  tl.to('#seg8', {fill: 'rgba(232,163,23,.85)', duration: .4}, 11.6);
+  tl.to('#lab8', {fill: '#1a1720', duration: .4}, 11.6);
+  tl.fromTo('#guru', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .45, ease: 'back.out(2)'}, 12.6);
+  tl.to('#ring', {rotation: 90, transformOrigin: '50% 50%', duration: 6, ease: 'none'}, 9.0);
+  // S4 colour drains, stamp lands
+  tl.fromTo('#shp', {filter: 'grayscale(0) brightness(1)'}, {filter: 'grayscale(1) brightness(.7)', duration: 1.4, ease: 'power1.inOut'}, 16.0);
+  tl.fromTo('#stamp', {scale: 2, opacity: 0, rotation: -20}, {scale: 1, opacity: 1, rotation: -8, duration: .32, ease: 'power4.in'}, 17.3);
+  // S5 colour returns + kites
+  tl.fromTo('#kp', {filter: 'grayscale(1) brightness(.6)'}, {filter: 'grayscale(0) brightness(1)', duration: 1.6, ease: 'power2.out'}, 20.4);
+  document.querySelectorAll('.km-kite').forEach((k, i) => tl.fromTo(k, {x: -500, y: 500, rotation: -30}, {x: 0, y: 0, rotation: 8, duration: 2.2, ease: 'power2.out'}, 20.6 + i * .35));
+  // S6 chat
+  tl.fromTo('#chat', {y: 200, opacity: 0}, {y: 0, opacity: 1, duration: .55, ease: 'power4.out'}, 26.1);
+  tl.fromTo('#m1', {scale: .6, opacity: 0, transformOrigin: '0% 100%'}, {scale: 1, opacity: 1, duration: .35, ease: 'back.out(2)'}, 26.6);
+  tl.fromTo('#m2', {scale: .6, opacity: 0, transformOrigin: '100% 100%'}, {scale: 1, opacity: 1, duration: .35, ease: 'back.out(2)'}, 27.6);
+});
+</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+<script src="../../toolkit/runtime/otlo-rough.js"></script>
+</body></html>

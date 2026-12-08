@@ -1,23 +1,128 @@
 {
- "speakers": {"A": "Sulafat", "B": "Charon"},
- "voice": "Sulafat", "single_take": true, "persona": true, "studio": true,
+ "speakers": {
+  "A": "Sulafat",
+  "B": "Charon"
+ },
+ "voice": "Sulafat",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
  "direction": "Ae Kem?, told as a warm, curious chat on the otla. Jhanvi (A) is the curious one who asks what everyone at home is wondering, with a little playful surprise; Kavan (B) is calm and knowledgeable, explaining tradition respectfully as belief, never as a rule. Relaxed conversational pace, about two words per second; a natural half-second pause each time the other host starts speaking. Jhanvi ends with a smiling nudge to share.",
- "music": {"track": "otlo-culture"},
+ "music": {
+  "track": "otlo-culture"
+ },
  "speed": 1.04,
  "images": [
-  {"id": "mandap", "source": "commons", "query": "Gujarati wedding mandap", "min_width": 1200},
-  {"id": "mandap", "source": "commons", "query": "Hindu wedding mandap decoration", "min_width": 1200},
-  {"id": "shehnai", "source": "commons", "query": "Shehnai player wedding", "min_width": 900},
-  {"id": "shehnai", "source": "commons", "query": "Shehnai", "min_width": 800},
-  {"id": "kites", "source": "commons", "query": "Uttarayan kites Ahmedabad sky", "min_width": 1200},
-  {"id": "kites", "source": "commons", "query": "International Kite Festival Ahmedabad", "min_width": 1200}
+  {
+   "id": "shehnai",
+   "source": "commons",
+   "query": "Shehnai player wedding",
+   "min_width": 900
+  },
+  {
+   "id": "shehnai",
+   "source": "commons",
+   "query": "Shehnai",
+   "min_width": 800
+  },
+  {
+   "id": "kites",
+   "source": "commons",
+   "query": "Uttarayan kites Ahmedabad sky",
+   "min_width": 1200
+  },
+  {
+   "id": "kites",
+   "source": "commons",
+   "query": "International Kite Festival Ahmedabad",
+   "min_width": 1200
+  },
+  {
+   "id": "mandap",
+   "source": "commons",
+   "query": "Wedding mandap",
+   "min_width": 1000
+  },
+  {
+   "id": "mandap",
+   "source": "commons",
+   "query": "Indian wedding mandap",
+   "min_width": 1000
+  },
+  {
+   "id": "mandap",
+   "source": "commons",
+   "query": "Hindu wedding ceremony India",
+   "min_width": 1000
+  },
+  {
+   "id": "mandap",
+   "source": "commons",
+   "query": "Gujarati wedding",
+   "min_width": 1000
+  }
  ],
  "lines": [
-  {"id": "s1", "speaker": "A", "voice": "Sulafat", "gu": "સોળ ડિસેમ્બરથી આખો મહિનો, લગ્નનું એકેય મુહૂર્ત નહીં! કેમ?", "en": ["From 16 December, not one wedding", "muhurat for a whole month. Why?"]},
-  {"id": "s2", "speaker": "B", "voice": "Charon", "gu": "કારણ છે કમુરતાં. ઘણા એને ખરમાસ પણ કહે છે.", "en": ["The reason: kamurta.", "Many call it kharmas."]},
-  {"id": "s3", "speaker": "B", "voice": "Charon", "gu": "એ દિવસે સૂર્ય ધન રાશિમાં પ્રવેશે છે, જે ગુરુની રાશિ છે.", "en": ["That day the Sun enters Dhanu,", "the sign of Guru (Jupiter)."]},
-  {"id": "s4", "speaker": "A", "voice": "Sulafat", "gu": "ને માન્યતા એવી કે ત્યારે નવાં શુભ કામ રાહ જુએ?", "en": ["And the belief is that new", "auspicious beginnings should wait?"]},
-  {"id": "s5", "speaker": "B", "voice": "Charon", "gu": "હા. ચૌદ જાન્યુઆરીની રાત્રે સૂર્ય મકરમાં જાય, ને પછી શરણાઈ પાછી!", "en": ["Yes. On the night of 14 January the Sun", "enters Makar, and the shehnai is back!"]},
-  {"id": "s6", "speaker": "A", "voice": "Sulafat", "gu": "ઘરમાં લગ્નનું પ્લાનિંગ ચાલે છે? એમને આ મોકલો!", "en": ["Planning a wedding at home?", "Send them this!"], "tail": 2.6}
+  {
+   "id": "s1",
+   "speaker": "A",
+   "voice": "Sulafat",
+   "gu": "સોળ ડિસેમ્બરથી આખો મહિનો, લગ્નનું એકેય મુહૂર્ત નહીં! કેમ?",
+   "en": [
+    "From 16 December, not one wedding",
+    "muhurat for a whole month. Why?"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "B",
+   "voice": "Charon",
+   "gu": "કારણ છે કમુરતાં. ઘણા એને ખરમાસ પણ કહે છે.",
+   "en": [
+    "The reason: kamurta.",
+    "Many call it kharmas."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "B",
+   "voice": "Charon",
+   "gu": "એ દિવસે સૂર્ય ધન રાશિમાં પ્રવેશે છે, જે ગુરુની રાશિ છે.",
+   "en": [
+    "That day the Sun enters Dhanu,",
+    "the sign of Guru (Jupiter)."
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "A",
+   "voice": "Sulafat",
+   "gu": "ને માન્યતા એવી કે ત્યારે નવાં શુભ કામ રાહ જુએ?",
+   "en": [
+    "And the belief is that new",
+    "auspicious beginnings should wait?"
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "B",
+   "voice": "Charon",
+   "gu": "હા. ચૌદ જાન્યુઆરીની રાત્રે સૂર્ય મકરમાં જાય, ને પછી શરણાઈ પાછી!",
+   "en": [
+    "Yes. On the night of 14 January the Sun",
+    "enters Makar, and the shehnai is back!"
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "A",
+   "voice": "Sulafat",
+   "gu": "ઘરમાં લગ્નનું પ્લાનિંગ ચાલે છે? એમને આ મોકલો!",
+   "en": [
+    "Planning a wedding at home?",
+    "Send them this!"
+   ],
+   "tail": 2.6
+  }
  ]
 }
