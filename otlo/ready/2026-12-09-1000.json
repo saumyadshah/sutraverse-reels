@@ -4,7 +4,7 @@
  "caption_file": "otlo/work/2026-12-09-1000-ambaa-raam-mori/caption.txt",
  "proposal_id": "A2 (Ambaa exclusive, approved by Saumya 8 Dec 15:17)",
  "replaces": "9 Dec 10:00 Chinese manja (moved to reserve)",
- "title": "OTLO Cinema: Raam Mori, Ambaa's dialogue writer",
+ "title": "OTLO Cinema: Raam Mori, Ambaa's dialogue writer (STUDIO v3 redesign)",
  "tags": [
   "@raammori",
   "@vijaygiribava",
@@ -19,13 +19,17 @@
   "qa_warnings": 0,
   "proofread": true,
   "previews_checked": true,
-  "duration_s": 28.2,
-  "cover": "custom cover.html, face + headline inside the 3:4 grid crop"
+  "duration_s": 29.9,
+  "cover": "custom cover.html, face + headline inside the 3:4 grid crop",
+  "studio_v3": true,
+  "lufs": -14.7,
+  "treatment": "v3: marker-circled hook + award medal stamp; animated Gujarat map flying to Sihor; 3D book that opens; sliding film timeline 2019-2026; letterbox reveal of the Ambaa still; speech-bubble ask; ident held 2.6 s"
  },
  "review": [
-  "Weakest 1: end-card hold is short (~1.5 s after the question); acceptable, the cue and ident are fully visible.",
-  "Weakest 2: film posters are small source files (~280 px wide) shown at 300 px in frames; no upscaling blur visible.",
-  "Weakest 3: the first s6 take was rushed (18 chars/s); retaken alone and replaced, now 14.2."
+  "Weakest 1: the map zoom shows mostly coastline; Mota Surka is pinned at Sihor (the village is near Sihor, exact point not used) and labelled 'near Sihor'.",
+  "Weakest 2: the timeline scroll is fast (about 6 s for four years); each poster is fully visible for at least 1.2 s.",
+  "Weakest 3: posters are small source files, shown at 330 px; no visible blur.",
+  "Rebuilt 8 Dec 21:00 in STUDIO v3 after Saumya's creative-direction brief; previous v2 cut kept as reel_v2.html."
  ],
  "ready_gate": {
   "professional": true,
@@ -35,5 +39,5 @@
   "voice": true,
   "qa": true
  },
- "built_by": "chat session 8 Dec 15:20-18:30 IST (Saumya approved Ambaa A1+A2)"
+ "built_by": "chat session 8 Dec 20:50-21:15 IST (STUDIO v3 redesign)"
 }

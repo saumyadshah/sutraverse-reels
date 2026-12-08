@@ -1,79 +1,154 @@
 <!doctype html><html lang="gu"><head><meta charset="utf-8">
-<!-- OTLO STUDIO v2 · Cinema · Ambaa exclusive A2: Raam Mori, the writer · Kavan (Charon) -->
+<!-- OTLO STUDIO v3 · Cinema · Ambaa exclusive A2: Raam Mori, the writer · Kavan (Charon) -->
 <link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
 <link rel="stylesheet" href="../../toolkit/runtime/studio.css">
 <style>
-.book{position:absolute;z-index:6;left:600px;top:600px;width:330px;height:470px;border-radius:6px 14px 14px 6px;background:linear-gradient(135deg,#7a2418,#3c120c);box-shadow:0 30px 60px rgba(0,0,0,.55),inset 14px 0 0 rgba(0,0,0,.25);transform:rotate(4deg)}
-.book b{position:absolute;left:40px;right:24px;top:120px;font:800 92px/1 'Anek Gujarati';font-stretch:80%;color:#F4EAD7}
-.book i{position:absolute;left:40px;right:24px;top:250px;height:6px;background:#E8A317}
-.book span{position:absolute;left:40px;bottom:40px;font:700 30px 'Anek Gujarati';color:#E8C98A}
-.age{position:absolute;z-index:8;left:96px;top:560px;font:900 230px/1 'Fraunces',serif;color:var(--accent)}
-.agel{position:absolute;z-index:8;left:110px;top:800px;font:700 46px 'Anek Gujarati';color:var(--ivory)}
+/* award medal */
+.medal{position:absolute;z-index:12;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F7D47A,#E8A317 45%,#9C6A0A 100%);box-shadow:0 18px 40px rgba(0,0,0,.6),inset 0 0 0 10px rgba(255,255,255,.18),inset 0 0 0 16px rgba(0,0,0,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#3B2405}
+.medal b{font:800 40px/1.05 'Anek Gujarati';font-stretch:80%}
+.medal small{font:700 18px 'Fira Sans';letter-spacing:3px;margin-top:6px}
+.ribbon{position:absolute;z-index:11;width:70px;height:150px;background:#B3261E;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+/* 3D book */
+.bk-wrap{position:absolute;z-index:8;left:520px;top:560px;width:400px;height:560px;perspective:1600px}
+.bk{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-18deg) rotateX(6deg)}
+.bk .pg{position:absolute;inset:0 0 0 14px;background:linear-gradient(90deg,#E9DFC9,#F6EFDF 12%);border-radius:0 10px 10px 0;box-shadow:0 30px 60px rgba(0,0,0,.55);padding:70px 46px;box-sizing:border-box}
+.bk .pg p{margin:0 0 22px;font:400 44px/1.4 'Rasa Guj';color:#3a2a1a}
+.bk .pg p.t{font:700 76px/1.1 'Rasa Guj';color:#7a2418}
+.bk .cv{position:absolute;inset:0;transform-origin:0 50%;transform-style:preserve-3d;backface-visibility:hidden;border-radius:6px 12px 12px 6px;background:linear-gradient(135deg,#8a2a1a,#3c120c);box-shadow:inset 16px 0 0 rgba(0,0,0,.25)}
+.bk .cv b{position:absolute;left:50px;right:20px;top:150px;font:400 118px/1 'Shrikhand';color:#F4EAD7}
+.bk .cv i{position:absolute;left:50px;width:170px;top:300px;height:7px;background:#E8A317}
+.bk .cv span{position:absolute;left:50px;bottom:56px;font:700 32px 'Anek Gujarati';color:#E8C98A}
+.age{position:absolute;z-index:9;left:90px;top:560px;font:900 250px/1 'Fraunces',serif;color:var(--accent)}
+.agel{position:absolute;z-index:9;left:104px;top:820px;font:700 46px 'Anek Gujarati';color:var(--ivory)}
+/* film timeline */
+.tl-wrap{position:absolute;z-index:6;left:0;top:560px;width:1080px;height:760px;overflow:hidden}
+.ftl{position:absolute;left:0;top:0;height:760px;width:2200px}
+.ftl .ax{position:absolute;left:60px;top:588px;width:2080px;height:6px;background:rgba(244,234,215,.35)}
+.ftl .ax i{position:absolute;inset:0;background:var(--accent);transform-origin:0 50%}
+.ftl .tk{position:absolute;top:560px;width:0}
+.ftl .tk em{position:absolute;left:-14px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 8px rgba(232,163,23,.25)}
+.ftl .tk span{position:absolute;left:-90px;width:180px;top:70px;text-align:center;font:900 54px 'Fraunces',serif;color:#F4EAD7}
+.ftl .ps{position:absolute;top:-540px;width:330px;height:470px;left:-165px;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.6);border:6px solid #F4EAD7;background:#222}
+.ftl .ps img{width:100%;height:100%;object-fit:cover}
+.ftl .ps.q{display:flex;align-items:center;justify-content:center;background:#1a1720;border-style:dashed;border-color:var(--accent)}
+.ftl .ps.q b{font:900 170px 'Fraunces',serif;color:var(--accent)}
+/*cap*/.ftl .cap{position:absolute;left:-150px;width:300px;top:484px;text-align:center;font:700 24px 'Fira Sans';color:#D9CFBD;letter-spacing:1px}
+/* cinema bars */
+.bar{position:absolute;left:0;right:0;height:230px;background:#000;z-index:20}
+.bar.t{top:0}.bar.b{bottom:0}
+.bubble{position:absolute;z-index:8;left:90px;top:330px;width:900px;height:330px;border-radius:40px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.bubble:after{content:'';position:absolute;left:120px;bottom:-60px;border:40px solid transparent;border-top:40px solid #F4EAD7;border-left:30px solid #F4EAD7}
+.bubble b{position:absolute;left:60px;top:10px;font:400 220px/1 'Shrikhand';color:var(--accent)}
+.bubble span{position:absolute;left:70px;right:60px;top:150px;font:800 70px/1.15 'Anek Gujarati';font-stretch:85%;color:#1a1720}
 </style></head>
 <body class="studio" data-series="cinema"><div id="stage">
 
-<!-- S1 hook on the writer's portrait -->
+<!-- S1 hook: portrait, headline, medal stamps in, marker circles "પહેલી જ" -->
 <div class="scene" data-s="0" data-e="5">
  <div class="st-photo" data-kb="in"><img src="img/raam.jpg" style="object-position:50% 25%"></div>
  <div class="st-shade-top" style="height:900px"></div><div class="st-shade-bot" style="height:620px"></div>
  <div class="st-kick"><span class="tag">અંબા</span>OTLO CINEMA · THE WRITER</div>
  <div class="st-head"><span class="ln">પહેલી જ ચોપડી,</span><span class="ln"><em>અકાદમી</em> એવોર્ડ!</span></div>
+ <div class="st-mark" data-shape="ellipse" data-at="0.7" style="left:70px;top:292px;width:330px;height:150px"></div>
+ <div class="ribbon" id="rb1" style="left:800px;top:1010px;transform:rotate(-12deg)"></div><div class="ribbon" id="rb2" style="left:860px;top:1010px;transform:rotate(12deg);background:#8E1B15"></div>
+ <div class="medal" id="md1" style="left:735px;top:800px"><b>સાહિત્ય<br>અકાદમી</b><small>YUVA PURASKAR</small></div>
  <div class="st-credit" style="left:96px;top:1300px">Raam Mori · Photo: Parth Tarpara, CC BY-SA 4.0</div>
 </div>
 
-<!-- S2 who: Raam Mori, Mota Surka -->
+<!-- S2 where: Gujarat draws itself, camera flies to Sihor -->
 <div class="scene" data-s="5" data-e="10">
  <div class="st-tex"></div>
- <div class="st-frame" data-at="5.2" data-rot="3" style="left:560px;top:560px;width:380px;height:540px"><img src="img/raam.jpg" style="object-position:50% 20%"><div class="cr">Raam Mori · Parth Tarpara, CC BY-SA 4.0</div></div>
- <div class="st-kick"><span class="tag">કલમ</span>DIALOGUE · AMBAA</div>
+ <div class="st-kick"><span class="tag">ગામ</span>WHERE IT BEGINS</div>
  <div class="st-head"><span class="ln">રામ <em>મોરી</em></span></div>
- <div class="st-chips" data-at="7.0" data-stagger="0.35" style="top:600px;left:96px;flex-direction:column;align-items:flex-start;gap:20px"><span class="st-chip on">મોટા સુરકા</span><span class="st-chip">સિહોર પાસે</span></div>
- <div class="st-en" data-at="7.8" style="top:880px;right:560px">From Mota Surka, a village near Sihor, Bhavnagar.</div>
+ <div class="st-map" data-at="5.0" style="left:40px;top:430px;width:1000px;height:1000px">
+   <i class="zoom" data-ll="21.95,72.1" data-k="2.7" data-at="6.6" data-dur="1.5"></i>
+   <i class="pin" data-ll="23.03,72.58" data-at="6.0" data-label="અમદાવાદ" data-side="r"></i>
+   <i class="pin" data-ll="21.72,71.97" data-at="7.6" data-label="મોટા સુરકા" data-sub="near Sihor · Bhavnagar" data-side="l"></i>
+ </div>
+ <div class="st-frame" data-at="8.2" data-rot="5" style="left:720px;top:960px;width:240px;height:310px"><img src="img/raam.jpg" style="object-position:50% 20%"></div>
 </div>
 
-<!-- S3 Mahotu at 23, Yuva Puraskar -->
+<!-- S3 the book: 23 counts up, the cover swings open, medal stamps -->
 <div class="scene" data-s="10" data-e="17">
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">વાર્તા</span>FIRST BOOK · 2016</div>
- <div class="st-head md"><span class="ln">પહેલો વાર્તાસંગ્રહ</span></div>
- <div class="st-num age" data-at="10.6" data-count="23" data-dur="0.9">23</div>
- <div class="agel st-fade" data-at="11.4">વર્ષની ઉંમરે</div>
- <div class="book st-fade" data-at="11.8"><b>મહોતું</b><i></i><span>રામ મોરી</span></div>
- <div class="st-chips" data-at="14.0" style="top:1150px"><span class="st-chip on">સાહિત્ય અકાદમી યુવા પુરસ્કાર · 2017</span></div>
- <div class="st-en" data-at="14.6" style="top:1250px">Mahotu won the Sahitya Akademi Yuva Puraskar 2017 (Gujarati).</div>
+ <div class="st-head md"><span class="ln">પહેલો <em>વાર્તાસંગ્રહ</em></span></div>
+ <div class="st-num age" data-at="10.5" data-count="23" data-dur="0.9">23</div>
+ <div class="agel st-fade" data-at="11.2">વર્ષની ઉંમરે</div>
+ <div class="bk-wrap" id="bkw"><div class="bk">
+   <div class="pg"><p class="t">મહોતું</p><p>વાર્તાસંગ્રહ</p><p>રામ મોરી</p><p>૨૦૧૬</p></div>
+   <div class="cv" id="bkc"><b>મહોતું</b><i></i><span>રામ મોરી</span></div></div></div>
+ <div class="ribbon" id="rb3" style="left:205px;top:1160px;transform:rotate(-12deg)"></div><div class="ribbon" id="rb4" style="left:262px;top:1160px;transform:rotate(12deg);background:#8E1B15"></div>
+ <div class="medal" id="md2" style="left:140px;top:960px;width:230px;height:230px"><b>યુવા<br>પુરસ્કાર</b><small>2017</small></div>
+ <div class="st-en" data-at="14.2" style="top:1230px;left:420px">Sahitya Akademi Yuva Puraskar 2017 (Gujarati)</div>
 </div>
 
-<!-- S4 to the screen: three films -->
+<!-- S4 to the screen: a timeline that slides, posters pop at their year -->
 <div class="scene" data-s="17" data-e="25">
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">પડદો</span>WITH DIRECTOR VIJAYGIRI BAVA</div>
  <div class="st-head md"><span class="ln">ગામડાની વાર્તા,</span><span class="ln"><em>પડદા</em> પર</span></div>
- <div class="st-frame" data-at="19.0" data-rot="-5" style="left:70px;top:640px;width:300px;height:428px"><img src="img/montu.jpg"><div class="cr">Montu Ni Bittu (2019)</div></div>
- <div class="st-frame" data-at="20.0" data-rot="2" style="left:390px;top:610px;width:300px;height:376px"><img src="img/tiffin.jpg"><div class="cr">21mu Tiffin (2021)</div></div>
- <div class="st-frame" data-at="21.0" data-rot="5" style="left:710px;top:650px;width:300px;height:376px"><img src="img/kasoombo.jpg"><div class="cr">Kasoombo (2024)</div></div>
- <div class="st-credit" style="left:96px;top:1150px">Posters: official artwork, Vijaygiri FilmOs</div>
+ <div class="tl-wrap"><div class="ftl" id="ftl">
+   <div class="ax"><i id="tlax"></i></div>
+   <div class="tk" style="left:300px"><div class="ps" id="p1"><img src="img/montu.jpg"></div><em></em><span>2019</span></div>
+   <div class="tk" style="left:760px"><div class="ps" id="p2"><img src="img/tiffin.jpg"></div><em></em><span>2021</span></div>
+   <div class="tk" style="left:1220px"><div class="ps" id="p3"><img src="img/kasoombo.jpg"></div><em></em><span>2024</span></div>
+   <div class="tk" style="left:1680px"><div class="ps q" id="p4"><b>?</b></div><em></em><span>2026</span></div>
+ </div></div>
+ <div class="st-credit" style="left:96px;top:1340px">Posters: official artwork · Montu Ni Bittu · 21mu Tiffin · Kasoombo</div>
 </div>
 
-<!-- S5 and now Ambaa -->
+<!-- S5 and now: letterbox bars close in on the Ambaa trailer still -->
 <div class="scene" data-s="25" data-e="29">
- <div class="st-tex"></div>
- <div class="st-kick"><span class="tag">અંબા</span>IN CINEMAS 11 DEC</div>
- <div class="st-head"><span class="ln">ને હવે,</span><span class="ln"><em>અંબા</em></span></div>
- <div class="st-frame" data-at="25.4" data-rot="-2" style="left:120px;top:700px;width:820px;height:461px"><img src="img/still.jpg"><div class="cr">Amba official trailer · Neemtree Entertainment · Vijaygiri FilmOs</div></div>
+ <div class="st-photo" data-kb="in"><img src="img/still.jpg" style="object-position:62% 50%"></div>
+ <div class="st-shade-top" style="height:760px"></div>
+ <div class="bar t" id="bt"></div><div class="bar b" id="bb"></div>
+ <div class="st-kick" style="z-index:25"><span class="tag">અંબા</span>IN CINEMAS 11 DEC</div>
+ <div class="st-head" style="z-index:25"><span class="ln">ને હવે, <em>અંબા</em></span></div>
+ <div class="st-credit" style="left:96px;top:1640px;z-index:25">Amba official trailer · Neemtree Entertainment · Vijaygiri FilmOs</div>
 </div>
 
-<!-- S6 comment ask + ident -->
+<!-- S6 ask: a speech bubble, then the OTLO ident -->
 <div class="scene st-end" data-s="29" data-e="36" data-ident-at="32.6" data-cue-at="33.0">
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">તમે</span>YOUR TURN</div>
- <div class="st-head md"><span class="ln">ફેવરિટ ગુજરાતી</span><span class="ln">ફિલ્મ <em>ડાયલોગ?</em></span></div>
- <div class="st-en" data-at="30.4" style="top:600px;font-size:36px;color:var(--ivory)">Write it in the comments 👇</div>
+ <div class="bubble" id="bub"><b>“</b><span>તમારો ફેવરિટ ગુજરાતી ફિલ્મ ડાયલોગ?</span></div>
+ <div class="st-en" data-at="30.6" style="top:740px;font-size:36px;color:var(--ivory)">Write it in the comments 👇</div>
 </div>
 
 </div>
 <script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script src="../../toolkit/runtime/vendor/d3-array.min.js"></script>
+<script src="../../toolkit/runtime/vendor/d3-geo.min.js"></script>
+<script src="../../toolkit/runtime/vendor/rough.js"></script>
+<script src="../../toolkit/runtime/geo/gujarat.js"></script>
+<script>
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  // S1 medal stamp
+  tl.fromTo('#md1', {scale: 2.2, opacity: 0, rotation: -25}, {scale: 1, opacity: 1, rotation: -8, duration: .35, ease: 'power4.in'}, 1.6);
+  tl.fromTo(['#rb1', '#rb2'], {scaleY: 0, transformOrigin: '50% 0%'}, {scaleY: 1, duration: .3, ease: 'power2.out'}, 1.9);
+  tl.to('#md1', {y: -12, duration: 3, ease: 'sine.inOut'}, 2.0);
+  // S3 book swings open, medal lands
+  tl.fromTo('#bkw', {y: 220, opacity: 0, rotation: 8}, {y: 0, opacity: 1, rotation: 0, duration: .7, ease: 'power4.out'}, 10.8);
+  tl.fromTo('#bkc', {rotateY: 0}, {rotateY: -158, duration: 1.1, ease: 'power3.inOut'}, 12.0);
+  tl.fromTo('#md2', {scale: 2.2, opacity: 0, rotation: -25}, {scale: 1, opacity: 1, rotation: -8, duration: .35, ease: 'power4.in'}, 13.6);
+  tl.fromTo(['#rb3', '#rb4'], {scaleY: 0, transformOrigin: '50% 0%'}, {scaleY: 1, duration: .3}, 13.9);
+  // S4 timeline: axis draws, posters pop as the strip slides left
+  tl.fromTo('#tlax', {scaleX: 0}, {scaleX: 1, duration: 6.4, ease: 'none'}, 17.6);
+  tl.fromTo('#ftl', {x: 0}, {x: -1000, duration: 6.4, ease: 'power1.inOut'}, 17.6);
+  ['#p1', '#p2', '#p3', '#p4'].forEach((p, i) => tl.fromTo(p, {y: 120, opacity: 0, rotation: i % 2 ? 5 : -5}, {y: 0, opacity: 1, rotation: i % 2 ? 2 : -2, duration: .6, ease: 'back.out(1.6)'}, 18.0 + i * 1.55));
+  // S5 letterbox
+  tl.fromTo('#bt', {yPercent: -100}, {yPercent: 0, duration: .6, ease: 'power3.out'}, 25.1);
+  tl.fromTo('#bb', {yPercent: 100}, {yPercent: 0, duration: .6, ease: 'power3.out'}, 25.1);
+  // S6 bubble
+  tl.fromTo('#bub', {scale: .6, opacity: 0, transformOrigin: '15% 100%'}, {scale: 1, opacity: 1, duration: .5, ease: 'back.out(1.8)'}, 29.2);
+});
+</script>
 <script src="../../toolkit/runtime/brand.js"></script>
 <script src="../../toolkit/runtime/otlo-fx.js"></script>
 <script src="../../toolkit/runtime/otlo.js"></script>
 <script src="../../toolkit/runtime/studio.js"></script>
+<script src="../../toolkit/runtime/otlo-map.js"></script>
+<script src="../../toolkit/runtime/otlo-rough.js"></script>
 </body></html>

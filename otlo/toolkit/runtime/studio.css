@@ -90,3 +90,27 @@ body.studio .scene{top:0;height:1920px;padding:0;background:var(--ink);overflow:
 .st-host i{width:30px;height:30px;border-radius:50%;background:var(--ivory);display:inline-block}
 .st-host.b{color:var(--accent);border-color:var(--accent)}.st-host.b i{background:var(--accent)}
 .st-host small{font:600 18px 'Fira Sans',sans-serif;letter-spacing:3px;color:var(--mute);margin-left:4px}
+
+/* ===== OTLO STUDIO v3 (8 Dec 2026): display faces, maps, marker annotations, layered depth ===== */
+@font-face{font-family:'Shrikhand';src:url('fonts/shrikhand-gujarati-400-normal.woff2') format('woff2');unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC;}
+@font-face{font-family:'Farsan';src:url('fonts/farsan-gujarati-400-normal.woff2') format('woff2');unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC;}
+@font-face{font-family:'Rasa Guj';src:url('fonts/rasa-gujarati-400-normal.woff2') format('woff2');font-weight:400;}
+@font-face{font-family:'Rasa Guj';src:url('fonts/rasa-gujarati-700-normal.woff2') format('woff2');font-weight:700;}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo-bhai-2-gujarati-800-normal.woff2') format('woff2');font-weight:800;}
+.st-map{position:absolute;z-index:5}
+.st-map>.zoom,.st-map>.pin,.st-map>.route{display:none}
+.mp-svg{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.mp-nb{fill:none;stroke:rgba(244,234,215,.18);stroke-width:1.2}
+.mp-fill{fill:rgba(232,163,23,.10)}
+.mp-dist{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1}
+.mp-line{fill:none;stroke:var(--accent,#E8A317);stroke-width:4;stroke-linejoin:round}
+.mp-route{fill:none;stroke:#F4EAD7;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mp-layer{position:absolute;inset:0;pointer-events:none}
+.mp-pin{position:absolute;width:0;height:0}
+.mp-pin b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--accent,#E8A317);box-shadow:0 0 0 8px rgba(232,163,23,.25),0 6px 18px rgba(0,0,0,.5)}
+.mp-pin span{position:absolute;top:-30px;white-space:nowrap;font:800 46px/1.1 'Anek Gujarati';font-stretch:85%;color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.8)}
+.mp-pin.r span{left:30px}.mp-pin.l span{right:30px;text-align:right}
+.mp-pin small{display:block;font:700 22px 'Fira Sans';letter-spacing:4px;color:#D9CFBD;text-transform:uppercase}
+.st-mark{position:absolute;z-index:9;pointer-events:none}
+.st-display{font-family:'Shrikhand','Anek Gujarati';font-weight:400;letter-spacing:0}
+.st-serifg{font-family:'Rasa Guj','Anek Gujarati'}

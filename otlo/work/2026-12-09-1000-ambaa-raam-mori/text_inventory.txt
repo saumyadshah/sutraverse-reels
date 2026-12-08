@@ -1,10 +1,19 @@
 On-screen text by scene (proofread every word: spelling, names, numbers, dates):
-scene 1: OTLO CINEMA · THE WRITER · અંબા · પહેલી જ ચોપડી, · એવોર્ડ! · અકાદમી · Raam Mori · Photo: Parth Tarpara, CC BY-SA 4.0
-scene 2: Raam Mori · Parth Tarpara, CC BY-SA 4.0 · DIALOGUE · AMBAA · કલમ · રામ · મોરી · મોટા સુરકા · સિહોર પાસે · From Mota Surka, a village near Sihor, Bhavnagar.
-scene 3: FIRST BOOK · 2016 · વાર્તા · પહેલો વાર્તાસંગ્રહ · 21 · 23 · વર્ષની ઉંમરે · મહોતું · રામ મોરી · સાહિત્ય અકાદમી યુવા પુરસ્કાર · 2017 · Mahotu won the Sahitya Akademi Yuva Puraskar 2017 (Gujarati).
-scene 4: WITH DIRECTOR VIJAYGIRI BAVA · પડદો · ગામડાની વાર્તા, · પર · પડદા · Posters: official artwork, Vijaygiri FilmOs · Montu Ni Bittu (2019) · 21mu Tiffin (2021) · Kasoombo (2024)
+scene 1: OTLO CINEMA · THE WRITER · અંબા · પહેલી જ ચોપડી, · એવોર્ડ! · અકાદમી · Raam Mori · Photo: Parth Tarpara, CC BY-SA 4.0 · સાહિત્યઅકાદમી · YUVA PURASKAR
+scene 2: WHERE IT BEGINS · ગામ · રામ · મોરી · અમદાવાદ · મોટા સુરકા · near Sihor · Bhavnagar
+scene 3: FIRST BOOK · 2016 · વાર્તા · પહેલો · વાર્તાસંગ્રહ · 22 · મહોતું · રામ મોરી · ૨૦૧૬ · 23 · વર્ષની ઉંમરે · યુવાપુરસ્કાર · 2017 · Sahitya Akademi Yuva Puraskar 2017 (Gujarati)
+scene 4: WITH DIRECTOR VIJAYGIRI BAVA · પડદો · ગામડાની વાર્તા, · પર · પડદા · 2019 · 2021 · 2024 · 2026 · Posters: official artwork · Montu Ni Bittu · 21mu Tiffin · Kasoombo
 scene 5: IN CINEMAS 11 DEC · અંબા · ને હવે, · Amba official trailer · Neemtree Entertainment · Vijaygiri FilmOs
-scene 6: YOUR TURN · તમે · ફેવરિટ ગુજરાતી · ફિલ્મ · ડાયલોગ? · Write it in the comments 👇 · ઓટ · લો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
+scene 6: YOUR TURN · તમે · તમારો ફેવરિટ ગુજરાતી ફિલ્મ ડાયલોગ? · Write it in the comments 👇 · ઓટ · લો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
 
 Look at these (seen in one sample only, may be mid-animation):
-none
+scene 3: text overlaps text: 23 / મહોતું
+scene 3: text overlaps text: વાર્તાસંગ્રહ / મહોતું
+scene 4: cut off by its container: 2019
+scene 4: cut off by its container: 2021
+scene 4: cut off by its container: 2024
+scene 4: cut off by its container: 2026
+scene 4: off-screen: 2019
+scene 4: off-screen: 2021
+scene 4: off-screen: 2024
+scene 4: off-screen: 2026
