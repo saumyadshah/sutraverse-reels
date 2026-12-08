@@ -1,0 +1,30 @@
+{
+ "dir": "otlo/work/2026-12-09-trend-kalupur-block",
+ "time": "2026-12-09T11:30+05:30",
+ "caption_file": "otlo/work/2026-12-09-trend-kalupur-block/caption.txt",
+ "proposal_id": "P1208P-1 (approved by Saumya in chat, 8 Dec ~16:30 IST)",
+ "title": "OTLO Trend · Riya (Aoede): Kalupur's 135-day block, 13 trains now leave from Asarva",
+ "quality_bar": {
+  "studio_v2": true,
+  "topic_test": "6/6: pillar 2 city · peg (block starts this week) · named (Kalupur, Asarva, Sabarmati, Gujarat Superfast, Vande Bharat) · number (13 / 135 / 16) · real Commons photos of all three stations · action (save + share + comment 1/2/3)",
+  "frame0": "Commons photo of Ahmedabad Junction pushing in + '૧૩ ટ્રેન હવે અસારવાથી' on screen at t=0; cover 'કાલુપુર નહીં, અસારવા' held first",
+  "voice": "Riya (Aoede), one take, gemini-3.1-flash-tts",
+  "music": "otlo-city",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 28.0,
+  "lufs": -13.8
+ },
+ "facts_checked": "135-day block till 24 Apr 2027 for Phase-II concourse work; 13 trains shifted to Asarva incl. Gujarat Superfast, Navjeevan, Prerana; 16 trains get a Sabarmati stop incl. Lokshakti, Aravali, Ranakpur; Asarva–Himmatnagar MEMU pair cancelled; revised Ahmedabad timings incl. Vande Bharat and Duronto (all on Gujarat Samachar English 7 Dec + DeshGujarat 8 Dec). Not stated because the sources differ: exact start date (8 vs 9 Dec) and which platforms are closed (1–8 vs 4–8). Namo Bharat Sunday change only in one source, left out. No Western Railway press release found online; both outlets attribute to WR.",
+ "review": [
+  "Weakest 1: S2 is a designed scene (count-up + small Kalupur card) because no official render of the Phase-II concourse was found. The 135 count-up, step draw and card drop keep it moving; the lower third credits the work to Western Railway.",
+  "Weakest 2: S4 map is a schematic, not geography, and is labelled 'Schematic, not to scale'. It still makes the twist (Kalupur work zone → Asarva 13 / Sabarmati +16) readable with sound off.",
+  "Weakest 3: Spelling. The proposal used 'Asarwa', the station sign and Railways use 'ASARVA'; all on-screen English, subtitles and caption switched to Asarva and the Reel was re-rendered. Also moved the S1 board and S2 card out of the bottom-right UI zone (x > 912) in the same rebuild."
+ ],
+ "uploadId": "ef2e2fbb-4cc6-48d9-a70a-5a70331d0e9e",
+ "vidiq_draft_post": "ce93f494-3dec-42b1-9b88-d13ad9290436",
+ "vidiq_draft_revision": "faa33752",
+ "vidiq_publication_id": "650e66f0-5a45-4cf9-8f86-a504d3cf4783",
+ "status": "DRAFT, awaiting Saumya's go-ahead to schedule (vidIQ requires approval of the draft itself)"
+}
