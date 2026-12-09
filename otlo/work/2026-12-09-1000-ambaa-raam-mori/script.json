@@ -28,46 +28,52 @@
    "id": "kasoombo",
    "source": "wiki_poster",
    "page": "Kasoombo"
+  },
+  {
+   "id": "kutch",
+   "source": "wiki_poster",
+   "page": "Kutch Express (film)"
   }
  ],
  "lines": [
   {
    "id": "s1",
-   "gu": "અંબાના સંવાદ લખનારને, પહેલી જ ચોપડી પર સાહિત્ય અકાદમી એવોર્ડ!",
+   "gu": "અંબાના લેખકને, પહેલી જ ચોપડી પર સાહિત્ય અકાદમી એવોર્ડ!",
    "en": [
-    "Ambaa's dialogue writer won a",
-    "Sahitya Akademi award for his first book."
+    "Ambaa's writer won a Sahitya Akademi",
+    "award for his very first book."
    ]
   },
   {
    "id": "s2",
-   "gu": "નામ: રામ મોરી. સિહોર પાસેના નાનકડા ગામ, મોટા સુરકાના.",
+   "gu": "નામ: રામ મોરી. ગામ: પાલીતાણા તાલુકાનું લાખાવાડ.",
    "en": [
-    "Raam Mori, from Mota Surka,",
-    "a small village near Sihor."
+    "Raam Mori, from Lakhavad,",
+    "a village in Palitana taluka."
    ]
   },
   {
    "id": "s3",
-   "gu": "ત્રેવીસ વર્ષે પહેલો વાર્તાસંગ્રહ, મહોતું. ને બીજા જ વર્ષે, યુવા પુરસ્કાર.",
+   "gu": "બાવીસ વર્ષે પહેલો વાર્તાસંગ્રહ, મહોતું. ને એને મળ્યો યુવા પુરસ્કાર.",
    "en": [
-    "At 23, his first story collection, Mahotu.",
-    "The next year, the Yuva Puraskar."
+    "At 22, his first story collection, Mahotu.",
+    "It won the Yuva Puraskar."
    ]
   },
   {
    "id": "s4",
-   "gu": "પછી ગામડાની વાર્તાઓ પહોંચી પડદા પર: મોન્ટુ ની બિટ્ટુ, એકવીસમું ટિફિન, કસુંબો.",
+   "gu": "પછી ફિલ્મો: મોન્ટુ ની બિટ્ટુ, એકવીસમું ટિફિન, કચ્છ એક્સપ્રેસ, કસુંબો.",
    "en": [
-    "Then to the screen: Montu Ni Bittu,",
-    "21mu Tiffin, Kasoombo."
+    "Then films: Montu Ni Bittu, 21mu Tiffin,",
+    "Kutch Express, Kasoombo."
    ]
   },
   {
    "id": "s5",
-   "gu": "ને હવે, અગિયાર ડિસેમ્બરથી, અંબા.",
+   "gu": "ને હવે, સાતમી ગુજરાતી ફિલ્મ: અંબા. સંવાદ અને પટકથા, રામ મોરી.",
    "en": [
-    "And now, from 11 December: Ambaa."
+    "And now his seventh Gujarati film: Ambaa.",
+    "Dialogue and screenplay: Raam Mori."
    ]
   },
   {
