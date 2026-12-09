@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.06,
+  9.84,
+  16.12,
+  19.9,
+  27.13
+ ],
+ "ends": [
+  4.06,
+  9.84,
+  16.12,
+  19.9,
+  27.13,
+  33.86
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1000-gir-lions/vo_fast_1.08/s1.wav",
+   "at": -0.19,
+   "on": 0.25,
+   "off": 3.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1000-gir-lions/vo_fast_1.08/s2.wav",
+   "at": 3.84,
+   "on": 0.4,
+   "off": 5.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1000-gir-lions/vo_fast_1.08/s3.wav",
+   "at": 9.67,
+   "on": 0.35000000000000003,
+   "off": 6.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1000-gir-lions/vo_fast_1.08/s4.wav",
+   "at": 15.9,
+   "on": 0.4,
+   "off": 3.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1000-gir-lions/vo_fast_1.08/s5.wav",
+   "at": 19.88,
+   "on": 0.2,
+   "off": 6.95
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1000-gir-lions/vo_fast_1.08/s6.wav",
+   "at": 26.81,
+   "on": 0.5,
+   "off": 4.45
+  }
+ ]
+}

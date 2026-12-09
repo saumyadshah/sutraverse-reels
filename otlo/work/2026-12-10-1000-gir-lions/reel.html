@@ -8,9 +8,9 @@
 .gl-row{position:relative;height:110px;margin-bottom:34px}
 .gl-row .yr{position:absolute;left:0;top:-6px;font:900 40px 'Fraunces',serif;color:#D9CFBD}
 .gl-row .trk{position:absolute;left:150px;right:0;top:4px;height:70px;border-radius:12px;background:rgba(244,234,215,.08)}
-.gl-row .bar{position:absolute;left:0;top:0;bottom:0;border-radius:12px;transform-origin:0 50%}
-.gl-row .bar.a{width:75.6%;background:rgba(244,234,215,.38)}
-.gl-row .bar.b{width:100%;background:var(--accent)}
+.gl-row .gbar{position:absolute;left:0;top:0;bottom:0;border-radius:12px;transform-origin:0 50%}
+.gl-row .gbar.gold{width:75.6%;background:#8C8478}
+.gl-row .gbar.gnew{width:100%;background:var(--accent)}
 .gl-row .v{position:absolute;top:10px;font:900 48px 'Fraunces',serif;color:#0E0D12}
 .gl-pct{position:absolute;z-index:12;left:690px;top:500px;width:270px;height:270px;border-radius:50%;border:8px solid var(--kumkum,#C7362B);color:#F4EAD7;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-10deg);background:rgba(199,54,43,.18)}
 .gl-pct b{font:900 92px/1 'Fraunces',serif}
@@ -20,8 +20,8 @@
 .gl-d{position:relative;height:170px}
 .gl-d .nm{font:800 60px/1 'Anek Gujarati';font-stretch:85%;color:#F4EAD7}
 .gl-d .trk{position:absolute;left:0;right:0;top:78px;height:56px;border-radius:10px;background:rgba(244,234,215,.08)}
-.gl-d .bar{position:absolute;left:0;top:0;bottom:0;border-radius:10px;background:rgba(244,234,215,.38);transform-origin:0 50%}
-.gl-d.top .bar{background:var(--accent)}
+.gl-d .gbar{position:absolute;left:0;top:0;bottom:0;border-radius:10px;background:rgba(244,234,215,.38);transform-origin:0 50%}
+.gl-d.top .gbar{background:var(--accent)}
 .gl-d .n{position:absolute;right:0;top:-4px;font:900 64px/1 'Fraunces',serif;color:#F4EAD7}
 .gl-d.top .n{color:var(--accent)}
 .gl-stamp{position:absolute;z-index:14;left:560px;top:520px;padding:14px 30px 8px;border:7px solid var(--kumkum,#C7362B);border-radius:14px;color:#F4EAD7;background:rgba(199,54,43,.9);font:800 62px/1 'Anek Gujarati';transform:rotate(-8deg);box-shadow:0 14px 30px rgba(0,0,0,.5)}
@@ -41,9 +41,9 @@
 .gl-17l{position:absolute;z-index:10;left:650px;top:1000px;font:800 44px 'Anek Gujarati';color:#F4EAD7}
 .gl-paw{position:absolute;z-index:9;width:34px;height:34px;opacity:.85}
 /* S6 ask card */
-.gl-card{position:absolute;z-index:8;left:90px;top:330px;width:900px;height:300px;border-radius:40px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.gl-card{position:absolute;z-index:8;left:90px;top:360px;width:900px;height:200px;border-radius:40px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5)}
 .gl-card:after{content:'';position:absolute;left:120px;bottom:-56px;border:38px solid transparent;border-top:38px solid #F4EAD7;border-left:28px solid #F4EAD7}
-.gl-card span{position:absolute;left:64px;right:60px;top:52px;font:800 76px/1.15 'Anek Gujarati';font-stretch:85%;color:#1a1720}
+.gl-card span{position:absolute;left:64px;right:60px;top:56px;font:800 76px/1.15 'Anek Gujarati';font-stretch:85%;color:#1a1720}
 .gl-tix{position:absolute;z-index:8;left:96px;top:760px;width:720px;height:96px;display:flex;align-items:center;gap:22px}
 .gl-tix img{width:68px;height:96px;object-fit:cover;border-radius:6px;border:3px solid #F4EAD7}
 .gl-tix div{font:700 34px/1.15 'Anek Gujarati';color:#F4EAD7}
@@ -53,8 +53,8 @@
 
 <!-- S1 hook: a real Gir lion already moving + the claim, marker under "ગીરની બહાર" -->
 <div class="scene" data-s="0" data-e="4.4">
- <div class="st-photo" data-kb="in"><img src="img/lion.jpg" style="object-position:50% 50%"></div>
- <div class="st-shade-top" style="height:880px"></div><div class="st-shade-bot" style="height:560px"></div>
+ <div class="st-photo" data-kb="in" style="top:330px"><img src="img/lion.jpg" style="object-position:50% 30%"></div>
+ <div class="st-shade-top" style="height:700px"></div><div class="st-shade-bot" style="height:640px"></div>
  <div class="st-kick"><span class="tag">એ કેમ?</span>AE KEM? · WILDLIFE</div>
  <div class="st-head"><span class="ln">ગીરના સિંહ,</span><span class="ln"><em>ગીરની બહાર!</em></span></div>
  <div class="st-mark" data-shape="underline" data-at="0.9" style="left:90px;top:560px;width:560px;height:60px"></div>
@@ -70,8 +70,8 @@
  <div class="st-num" data-at="4.6" data-count="891" data-from="674" data-dur="1.8" style="left:84px;top:520px">891</div>
  <div class="gl-pct" id="pct"><b>+32%</b><small>IN 5 YEARS</small></div>
  <div class="gl-meter">
-  <div class="gl-row"><div class="yr">2020</div><div class="trk"><div class="bar a" id="ba"><span class="v" style="right:20px">674</span></div></div></div>
-  <div class="gl-row"><div class="yr" style="color:var(--accent)">2025</div><div class="trk"><div class="bar b" id="bb"><span class="v" style="right:20px">891</span></div></div></div>
+  <div class="gl-row"><div class="yr">2020</div><div class="trk"><div class="gbar gold" id="glold"><span class="v" style="right:20px">674</span></div></div></div>
+  <div class="gl-row"><div class="yr" style="color:var(--accent)">2025</div><div class="trk"><div class="gbar gnew" id="glnew"><span class="v" style="right:20px">891</span></div></div></div>
  </div>
  <div class="st-credit" style="left:96px;top:1300px">16th Asiatic Lion Population Estimation, Gujarat Forest Department (May 2025)</div>
 </div>
@@ -94,6 +94,7 @@
    <i class="pin" data-ll="21.76,72.15" data-at="14.0" data-label="ભાવનગર" data-side="l"></i>
    <i class="pin" data-ll="21.83,69.75" data-at="14.4" data-label="બરડા" data-sub="near Porbandar" data-side="r"></i>
  </div>
+ <div class="st-chips" data-at="12.4" data-stagger="1.2" style="top:1190px"><span class="st-chip">ગીર ને આસપાસ ≈૪૦૦</span><span class="st-chip on">બહાર ≈૫૦૦</span></div>
 </div>
 
 <!-- S4 the turn: which district? bars race, Junagadh struck out, Amreli stamped No. 1 -->
@@ -102,11 +103,11 @@
  <div class="st-kick"><span class="tag">જિલ્લો</span>MOST LIONS · DISTRICT TOTALS 2025</div>
  <div class="st-head md"><span class="ln">સૌથી વધુ સિંહ <em>ક્યાં?</em></span></div>
  <div class="gl-rank">
-  <div class="gl-d" id="d3"><div class="nm">જૂનાગઢ</div><div class="n"><span data-count="191" data-at="17.0" data-dur="1.1">0</span></div><div class="trk"><div class="bar" id="r3" style="width:56.3%"></div></div></div>
-  <div class="gl-d" id="d2"><div class="nm">ગીર સોમનાથ</div><div class="n"><span data-count="222" data-at="17.2" data-dur="1.1">0</span></div><div class="trk"><div class="bar" id="r2" style="width:65.5%"></div></div></div>
-  <div class="gl-d top" id="d1"><div class="nm">અમરેલી</div><div class="n"><span data-count="339" data-at="17.4" data-dur="1.4">0</span></div><div class="trk"><div class="bar" id="r1" style="width:100%"></div></div></div>
+  <div class="gl-d" id="d3"><div class="nm">જૂનાગઢ</div><div class="n"><span data-count="191" data-at="17.0" data-dur="1.1">0</span></div><div class="trk"><div class="gbar" id="r3" style="width:56.3%"></div></div></div>
+  <div class="gl-d" id="d2"><div class="nm">ગીર સોમનાથ</div><div class="n"><span data-count="222" data-at="17.2" data-dur="1.1">0</span></div><div class="trk"><div class="gbar" id="r2" style="width:65.5%"></div></div></div>
+  <div class="gl-d top" id="d1"><div class="nm">અમરેલી</div><div class="n"><span data-count="339" data-at="17.4" data-dur="1.4">0</span></div><div class="trk"><div class="gbar" id="r1" style="width:100%"></div></div></div>
  </div>
- <div class="st-mark" data-shape="underline" data-at="18.9" style="left:80px;top:665px;width:290px;height:40px"></div>
+ <div class="st-mark" data-shape="underline" data-at="18.9" style="left:80px;top:640px;width:300px;height:40px"></div>
  <div class="gl-stamp" id="stp" style="left:380px;top:968px">નંબર ૧</div>
  <div class="st-credit" style="left:96px;top:1220px">District totals, 2025 estimation (Gujarat Samachar; DeshGujarat)</div>
 </div>
@@ -128,10 +129,10 @@
   <div class="gl-node" id="n1" style="left:150px"><em></em><div class="y">1879</div><div class="c">છેલ્લી નોંધ</div></div>
   <div class="gl-node" id="n2" style="left:890px"><em></em><div class="y">2025</div><div class="c">ફરી દેખાયા</div></div>
  </div>
- <svg class="gl-paw" id="pw1" style="left:300px;top:1030px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
- <svg class="gl-paw" id="pw2" style="left:420px;top:1066px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
- <svg class="gl-paw" id="pw3" style="left:540px;top:1030px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
- <svg class="gl-paw" id="pw4" style="left:660px;top:1066px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
+ <svg class="gl-paw" id="pw1" style="left:320px;top:1125px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
+ <svg class="gl-paw" id="pw2" style="left:440px;top:1160px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
+ <svg class="gl-paw" id="pw3" style="left:560px;top:1125px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
+ <svg class="gl-paw" id="pw4" style="left:680px;top:1160px" viewBox="0 0 34 34"><g fill="#E8A317"><ellipse cx="17" cy="23" rx="9" ry="8"/><circle cx="6" cy="12" r="4"/><circle cx="13" cy="6" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="28" cy="12" r="4"/></g></svg>
  <div class="st-credit" style="left:96px;top:1340px">Barda Wildlife Sanctuary: lions last recorded 1879; 17 counted in 2025</div>
 </div>
 
@@ -140,8 +141,8 @@
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">તમે</span>YOUR TURN</div>
  <div class="gl-card" id="card"><span>તમારા ગામ પાસે સિંહ જોયો છે?</span></div>
- <div class="st-chips" data-at="29.4" style="top:670px;left:96px"><span class="st-chip on">હા 🦁</span><span class="st-chip">ના</span></div>
- <div class="gl-tix" id="tix" style="top:790px"><img src="img/amba.jpg"><div>અંબા: ગીરના સિંહની ફિલ્મ<small>IN CINEMAS FRI 11 DEC</small></div></div>
+ <div class="st-chips" data-at="29.4" style="top:640px;left:96px"><span class="st-chip on">હા 🦁</span><span class="st-chip">ના</span></div>
+ <div class="gl-tix" id="tix" style="top:770px"><img src="img/amba.jpg"><div>અંબા: ગીરના સિંહની ફિલ્મ<small>IN CINEMAS FRI 11 DEC</small></div></div>
 </div>
 
 </div>
@@ -155,8 +156,8 @@
 (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
   gsap.registerPlugin(DrawSVGPlugin);
   // S2: bars grow, +32% stamps
-  tl.fromTo('#ba', {scaleX: 0}, {scaleX: 1, duration: .9, ease: 'power3.out'}, 5.4);
-  tl.fromTo('#bb', {scaleX: 0}, {scaleX: 1, duration: 1.3, ease: 'power3.out'}, 6.0);
+  tl.fromTo('#glold', {scaleX: 0}, {scaleX: 1, duration: .9, ease: 'power3.out'}, 5.4);
+  tl.fromTo('#glnew', {scaleX: 0}, {scaleX: 1, duration: 1.3, ease: 'power3.out'}, 6.0);
   tl.fromTo('#pct', {scale: 2.2, opacity: 0, rotation: -30}, {scale: 1, opacity: 1, rotation: -10, duration: .35, ease: 'power4.in'}, 7.6);
   tl.to('#pct', {y: -14, duration: 2.2, ease: 'sine.inOut'}, 8.0);
   // S4: rows rise, bars race, Amreli lifts, stamp lands
