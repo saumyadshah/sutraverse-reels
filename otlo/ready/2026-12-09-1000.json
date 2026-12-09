@@ -44,5 +44,15 @@
  "uploadId": "9f007743-5b66-4cf7-b94c-ded1e2075153",
  "status": "PUBLISHED",
  "mediaId": "18150909121583275",
- "permalink": "https://www.instagram.com/reel/DgtuYEWpfyH/"
+ "permalink": "https://www.instagram.com/reel/DgtuYEWpfyH/",
+ "remake": {
+  "date": "2026-12-09",
+  "reason": "Corrections from Raam Mori himself via Saumya: village Lakhavad (Palitana taluka), Mahotu published at 22, Kutch Express also his film, Ambaa his 7th Gujarati film, dialogue AND screenplay in Ambaa",
+  "old_post": "https://www.instagram.com/reel/DgtuYEWpfyH/ (Saumya deletes it)",
+  "posting": "Saumya posts the remake herself from the Instagram app with @raammori as Collab (vidIQ can't send collab invites)",
+  "video": "otlo/work/2026-12-09-1000-ambaa-raam-mori/reel.mp4",
+  "duration_s": 33.9,
+  "lufs": -14.4,
+  "qa_warnings": 0
+ }
 }

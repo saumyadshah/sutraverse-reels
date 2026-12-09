@@ -10,20 +10,21 @@ Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.06,0:00:01.75,Sub,,0,0,0,,Ambaa's dialogue writer won a
-Dialogue: 0,0:00:01.78,0:00:03.48,Sub,,0,0,0,,Sahitya Akademi award for his
-Dialogue: 0,0:00:03.51,0:00:04.16,Sub,,0,0,0,,first book.
-Dialogue: 0,0:00:04.64,0:00:06.78,Sub,,0,0,0,,Raam Mori, from Mota Surka,
-Dialogue: 0,0:00:06.81,0:00:08.99,Sub,,0,0,0,,a small village near Sihor.
-Dialogue: 0,0:00:09.47,0:00:10.86,Sub,,0,0,0,,At 23, his first story
-Dialogue: 0,0:00:10.89,0:00:12.08,Sub,,0,0,0,,collection, Mahotu.
-Dialogue: 0,0:00:12.11,0:00:13.56,Sub,,0,0,0,,The next year, the Yuva
-Dialogue: 0,0:00:13.59,0:00:14.17,Sub,,0,0,0,,Puraskar.
-Dialogue: 0,0:00:14.65,0:00:17.29,Sub,,0,0,0,,Then to the screen: Montu Ni
-Dialogue: 0,0:00:17.32,0:00:17.87,Sub,,0,0,0,,Bittu,
-Dialogue: 0,0:00:17.90,0:00:20.00,Sub,,0,0,0,,21mu Tiffin, Kasoombo.
-Dialogue: 0,0:00:20.48,0:00:22.48,Sub,,0,0,0,,And now, from 11 December:
-Dialogue: 0,0:00:22.51,0:00:22.98,Sub,,0,0,0,,Ambaa.
-Dialogue: 0,0:00:23.46,0:00:25.52,Sub,,0,0,0,,Your favourite Gujarati film
-Dialogue: 0,0:00:25.55,0:00:26.19,Sub,,0,0,0,,dialogue?
-Dialogue: 0,0:00:26.22,0:00:27.26,Sub,,0,0,0,,Comment below!
+Dialogue: 0,0:00:00.06,0:00:01.97,Sub,,0,0,0,,Ambaa's writer won a Sahitya
+Dialogue: 0,0:00:02.00,0:00:02.45,Sub,,0,0,0,,Akademi
+Dialogue: 0,0:00:02.48,0:00:04.56,Sub,,0,0,0,,award for his very first book.
+Dialogue: 0,0:00:05.04,0:00:07.16,Sub,,0,0,0,,Raam Mori, from Lakhavad,
+Dialogue: 0,0:00:07.19,0:00:09.69,Sub,,0,0,0,,a village in Palitana taluka.
+Dialogue: 0,0:00:10.17,0:00:11.87,Sub,,0,0,0,,At 22, his first story
+Dialogue: 0,0:00:11.90,0:00:13.37,Sub,,0,0,0,,collection, Mahotu.
+Dialogue: 0,0:00:13.40,0:00:15.37,Sub,,0,0,0,,It won the Yuva Puraskar.
+Dialogue: 0,0:00:15.85,0:00:18.44,Sub,,0,0,0,,Then films: Montu Ni Bittu, 21mu
+Dialogue: 0,0:00:18.47,0:00:19.01,Sub,,0,0,0,,Tiffin,
+Dialogue: 0,0:00:19.04,0:00:21.00,Sub,,0,0,0,,Kutch Express, Kasoombo.
+Dialogue: 0,0:00:21.48,0:00:23.72,Sub,,0,0,0,,And now his seventh Gujarati
+Dialogue: 0,0:00:23.75,0:00:24.69,Sub,,0,0,0,,film: Ambaa.
+Dialogue: 0,0:00:24.72,0:00:27.04,Sub,,0,0,0,,Dialogue and screenplay: Raam
+Dialogue: 0,0:00:27.07,0:00:27.48,Sub,,0,0,0,,Mori.
+Dialogue: 0,0:00:27.96,0:00:29.77,Sub,,0,0,0,,Your favourite Gujarati film
+Dialogue: 0,0:00:29.80,0:00:30.36,Sub,,0,0,0,,dialogue?
+Dialogue: 0,0:00:30.39,0:00:31.31,Sub,,0,0,0,,Comment below!

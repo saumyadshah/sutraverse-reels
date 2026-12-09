@@ -1,55 +1,55 @@
 {
  "starts": [
   0.0,
-  4.46,
-  9.29,
-  14.47,
-  20.3,
-  23.28
+  4.86,
+  9.99,
+  15.67,
+  21.3,
+  27.78
  ],
  "ends": [
-  4.46,
-  9.29,
-  14.47,
-  20.3,
-  23.28,
-  29.86
+  4.86,
+  9.99,
+  15.67,
+  21.3,
+  27.78,
+  33.91
  ],
  "vo": [
   {
    "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s1.wav",
-   "at": -0.34,
-   "on": 0.4,
-   "off": 4.5
+   "at": -0.69,
+   "on": 0.75,
+   "off": 5.25
   },
   {
    "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s2.wav",
-   "at": 4.34,
-   "on": 0.30000000000000004,
-   "off": 4.65
+   "at": 4.64,
+   "on": 0.4,
+   "off": 5.050000000000001
   },
   {
    "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s3.wav",
-   "at": 9.02,
+   "at": 9.72,
    "on": 0.45,
-   "off": 5.15
+   "off": 5.65
   },
   {
    "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s4.wav",
-   "at": 14.25,
-   "on": 0.4,
-   "off": 5.75
+   "at": 15.4,
+   "on": 0.45,
+   "off": 5.6000000000000005
   },
   {
    "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s5.wav",
-   "at": 20.18,
-   "on": 0.30000000000000004,
-   "off": 2.8000000000000003
+   "at": 21.08,
+   "on": 0.4,
+   "off": 6.4
   },
   {
    "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-09-1000-ambaa-raam-mori/vo_fast_1.06/s6.wav",
-   "at": 23.21,
-   "on": 0.25,
+   "at": 27.26,
+   "on": 0.7000000000000001,
    "off": 4.05
   }
  ]
