@@ -2,9 +2,11 @@ raam exists
 montu exists
 tiffin exists
 kasoombo exists
+kutch wiki page: Kutch Express (film) | infobox image: Kutch Express Movie Poster.jpg
+kutch ok wiki_poster https://upload.wikimedia.org/wikipedia/en/c/ca/Kutch_Express_Movie_Poster.jpg?utm_source=e
 take 0 gemini-2.5-pro-preview-tts 429
 take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 30.0 s, cuts [5.17, 10.45, 16.2, 22.61, 26.09]
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 36.7 s, cuts [5.98, 11.85, 18.3, 24.72, 31.99]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
