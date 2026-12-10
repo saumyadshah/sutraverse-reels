@@ -1,3 +1,34 @@
+# OTLO STUDIO v5 (Saumya, 10 Dec 2026 11:17): PROFESSIONAL EXPLAINER IDENTITY. Overrides anything below that conflicts.
+Saumya rejected the 10 Dec pilot: voice "like a horror/suspense video", "random zooming, awkward panning, artificial
+camera shakes". Nothing is sent to her until it passes this section.
+
+## v5.1 Voice profile (one presenter, one tone)
+- ONE presenter per Reel, chosen from the audition Saumya approves (`otlo/voicetest/presenter/`). Same voice all Reel.
+- Brief (the only performance direction allowed): "A confident, warm professional presenter explaining an interesting
+  story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice,
+  emphasis only on the key number or name." Recorded as ONE take for the whole script (consistent tone), split at pauses.
+- FORBIDDEN in notes and scripts: whisper, low, dark, night, mysterious, suspense, dramatic pauses, "..." ellipses,
+  shouting, overly deep. No per-line emotional notes. Pauses inside a line ≤ 0.35 s (`vo/tighten.py`).
+- Dialogue Reels only when Saumya asks for one.
+
+## v5.2 Motion language (motion design, not camera tricks)
+- **Locked camera.** No punch-ins, no x/y pans, no shakes, no zoom beats. At most ONE slow push per scene
+  (≤ 3%, sine.inOut) and only on photographs.
+- **Objects carry the motion.** Elements enter with purpose and direction (power3/expo.out, 0.45–0.7 s), staggered
+  0.06–0.12 s, and EXIT animated (never just vanish). Hold every finished frame ≥ 0.8 s so it can be read.
+- **Transitions connect the story:** shared-element morph (the poster card becomes the cinema screen; a seat becomes a
+  chat bubble) with GSAP Flip, masks/iris from the object being discussed, or a clean push of the whole layout. No
+  generic step-wipe as the default. Max 1 transition style family per Reel.
+- **Kinetic typography:** words/numbers reveal in sync with the voice (number roll-overs, word-by-word on key lines),
+  one accent colour.
+- **Sound follows motion:** soft whoosh on transitions, tick on number roll, no stingers on every tag.
+- Change rate is a diagnostic, not a target: never add motion just to raise it.
+
+## v5.3 Review before Saumya sees anything
+Watch the full export twice (once muted). Reject if: any camera move without a reason, any element popping in
+without easing, any tone shift in the voice, any pause that feels dramatic, any cut-off text, any frame held < 0.8 s
+that carries text.
+
 # OTLO STUDIO v4 (Saumya, 10 Dec 2026): media-company production. Applies to every Reel from 10 Dec.
 v4 sits on top of v3 and v2 below. Reference build: `otlo/work/2026-12-10-1000-gir-lions` (rebuilt in v4).
 Samples: `otlo/work/_samples/v4-characters` (character kit), `_samples/v3-map-test` (maps).

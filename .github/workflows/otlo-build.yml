@@ -35,6 +35,8 @@ jobs:
         run: |
           while read -r wd mode <&3; do
             [ -z "$wd" ] && continue
+            # "<dir> audition": presenter voice audition (same text + brief, one take per voice)
+            if [ "$mode" = "audition" ]; then timeout 900 python3 otlo/toolkit/vo/audition.py "$wd" || true; continue; fi
             # "<dir> voicetest": voice bake-off across engines (Gemini, Microsoft neural, Sarvam, ElevenLabs if keys exist)
             if [ "$mode" = "voicetest" ]; then pip install -q edge-tts >/dev/null 2>&1 || true; timeout 900 python3 otlo/toolkit/vo/bakeoff.py "$wd" || true; continue; fi
             # "<dir> research": free research desk (autocomplete + Google Trends + YouTube Data API if YT_API_KEY is set)
