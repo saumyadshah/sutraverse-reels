@@ -1,9 +1,11 @@
 laalo exists
-s1 ok via gemini-3.1-flash-tts-preview
-s2 ok via gemini-3.1-flash-tts-preview
-s3 ok via gemini-3.1-flash-tts-preview
-s4 ok via gemini-3.1-flash-tts-preview
-s5 gemini-3.1-flash-tts-preview HTTP 429
-s5 ok via gemini-2.5-flash-preview-tts
-s6 ok via gemini-3.1-flash-tts-preview
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 40.0 s, cuts [8.6, 13.69, 19.37, 28.14, 33.75]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
 ASSETS OK
