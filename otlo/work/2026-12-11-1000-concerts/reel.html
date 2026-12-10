@@ -1,0 +1,145 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v5 · Amdavad ma Aa Weekend · presenter Sadaltager
+ One persistent world: a season timeline (Dec → Mar) with three ticket stubs that travel to their dates. Locked camera. -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+#world{position:absolute;inset:0;z-index:3}
+.wbg{position:absolute;inset:0;background:radial-gradient(80% 50% at 50% 40%,#18213A 0,#0B0F1C 72%)}
+.beam{position:absolute;top:-200px;width:260px;height:1500px;transform-origin:50% 0;background:linear-gradient(180deg,rgba(232,163,23,.20),rgba(232,163,23,0) 80%);filter:blur(6px);opacity:0}
+.kk{position:absolute;left:96px;top:250px;display:flex;gap:16px;align-items:center;font:700 26px 'Fira Sans';letter-spacing:6px;color:#D9CFBD}
+.kk .tg{font:800 32px 'Anek Gujarati';letter-spacing:0;color:#0B0F1C;background:#E8A317;padding:4px 16px 2px;border-radius:6px}
+.hl{position:absolute;left:90px;right:60px;top:320px;font:800 104px/1.12 'Anek Gujarati';font-stretch:82%;color:#F4EAD7;opacity:0}
+.hl em{font-style:normal;color:#E8A317}
+.hl .ln{display:block;padding:.04em 0 .1em}.hl .ln>span{display:inline-block}
+.card{position:absolute;left:120px;top:610px;width:840px;height:450px;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.55);opacity:0}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .cap{position:absolute;left:24px;bottom:20px;padding:8px 18px 4px;border-radius:8px;background:#E8A317;color:#0B0F1C;font:800 38px 'Anek Gujarati'}
+.num{position:absolute;left:0;right:0;top:700px;text-align:center;font:900 170px/1 'Fraunces',serif;color:#E8A317;text-shadow:0 10px 40px rgba(0,0,0,.6);opacity:0}
+.numl{position:absolute;left:0;right:0;top:900px;text-align:center;font:800 44px 'Anek Gujarati';color:#F4EAD7;opacity:0}
+svg.tlsvg{position:absolute;inset:0;overflow:visible}
+svg.tlsvg .axis{stroke:#F4EAD7;stroke-width:5;stroke-linecap:round;fill:none}
+svg.tlsvg .tick{stroke:#F4EAD7;stroke-width:4;stroke-linecap:round}
+svg.tlsvg .pin{fill:none;stroke:#E8A317;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mo{position:absolute;top:1190px;font:800 34px 'Anek Gujarati';color:#D9CFBD;opacity:0;transform:translateX(-50%)}
+.dot{position:absolute;top:1144px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#E8A317;box-shadow:0 0 0 8px rgba(232,163,23,.25);opacity:0}
+.today{position:absolute;top:1080px;font:700 26px 'Fira Sans';letter-spacing:3px;color:#8FA3C8;opacity:0;transform:translateX(-50%)}
+.tk{position:absolute;width:240px;height:132px;margin-left:-120px;border-radius:14px;background:#F4EAD7;color:#0B0F1C;box-shadow:0 18px 36px rgba(0,0,0,.5);opacity:0;
+  -webkit-mask:radial-gradient(circle 16px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.tk .d{position:absolute;left:26px;top:16px;font:800 46px/1 'Anek Gujarati';color:#C7362B}
+.tk .n{position:absolute;left:26px;top:74px;font:800 36px/1 'Anek Gujarati'}
+.tk .no{position:absolute;right:18px;top:12px;font:900 40px 'Fraunces',serif;color:#C8B99C}
+.ttag{position:absolute;padding:8px 20px 4px;border-radius:8px;font:800 40px 'Anek Gujarati';box-shadow:0 8px 18px rgba(0,0,0,.35);opacity:0;z-index:5}
+</style></head>
+<body class="studio" data-series="city"><div id="stage">
+<!-- scene windows carry timing only; the last is the OTLO end card -->
+<div class="scene" data-s="0" data-e="6.5" data-trans="cut"></div>
+<div class="scene" data-s="6.5" data-e="12.5" data-trans="cut"></div>
+<div class="scene" data-s="12.5" data-e="19" data-trans="cut"></div>
+<div class="scene" data-s="19" data-e="25" data-trans="cut"></div>
+<div class="scene" data-s="25" data-e="28" data-trans="cut"></div>
+<div class="scene st-end" data-s="28" data-e="35" data-trans="cut" data-ident-at="31.4" data-cue-at="31.8">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">તમે</span>WHICH NIGHT?</div>
+ <div class="hl" id="hle" style="opacity:1;top:330px"><span class="ln"><span>તમે કયા</span></span><span class="ln"><span><em>કોન્સર્ટમાં</em> જશો?</span></span></div>
+ <div class="st-chips" data-at="29.2" data-stagger=".3" style="top:700px"><span class="st-chip">૧ · અરિજિત</span><span class="st-chip on">૨ · શ્રેયા</span><span class="st-chip">૩ · રહેમાન</span></div>
+</div>
+
+<div id="world"><div class="wbg"></div>
+ <div class="beam" id="bm1" style="left:180px;transform:rotate(14deg)"></div><div class="beam" id="bm2" style="left:640px;transform:rotate(-14deg)"></div>
+ <div class="st-tex"></div>
+ <div class="kk" id="kick"><span class="tg">સીઝન</span>CONCERT SEASON · AHMEDABAD</div>
+ <div class="hl" id="hl1"><span class="ln"><span>માર્ચ સુધી</span></span><span class="ln"><span><em>૩</em> મોટા કોન્સર્ટ</span></span></div>
+ <div class="hl" id="hl2"><span class="ln"><span>અરિજિત સિંહ</span></span><span class="ln"><span><em>૯ જાન્યુઆરી</em></span></span></div>
+ <div class="hl" id="hl3"><span class="ln"><span>શ્રેયા ઘોષાલ</span></span><span class="ln"><span><em>૨૭ ફેબ્રુઆરી</em></span></span></div>
+ <div class="hl" id="hl4"><span class="ln"><span>એ. આર. રહેમાન</span></span><span class="ln"><span><em>૨૭ માર્ચ</em></span></span></div>
+ <div class="hl" id="hl5"><span class="ln"><span>ટિકિટની વિગત</span></span><span class="ln"><span><em>કેપ્શનમાં</em></span></span></div>
+
+ <div class="card" id="c1"><img src="img/nms.jpg"><div class="cap">નરેન્દ્ર મોદી સ્ટેડિયમ</div></div>
+ <div class="card" id="c3"><img src="img/gift.jpg"><div class="cap">ગિફ્ટ સિટી</div></div>
+ <div class="num" id="n1">₹2,000</div><div class="numl" id="n1l">થી ટિકિટ શરૂ · શંકુસ ફાર્મ</div>
+ <div class="num" id="n0" style="top:640px;font-size:260px">3</div><div class="numl" id="n0l" style="top:910px">રાત · ત્રણ સ્ટાર</div>
+
+ <svg class="tlsvg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <path id="axis" class="axis" d="M150 1157 L880 1157"/>
+  <line class="tick" id="tk0" x1="150" y1="1140" x2="150" y2="1174"/><line class="tick" id="tk1" x1="337" y1="1140" x2="337" y2="1174"/>
+  <line class="tick" id="tk2" x1="524" y1="1140" x2="524" y2="1174"/><line class="tick" id="tk3" x1="693" y1="1140" x2="693" y2="1174"/>
+  <line class="tick" id="tk4" x1="880" y1="1140" x2="880" y2="1174"/>
+  <path id="p1" class="pin" d="M385 1170 L385 1250"/><path id="p2" class="pin" d="M681 1170 L681 1250"/><path id="p3" class="pin" d="M850 1170 L790 1250"/>
+ </svg>
+ <div class="mo" style="left:243px">ડિસેમ્બર</div><div class="mo" style="left:430px">જાન્યુઆરી</div><div class="mo" style="left:608px">ફેબ્રુ.</div><div class="mo" style="left:786px">માર્ચ</div>
+ <div class="today" id="today" style="left:210px">▼ આજે</div>
+ <div class="dot" id="d1" style="left:385px"></div><div class="dot" id="d2" style="left:681px"></div><div class="dot" id="d3" style="left:850px"></div>
+
+ <div class="tk" id="t1"><div class="d">૯ જાન્યુ.</div><div class="n">અરિજિત</div><div class="no">1</div></div>
+ <div class="tk" id="t2"><div class="d">૨૭ ફેબ્રુ.</div><div class="n">શ્રેયા</div><div class="no">2</div></div>
+ <div class="tk" id="t3"><div class="d">૨૭ માર્ચ</div><div class="n">રહેમાન</div><div class="no">3</div></div>
+ <div class="ttag" id="sv" style="left:640px;top:1000px;background:#C7362B;color:#FFF6E8">🔖 સેવ કરો</div>
+ <div class="st-credit" id="cr1" style="left:96px;top:1078px;opacity:0">Photo: Wikimedia Commons (credit in caption)</div>
+ <div class="st-credit" id="cr3" style="left:96px;top:1078px;opacity:0">Photo: Wikimedia Commons (credit in caption)</div>
+</div>
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script>
+gsap.registerPlugin(DrawSVGPlugin);
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  const E = 'power3.out', I = 'power2.in';
+  const lines = id => document.querySelectorAll(id + ' .ln>span');
+  const showHL = (id, t) => { tl.set(id, {opacity: 1}, t); tl.fromTo(lines(id), {y: 36, opacity: 0}, {y: 0, opacity: 1, duration: .55, stagger: .1, ease: E}, t); };
+  const hideHL = (id, t) => tl.to(lines(id), {y: -24, opacity: 0, duration: .35, stagger: .05, ease: I}, t);
+  const inN = (a, t) => tl.fromTo(a, {y: 50, opacity: 0}, {y: 0, opacity: 1, duration: .55, stagger: .08, ease: E}, t);
+  const outN = (a, t) => tl.to(a, {y: -40, opacity: 0, duration: .35, ease: I}, t);
+  const inCard = (c, cr, t) => { tl.fromTo(c, {y: 60, opacity: 0}, {y: 0, opacity: 1, duration: .7, ease: E}, t); tl.fromTo(c + ' img', {scale: 1}, {scale: 1.03, duration: 5, ease: 'none'}, t); tl.fromTo(cr, {opacity: 0}, {opacity: 1, duration: .4}, t + .4); };
+  const outCard = (c, cr, t) => tl.to([c, cr], {y: -30, opacity: 0, duration: .4, ease: I}, t);
+  // s1: the season. Lights, the big 3, three tickets fan out, the timeline draws, save tag
+  tl.fromTo(['#bm1', '#bm2'], {opacity: 0}, {opacity: 1, duration: 1.2, ease: 'power1.out'}, 0);
+  tl.fromTo('#kick', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .5, ease: E}, .1);
+  showHL('#hl1', .25);
+  inN(['#n0', '#n0l'], .7);
+  outN(['#n0', '#n0l'], 2.9);
+  gsap.set(['#t1', '#t2', '#t3'], {top: 740});
+  tl.fromTo('#t1', {left: 540, opacity: 0, rotation: 0}, {left: 270, opacity: 1, rotation: -6, duration: .6, ease: E}, 3.1);
+  tl.fromTo('#t2', {left: 540, opacity: 0}, {left: 540, opacity: 1, duration: .6, ease: E}, 3.2);
+  tl.fromTo('#t3', {left: 540, opacity: 0, rotation: 0}, {left: 810, opacity: 1, rotation: 6, duration: .6, ease: E}, 3.3);
+  tl.fromTo('#axis', {drawSVG: '0%'}, {drawSVG: '100%', duration: .8, ease: 'power2.out'}, 3.6);
+  tl.fromTo('.tick', {opacity: 0}, {opacity: 1, duration: .3, stagger: .08}, 3.9);
+  tl.fromTo('.mo', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, stagger: .08, ease: E}, 4.0);
+  tl.fromTo('#today', {opacity: 0, y: -10}, {opacity: 1, y: 0, duration: .4, ease: E}, 4.4);
+  tl.fromTo('#sv', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .45, ease: E}, 4.6);
+  tl.to('#sv', {opacity: 0, y: -16, duration: .35, ease: I}, 6.2);
+  // tickets settle into a row above the timeline, waiting
+  tl.to('#t1', {left: 220, top: 1250, rotation: 0, opacity: .35, duration: .7, ease: 'power3.inOut'}, 6.3);
+  tl.to('#t2', {left: 540, top: 1250, opacity: .35, duration: .7, ease: 'power3.inOut'}, 6.35);
+  tl.to('#t3', {left: 860, top: 1250, rotation: 0, opacity: 0, duration: .7, ease: 'power3.inOut'}, 6.4);
+  // s2: Arijit, 9 Jan, Narendra Modi Stadium
+  hideHL('#hl1', 6.3); showHL('#hl2', 6.8);
+  inCard('#c1', '#cr1', 7.2);
+  tl.to('#t1', {left: 385, opacity: 1, duration: .7, ease: 'power3.inOut'}, 8.6);
+  tl.fromTo('#p1', {drawSVG: '0%'}, {drawSVG: '100%', duration: .4, ease: 'power2.out'}, 9.2);
+  tl.fromTo('#d1', {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .4, ease: E}, 9.2);
+  // s3: Shreya, 27 Feb, from ₹2,000
+  outCard('#c1', '#cr1', 12.4); hideHL('#hl2', 12.4); showHL('#hl3', 12.9);
+  inN(['#n1', '#n1l'], 14.8);
+  tl.to('#t2', {left: 681, opacity: 1, duration: .7, ease: 'power3.inOut'}, 13.6);
+  tl.fromTo('#p2', {drawSVG: '0%'}, {drawSVG: '100%', duration: .4, ease: 'power2.out'}, 14.2);
+  tl.fromTo('#d2', {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .4, ease: E}, 14.2);
+  // s4: Rahman, 27 Mar, GIFT City
+  outN(['#n1', '#n1l'], 18.7); hideHL('#hl3', 18.9); showHL('#hl4', 19.4);
+  inCard('#c3', '#cr3', 19.8);
+  tl.set('#t3', {left: 790}, 20.9);
+  tl.fromTo('#t3', {y: 40, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, 21.0);
+  tl.fromTo('#p3', {drawSVG: '0%'}, {drawSVG: '100%', duration: .4, ease: 'power2.out'}, 21.5);
+  tl.fromTo('#d3', {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .4, ease: E}, 21.5);
+  // s5: details in the caption; the three tickets lift together
+  outCard('#c3', '#cr3', 24.9); hideHL('#hl4', 24.9); showHL('#hl5', 25.3);
+  tl.to(['#t1', '#t2', '#t3'], {y: -12, duration: .4, stagger: .1, ease: E}, 25.6);
+  // the world fades for the end card
+  tl.to('#world', {opacity: 0, duration: .5, ease: I}, 27.6);
+});
+</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+</body></html>

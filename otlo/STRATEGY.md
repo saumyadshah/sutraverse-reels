@@ -43,7 +43,8 @@ Read by every Otlo run that picks a topic or builds a Reel. Newest section wins 
 2. **Amdavad/Gujarat today**: things people will *do or feel* this week (events, openings, rules that change daily
    life), always with a city and a number. Not national macro-economics or politics unless there's a sharp Gujarat number.
 3. **Gujarati culture with a twist**: myths busted, "why is it like this?", origin stories, only with a peg (a date,
-   a release, a season, a viral moment). No pure evergreen food/heritage explainers.
+   a release, a season, a viral moment). No pure evergreen food/heritage explainers. Food IS in when it has a date: food festivals, fairs and food seasons from
+   `otlo/EVENTS.md` (Saumya, 10 Dec 2026): at least 2 pegged food/festival Reels a week when an event in the next 14 days qualifies.
 
 ## 4. Formats (named series, recognisable in one second)
 | Series | When | Promise | Built for |

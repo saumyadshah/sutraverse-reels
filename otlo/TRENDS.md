@@ -9,7 +9,7 @@ are not affected by this file.
 ## 0. Budget (keep these runs light)
 - Target ≤ 20 minutes and ≤ 10 web searches/fetches per run. Do NOT read RUNBOOK.md, BRAND.md or reel files in a
   proposal run; read only: this file, `otlo/STRATEGY.md` (topic test + hooks), the newest 40 lines of `otlo/insights.md`,
-  and `ls otlo/proposals otlo/ready` for the last 7 days (no repeats).
+  `otlo/EVENTS.md` (propose any listed event starting within 72 h; it scores freshness from its date), and `ls otlo/proposals otlo/ready` for the last 7 days (no repeats).
 - No vidIQ analytics calls and no `vidiq_ig_profile` in proposal runs. No connection check needed (nothing is posted).
 
 ## 2. Scan (30–40 min max)

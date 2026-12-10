@@ -127,6 +127,8 @@ This section wins over everything above.
   research sources with URLs; editing and motion plan (GSAP/Three.js/Manim/Remotion/Lemo style); the complete caption;
   verified Instagram tags (checked with `vidiq_ig_profile` or seen tagged on the official account); [keywords];
   hashtags; CTA; publishing time. PREP runs then build exactly that package (re-verifying facts the same day).
+- **Events calendar:** read `otlo/EVENTS.md`; re-check EXPECTED rows in the next 21 days and update them; plan at least 2
+  pegged food/festival Reels a week when one qualifies (date + place + number + one action).
 - **Look back first:** before planning, read last week's insights (plays, skip %, watched %, shares, saves, comments,
   follows) and write what to repeat and what to drop.
 - **Topic test (all six must have answers):** What is happening? Why should the audience care? What is the most
