@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.56,
+  8.59,
+  13.42,
+  17.75,
+  22.98
+ ],
+ "ends": [
+  4.56,
+  8.59,
+  13.42,
+  17.75,
+  22.98,
+  30.31
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-manek-makeover/vo/s1.wav",
+   "at": -0.19,
+   "on": 0.25,
+   "off": 4.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-manek-makeover/vo/s2.wav",
+   "at": 4.39,
+   "on": 0.35000000000000003,
+   "off": 3.9000000000000004
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-manek-makeover/vo/s3.wav",
+   "at": 8.42,
+   "on": 0.35000000000000003,
+   "off": 4.7
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-manek-makeover/vo/s4.wav",
+   "at": 13.25,
+   "on": 0.35000000000000003,
+   "off": 4.2
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-manek-makeover/vo/s5.wav",
+   "at": 17.58,
+   "on": 0.35000000000000003,
+   "off": 5.1000000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-manek-makeover/vo/s6.wav",
+   "at": 22.81,
+   "on": 0.35000000000000003,
+   "off": 4.9
+  }
+ ]
+}

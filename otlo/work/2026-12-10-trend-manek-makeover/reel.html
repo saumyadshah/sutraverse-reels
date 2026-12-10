@@ -1,10 +1,27 @@
 <!doctype html><html lang="gu"><head><meta charset="utf-8">
-<!-- OTLO STUDIO v3 · City · Riya (Aoede) · "Manek Chowk's ₹4 crore makeover" · P1210A-2 · 10 Dec 2026 -->
+<!-- OTLO STUDIO v4 · City · Riya (Aoede) · "Manek Chowk's ₹4 crore makeover" · P1210A-2 · 10 Dec 2026
+     Scene plan (line → type → idea; beats):
+     s1 hook → depth photo: giant "મેકઓવર" sits BEHIND the market's sign board, ₹4 crore circled · cut: punch-in + grant lower third
+     s2 area → built object: a site plan draws itself · cut: punch-in as ten tennis courts fill it
+     s3 what's new → illustration: three hero icons, one per spoken item (plaza / kiosk / lights) under a bulb string · 2 cuts
+     s4 re-hook → schematic: the lane with a WC landing on each side · cut: punch-in + police chowki chip
+     s5 payoff → photo + count-ups: 50 stalls · cut: 400 seats on a second photo · cut: back with a new look, no date yet
+     s6 ask → speech-bubble prop + 1/2/3 chips → ident -->
 <link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
 <link rel="stylesheet" href="../../toolkit/runtime/studio.css">
 <style>
+.mm-price{position:absolute;z-index:10;left:96px;top:1050px;font:800 120px/1 'Anek Gujarati',sans-serif;font-stretch:80%;color:#F4EAD7;text-shadow:0 4px 28px rgba(0,0,0,.7)}
+.mm-price em{font-style:normal;color:#2BB3A6}.mm-price span{font-size:52px;color:#F4EAD7;margin-left:10px}
+.mm-cam{position:absolute;inset:0;transform-origin:50% 50%}
+.mm-sfx{display:none!important}
+.mm-bright img{filter:brightness(.62) saturate(.95) blur(1px)!important}
+.mm-hero.iv{background:#F4EAD7}.mm-hero.iv b{color:#1a1720}.mm-hero.iv small{color:#0E6F67}
+.mm-lane.iv{background:#F4EAD7;border:4px solid #F4EAD7;color:#1a1720}
+/* S1 depth */
+.mm-s1 .bg,.mm-s1 .fg{object-position:35% 50%!important}
+.mm-giant{position:absolute;left:0;right:0;top:470px;text-align:center;font:800 190px/1 'Anek Gujarati',sans-serif;font-stretch:80%;color:#2BB3A6;text-shadow:0 10px 40px rgba(0,0,0,.5)}
 /* S2 site plan */
-.mm-plan{position:absolute;z-index:8;left:96px;top:620px;width:830px;height:540px;background:rgba(14,13,18,.9);border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.mm-plan{position:absolute;z-index:8;left:96px;top:640px;width:830px;height:540px;background:rgba(14,13,18,.92);border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
 .mm-plan svg{position:absolute;inset:0;width:830px;height:540px}
 .mm-plan .gridl{stroke:rgba(43,179,166,.12);stroke-width:1}
 .mm-plan .bound{fill:none;stroke:#2BB3A6;stroke-width:7;stroke-linejoin:round}
@@ -13,112 +30,122 @@
 .mm-area{position:absolute;z-index:9;right:28px;top:22px;font:900 54px/1 'Fraunces',serif;color:#2BB3A6}
 .mm-area small{font:700 22px 'Fira Sans';letter-spacing:3px;color:#A79F8F;margin-left:6px}
 .mm-tag{position:absolute;z-index:9;left:28px;top:30px;font:700 22px 'Fira Sans';letter-spacing:5px;color:#A79F8F}
-/* S3 lights + three cards */
-.mm-lights{position:absolute;z-index:7;left:0;top:560px;width:1080px;height:260px}
+/* S3 lights + hero cards */
+.mm-lights{position:absolute;z-index:7;left:0;top:540px;width:1080px;height:260px}
 .mm-lights path{fill:none;stroke:#A79F8F;stroke-width:4}
 .mm-lights circle{fill:#F7D27A}
-.mm-cards{position:absolute;z-index:8;left:96px;top:860px;width:790px;display:flex;gap:20px}
-.mm-card{width:250px;height:330px;border-radius:16px;background:rgba(14,13,18,.9);border:4px solid #2BB3A6;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:26px;box-sizing:border-box;position:relative}
-.mm-card svg{position:absolute;left:35px;top:34px;width:180px;height:170px}
-.mm-card b{font:800 52px/1 'Anek Gujarati',sans-serif;font-stretch:85%;color:#F4EAD7}
-.mm-card small{font:700 20px 'Fira Sans';letter-spacing:4px;color:#2BB3A6;margin-top:10px}
+.mm-hero{position:absolute;z-index:8;left:200px;top:760px;width:600px;height:560px;border-radius:22px;background:rgba(14,13,18,.92);border:5px solid #2BB3A6;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.mm-hero svg{position:absolute;left:150px;top:50px;width:300px;height:290px}
+.mm-hero b{position:absolute;left:0;right:0;top:370px;text-align:center;font:800 96px/1 'Anek Gujarati',sans-serif;font-stretch:85%;color:#F4EAD7}
+.mm-hero small{position:absolute;left:0;right:0;top:490px;text-align:center;font:700 26px 'Fira Sans';letter-spacing:6px;color:#2BB3A6}
+.mm-count{position:absolute;z-index:9;left:96px;top:1350px;font:700 24px 'Fira Sans';letter-spacing:6px;color:#A79F8F}
 /* S4 strip plan with toilets */
 .mm-strip{position:absolute;z-index:8;left:96px;top:700px;width:800px;height:400px}
-.mm-lane{position:absolute;left:170px;top:120px;width:460px;height:160px;border-radius:12px;background:rgba(244,234,215,.08);border:4px dashed rgba(244,234,215,.45);display:flex;align-items:center;justify-content:center;font:800 48px 'Anek Gujarati';font-stretch:85%;color:#D9CFBD}
-.mm-wc{position:absolute;top:110px;width:150px;height:180px;border-radius:14px;background:#2BB3A6;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 16px 30px rgba(0,0,0,.5)}
+.mm-lane{position:absolute;left:170px;top:110px;width:460px;height:180px;border-radius:12px;background:rgba(244,234,215,.08);border:4px dashed rgba(244,234,215,.45);display:flex;align-items:center;justify-content:center;font:800 54px 'Anek Gujarati';font-stretch:85%;color:#D9CFBD}
+.mm-wc{position:absolute;top:100px;width:150px;height:200px;border-radius:14px;background:#2BB3A6;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 16px 30px rgba(0,0,0,.5)}
 .mm-wc svg{width:110px;height:100px}
-.mm-wc span{font:800 30px 'Fira Sans';letter-spacing:3px;color:#0E0D12;margin-top:4px}
-.mm-chowki{position:absolute;z-index:9;left:96px;top:1150px}
+.mm-wc span{font:800 34px 'Fira Sans';letter-spacing:3px;color:#0E0D12;margin-top:6px}
 /* S5 numbers */
-.mm-n{position:absolute;z-index:10;top:640px;font:900 230px/0.9 'Fraunces',serif;letter-spacing:-8px;color:#2BB3A6;text-shadow:0 4px 28px rgba(0,0,0,.6)}
-.mm-nl{position:absolute;z-index:10;top:870px;font:800 58px/1 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.mm-n{position:absolute;z-index:10;left:84px;top:700px;font:900 330px/0.9 'Fraunces',serif;letter-spacing:-10px;color:#2BB3A6;text-shadow:0 4px 28px rgba(0,0,0,.6)}
+.mm-nl{position:absolute;z-index:10;left:100px;top:1010px;font:800 84px/1 'Anek Gujarati',sans-serif;color:#F4EAD7;text-shadow:0 2px 14px rgba(0,0,0,.7)}
 /* S6 ask */
-.mm-bub{position:absolute;z-index:8;left:90px;top:350px;width:900px;height:210px;border-radius:40px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.mm-bub{position:absolute;z-index:8;left:90px;top:360px;width:900px;height:210px;border-radius:40px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.5)}
 .mm-bub:after{content:'';position:absolute;left:120px;bottom:-56px;border:38px solid transparent;border-top:38px solid #F4EAD7;border-left:28px solid #F4EAD7}
 .mm-bub span{position:absolute;left:60px;right:50px;top:40px;font:800 70px/1.15 'Anek Gujarati';font-stretch:85%;color:#1a1720}
 </style></head>
 <body class="studio" data-series="city"><div id="stage">
 
-<!-- S1 HOOK: night market photo pushing in + "₹4 crore" circled -->
+<!-- S1 HOOK: depth shot. Giant "મેકઓવર" between the night market and its sign board; ₹4 crore circled. Cut at 2.2: punch-in -->
 <div class="scene" data-s="0" data-e="4.0">
- <div class="st-photo" data-kb="in"><img src="img/night.jpg" style="object-position:35% 50%"></div>
- <div class="st-shade-top" style="height:900px"></div><div class="st-shade-bot" style="height:1100px"></div>
+ <div class="mm-cam" id="cam1">
+  <div class="st-depth mm-s1" data-at="0" data-dur="4.4" data-move="in">
+   <img class="bg" src="img/night.jpg"><div class="mid"><div class="mm-giant">મેકઓવર</div></div><img class="fg" src="img/night_cut.png"><div class="shade"></div>
+  </div>
+ </div>
+ <div class="st-shade-top" style="height:560px;z-index:5"></div>
  <div class="st-kick"><span class="tag">માણેકચોક</span>AHMEDABAD · HERITAGE MAKEOVER</div>
- <div class="st-head md"><span class="ln">માણેકચોકનો</span><span class="ln">મેકઓવર:</span><span class="ln"><em>₹૪ કરોડ</em></span></div>
- <div class="st-mark" data-shape="ellipse" data-col="#F4EAD7" data-at="1.3" style="left:66px;top:548px;width:430px;height:140px"></div>
- <div class="st-lower" data-at="2.2" style="top:1160px"><span class="n">રાતની બજાર માટે ગ્રાન્ટ</span><span class="r">PM SVANidhi Street Food Hub</span></div>
+ <div class="st-head"><span class="ln">માણેકચોકનો</span></div>
+ <div class="mm-price"><em>₹૪ કરોડ</em> <span>રાતની બજાર માટે</span></div>
+ <div class="st-mark" data-shape="ellipse" data-col="#F4EAD7" data-at="2.7" style="left:62px;top:1040px;width:420px;height:150px"></div>
+ <i class="st-frame mm-sfx" data-at="1.8"></i>
+ <div class="st-lower" data-at="1.95" style="top:1220px"><span class="n">સરકારી ગ્રાન્ટ</span><span class="r">PM SVANidhi Street Food Hub</span></div>
  <div class="st-credit" style="left:96px;top:1330px">Manek Chowk night market · Pravega, Wikimedia Commons, CC0</div>
 </div>
 
-<!-- S2 the area: a site plan draws itself, ten tennis courts fill it -->
-<div class="scene" data-s="4.0" data-e="8.8">
- <div class="st-tex"></div>
+<!-- S2 the area: site plan draws itself; cut at 6.3: punch-in as ten tennis courts fill it -->
+<div class="scene" data-s="4.0" data-e="8.8" data-trans="cut">
+ <div class="st-backdrop"><img src="img/crowd.jpg" style="object-position:50% 50%"></div>
+ <div class="st-backdrop mm-bright" id="b2b"><img src="img/night.jpg" style="object-position:20% 40%"></div>
  <div class="st-kick"><span class="tag">હેરિટેજ કામ</span>AMC · MANEK CHOWK + OLD SHARE MARKET</div>
  <div class="st-head md"><span class="ln"><em>૨,૬૪૦</em> ચો. મીટર</span></div>
- <div class="mm-plan" id="plan">
-  <svg viewBox="0 0 830 540">
-   <g id="gridl"></g>
-   <rect class="bound" id="bound" x="40" y="80" width="750" height="420" rx="6"/>
-   <g id="courts"></g>
-  </svg>
-  <div class="mm-tag">SITE · NOT TO SCALE</div>
-  <div class="mm-area"><span data-count="2640" data-at="4.4" data-dur="1.2">0</span><small>m²</small></div>
+ <div class="mm-cam" id="cam2">
+  <div class="mm-plan" id="plan">
+   <svg viewBox="0 0 830 540"><g id="gridl"></g><rect class="bound" id="bound" x="40" y="80" width="750" height="420" rx="6"/><g id="courts"></g></svg>
+   <div class="mm-tag">SITE · NOT TO SCALE</div>
+   <div class="mm-area"><span data-count="2640" data-at="4.4" data-dur="1.2">0</span><small>m²</small></div>
+  </div>
  </div>
- <div class="st-lower" data-at="6.4" style="top:1200px"><span class="n">≈ ૧૦ ટેનિસ કોર્ટ</span><span class="r">one doubles court ≈ 261 m²</span></div>
+ <i class="st-frame mm-sfx" data-at="5.5"></i>
+ <div class="st-lower" data-at="5.8" style="top:1210px"><span class="n">≈ ૧૦ ટેનિસ કોર્ટ</span><span class="r">one doubles court ≈ 261 m²</span></div>
  <div class="st-credit" style="left:96px;top:1340px">Area: AMC, as reported by DeshGujarat and IANS · diagram: OTLO</div>
 </div>
 
-<!-- S3 what's new: a bulb string draws across, three cards drop in on the spoken words -->
+<!-- S3 what's new: one hero icon per spoken item, hard cuts between them; bulbs light on "નવી લાઇટ" -->
 <div class="scene" data-s="8.8" data-e="13.8" data-trans="cut">
- <div class="st-tex"></div>
+ <div class="st-backdrop"><img src="img/night.jpg" style="object-position:70% 30%"></div>
+ <div class="st-backdrop mm-bright" id="b3c"><img src="img/night.jpg" style="object-position:62% 20%"></div>
  <div class="st-kick"><span class="tag">નવું</span>WHAT'S COMING</div>
  <div class="st-head md"><span class="ln">નવું <em>શું?</em></span></div>
  <svg class="mm-lights" viewBox="0 0 1080 260" id="lights"><path id="wire" d="M-10 40 Q 270 190 540 60 Q 810 190 1090 40"/><g id="bulbs"></g></svg>
- <div class="mm-cards">
-  <div class="mm-card" id="c1"><svg viewBox="0 0 180 170"><g fill="none" stroke="#2BB3A6" stroke-width="6"><path d="M10 150 L50 60 L130 60 L170 150 Z"/><path d="M30 105 L150 105 M70 60 L60 150 M110 60 L120 150"/></g><circle cx="90" cy="30" r="14" fill="#E8A317"/></svg><b>પ્લાઝા</b><small>PLAZA</small></div>
-  <div class="mm-card" id="c2"><svg viewBox="0 0 180 170"><g fill="none" stroke="#2BB3A6" stroke-width="6"><path d="M25 60 L90 20 L155 60 Z"/><rect x="35" y="60" width="110" height="95"/></g><text x="90" y="135" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="72" fill="#F4EAD7">i</text></svg><b>કિઓસ્ક</b><small>TOURISM KIOSK</small></div>
-  <div class="mm-card" id="c3"><svg viewBox="0 0 180 170"><g id="bulbic"><path d="M90 20 a40 40 0 0 1 24 72 v22 h-48 v-22 a40 40 0 0 1 24 -72z" fill="#F7D27A"/><rect x="68" y="120" width="44" height="14" fill="#A79F8F"/><rect x="74" y="138" width="32" height="12" fill="#A79F8F"/></g></svg><b>નવી લાઇટ</b><small>NEW LIGHTING</small></div>
- </div>
- <div class="st-credit" style="left:96px;top:1240px">Plans as reported by DeshGujarat and IANS, 9 Dec 2026 · illustration: OTLO</div>
+ <div class="mm-hero iv" id="h1"><svg viewBox="0 0 180 170"><g fill="none" stroke="#0E6F67" stroke-width="6"><path d="M10 150 L50 60 L130 60 L170 150 Z"/><path d="M30 105 L150 105 M70 60 L60 150 M110 60 L120 150"/></g><circle cx="90" cy="30" r="14" fill="#E8A317"/></svg><b>પ્લાઝા</b><small>OLD SHARE MARKET AREA</small></div>
+ <div class="mm-hero" id="h2"><svg viewBox="0 0 180 170"><g fill="none" stroke="#2BB3A6" stroke-width="6"><path d="M25 60 L90 20 L155 60 Z"/><rect x="35" y="60" width="110" height="95"/></g><text x="90" y="135" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="72" fill="#F4EAD7">i</text></svg><b>કિઓસ્ક</b><small>TOURISM KIOSK</small></div>
+ <div class="mm-hero" id="h3"><svg viewBox="0 0 180 170"><path d="M90 20 a40 40 0 0 1 24 72 v22 h-48 v-22 a40 40 0 0 1 24 -72z" fill="#F7D27A"/><rect x="68" y="120" width="44" height="14" fill="#A79F8F"/><rect x="74" y="138" width="32" height="12" fill="#A79F8F"/></svg><b>નવી લાઇટ</b><small>ACROSS THE NIGHT MARKET</small></div>
+ <i class="st-frame mm-sfx" data-at="10.3"></i><i class="st-frame mm-sfx" data-at="11.6"></i>
+ <div class="mm-count st-fade" data-at="9.0">AS REPORTED, 9 DEC 2026</div>
 </div>
 
-<!-- S4 re-hook: toilets land on both sides of the lane -->
+<!-- S4 re-hook: the lane, a WC lands on each side; cut at 16.3: punch-in + police chowki chip -->
 <div class="scene" data-s="13.8" data-e="18.8" data-trans="cut">
- <div class="st-tex"></div>
+ <div class="st-backdrop mm-bright" id="b4a"><img src="img/crowd.jpg" style="object-position:20% 60%"></div><div class="st-backdrop" id="b4b"><img src="img/night.jpg" style="object-position:90% 60%"></div>
  <div class="st-kick"><span class="tag">કામનું</span>THE MOST USEFUL BIT</div>
  <div class="st-head md"><span class="ln">બંને બાજુ <em>ટોઇલેટ</em></span></div>
- <div class="mm-strip">
-  <div class="mm-lane" id="lane">માણેકચોક</div>
-  <div class="mm-wc" id="wl" style="left:0"><svg viewBox="0 0 110 100"><g fill="#0E0D12"><circle cx="30" cy="16" r="10"/><path d="M18 32 h24 v34 h-6 v30 h-12 v-30 h-6z"/><circle cx="80" cy="16" r="10"/><path d="M68 32 h24 l8 40 h-10 v24 h-20 v-24 h-10z"/></g></svg><span>WC</span></div>
-  <div class="mm-wc" id="wr" style="left:650px"><svg viewBox="0 0 110 100"><g fill="#0E0D12"><circle cx="30" cy="16" r="10"/><path d="M18 32 h24 v34 h-6 v30 h-12 v-30 h-6z"/><circle cx="80" cy="16" r="10"/><path d="M68 32 h24 l8 40 h-10 v24 h-20 v-24 h-10z"/></g></svg><span>WC</span></div>
+ <div class="mm-cam" id="cam4">
+  <div class="mm-strip">
+   <div class="mm-lane iv" id="lane">માણેકચોક</div>
+   <div class="mm-wc" id="wl" style="left:0"><svg viewBox="0 0 110 100"><g fill="#0E0D12"><circle cx="30" cy="16" r="10"/><path d="M18 32 h24 v34 h-6 v30 h-12 v-30 h-6z"/><circle cx="80" cy="16" r="10"/><path d="M68 32 h24 l8 40 h-10 v24 h-20 v-24 h-10z"/></g></svg><span>WC</span></div>
+   <div class="mm-wc" id="wr" style="left:650px"><svg viewBox="0 0 110 100"><g fill="#0E0D12"><circle cx="30" cy="16" r="10"/><path d="M18 32 h24 v34 h-6 v30 h-12 v-30 h-6z"/><circle cx="80" cy="16" r="10"/><path d="M68 32 h24 l8 40 h-10 v24 h-20 v-24 h-10z"/></g></svg><span>WC</span></div>
+  </div>
  </div>
- <div class="st-mark" data-shape="box" data-col="#F4EAD7" data-at="16.4" style="left:80px;top:794px;width:830px;height:212px"></div>
- <div class="st-chips mm-chowki" data-at="17.2"><span class="st-chip">પોલીસ ચોકી: એ જ રહેશે</span></div>
+ <i class="st-frame mm-sfx" data-at="17.4"></i>
+ <div class="st-chips" data-at="17.8" style="top:1150px;left:96px"><span class="st-chip">પોલીસ ચોકી: એ જ રહેશે</span></div>
  <div class="st-credit" style="left:96px;top:1300px">Schematic, not to scale · diagram: OTLO</div>
 </div>
 
-<!-- S5 payoff: today's market in numbers, back with a new look -->
-<div class="scene" data-s="18.8" data-e="24.4">
- <div class="st-photo" data-kb="left"><img src="img/crowd.jpg" style="object-position:50% 50%"></div>
- <div class="st-shade-top" style="height:1000px"></div><div class="st-shade-bot" style="height:800px"></div>
- <div class="st-kick"><span class="tag">પાછી આવશે</span>THE MARKET TODAY</div>
- <div class="st-head md"><span class="ln">નવા રૂપમાં <em>પાછી</em></span></div>
- <div class="mm-n" style="left:84px"><span data-count="50" data-at="19.2" data-dur="1.0">0</span></div>
- <div class="mm-nl st-fade" data-at="19.5" style="left:100px">સ્ટોલ</div>
- <div class="mm-n" style="left:470px"><span data-count="400" data-at="20.3" data-dur="1.2">0</span></div>
- <div class="mm-nl st-fade" data-at="20.6" style="left:486px">બેઠક</div>
- <div class="st-step" data-at="21.6" style="left:96px;top:960px;width:420px"><b></b><i></i></div>
- <div class="st-date" data-at="22.0" style="left:96px;top:1020px">REOPENING DATE NOT ANNOUNCED YET</div>
+<!-- S5 payoff: 50 stalls (photo 1) · cut: 400 seats (photo 2) · cut: back with a new look, no date yet -->
+<div class="scene" data-s="18.8" data-e="24.4" data-trans="cut">
+ <div class="st-photo" data-kb="left" id="p5a"><img src="img/crowd.jpg" style="object-position:50% 50%"></div>
+ <div class="st-photo" data-kb="in" id="p5b"><img src="img/night.jpg" style="object-position:75% 50%"></div>
+ <div class="st-shade-top" style="height:900px"></div><div class="st-shade-bot" style="height:1000px"></div>
+ <div class="st-kick"><span class="tag">આજે</span>THE MARKET TODAY</div>
+ <div class="st-head md" id="h5a"><span class="ln">આજની બજાર</span></div>
+ <div id="n50"><div class="mm-n"><span data-count="50" data-at="19.1" data-dur="0.9">0</span></div><div class="mm-nl">સ્ટોલ</div></div>
+ <div id="n400"><div class="mm-n"><span data-count="400" data-at="20.3" data-dur="1.0">0</span></div><div class="mm-nl">બેઠક</div></div>
+ <div id="back5" style="position:absolute;inset:0;z-index:11"><div style="position:absolute;inset:0;background:rgba(14,13,18,.62)"></div>
+  <div class="st-head md" style="top:700px"><span class="ln">નવા રૂપમાં</span><span class="ln"><em>પાછી</em></span></div>
+  <div class="st-step" data-at="22.6" style="left:96px;top:960px;width:420px"><b></b><i></i></div>
+  <div class="st-date" data-at="22.8" style="left:96px;top:1020px">REOPENING DATE NOT ANNOUNCED YET</div>
+ </div>
+ <i class="st-frame mm-sfx" data-at="20.2"></i><i class="st-frame mm-sfx" data-at="22.2"></i>
  <div class="st-credit" style="left:96px;top:1330px">Manek Chowk · Pravega, Wikimedia Commons, CC0</div>
 </div>
 
 <!-- S6 ask: speech bubble + 1/2/3 chips, then the ident -->
-<div class="scene st-end" data-s="24.4" data-e="31.0" data-ident-at="28.6" data-cue-at="28.9">
- <div class="st-photo" data-kb="in"><img src="img/night.jpg" style="object-position:60% 50%"></div><div class="st-shade-all" style="background:rgba(14,13,18,.86)"></div>
+<div class="scene st-end" data-s="24.4" data-e="31.0" data-ident-at="28.9" data-cue-at="29.2">
+ <div class="st-backdrop"><img src="img/night.jpg" style="object-position:30% 50%"></div>
  <div class="st-kick"><span class="tag">તમે</span>YOUR TURN</div>
  <div class="mm-bub" id="bub"><span>નવા માણેકચોકમાં શું જોઈએ?</span></div>
- <div class="st-chips" data-at="25.6" data-stagger="0.5" style="top:660px;left:96px"><span class="st-chip on">૧ બેઠક</span><span class="st-chip">૨ પાર્કિંગ</span><span class="st-chip">૩ સફાઈ</span></div>
- <div class="st-en" data-at="26.8" style="top:800px;font-size:36px;color:var(--ivory)">Comment <b style="color:var(--accent)">1, 2 or 3</b> 👇</div>
+ <div class="st-chips" data-at="26.6" data-stagger="0.8" style="top:650px;left:96px"><span class="st-chip on">૧ બેઠક</span><span class="st-chip">૨ પાર્કિંગ</span><span class="st-chip">૩ સફાઈ</span></div>
+ <div class="st-en" data-at="27.6" style="top:790px;font-size:38px;color:var(--ivory)">Comment <b style="color:var(--accent)">1, 2 or 3</b> 👇</div>
 </div>
 
 </div>
@@ -128,7 +155,6 @@
 <script>
 (function(){
   const NS = 'http://www.w3.org/2000/svg';
-  // S2 blueprint grid + 10 courts (5 x 2) inside the boundary
   const g = document.getElementById('gridl');
   for (let x = 0; x <= 830; x += 40) { const l = document.createElementNS(NS, 'line'); l.setAttribute('x1', x); l.setAttribute('x2', x); l.setAttribute('y1', 0); l.setAttribute('y2', 540); l.setAttribute('class', 'gridl'); g.appendChild(l); }
   for (let y = 0; y <= 540; y += 40) { const l = document.createElementNS(NS, 'line'); l.setAttribute('x1', 0); l.setAttribute('x2', 830); l.setAttribute('y1', y); l.setAttribute('y2', y); l.setAttribute('class', 'gridl'); g.appendChild(l); }
@@ -139,7 +165,6 @@
     k.innerHTML = `<rect x="${x}" y="${y}" width="${w}" height="${h}"/><line x1="${x}" y1="${y+h/2}" x2="${x+w}" y2="${y+h/2}"/><line x1="${x+w/2}" y1="${y+h*.22}" x2="${x+w/2}" y2="${y+h*.78}"/><line x1="${x+12}" y1="${y}" x2="${x+12}" y2="${y+h}"/><line x1="${x+w-12}" y1="${y}" x2="${x+w-12}" y2="${y+h}"/>`;
     cg.appendChild(k);
   }
-  // S3 bulbs along the wire (quadratic curve samples)
   const bg = document.getElementById('bulbs');
   const q = (t, p0, p1, p2) => (1-t)*(1-t)*p0 + 2*(1-t)*t*p1 + t*t*p2;
   for (let i = 1; i < 18; i++) {
@@ -150,25 +175,38 @@
 })();
 (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
   gsap.registerPlugin(DrawSVGPlugin);
-  // S2: card drops, boundary draws, courts fill one by one
-  tl.fromTo('#plan', {y: 60, opacity: 0, rotation: -2}, {y: 0, opacity: 1, rotation: 0, duration: .5, ease: 'power4.out'}, 4.2);
-  tl.fromTo('#bound', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.0, ease: 'power2.inOut'}, 4.5);
-  tl.fromTo('#courts .court', {opacity: 0, scale: .6, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)', stagger: .13}, 5.5);
-  tl.to('#plan', {y: -12, duration: 3.0, ease: 'sine.inOut'}, 5.8);
-  // S3: wire draws, bulbs pop, cards drop on the spoken words, lights glow
+  // S1: giant word rises behind the sign; cut to a punch-in at 2.2
+  tl.fromTo('.mm-giant', {yPercent: 40, opacity: 0}, {yPercent: 0, opacity: 1, duration: .6, ease: 'power4.out'}, 0.15);
+  tl.set('#cam1', {scale: 1}, 0); tl.set('#cam1', {scale: 1.15, transformOrigin: '50% 18%'}, 1.8);
+  // S2: card drops, boundary draws; cut to punch-in at 6.3, courts fill
+  tl.fromTo('#plan', {y: 60, opacity: 0}, {y: 0, opacity: 1, duration: .5, ease: 'power4.out'}, 4.1);
+  tl.fromTo('#bound', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.0, ease: 'power2.inOut'}, 4.4);
+  tl.set('#b2b', {opacity: 0}, 4.0); tl.set('#b2b', {opacity: 1}, 5.5); tl.set('#cam2', {scale: 1}, 4.0); tl.set('#cam2', {scale: 1.16, transformOrigin: '50% 48%'}, 5.5);
+  tl.fromTo('#courts .court', {opacity: 0, scale: .6, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .25, ease: 'back.out(2)', stagger: .1}, 5.6);
+  tl.to('#cam2', {scale: 1.24, duration: 3.2, ease: 'none'}, 5.51);
+  // S3: wire draws; hard cuts plaza → kiosk → lights
   tl.fromTo('#wire', {drawSVG: '0%'}, {drawSVG: '100%', duration: .9, ease: 'power2.inOut'}, 8.9);
-  tl.fromTo('#bulbs circle', {scale: 0, opacity: 0, transformOrigin: '50% 50%'}, {scale: 1, opacity: .35, duration: .2, stagger: .04, ease: 'back.out(2)'}, 9.3);
-  tl.fromTo('#c1', {y: -80, opacity: 0, rotation: -4}, {y: 0, opacity: 1, rotation: 0, duration: .45, ease: 'power4.out'}, 9.3);
-  tl.fromTo('#c2', {y: -80, opacity: 0, rotation: 4}, {y: 0, opacity: 1, rotation: 0, duration: .45, ease: 'power4.out'}, 10.4);
-  tl.fromTo('#c3', {y: -80, opacity: 0, rotation: -3}, {y: 0, opacity: 1, rotation: 0, duration: .45, ease: 'power4.out'}, 11.6);
-  tl.to('#bulbs circle', {opacity: 1, duration: .25, stagger: .03}, 11.9);
-  tl.fromTo('#c3', {boxShadow: '0 0 0 rgba(247,210,122,0)'}, {boxShadow: '0 0 60px rgba(247,210,122,.55)', duration: .6, yoyo: true, repeat: 1}, 12.0);
-  tl.to('#lights', {y: 10, duration: 4.5, ease: 'sine.inOut'}, 9.2);
-  // S4: lane draws in, WC tiles thump in from both sides
-  tl.fromTo('#lane', {scaleX: .3, opacity: 0}, {scaleX: 1, opacity: 1, duration: .5, ease: 'power4.out'}, 14.0);
-  tl.fromTo('#wl', {x: -120, opacity: 0}, {x: 0, opacity: 1, duration: .4, ease: 'back.out(1.8)'}, 15.4);
-  tl.fromTo('#wr', {x: 120, opacity: 0}, {x: 0, opacity: 1, duration: .4, ease: 'back.out(1.8)'}, 15.7);
-  tl.to(['#wl', '#wr'], {y: -10, duration: 1.6, yoyo: true, repeat: 1, ease: 'sine.inOut'}, 16.2);
+  tl.fromTo('#bulbs circle', {scale: 0, opacity: 0, transformOrigin: '50% 50%'}, {scale: 1, opacity: .3, duration: .2, stagger: .04, ease: 'back.out(2)'}, 9.2);
+  tl.set(['#h2', '#h3', '#b3c'], {opacity: 0}, 8.8); tl.set('#b3c', {opacity: 1}, 11.6); tl.set('#h1', {opacity: 1}, 8.8);
+  tl.fromTo('#h1', {scale: .85}, {scale: 1, duration: .45, ease: 'power4.out'}, 8.85);
+  tl.set('#h1', {opacity: 0}, 10.3); tl.set('#h2', {opacity: 1}, 10.3);
+  tl.fromTo('#h2', {scale: 1.12}, {scale: 1, duration: .4, ease: 'power4.out'}, 10.3);
+  tl.set('#h2', {opacity: 0}, 11.6); tl.set('#h3', {opacity: 1}, 11.6);
+  tl.fromTo('#h3', {scale: 1.12}, {scale: 1, duration: .4, ease: 'power4.out'}, 11.6);
+  tl.to('#bulbs circle', {opacity: 1, duration: .2, stagger: .03}, 11.7);
+  tl.fromTo('#h3', {boxShadow: '0 0 0 rgba(247,210,122,0)'}, {boxShadow: '0 0 90px rgba(247,210,122,.6)', duration: .7}, 11.9);
+  tl.to('#lights', {y: 12, duration: 5, ease: 'sine.inOut'}, 8.8);
+  // S4: lane, WC tiles thump in; cut to punch-in at 16.3
+  tl.fromTo('#lane', {scaleX: .3, opacity: 0}, {scaleX: 1, opacity: 1, duration: .5, ease: 'power4.out'}, 13.9);
+  tl.fromTo('#wl', {x: -120, opacity: 0}, {x: 0, opacity: 1, duration: .4, ease: 'back.out(1.8)'}, 16.3);
+  tl.fromTo('#wr', {x: 120, opacity: 0}, {x: 0, opacity: 1, duration: .4, ease: 'back.out(1.8)'}, 16.6);
+  tl.set('#b4b', {opacity: 0}, 13.8); tl.set('#b4a', {opacity: 1}, 13.8); tl.set('#b4b', {opacity: 1}, 17.4); tl.set('#b4a', {opacity: 0}, 17.4); tl.set('#cam4', {scale: 1}, 13.8); tl.set('#cam4', {scale: 1.14, transformOrigin: '50% 47%'}, 17.4);
+  tl.to(['#wl', '#wr'], {y: -10, duration: 1.2, yoyo: true, repeat: 1, ease: 'sine.inOut'}, 17.5);
+  // S5: photo/number swaps as hard cuts
+  tl.set(['#p5b', '#n400', '#back5'], {opacity: 0}, 18.8); tl.set(['#p5a', '#n50', '#h5a'], {opacity: 1}, 18.8);
+  tl.set(['#p5a', '#n50'], {opacity: 0}, 20.2); tl.set(['#p5b', '#n400'], {opacity: 1}, 20.2);
+  tl.set(['#n400', '#h5a'], {opacity: 0}, 22.2); tl.set('#back5', {opacity: 1}, 22.2);
+  tl.fromTo('#back5 .ln', {yPercent: 120, opacity: 0}, {yPercent: 0, opacity: 1, duration: .45, stagger: .08, ease: 'power4.out'}, 22.2);
   // S6: bubble pops
   tl.fromTo('#bub', {scale: .6, opacity: 0, transformOrigin: '15% 100%'}, {scale: 1, opacity: 1, duration: .5, ease: 'back.out(1.8)'}, 24.6);
 });
@@ -178,4 +216,5 @@
 <script src="../../toolkit/runtime/otlo.js"></script>
 <script src="../../toolkit/runtime/studio.js"></script>
 <script src="../../toolkit/runtime/otlo-rough.js"></script>
+<script src="../../toolkit/runtime/otlo-depth.js"></script>
 </body></html>

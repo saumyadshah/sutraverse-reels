@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.85,Sub,,0,0,0,,Manek Chowk's makeover!
+Dialogue: 0,0:00:01.88,0:00:04.26,Sub,,0,0,0,,₹4 crore for the night market.
+Dialogue: 0,0:00:04.74,0:00:06.27,Sub,,0,0,0,,Heritage work across about
+Dialogue: 0,0:00:06.30,0:00:07.90,Sub,,0,0,0,,ten tennis courts' worth of
+Dialogue: 0,0:00:07.93,0:00:08.29,Sub,,0,0,0,,space.
+Dialogue: 0,0:00:08.77,0:00:10.81,Sub,,0,0,0,,A new plaza, a tourism kiosk,
+Dialogue: 0,0:00:10.84,0:00:12.59,Sub,,0,0,0,,and new lights across the
+Dialogue: 0,0:00:12.62,0:00:13.12,Sub,,0,0,0,,market.
+Dialogue: 0,0:00:13.60,0:00:15.26,Sub,,0,0,0,,And the most useful news?
+Dialogue: 0,0:00:15.29,0:00:17.01,Sub,,0,0,0,,New public toilets on both
+Dialogue: 0,0:00:17.04,0:00:17.45,Sub,,0,0,0,,sides!
+Dialogue: 0,0:00:17.93,0:00:19.79,Sub,,0,0,0,,The market of 50 stalls and 400
+Dialogue: 0,0:00:19.82,0:00:20.09,Sub,,0,0,0,,seats
+Dialogue: 0,0:00:20.12,0:00:21.74,Sub,,0,0,0,,will reopen with a new look
+Dialogue: 0,0:00:21.77,0:00:22.68,Sub,,0,0,0,,after the work.
+Dialogue: 0,0:00:23.16,0:00:25.12,Sub,,0,0,0,,What should the new Manek Chowk
+Dialogue: 0,0:00:25.15,0:00:25.44,Sub,,0,0,0,,have?
+Dialogue: 0,0:00:25.47,0:00:26.91,Sub,,0,0,0,,1 seating, 2 parking, 3
+Dialogue: 0,0:00:26.94,0:00:27.71,Sub,,0,0,0,,cleanliness!

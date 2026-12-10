@@ -1,0 +1,27 @@
+{
+ "dir": "otlo/work/2026-12-10-trend-manek-makeover",
+ "time": "2026-12-10T08:45+05:30",
+ "caption_file": "otlo/work/2026-12-10-trend-manek-makeover/caption.txt",
+ "proposal_id": "P1210A-2 (approved by Saumya in chat, 10 Dec ~08:00 IST)",
+ "title": "OTLO Trend · Riya (Aoede): Manek Chowk's ₹4 crore makeover (plaza, lights, toilets)",
+ "quality_bar": {
+  "studio_v4": true,
+  "topic_test": "6/6: pillar 2 city · peg (AMC plan reported 9 Dec, market shut since 7 Dec) · named (Manek Chowk, AMC) · number (₹4 crore, 2,640 m², 50 stalls, 400 seats) · real CC0 photos of the market · action (comment 1/2/3)",
+  "frame0": "Depth shot: Manek Chowk night photo pushing in, giant 'મેકઓવર' between the market and its sign board, 'માણેકચોકનો' + '₹૪ કરોડ રાતની બજાર માટે' on screen at t=0; cover 'માણેકચોકનો મેકઓવર' held first",
+  "treatment": "Scene plan in reel.html header. Types: depth photo / built site plan / illustration icons / schematic / photo + count-ups / speech-bubble prop; built object = site plan with 10 tennis courts; marker = ellipse on ₹૪ કરોડ; ~13 designed beats (in-scene punch-ins and photo/card swaps). Stills checked at every scene mid-point and the final frame (ident settled).",
+  "v4_cuts": "study_ref.py at its 0.28 threshold detects 5 shots in 30.3 s (below the v4 target of 8); the other 8 beats are punch-ins and card/photo swaps on the dark stage that score 0.12-0.20. For comparison the v4 reference Gir build scores 4 on the same tool.",
+  "voice": "Riya (Aoede), one take, gemini-2.5-flash-preview-tts (pro 429, 3.1 flash 503); cuts on the take's pauses",
+  "music": "otlo-city",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 30.3,
+  "lufs": -14.5
+ },
+ "facts_checked": "AMC heritage work on ~2,640 sq m of Manek Chowk + Old Share Market (Heritage Walk); plaza, tourism kiosk, decorative night-market lighting, public toilets on both sides, police chowki retained; ~₹4 crore extra grant under PM SVANidhi Street Food Hub; ~50 stalls, ~400 seats; vehicles barred a month from 7 Dec (DeshGujarat 9 Dec + IANS via Punjab Kesari/The Hawk 9 Dec). Not stated: total project cost, completion or reopening date (not published). Tennis-court comparison is OTLO's arithmetic (ITF doubles court 23.77 × 10.97 m).",
+ "review": [
+  "Weakest 1: no official AMC render exists, so the 'what's coming' scenes are OTLO illustrations (site plan, icons, schematic), each labelled 'diagram: OTLO / not to scale'. Only two real photos (both CC0) are reused across scenes with different crops.",
+  "Weakest 2: the v4 cut detector reads 5 shots, not 8. I added contrast between beats (ivory vs dark cards, bright vs dim backdrops, punch-ins) over two rebuilds; the count did not move, so the measurement is recorded here rather than hidden.",
+  "Weakest 3: the hook's depth layer uses a hand-traced mask of the stall's sign board (rembg found no subject in these crowded night photos); the stall name is incidental and not mentioned. The giant word was resized so it is never cut off after the punch-in."
+ ]
+}
