@@ -1,0 +1,104 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v5 motion test: locked camera; objects carry the motion; shared-element morphs; number roll-overs. -->
+<link rel="stylesheet" href="../../../toolkit/runtime/otlo.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0D12}
+#st{position:absolute;inset:0;background:radial-gradient(90% 55% at 50% 42%,#1D1820 0,#0E0D12 70%)}
+.tex{position:absolute;inset:0;opacity:.05;background-image:radial-gradient(#F4EAD7 1px,transparent 1.4px);background-size:22px 22px}
+.kick{position:absolute;left:96px;top:250px;display:flex;gap:16px;align-items:center;font:700 26px 'Fira Sans';letter-spacing:6px;color:#D9CFBD}
+.kick .tag{font:800 32px 'Anek Gujarati';letter-spacing:0;color:#1A1720;background:#E8A317;padding:4px 16px 2px;border-radius:6px}
+.hl{position:absolute;left:90px;right:60px;top:320px;font:800 112px/1.12 'Anek Gujarati';font-stretch:82%;color:#F4EAD7}
+.hl em{font-style:normal;color:#E8A317}
+.hl .ln{display:block;overflow:hidden;padding:.04em .1em .1em .16em;margin-left:-.16em}.hl .ln>span{display:inline-block}
+.card{position:absolute;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.card .bl{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(28px) brightness(.45)}
+.card .ps{position:absolute;top:0;height:100%;left:50%;transform:translateX(-50%)}
+.card .q{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 220px 'Fraunces',serif;color:rgba(244,234,215,.92)}
+.date{position:absolute;left:96px;top:1440px;font:700 30px 'Fira Sans';letter-spacing:8px;color:#D9CFBD}
+.num{position:absolute;left:0;right:0;text-align:center;font:900 168px/1 'Fraunces',serif;color:#E8A317;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.numl{position:absolute;left:0;right:0;text-align:center;font:800 40px 'Anek Gujarati';color:#F4EAD7}
+.rows{position:absolute;left:0;right:0;top:1150px}
+.row{display:flex;justify-content:center;gap:14px;margin-bottom:26px}
+.seat{width:92px;height:68px;border-radius:20px 20px 8px 8px;background:#2B2530;position:relative}
+.seat.on{background:#E8A317}
+.bub{position:absolute;padding:14px 24px 8px;border-radius:22px;background:#F4EAD7;color:#1A1720;font:800 42px/1.1 'Anek Gujarati';white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+svg.links{position:absolute;inset:0;overflow:visible}
+svg.links path{fill:none;stroke:#E8A317;stroke-width:4;stroke-dasharray:2 12;stroke-linecap:round}
+.ttag{position:absolute;padding:8px 20px 4px;border-radius:8px;font:800 38px 'Anek Gujarati';box-shadow:0 8px 18px rgba(0,0,0,.35)}
+</style></head><body><div id="st"><div class="tex"></div>
+ <div class="kick" id="kick"><span class="tag">વાર્તા</span>A TRUE BOX-OFFICE STORY</div>
+ <div class="hl" id="hl1"><span class="ln"><span>ઓક્ટોબર ૨૦૨૫,</span></span><span class="ln"><span>એક નાની <em>ગુજરાતી</em></span></span><span class="ln"><span>ફિલ્મ આવી</span></span></div>
+ <div class="hl" id="hl2" style="opacity:0"><span class="ln"><span>પહેલો દિવસ:</span></span><span class="ln"><span>થિયેટર <em>ખાલી</em></span></span></div>
+ <div class="hl" id="hl3" style="opacity:0"><span class="ln"><span>પછી વાત</span></span><span class="ln"><span><em>ફેલાઈ</em></span></span></div>
+ <div class="hl" id="hl4" style="opacity:0"><span class="ln"><span>એ ફિલ્મ હતી</span></span><span class="ln"><span><em>લાલો</em></span></span></div>
+ <div class="card" id="poster" style="left:330px;top:780px;width:420px;height:590px"><div class="bl" style="background-image:url(img/laalo.jpg)"></div><img class="ps" id="lp" src="img/laalo.jpg" style="filter:blur(30px) brightness(.5)"><div class="q" id="q">?</div>
+   <div id="am" style="position:absolute;inset:0;transform:translateX(100%)"><div class="bl" style="background-image:url(img/amba.jpg)"></div><img class="ps" src="img/amba.jpg"></div></div>
+ <div id="scrslot" style="position:absolute;left:120px;top:600px;width:840px;height:470px"></div>
+ <div class="num" id="n1" style="top:740px;opacity:0">₹2 લાખ</div><div class="numl" id="n1l" style="top:930px;opacity:0">પહેલા દિવસની કમાણી</div>
+ <div class="num" id="n2" style="top:740px;opacity:0">₹5 કરોડ</div><div class="numl" id="n2l" style="top:930px;opacity:0">એક જ દિવસમાં · પાંચમો શનિવાર</div>
+ <div class="rows" id="rows"></div>
+ <svg class="links" viewBox="0 0 1080 1920" width="1080" height="1920"><path id="k1" d=""/><path id="k2" d=""/><path id="k3" d=""/></svg>
+ <div class="bub" id="b1" style="opacity:0">જોઈ? જોરદાર!</div><div class="bub" id="b2" style="opacity:0">સાચે? જોવી પડશે!</div><div class="bub" id="b3" style="opacity:0">બધાને લઈ જાઓ!</div>
+ <div class="ttag" id="t1" style="left:150px;top:1010px;z-index:5;background:#C7362B;color:#FFF6E8;opacity:0">રીવા રાછ</div>
+ <div class="ttag" id="t2" style="left:690px;top:1010px;z-index:5;background:#E8A317;color:#1A1720;opacity:0">કાલે · અંબા</div>
+</div>
+<script src="../../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../../toolkit/runtime/vendor/Flip.min.js"></script>
+<script src="../../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script>
+gsap.registerPlugin(Flip, DrawSVGPlugin);
+const rows = document.getElementById('rows'); const seats = [];
+[7, 8, 9].forEach(n => { const r = document.createElement('div'); r.className = 'row'; for (let i = 0; i < n; i++) { const s = document.createElement('div'); s.className = 'seat'; r.appendChild(s); seats.push(s); } rows.appendChild(r); });
+const tl = gsap.timeline({paused: true, defaults: {ease: 'power3.out'}});
+const lines = id => document.querySelectorAll(id + ' .ln>span');
+const showHL = (id, t) => { tl.set(id, {opacity: 1}, t); tl.fromTo(lines(id), {yPercent: 110}, {yPercent: 0, duration: .6, stagger: .1}, t); };
+const hideHL = (id, t) => tl.to(lines(id), {yPercent: -110, duration: .4, stagger: .06, ease: 'power2.in'}, t);
+// S1: kick, headline by line, poster rises with its ?
+tl.fromTo('#kick', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .5}, .1);
+showHL('#hl1', .25);
+tl.fromTo('#poster', {y: 420, opacity: 0, rotation: -4}, {y: 0, opacity: 1, rotation: 0, duration: .9}, .6);
+tl.fromTo('#q', {scale: .4, opacity: 0}, {scale: 1, opacity: 1, duration: .5, ease: 'back.out(1.8)'}, 1.2);
+// S1 → S2: the poster card BECOMES the cinema screen (shared-element morph); seats rise in under it
+hideHL('#hl1', 3.6);
+tl.to('#poster', {left: 120, top: 600, width: 840, height: 470, borderRadius: 10, duration: 1.0, ease: 'power3.inOut'}, 3.8);
+tl.to('#q', {opacity: 0, duration: .3}, 3.8);
+tl.fromTo('.row', {y: 80, opacity: 0}, {y: 0, opacity: 1, duration: .7, stagger: .1}, 4.1);
+showHL('#hl2', 4.4);
+// S2: ₹2 lakh rolls up on the screen; hold
+tl.fromTo(['#n1', '#n1l'], {y: 60, opacity: 0}, {y: 0, opacity: 1, duration: .6, stagger: .08}, 5.0);
+// S2 → S3: word of mouth: bubbles rise from seats, dotted links draw seat to seat, seats light up
+hideHL('#hl2', 7.4); showHL('#hl3', 7.8);
+const pos = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top]; };
+const A = seats[1], B = seats[11], C = seats[20];
+const [ax, ay] = pos(A), [bx, by] = pos(B), [cx, cy] = pos(C);
+const place = (b, x, y) => { const w = document.querySelector(b).offsetWidth; gsap.set(b, {left: Math.max(40, Math.min(1040 - w, x - w / 2)), top: y - 96}); };
+gsap.set('#b1', {left: 170, top: 650}); gsap.set('#b2', {left: 330, top: 780}); gsap.set('#b3', {left: 500, top: 910});
+const bp = id => { const e = document.querySelector(id), r = e.getBoundingClientRect(); return [r.left + 40, r.bottom]; };
+document.getElementById('k1').setAttribute('d', `M${ax} ${ay} L${ax} 760`);
+document.getElementById('k2').setAttribute('d', `M${bx} ${by} L${bx} 890`);
+document.getElementById('k3').setAttribute('d', `M${cx} ${cy} L${cx} 1020`);
+tl.to(A, {backgroundColor: '#E8A317', duration: .3}, 8.0);
+tl.to(['#n1', '#n1l'], {opacity: .12, duration: .4}, 7.9);
+tl.fromTo('#k1', {drawSVG: '0%'}, {drawSVG: '100%', duration: .4, ease: 'power2.out'}, 8.0);
+tl.fromTo('#b1', {opacity: 0, y: 20, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .45}, 8.3);
+tl.to(B, {backgroundColor: '#E8A317', duration: .3}, 9.2);
+tl.fromTo('#k2', {drawSVG: '0%'}, {drawSVG: '100%', duration: .4, ease: 'power2.out'}, 9.2);
+tl.fromTo('#b2', {opacity: 0, y: 20, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .45}, 9.5);
+tl.to(C, {backgroundColor: '#E8A317', duration: .3}, 10.4);
+tl.fromTo('#k3', {drawSVG: '0%'}, {drawSVG: '100%', duration: .4, ease: 'power2.out'}, 10.4);
+tl.fromTo('#b3', {opacity: 0, y: 20, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .45}, 10.7);
+tl.to(['#b1', '#b2', '#b3', '#k1', '#k2', '#k3'], {opacity: 0, duration: .4, ease: 'power2.in'}, 11.6);
+tl.to(seats, {backgroundColor: '#E8A317', duration: .25, stagger: {each: .02, from: 'center'}}, 11.5);
+// ₹2 lakh rolls over to ₹5 crore
+tl.to(['#n1', '#n1l'], {y: -60, opacity: 0, duration: .4, ease: 'power2.in'}, 11.9);
+tl.fromTo(['#n2', '#n2l'], {y: 60, opacity: 0}, {y: 0, opacity: 1, duration: .55, stagger: .08}, 12.3);
+// S4: the screen clears to reveal Laalo, then Ambaa pushes it aside
+tl.to(['#n2', '#n2l'], {opacity: 0, duration: .4}, 14.2);
+hideHL('#hl3', 14.2); showHL('#hl4', 14.6);
+tl.to('#lp', {filter: 'blur(0px) brightness(1)', duration: .9, ease: 'power2.out'}, 14.4);
+tl.to('#lp', {xPercent: -150, duration: .8, ease: 'power3.inOut'}, 16.6);
+tl.to('#am', {x: 0, duration: .8, ease: 'power3.inOut'}, 16.6);
+tl.fromTo(['#t1', '#t2'], {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .45, stagger: .12}, 17.2);
+tl.to({}, {duration: 1.6}, 17.8);
+window.DUR = tl.duration(); window.render = t => { tl.seek(t, false); };
+</script></body></html>
