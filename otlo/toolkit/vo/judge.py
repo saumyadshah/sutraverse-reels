@@ -48,14 +48,15 @@ Listen to the audio and return ONLY JSON:
 res = {}
 for mp3 in sorted(d.glob('*.mp3')):
     v = mp3.stem; b64 = base64.b64encode(mp3.read_bytes()).decode()
-    out = None
-    for m in ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-3.1-flash']:
+    out = None; errs = []
+    for m in ['gemini-2.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash-lite', 'gemini-3.1-flash-lite']:
         try:
             r = requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent', params={'key': key}, timeout=180,
                 json={'contents': [{'parts': [{'inlineData': {'mimeType': 'audio/mp3', 'data': b64}}, {'text': PROMPT}]}],
                       'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.2}})
             t = r.json()['candidates'][0]['content']['parts'][0]['text']; out = json.loads(t); out['model'] = m; break
-        except Exception as e: out = {'error': f'{m}: {str(e)[:100]} {r.status_code if "r" in dir() else ""}'}; time.sleep(5)
+        except Exception as e:
+            errs.append(f'{m}: {r.status_code} {r.text[:160]}'); out = {'error': errs}; time.sleep(4)
     a = acoustics(mp3); res[v] = {'ai': out, 'acoustics': a}
     if out and 'transcript' in out: res[v]['cer'] = cer(out['transcript'], ref)
     time.sleep(3)

@@ -24,6 +24,11 @@ camera shakes". Nothing is sent to her until it passes this section.
 - **Sound follows motion:** soft whoosh on transitions, tick on number roll, no stingers on every tag.
 - Change rate is a diagnostic, not a target: never add motion just to raise it.
 
+## v5.2b No cut text, ever (Saumya 11:44)
+- No mask/overflow reveals on text (they show half-letters mid-animation). Text enters/exits with fade + small move.
+- No overshoot (back.out) on anything inside a clipping box. Faded-out text goes to opacity 0, never a ghost behind other text.
+- `bin/cutcheck.py` scans every 0.1 s for clipped or off-stage text: must print nothing.
+
 ## v5.3 Review before Saumya sees anything
 Watch the full export twice (once muted). Reject if: any camera move without a reason, any element popping in
 without easing, any tone shift in the voice, any pause that feels dramatic, any cut-off text, any frame held < 0.8 s
