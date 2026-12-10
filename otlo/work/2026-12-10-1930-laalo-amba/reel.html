@@ -1,177 +1,161 @@
 <!doctype html><html lang="gu"><head><meta charset="utf-8">
-<!-- OTLO STUDIO v4.5 · Friday ni Film · Laalo's ₹2 lakh day one → guess Ambaa's · dialogue Riya (Aoede) + Kavan (Charon)
- WORLD: one cinema hall (screen on top, 5 rows of seats below). MOTIF: the seats. Empty on Laalo's day 1, dimmer at
- week 1, filling gold on the 5th Saturday, all gold at the record, Ambaa on the screen, then "how full tomorrow?".
- Beats every ~1 s: sticker tags on each key word, counters, chart drawing, seats filling, camera push-ins. -->
+<!-- OTLO pilot (10 Dec, after Saumya's feedback): a STORY, told in one cinema hall.
+ s1 projector on, a mystery film (poster hidden), ₹2 lakh | s2 the hall empty, "ગઈ" | s3 word of mouth passes along a chain
+ of people | s4 the hall fills with an audience, ₹5 crore in a day, No. 1 | s5 the poster clears: Laalo; then Ambaa | s6 your guess -->
 <link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
 <link rel="stylesheet" href="../../toolkit/runtime/studio.css">
 <style>
-.la-hall{position:absolute;inset:0;transform-origin:50% 45%}
-.la-band{position:absolute;left:0;right:0;top:0;height:560px;z-index:5;pointer-events:none;background:linear-gradient(180deg,#0E0D12 0,#0E0D12 80%,rgba(14,13,18,0) 100%)}
-.la-hall:before{content:'';position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 38%,rgba(232,163,23,.14),rgba(14,13,18,0) 70%)}
-.la-scr{position:absolute;left:90px;top:560px;width:900px;height:430px;border-radius:14px;overflow:hidden;background:#0B0A0E;
-  box-shadow:0 0 0 6px #2A2530,0 0 80px rgba(232,163,23,.28),0 30px 60px rgba(0,0,0,.6)}
-.la-scr .blur{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(24px) brightness(.45)}
-.la-scr .pst{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);height:100%}
-.la-curt{position:absolute;top:520px;width:120px;height:520px;background:repeating-linear-gradient(90deg,#6E1A14 0 18px,#8A2219 18px 36px);box-shadow:inset 0 -40px 40px rgba(0,0,0,.4)}
-.la-seats{position:absolute;left:100px;top:1040px;width:880px;height:330px;display:grid;grid-template-columns:repeat(9,1fr);gap:12px 14px}
-.la-seat{position:relative;height:54px;border-radius:14px 14px 6px 6px;background:#2E2A34;box-shadow:inset 0 -10px 0 rgba(0,0,0,.25)}
-.la-seat:after{content:'';position:absolute;left:-4px;right:-4px;bottom:-8px;height:12px;border-radius:6px;background:#24202A}
-.la-seat.on{background:var(--accent)}
-.la-big{position:absolute;left:0;right:0;text-align:center;font:900 190px/1 'Fraunces',serif;color:var(--accent);text-shadow:0 8px 40px rgba(0,0,0,.6)}
-.la-big small{display:block;font:800 40px 'Anek Gujarati';color:#F4EAD7;letter-spacing:0;margin-top:6px}
-.la-bars{position:absolute;left:60px;right:60px;top:70px}
-.la-bar{position:relative;height:92px;margin-bottom:46px}
-.la-bar b{position:absolute;left:0;top:-48px;font:800 38px 'Anek Gujarati';color:#D9CFBD}
-.la-bar i{position:absolute;left:0;top:0;height:70px;border-radius:10px;transform-origin:0 50%}
-.la-bar span{position:absolute;top:10px;white-space:nowrap;font:900 46px 'Fraunces',serif;color:#0E0D12}
-.la-chart{position:absolute;inset:30px 40px 30px 40px}
-.la-chart path{fill:none;stroke:var(--accent);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
-.la-chart .ax{stroke:rgba(244,234,215,.25);stroke-width:3}
-.la-chart text{font:700 22px 'Fira Sans';fill:#D9CFBD;letter-spacing:2px}
-.la-stamp{position:absolute;z-index:12;padding:10px 30px 4px;border:7px solid #D2362C;border-radius:14px;color:#F4EAD7;background:rgba(210,54,44,.92);font:800 80px/1 'Anek Gujarati';transform:rotate(-8deg);box-shadow:0 12px 30px rgba(0,0,0,.5)}
-.la-tix{position:absolute;left:150px;top:40px;width:600px;height:330px;border-radius:18px;background:#F4EAD7;box-shadow:0 20px 40px rgba(0,0,0,.5);
-  -webkit-mask:radial-gradient(circle 28px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 28px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
-.la-tix .h{position:absolute;left:56px;top:34px;font:700 24px 'Fira Sans';letter-spacing:6px;color:#8A7A62}
-.la-tix .t{position:absolute;left:56px;top:70px;font:800 74px/1 'Anek Gujarati';color:#7A2418}
-.la-tix .a{position:absolute;left:56px;top:170px;font:800 110px/1 'Anek Gujarati';color:#1A1720}
-.la-tix .q{position:absolute;left:250px;top:170px;font:400 120px/1 'Shrikhand','Fraunces';color:#C7362B}
-.la-tix .d{position:absolute;right:46px;top:36px;writing-mode:vertical-rl;font:700 22px 'Fira Sans';letter-spacing:5px;color:#8A7A62}
-.la-guess{position:absolute;left:60px;right:60px;top:1060px;display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+.band{position:absolute;left:0;right:0;top:0;height:690px;z-index:5;pointer-events:none;background:linear-gradient(180deg,#0E0D12 0,#0E0D12 88%,rgba(14,13,18,0) 100%)}
+.hall{position:absolute;inset:0;transform-origin:50% 40%;background:radial-gradient(80% 50% at 50% 30%,#1C1720,#0B0A0E 70%)}
+.beam{position:absolute;inset:0;clip-path:polygon(470px 1920px,610px 1920px,960px 640px,120px 640px);background:linear-gradient(0deg,rgba(255,236,190,.34),rgba(255,236,190,.05) 80%);mix-blend-mode:screen;opacity:0}
+.scr{position:absolute;left:120px;top:640px;width:840px;height:470px;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 0 120px rgba(255,236,190,.22),0 0 0 5px #221D26}
+.scr .bl{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(26px) brightness(.5)}
+.scr .ps{position:absolute;top:0;height:100%;left:50%;transform:translateX(-50%)}
+.scr .q{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 260px 'Fraunces',serif;color:rgba(244,234,215,.9)}
+.scr .big{position:absolute;left:0;right:0;top:110px;text-align:center;font:900 200px/1 'Fraunces',serif;color:#E8A317;text-shadow:0 10px 50px rgba(0,0,0,.7)}
+.scr .big small{display:block;font:800 44px 'Anek Gujarati';color:#F4EAD7;margin-top:10px}
+.rows{position:absolute;left:-40px;right:-40px;top:1150px;height:520px}
+.row{position:absolute;left:0;right:0;height:120px;display:flex;justify-content:center;gap:10px}
+.seat{position:relative;width:92px;height:86px}
+.seat i{position:absolute;left:4px;right:4px;bottom:0;height:62px;border-radius:22px 22px 8px 8px;background:#2B2530}
+.seat b{position:absolute;left:50%;bottom:50px;width:48px;height:52px;margin-left:-24px;border-radius:50% 50% 45% 45%;background:linear-gradient(180deg,#8C7A66,#3A3140 45%);box-shadow:0 34px 0 10px #3A3140;opacity:0;z-index:2}
+.stampx{position:absolute;z-index:12;padding:10px 34px 4px;border:8px solid #D2362C;border-radius:16px;color:#F4EAD7;background:rgba(210,54,44,.92);font:800 110px/1 'Anek Gujarati';transform:rotate(-8deg);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.date{position:absolute;left:0;right:0;top:620px;text-align:center;font:700 34px 'Fira Sans';letter-spacing:10px;color:#D9CFBD}
+.chain .st-char{position:absolute}
+.bub{position:absolute;z-index:9;padding:14px 22px 8px;border-radius:22px;background:#F4EAD7;color:#1A1720;font:800 38px/1.15 'Anek Gujarati';box-shadow:0 10px 24px rgba(0,0,0,.4);white-space:nowrap}
+.bub:after{content:'';position:absolute;left:30px;bottom:-22px;border:12px solid transparent;border-top:14px solid #F4EAD7}
+.link{position:absolute;z-index:8;height:0;border-top:5px dashed rgba(232,163,23,.8);transform-origin:0 50%}
+.tix{position:absolute;left:190px;top:560px;width:700px;height:380px;border-radius:20px;background:#F4EAD7;box-shadow:0 24px 50px rgba(0,0,0,.55);
+  -webkit-mask:radial-gradient(circle 30px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 30px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.tix .h{position:absolute;left:60px;top:40px;font:700 26px 'Fira Sans';letter-spacing:6px;color:#8A7A62}
+.tix .t{position:absolute;left:60px;top:80px;font:800 84px/1 'Anek Gujarati';color:#7A2418}
+.tix .a{position:absolute;left:60px;top:200px;font:800 120px/1 'Anek Gujarati';color:#1A1720}
+.tix .qq{position:absolute;left:200px;top:186px;font:900 140px/1 'Fraunces',serif;color:#C7362B}
 </style></head>
 <body class="studio" data-series="cinema"><div id="stage">
 
-<!-- S1 day one: Laalo on screen, an almost empty hall -->
-<div class="scene" data-s="0" data-e="5">
- <div class="la-hall" id="h1">
-  <div class="la-curt" style="left:0"></div><div class="la-curt" style="right:0"></div>
-  <div class="la-scr"><div class="blur" style="background-image:url(img/laalo.jpg)"></div><img class="pst" src="img/laalo.jpg"></div>
-  <div class="la-seats" data-lit="2"></div>
- </div>
- <div class="la-band"></div>
- <div class="st-kick"><span class="tag">ફિલ્મ</span>FRIDAY NI FILM · BOX OFFICE</div>
- <div class="st-head"><span class="ln">લાલો: પહેલા દિવસે</span><span class="ln"><em>₹2 લાખ</em></span></div>
- <div class="st-tag" data-at="1.0" style="left:110px;top:600px">લાલો · 2025</div>
- <div class="st-tag y r" data-at="2.2" style="left:700px;top:950px">દિવસ ૧</div>
- <div class="st-tag c" data-at="3.4" style="left:360px;top:1240px">ખાલી ખુરશીઓ</div>
- <div class="st-credit" style="left:96px;top:1000px">Laalo poster: official artwork</div>
+<!-- S1 projector on: an unknown film, ₹2 lakh -->
+<div class="scene" data-s="0" data-e="6">
+ <div class="hall" id="h1"><div class="beam" id="bm1"></div>
+  <div class="scr"><div class="bl" style="background-image:url(img/laalo.jpg);filter:blur(40px) brightness(.35)"></div><div class="q" id="q1">?</div>
+   <div class="big" id="n1" style="opacity:0">₹2 લાખ<small>પહેલા દિવસની કમાણી</small></div></div>
+  <div class="rows" data-fill="0"></div></div>
+ <div class="band"></div>
+ <div class="st-kick"><span class="tag">વાર્તા</span>A TRUE BOX-OFFICE STORY</div>
+ <div class="st-head"><span class="ln">એક નાની <em>ગુજરાતી</em></span><span class="ln">ફિલ્મ...</span></div>
+ <div class="st-tag c" data-at="0.6" style="left:330px;top:1090px">ઓક્ટોબર ૨૦૨૫</div>
 </div>
 
-<!-- S2 budget 50 lakh, week one 40 lakh, "it's over?" -->
-<div class="scene" data-s="5" data-e="10.5" data-trans="cut">
- <div class="la-hall" id="h2">
-  <div class="la-curt" style="left:0"></div><div class="la-curt" style="right:0"></div>
-  <div class="la-scr"><div class="la-bars">
-   <div class="la-bar"><b>બજેટ</b><i id="b1" style="width:100%;background:#8C8478"></i><span style="right:24px">₹50 લાખ</span></div>
-   <div class="la-bar"><b>પહેલું અઠવાડિયું</b><i id="b2" style="width:80%;background:var(--accent)"></i><span style="left:380px">₹40 લાખ</span></div>
-  </div></div>
-  <div class="la-seats" data-lit="2"></div>
- </div>
- <div class="la-band"></div>
- <div class="st-kick"><span class="tag">હિસાબ</span>BUDGET VS WEEK 1</div>
- <div class="st-head md"><span class="ln">બધાને લાગ્યું: <em>પૂરી</em></span></div>
- <div class="st-tag" data-at="6.0" style="left:120px;top:960px">બજેટ ₹50 લાખ</div>
- <div class="st-tag y r" data-at="7.6" style="left:600px;top:960px">અઠવાડિયું ૧: ₹40 લાખ</div>
- <div class="la-stamp" id="flop" style="left:360px;top:700px">પૂરી?</div>
+<!-- S2 empty hall, "it's gone" -->
+<div class="scene" data-s="6" data-e="9.5" data-trans="cut">
+ <div class="hall" id="h2"><div class="beam" style="opacity:.5"></div>
+  <div class="scr"><div class="bl" style="background-image:url(img/laalo.jpg);filter:blur(40px) brightness(.3)"></div><div class="q">?</div></div>
+  <div class="rows" data-fill="0"></div></div>
+ <div class="band"></div>
+ <div class="st-kick"><span class="tag">થિયેટર</span>EMPTY SEATS</div>
+ <div class="st-head md"><span class="ln">થિયેટર <em>ખાલી</em></span></div>
+ <div class="stampx" id="gone" style="left:330px;top:1260px">ગઈ!</div>
 </div>
 
-<!-- S3 the miracle: chart flat then a spike; seats fill gold -->
-<div class="scene" data-s="10.5" data-e="16" data-trans="cut">
- <div class="la-hall" id="h3">
-  <div class="la-curt" style="left:0"></div><div class="la-curt" style="right:0"></div>
-  <div class="la-scr"><svg class="la-chart" viewBox="0 0 820 370">
-   <path class="ax" d="M20 330 L800 330"/>
-   <path id="ln" d="M20 322 L140 323 L260 321 L380 318 L470 300 L560 220 L650 60 L720 70 L800 110"/>
-   <text x="20" y="362">WEEK 1</text><text x="360" y="362">WEEK 3</text><text x="610" y="362">WEEK 5</text>
-  </svg></div>
-  <div class="la-seats" data-lit="2" id="seats3"></div>
+<!-- S3 word of mouth: a chain of people pass it on -->
+<div class="scene" data-s="9.5" data-e="15">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">વાત ફેલાઈ</span>WORD OF MOUTH</div>
+ <div class="st-head md"><span class="ln">જેણે જોઈ,</span><span class="ln">એણે <em>કહ્યું</em></span></div>
+ <div class="cam3" id="h3" style="position:absolute;inset:0">
+ <div class="chain">
+  <div class="st-char" data-look="yuvak" data-at="9.6" data-gesture="point@10.4" style="left:20px;top:800px;width:230px;height:550px"></div>
+  <div class="st-char" data-look="yuvati" data-at="10.6" data-gesture="wave@12.2" style="left:270px;top:820px;width:220px;height:530px"></div>
+  <div class="st-char" data-look="dada" data-at="12.0" data-gesture="point@13.6" style="left:520px;top:800px;width:230px;height:550px"></div>
+  <div class="st-char" data-look="ba" data-at="13.4" data-gesture="think@14.2" style="left:790px;top:830px;width:220px;height:520px"></div>
  </div>
- <div class="la-band"></div>
- <div class="st-kick"><span class="tag">ચમત્કાર</span>THE TURNAROUND</div>
- <div class="st-head md"><span class="ln">એક દિવસમાં <em>₹5 કરોડ</em></span></div>
- <div class="st-tag y" data-at="12.6" style="left:600px;top:540px">પાંચમો શનિવાર</div>
- <div class="st-tag" data-at="13.8" style="left:150px;top:960px">પહેલી ગુજરાતી ફિલ્મ</div>
+ <div class="bub" id="w1" style="left:70px;top:720px">જોઈ? જોરદાર છે!</div>
+ <div class="bub" id="w2" style="left:310px;top:650px">સાચે? જોવી પડશે!</div>
+ <div class="bub" id="w3" style="left:600px;top:720px">બધાને લઈ જાઓ!</div>
+ </div>
 </div>
 
-<!-- S4 the record: 120 crore counts up, every seat gold -->
-<div class="scene" data-s="16" data-e="21.5" data-trans="cut">
- <div class="la-hall" id="h4">
-  <div class="la-curt" style="left:0"></div><div class="la-curt" style="right:0"></div>
-  <div class="la-scr"><div class="blur" style="background-image:url(img/laalo.jpg);filter:blur(30px) brightness(.25)"></div>
-   <div class="la-big" style="top:90px">₹<span data-count="120" data-at="16.8" data-dur="2.2">0</span><small>કરોડ (આશરે, વિશ્વભરમાં)</small></div></div>
-  <div class="la-seats" data-lit="45"></div>
- </div>
- <div class="la-band"></div>
- <div class="st-kick"><span class="tag">રેકોર્ડ</span>HIGHEST-GROSSING GUJARATI FILM</div>
- <div class="st-head md"><span class="ln">ગુજરાતી સિનેમાની</span><span class="ln"><em>સૌથી મોટી</em> ફિલ્મ</span></div>
- <div class="st-tag y r" data-at="18.2" style="left:640px;top:950px">ઓલ-ટાઇમ નંબર ૧</div>
- <div class="st-tag c" data-at="19.4" style="left:130px;top:950px">બજેટ ₹50 લાખ</div>
+<!-- S4 the hall fills: ₹5 crore in a day, No. 1 -->
+<div class="scene" data-s="15" data-e="21" data-trans="cut">
+ <div class="hall" id="h4"><div class="beam" style="opacity:1"></div>
+  <div class="scr"><div class="bl" style="background-image:url(img/laalo.jpg);filter:blur(40px) brightness(.3)"></div>
+   <div class="big" id="n4" style="top:120px">₹5 કરોડ<small>એક જ દિવસમાં · પાંચમો શનિવાર</small></div></div>
+  <div class="rows" data-fill="1" id="r4"></div></div>
+ <div class="band"></div>
+ <div class="st-kick"><span class="tag">ચમત્કાર</span>HOUSE FULL</div>
+ <div class="st-head md"><span class="ln">ને પછી <em>ભીડ</em>!</span></div>
+ <div class="st-tag y r" data-at="18.6" style="left:560px;top:1090px">ગુજરાતી સિનેમામાં નંબર ૧</div>
 </div>
 
-<!-- S5 Reeva Rachh is back: Ambaa on the screen, camera pushes in -->
-<div class="scene" data-s="21.5" data-e="26">
- <div class="la-hall" id="h5">
-  <div class="la-curt" style="left:0"></div><div class="la-curt" style="right:0"></div>
-  <div class="la-scr"><div class="blur" style="background-image:url(img/amba.jpg)"></div><img class="pst" src="img/amba.jpg"></div>
-  <div class="la-seats" data-lit="0"></div>
- </div>
- <div class="la-band"></div>
- <div class="st-kick"><span class="tag">અંબા</span>IN CINEMAS TOMORROW · 11 DEC</div>
- <div class="st-head md"><span class="ln">એ જ હિરોઈન:</span><span class="ln"><em>રીવા રાછ</em></span></div>
- <div class="st-tag" data-at="22.6" style="left:110px;top:600px">લાલો → અંબા</div>
- <div class="st-tag y r" data-at="23.8" style="left:700px;top:950px">કાલે · ૧૧ ડિસે.</div>
- <div class="st-credit" style="left:96px;top:1000px">Ambaa poster: official artwork</div>
+<!-- S5 the reveal: the poster clears — Laalo; then Ambaa -->
+<div class="scene" data-s="21" data-e="27">
+ <div class="hall" id="h5"><div class="beam" style="opacity:1"></div>
+  <div class="scr"><div class="bl" style="background-image:url(img/laalo.jpg)"></div><img class="ps" id="lp" src="img/laalo.jpg">
+   <div id="am" style="position:absolute;inset:0;opacity:0"><div class="bl" style="background-image:url(img/amba.jpg)"></div><img class="ps" src="img/amba.jpg"></div></div>
+  <div class="rows" data-fill="1"></div></div>
+ <div class="band"></div>
+ <div class="st-kick"><span class="tag">એ ફિલ્મ</span>THE FILM WAS</div>
+ <div class="st-head md"><span class="ln" id="t5"><em>લાલો</em> → <em>અંબા</em></span></div>
+ <div class="st-tag" data-at="23.4" style="left:100px;top:1090px">રીવા રાછ</div>
+ <div class="st-tag y r" data-at="24.6" style="left:700px;top:1090px">કાલે · ૧૧ ડિસે.</div>
+ <div class="st-credit" style="left:96px;top:1680px">Posters: official artwork (Laalo; Ambaa)</div>
 </div>
 
-<!-- S6 the ask: a ticket with a blank amount, guesses pop, then the ident -->
-<div class="scene st-end" data-s="26" data-e="33" data-ident-at="29.8" data-cue-at="30.2">
+<!-- S6 your guess -->
+<div class="scene st-end" data-s="27" data-e="34" data-ident-at="30.6" data-cue-at="31.0">
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">તમે</span>YOUR GUESS</div>
- <div class="la-tix" id="tix" style="top:300px"><div class="h">AMBAA · DAY 1</div><div class="t">અંબા · દિવસ ૧</div><div class="a">₹</div><div class="q" id="qm">?</div><div class="d">11·12·2026</div></div>
- <div class="st-chips" data-at="27.2" data-stagger=".35" style="top:690px"><span class="st-chip">₹૨૫ લાખ?</span><span class="st-chip on">₹૫૦ લાખ?</span><span class="st-chip">₹૧ કરોડ+?</span></div>
+ <div class="tix" id="tix" style="top:300px"><div class="h">AMBAA · DAY 1</div><div class="t">અંબા · દિવસ ૧</div><div class="a">₹</div><div class="qq" id="qm">?</div></div>
+ <div class="st-chips" data-at="28.4" data-stagger=".35" style="top:720px"><span class="st-chip">₹૨૫ લાખ?</span><span class="st-chip on">₹૫૦ લાખ?</span><span class="st-chip">₹૧ કરોડ+?</span></div>
 </div>
 
 </div>
 <script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
-<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
 <script>
-document.querySelectorAll('.la-seats').forEach(g => { const lit = +g.dataset.lit; for (let i = 0; i < 45; i++) {
-  const s = document.createElement('div'); s.className = 'la-seat' + ([22, 31].includes(i) && lit === 2 ? ' on' : lit >= 45 ? ' on' : ''); g.appendChild(s); } });
+// cinema rows (curved, 4 rows); data-fill=1 seats an audience
+document.querySelectorAll('.rows').forEach(R => { const fill = +R.dataset.fill;
+  [9, 10, 11, 12].forEach((n, r) => { const row = document.createElement('div'); row.className = 'row';
+    row.style.top = (r * 118) + 'px'; row.style.transform = `scale(${1 + r * .09})`;
+    for (let i = 0; i < n; i++) { const s = document.createElement('div'); s.className = 'seat'; s.innerHTML = '<b></b><i></i>';
+      if (fill) s.querySelector('b').style.opacity = 1; row.appendChild(s); }
+    R.appendChild(row); }); });
 (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
-  gsap.registerPlugin(DrawSVGPlugin);
-  // camera: hard punch-in reframes on the key words (wide / screen close-up / seats close-up), slow drift between
-  const SCR = '50% 22%', SEAT = '50% 80%', MID = '50% 45%';
-  const beats = {'#h1': [[0, 1, MID], [2.2, 1.32, SCR], [3.4, 1.34, SEAT], [5, 0, 0]],
-                 '#h2': [[5, 1, MID], [7.2, 1.3, SCR], [9.0, 1.06, MID], [10.5, 0, 0]],
-                 '#h3': [[10.5, 1, MID], [12.6, 1.3, SCR], [13.8, 1.32, SEAT], [16, 0, 0]],
-                 '#h4': [[16, 1, MID], [18.2, 1.12, SEAT], [19.4, 1.06, MID], [21.5, 0, 0]],
-                 '#h5': [[21.5, 1, MID], [22.6, 1.3, SCR], [24.6, 1.12, MID], [26, 0, 0]]};
+  // camera: punch-in reframes on the key words, travelling drift between them
+  const SCR = '50% 44%', SEAT = '50% 82%', MID = '50% 50%';
+  const beats = {'#h1': [[0, 1, MID], [2.2, 1.1, SCR], [3.8, 1.18, SCR], [5.0, 1.06, SEAT], [6, 0, 0]],
+                 '#h2': [[6, 1.08, SEAT], [7.8, 1.0, MID], [8.7, 1.08, SEAT], [9.5, 0, 0]],
+                 '#h3': [[9.5, 1, '50% 30%'], [15, 0, 0]],
+                 '#h4': [[15, 1.06, SEAT], [16.2, 1.1, SCR], [18.6, 1.0, MID], [19.8, 1.06, SEAT], [21, 0, 0]],
+                 '#h5': [[21, 1.0, MID], [21.6, 1.18, SCR], [23.2, 1.0, MID], [24.2, 1.18, SCR], [25.6, 1.05, MID], [27, 0, 0]]};
   Object.entries(beats).forEach(([h, b]) => b.slice(0, -1).forEach(([t, s, o], i) => {
-    const d = b[i + 1][0] - t;
-    const dx = (i % 2 ? -1 : 1) * 46;
+    const d = b[i + 1][0] - t, dx = (i % 2 ? -1 : 1) * 40;
     tl.set(h, {scale: s, x: -dx / 2, transformOrigin: o}, t);
-    tl.to(h, {scale: s * 1.11, x: dx / 2, duration: d, ease: 'none'}, t);
+    tl.to(h, {scale: s * 1.08, x: dx / 2, duration: d, ease: 'none'}, t);
   }));
-  // S1 the two lit seats blink on
-  tl.fromTo('#h1 .la-seat.on', {opacity: 0}, {opacity: 1, duration: .2, stagger: .4}, 3.4);
-  // S2 bars, then the stamp
-  tl.fromTo('#b1', {scaleX: 0}, {scaleX: 1, duration: .9, ease: 'power3.out'}, 5.6);
-  tl.fromTo('#b2', {scaleX: 0}, {scaleX: 1, duration: 1.0, ease: 'power3.out'}, 7.2);
-  tl.fromTo('#flop', {scale: 2.2, opacity: 0, rotation: -25}, {scale: 1, opacity: 1, rotation: -8, duration: .3, ease: 'power4.in'}, 9.0);
-  tl.to('#h2 .la-seat.on', {opacity: .25, duration: .6}, 9.3);
-  // S3 the line draws, flat... then the spike; seats fill row by row
-  tl.fromTo('#ln', {drawSVG: '0%'}, {drawSVG: '100%', duration: 2.6, ease: 'power1.in'}, 10.8);
-  tl.to('#seats3 .la-seat', {backgroundColor: '#E8A317', duration: .12, stagger: {each: .045, from: 'end'}}, 12.6);
-  // S5 seats light up from the back as Ambaa appears
-  tl.to('#h5 .la-seat', {backgroundColor: 'rgba(232,163,23,.55)', duration: .1, stagger: {each: .03, from: 'random'}}, 22.4);
-  // S6 ticket drops, the ? wobbles
-  tl.fromTo('#tix', {y: -200, opacity: 0, rotation: -6}, {y: 0, opacity: 1, rotation: -2, duration: .6, ease: 'back.out(1.6)'}, 26.1);
-  tl.fromTo('#qm', {scale: 0}, {scale: 1, duration: .35, ease: 'back.out(3)'}, 26.8);
-  tl.to('#qm', {rotation: 12, duration: .5, yoyo: true, repeat: 5, ease: 'sine.inOut'}, 27.2);
+  // S1: projector flickers on, ?, then ₹2 lakh
+  tl.fromTo('#bm1', {opacity: 0}, {opacity: 1, duration: .15, repeat: 3, yoyo: true}, 0.2);
+  tl.set('#bm1', {opacity: 1}, 1.0);
+  tl.to('#q1', {opacity: 0, duration: .3}, 3.6);
+  tl.fromTo('#n1', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)'}, 3.8);
+  // S2: slow pull back over the empty hall, stamp
+  tl.fromTo('#gone', {scale: 2.4, opacity: 0, rotation: -25}, {scale: 1, opacity: 1, rotation: -8, duration: .3, ease: 'power4.in'}, 7.8);
+  // S3: bubbles hop along the chain
+  [['#w1', 10.2], ['#w2', 11.8], ['#w3', 13.3]].forEach(([b, t]) => tl.fromTo(b, {scale: .3, opacity: 0, transformOrigin: '20% 100%'}, {scale: 1, opacity: 1, duration: .3, ease: 'back.out(2.2)'}, t));
+  // S4: the audience fills from the front row back, camera rises
+  tl.fromTo('#r4 .seat b', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .18, stagger: {each: .03, from: 'random'}}, 15.2);
+  tl.fromTo('#n4', {scale: .5, opacity: 0}, {scale: 1, opacity: 1, duration: .45, ease: 'back.out(2.2)'}, 15.6);
+  // S5: the poster clears, then Ambaa
+  tl.fromTo('#lp', {filter: 'blur(30px) brightness(.5)'}, {filter: 'blur(0px) brightness(1)', duration: 1.1, ease: 'power2.out'}, 21.1);
+  tl.to('#am', {opacity: 1, duration: .6}, 23.2);
+  // S6: ticket drops, ? wobbles
+  tl.fromTo('#tix', {y: -220, opacity: 0, rotation: -6}, {y: 0, opacity: 1, rotation: -2, duration: .6, ease: 'back.out(1.6)'}, 27.1);
+  tl.fromTo('#qm', {scale: 0}, {scale: 1, duration: .35, ease: 'back.out(3)'}, 27.8);
+  tl.to('#qm', {rotation: 12, duration: .5, yoyo: true, repeat: 5, ease: 'sine.inOut'}, 28.2);
 });
 </script>
 <script src="../../toolkit/runtime/brand.js"></script>
 <script src="../../toolkit/runtime/otlo-fx.js"></script>
 <script src="../../toolkit/runtime/otlo.js"></script>
 <script src="../../toolkit/runtime/studio.js"></script>
+<script src="../../toolkit/runtime/otlo-char.js"></script>
 </body></html>

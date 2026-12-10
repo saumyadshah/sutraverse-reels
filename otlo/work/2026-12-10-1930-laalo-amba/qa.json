@@ -6,17 +6,17 @@
   "height": 1920,
   "pix_fmt": "yuv420p",
   "r_frame_rate": "30/1",
-  "bit_rate": "11967993"
+  "bit_rate": "12005799"
  },
- "duration": 37.0,
- "lufs": -14.1,
+ "duration": 42.8,
+ "lufs": -12.3,
  "chars_per_sec": [
-  9.1,
-  8.9,
-  14.2,
-  10.6,
-  10.2,
-  11.4
+  10.7,
+  10.0,
+  8.6,
+  9.7,
+  11.0,
+  15.3
  ],
  "warnings": [],
  "ok": true

@@ -1,56 +1,56 @@
 {
  "starts": [
   0.0,
-  5.31,
-  13.69,
-  17.82,
-  24.15,
-  29.03
+  8.31,
+  13.19,
+  19.97,
+  29.3,
+  36.08
  ],
  "ends": [
-  5.31,
-  13.69,
-  17.82,
-  24.15,
-  29.03,
-  36.96
+  8.31,
+  13.19,
+  19.97,
+  29.3,
+  36.08,
+  42.76
  ],
  "vo": [
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.08/s1.wav",
-   "at": -0.14,
-   "on": 0.2,
-   "off": 5.15
-  },
-  {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.08/s2.wav",
-   "at": 5.19,
-   "on": 0.30000000000000004,
-   "off": 8.200000000000001
-  },
-  {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.08/s3.wav",
-   "at": 13.47,
-   "on": 0.4,
-   "off": 4.05
-  },
-  {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.08/s4.wav",
-   "at": 17.75,
-   "on": 0.25,
-   "off": 6.1000000000000005
-  },
-  {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.08/s5.wav",
-   "at": 23.83,
-   "on": 0.5,
-   "off": 4.9
-  },
-  {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.08/s6.wav",
-   "at": 29.16,
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s1.wav",
+   "at": 0.01,
    "on": 0.05,
-   "off": 5.6000000000000005
+   "off": 8.0
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s2.wav",
+   "at": 8.44,
+   "on": 0.05,
+   "off": 4.45
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s3.wav",
+   "at": 13.32,
+   "on": 0.05,
+   "off": 6.3500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s4.wav",
+   "at": 20.1,
+   "on": 0.05,
+   "off": 8.9
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s5.wav",
+   "at": 29.43,
+   "on": 0.05,
+   "off": 6.3500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s6.wav",
+   "at": 36.21,
+   "on": 0.05,
+   "off": 4.3500000000000005
   }
  ]
 }

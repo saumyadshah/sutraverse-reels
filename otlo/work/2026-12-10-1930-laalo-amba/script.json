@@ -6,7 +6,7 @@
  "music": {
   "track": "otlo-cinema"
  },
- "speed": 1.0,
+ "speed": 1.1,
  "images": [
   {
    "id": "laalo",
@@ -40,7 +40,8 @@
    "en": [
     "But then... whoever saw it told someone.",
     "They told someone else."
-   ]
+   ],
+   "slow_ok": true
   },
   {
    "id": "s4",
@@ -68,7 +69,8 @@
     "So, how much will Ambaa make on day one?",
     "Write your number in the comments!"
    ],
-   "tail": 2.4
+   "tail": 2.2
   }
- ]
+ ],
+ "max_duration": 44
 }
