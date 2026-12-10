@@ -29,6 +29,7 @@ jobs:
       - name: Voice + render
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: |
           while read -r wd mode <&3; do
             [ -z "$wd" ] && continue
@@ -48,6 +49,8 @@ jobs:
               if [ -z "$GEMINI_API_KEY" ]; then echo "NO_KEY (GitHub secret GEMINI_API_KEY missing)" >> "$wd/build.log"; continue; fi
               timeout 600 python3 otlo/toolkit/vo/make_vo.py "$wd/script.json" "$wd/vo" >> "$wd/build.log" 2>&1 || echo "VOICE FAILED OR TIMED OUT" >> "$wd/build.log"
             fi
+            # "<dir> research": free research desk (autocomplete + Google Trends + YouTube Data API if YT_API_KEY is set)
+            if [ "$mode" = "research" ]; then pip install -q pytrends >/dev/null 2>&1 || true; timeout 600 python3 otlo/toolkit/research/yt_research.py "$wd" || true; continue; fi
             # "<dir> assets" in queue.txt: fetch images + voice only (render happens in the session)
             if [ "$mode" = "assets" ]; then echo "ASSETS OK" >> "$wd/build.log"; tail -30 "$wd/build.log"; continue; fi
             if timeout 1200 python3 -u otlo/toolkit/bin/build.py render "$wd" >> "$wd/build.log" 2>&1; then echo "BUILD OK" >> "$wd/build.log"; else echo "BUILD FAILED" >> "$wd/build.log"; fi
