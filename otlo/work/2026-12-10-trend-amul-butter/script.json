@@ -1,0 +1,81 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "subs": "bilingual",
+ "proposal_id": "P1209P-2",
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key numbers and names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "music": {
+  "track": "otlo-explainer"
+ },
+ "speed": 0.95,
+ "max_duration": 44,
+ "images": [
+  {
+   "id": "butter",
+   "source": "commons",
+   "query": "Amul butter",
+   "min_width": 800
+  }
+ ],
+ "thumb": {
+  "gu": "અમૂલ બટર ખૂટ્યું?"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "દુકાનમાં અમૂલ બટર નથી? અમૂલ કહે છે, ક્યાંય અછત નથી.",
+   "en": [
+    "No Amul butter in your shop?",
+    "Amul says there's no shortage anywhere."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અમૂલના એમડી જયેન મહેતાએ કહ્યું, ચાલીસમાંથી બે સ્ટોરમાં માલ ખૂટે, એટલે અછત ન કહેવાય.",
+   "en": [
+    "Amul MD Jayen Mehta said: stock running out",
+    "in 2 of 40 stores doesn't mean a shortage."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "એમના કહેવા મુજબ, કારણ છે અમુક વિસ્તારોમાં સપ્લાયની નાની અડચણ, ને હવે ઉત્પાદન નોર્મલ છે.",
+   "en": [
+    "He says the cause is small supply bottlenecks",
+    "in some areas, and production is normal now."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પણ ખિસ્સાની વાત જુદી છે. એક કિલો ઘી હવે છસો એંશી રૂપિયા, પહેલાં છસો ત્રીસ હતું.",
+   "en": [
+    "But your wallet is another story:",
+    "1 kg of ghee is now ₹680, it was ₹630."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "રાહત એટલી કે હાલ નવો ભાવવધારો નથી. ને દેશના પેક બટર બજારનો લગભગ એંશી ટકા હિસ્સો, આપણા આણંદના અમૂલનો.",
+   "en": [
+    "The relief: no new price hike for now.",
+    "And about 80% of India's packaged butter market",
+    "belongs to our own Anand's Amul."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમારા વિસ્તારમાં અમૂલ બટર મળે છે? કોમેન્ટમાં એક એટલે હા, બે એટલે ના, ને સાથે તમારું શહેર.",
+   "en": [
+    "Is Amul butter in your shop?",
+    "Comment 1 for yes, 2 for no, plus your city."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
