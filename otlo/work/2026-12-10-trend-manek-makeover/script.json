@@ -1,0 +1,65 @@
+{
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "proposal_id": "P1210A-2",
+ "direction": "Riya, bright and breezy city and food host bringing a friend on the otla the good-news follow-up to last week's 'Manek Chowk is shut' story. Hook: a delighted, 'guess what!' reveal on the makeover and a clear, proud 'four crore'. Curious and visual on the tennis-court comparison. Light and listy on the plaza, kiosk and lights, no rushing. A playful, smiling 'and the most useful news?' with a happy beat on the toilets, kind, not mocking. Warm and fond on the 50 stalls and 400 seats coming back. Inviting at the end: an easy 1, 2, 3 choice. Relaxed conversational pace, about ten characters a second, a short natural pause between sentences.",
+ "music": {
+  "track": "otlo-city"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "માણેકચોકનો મેકઓવર! રાતની બજાર માટે ચાર કરોડ.",
+   "en": [
+    "Manek Chowk's makeover!",
+    "₹4 crore for the night market."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "હેરિટેજ કામ, લગભગ દસ ટેનિસ કોર્ટ જેટલી જગ્યામાં.",
+   "en": [
+    "Heritage work across about",
+    "ten tennis courts' worth of space."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "નવો પ્લાઝા, ટુરિઝમ કિઓસ્ક, ને આખી બજારમાં નવી લાઇટ.",
+   "en": [
+    "A new plaza, a tourism kiosk,",
+    "and new lights across the market."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને સૌથી કામના સમાચાર? બંને બાજુ નવાં પબ્લિક ટોઇલેટ!",
+   "en": [
+    "And the most useful news?",
+    "New public toilets on both sides!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "પચાસ સ્ટોલ ને ચારસો બેઠકવાળી બજાર, કામ પછી નવા રૂપમાં ખૂલશે.",
+   "en": [
+    "The market of 50 stalls and 400 seats",
+    "will reopen with a new look after the work."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "નવા માણેકચોકમાં શું જોઈએ? એક બેઠક, બે પાર્કિંગ, ત્રણ સફાઈ!",
+   "en": [
+    "What should the new Manek Chowk have?",
+    "1 seating, 2 parking, 3 cleanliness!"
+   ],
+   "tail": 2.6
+  }
+ ],
+ "thumb": {
+  "gu": "માણેકચોકનો મેકઓવર"
+ }
+}
