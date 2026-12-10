@@ -1,0 +1,106 @@
+{
+ "Achird": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 15.45,
+   "speech_rate_cps": 12.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.4,
+   "pitch_median_hz": 140.0,
+   "pitch_variety_semitones": 3.98
+  }
+ },
+ "Aoede": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 17.65,
+   "speech_rate_cps": 11.3,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.48,
+   "pitch_median_hz": 188.0,
+   "pitch_variety_semitones": 4.25
+  }
+ },
+ "Autonoe": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 18.32,
+   "speech_rate_cps": 11.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 232.0,
+   "pitch_variety_semitones": 4.66
+  }
+ },
+ "Charon": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 16.97,
+   "speech_rate_cps": 12.3,
+   "long_pauses_over_0.6s": 1,
+   "max_pause": 0.64,
+   "pitch_median_hz": 113.0,
+   "pitch_variety_semitones": 6.57
+  }
+ },
+ "Erinome": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 17.68,
+   "speech_rate_cps": 11.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 218.0,
+   "pitch_variety_semitones": 4.4
+  }
+ },
+ "Iapetus": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 18.16,
+   "speech_rate_cps": 11.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.4,
+   "pitch_median_hz": 150.0,
+   "pitch_variety_semitones": 5.49
+  }
+ },
+ "Sadaltager": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 16.72,
+   "speech_rate_cps": 13.0,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.56,
+   "pitch_median_hz": 157.0,
+   "pitch_variety_semitones": 5.78
+  }
+ },
+ "Sulafat": {
+  "ai": {
+   "error": "gemini-3.1-flash: 'candidates' 404"
+  },
+  "acoustics": {
+   "dur": 18.32,
+   "speech_rate_cps": 11.7,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 232.0,
+   "pitch_variety_semitones": 3.92
+  }
+ }
+}
