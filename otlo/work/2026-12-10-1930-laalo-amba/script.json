@@ -1,19 +1,12 @@
 {
- "speakers": {
-  "A": "Aoede",
-  "B": "Charon"
- },
- "voice": "Aoede",
- "single_take": true,
- "persona": true,
+ "voice": "Charon",
+ "takes": "per_line",
  "studio": true,
- "dialogue_mode": "per_host",
  "subs": "bilingual",
  "music": {
   "track": "otlo-cinema"
  },
- "speed": 1.08,
- "direction": "Friday ni Film, told as an excited chat between two film buffs. Riya (A) is bright and playful, asks and teases; Kavan (B) has the numbers and tells them like a thriller, building suspense, a small pause before each big number. Natural Gujarati, how friends talk about films.",
+ "speed": 1.0,
  "images": [
   {
    "id": "laalo",
@@ -24,64 +17,58 @@
  "lines": [
   {
    "id": "s1",
-   "speaker": "A",
-   "voice": "Aoede",
-   "gu": "લાલો યાદ છે? પહેલા દિવસની કમાણી, ફક્ત બે લાખ!",
+   "gu": "ઓક્ટોબર ૨૦૨૫. એક નાની ગુજરાતી ફિલ્મ રિલીઝ થઈ. પહેલા દિવસની કમાણી? ફક્ત બે લાખ રૂપિયા.",
+   "note": "Say this in Gujarati like a young man starting a true story for his friends at night, intriguing and low, a short pause before the question, then a dry, almost sad tone on the small number:",
    "en": [
-    "Remember Laalo?",
-    "Day one: just 2 lakh."
+    "October 2025. A small Gujarati film released.",
+    "Day one earnings? Just 2 lakh rupees."
    ]
   },
   {
    "id": "s2",
-   "speaker": "B",
-   "voice": "Charon",
-   "gu": "બજેટ પચાસ લાખ. પહેલું અઠવાડિયું, ચાલીસ લાખ. બધાને લાગ્યું, ફિલ્મ પૂરી.",
+   "gu": "થિયેટર ખાલી. બધાએ માની લીધું, આ ફિલ્મ તો ગઈ.",
+   "note": "Say this in Gujarati quietly and slowly, a little sad, like describing an empty cinema hall:",
    "en": [
-    "Budget 50 lakh. Week one, 40 lakh.",
-    "Everyone thought it was over."
+    "Empty theatres.",
+    "Everyone assumed the film was finished."
    ]
   },
   {
    "id": "s3",
-   "speaker": "B",
-   "voice": "Charon",
-   "gu": "પછી ચમત્કાર. પાંચમા શનિવારે, એક જ દિવસમાં પાંચ કરોડ!",
+   "gu": "પણ પછી... જેણે જોઈ, એણે બીજાને કહ્યું. બીજાએ ત્રીજાને.",
+   "note": "Say this in Gujarati with growing wonder, starting almost in a whisper and rising, like a secret spreading from person to person:",
    "en": [
-    "Then a miracle. On its fifth Saturday,",
-    "5 crore in a single day!"
+    "But then... whoever saw it told someone.",
+    "They told someone else."
    ]
   },
   {
    "id": "s4",
-   "speaker": "A",
-   "voice": "Aoede",
-   "gu": "ને આખરે? ગુજરાતી સિનેમાની સૌથી મોટી ફિલ્મ, આશરે એકસો વીસ કરોડ!",
+   "gu": "ને પાંચમા શનિવારે, એક જ દિવસમાં પાંચ કરોડ! આખરે બની, ગુજરાતી સિનેમાની સૌથી મોટી ફિલ્મ.",
+   "note": "Say this in Gujarati with real excitement and pride, like announcing an unbelievable result, big energy on 'paanch karod':",
    "en": [
-    "And in the end? Gujarati cinema's",
-    "biggest film ever: about 120 crore!"
+    "On its fifth Saturday, 5 crore in a single day!",
+    "It became Gujarati cinema's biggest film ever."
    ]
   },
   {
    "id": "s5",
-   "speaker": "B",
-   "voice": "Charon",
-   "gu": "હવે એની હિરોઈન રીવા રાછ, કાલે આવે છે અંબામાં.",
+   "gu": "એ ફિલ્મ હતી, લાલો. ને એની હિરોઈન રીવા રાછ, કાલે પાછી આવે છે, અંબામાં.",
+   "note": "Say this in Gujarati warmly, with a smile, like revealing the answer to a riddle and then sharing good news:",
    "en": [
-    "Now its heroine, Reeva Rachh,",
+    "That film was Laalo. And its heroine, Reeva Rachh,",
     "returns tomorrow in Ambaa."
    ]
   },
   {
    "id": "s6",
-   "speaker": "A",
-   "voice": "Aoede",
-   "gu": "તો બોલો, અંબા પહેલા દિવસે કેટલું કમાશે? તમારો આંકડો કોમેન્ટમાં!",
+   "gu": "તો કહો, અંબા પહેલા દિવસે કેટલું કમાશે? તમારો આંકડો કોમેન્ટમાં લખો!",
+   "note": "Say this in Gujarati playfully, like challenging friends to a fun bet, friendly and energetic:",
    "en": [
     "So, how much will Ambaa make on day one?",
-    "Your number in the comments!"
+    "Write your number in the comments!"
    ],
-   "tail": 2.2
+   "tail": 2.4
   }
  ]
 }

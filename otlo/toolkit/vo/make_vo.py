@@ -84,7 +84,7 @@ def single_take(cfg, out, key):
         time.sleep(40)
     print("SINGLE TAKE FAILED"); return False
 
-if cfg.get("single_take") and not all((out / f"{l['id']}.wav").exists() for l in cfg["lines"]):
+if cfg.get("single_take") and cfg.get("takes") != "per_line" and not all((out / f"{l['id']}.wav").exists() for l in cfg["lines"]):
     for l in cfg["lines"]:
         (out / f"{l['id']}.wav").unlink(missing_ok=True)
     if cfg.get("speakers") and cfg.get("dialogue_mode", "per_host") == "per_host":
@@ -106,9 +106,11 @@ for ln in cfg["lines"]:
     for rnd in range(4):                     # rate limits (429) clear within a minute: retry patiently before giving up
       if ok: break
       if rnd: time.sleep(35)
-      for m in MODELS:
+      for m in (cfg.get("line_models") or (["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"] if cfg.get("takes") == "per_line" else MODELS)):
           vname = ln.get("voice") or (cfg.get("speakers") or {}).get(ln.get("speaker")) or cfg["voice"]
-          if cfg.get("persona_per_line"):   # long briefs leaked into a per-line take on 6 Dec; opt-in only
+          if ln.get("note"):              # 10 Dec 2026 (Saumya chose sample A): each line alone, with its own short performance note
+              txt = ln["note"].strip() + "\n\n" + ln["gu"]
+          elif cfg.get("persona_per_line"):   # long briefs leaked into a per-line take on 6 Dec; opt-in only
               CAST = {"Sulafat": "Jhanvi, female host, warm and heartfelt", "Aoede": "Riya, female host, bright and breezy",
                       "Charon": "Kavan, male host, calm and authoritative"}
               brief = pathlib.Path(__file__).with_name("persona.md").read_text().replace("{HOSTS}", f"This line's host: {CAST.get(vname, vname)}.").replace(
@@ -123,7 +125,8 @@ for ln in cfg["lines"]:
                             headers={"x-goog-api-key": key, "Content-Type": "application/json"}, json=body, timeout=180)
           if r.status_code != 200:
               log.append(f"{ln['id']} {m} HTTP {r.status_code}"); continue
-          part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+          try: part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+          except Exception: log.append(f"{ln['id']} {m} no audio"); continue
           raw = base64.b64decode(part["data"]); p = out / f"{ln['id']}.wav"
           if raw[:4] == b"RIFF": p.write_bytes(raw)
           else:

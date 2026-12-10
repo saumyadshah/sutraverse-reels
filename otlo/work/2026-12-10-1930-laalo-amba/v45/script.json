@@ -1,0 +1,87 @@
+{
+ "speakers": {
+  "A": "Aoede",
+  "B": "Charon"
+ },
+ "voice": "Aoede",
+ "single_take": true,
+ "persona": true,
+ "studio": true,
+ "dialogue_mode": "per_host",
+ "subs": "bilingual",
+ "music": {
+  "track": "otlo-cinema"
+ },
+ "speed": 1.08,
+ "direction": "Friday ni Film, told as an excited chat between two film buffs. Riya (A) is bright and playful, asks and teases; Kavan (B) has the numbers and tells them like a thriller, building suspense, a small pause before each big number. Natural Gujarati, how friends talk about films.",
+ "images": [
+  {
+   "id": "laalo",
+   "source": "wiki_poster",
+   "page": "Laalo – Krishna Sada Sahaayate"
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "A",
+   "voice": "Aoede",
+   "gu": "લાલો યાદ છે? પહેલા દિવસની કમાણી, ફક્ત બે લાખ!",
+   "en": [
+    "Remember Laalo?",
+    "Day one: just 2 lakh."
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "B",
+   "voice": "Charon",
+   "gu": "બજેટ પચાસ લાખ. પહેલું અઠવાડિયું, ચાલીસ લાખ. બધાને લાગ્યું, ફિલ્મ પૂરી.",
+   "en": [
+    "Budget 50 lakh. Week one, 40 lakh.",
+    "Everyone thought it was over."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "B",
+   "voice": "Charon",
+   "gu": "પછી ચમત્કાર. પાંચમા શનિવારે, એક જ દિવસમાં પાંચ કરોડ!",
+   "en": [
+    "Then a miracle. On its fifth Saturday,",
+    "5 crore in a single day!"
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "A",
+   "voice": "Aoede",
+   "gu": "ને આખરે? ગુજરાતી સિનેમાની સૌથી મોટી ફિલ્મ, આશરે એકસો વીસ કરોડ!",
+   "en": [
+    "And in the end? Gujarati cinema's",
+    "biggest film ever: about 120 crore!"
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "B",
+   "voice": "Charon",
+   "gu": "હવે એની હિરોઈન રીવા રાછ, કાલે આવે છે અંબામાં.",
+   "en": [
+    "Now its heroine, Reeva Rachh,",
+    "returns tomorrow in Ambaa."
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "A",
+   "voice": "Aoede",
+   "gu": "તો બોલો, અંબા પહેલા દિવસે કેટલું કમાશે? તમારો આંકડો કોમેન્ટમાં!",
+   "en": [
+    "So, how much will Ambaa make on day one?",
+    "Your number in the comments!"
+   ],
+   "tail": 2.2
+  }
+ ]
+}
