@@ -1,0 +1,217 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8">
+<!-- OTLO STUDIO v5 · OTLO Trend P1209P-2 · presenter Sadaltager · locked camera, objects carry the motion.
+ One persistent world told under the voice; scene windows only time the lines. Motif: the butter block. -->
+<link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
+<link rel="stylesheet" href="../../toolkit/runtime/studio.css">
+<style>
+#world{position:absolute;inset:0;z-index:3}
+.wbg{position:absolute;inset:0;background:radial-gradient(90% 55% at 50% 45%,#1E1A16 0,#0E0D12 72%)}
+.kk{position:absolute;left:96px;top:250px;display:flex;gap:16px;align-items:center;font:700 26px 'Fira Sans';letter-spacing:6px;color:#D9CFBD}
+.kk .tg{font:800 32px 'Anek Gujarati';letter-spacing:0;color:#1A1720;background:#E8A317;padding:4px 16px 2px;border-radius:6px}
+.hl{position:absolute;left:90px;right:60px;top:318px;font:800 104px/1.12 'Anek Gujarati';font-stretch:82%;color:#F4EAD7;opacity:0}
+.hl em{font-style:normal;color:#E8A317}
+.hl .ln{display:block;padding:.04em 0 .1em}.hl .ln>span{display:inline-block}
+.ph{position:absolute;left:60px;width:960px;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,18,0) 55%,rgba(14,13,18,.55))}
+.cr{position:absolute;font:500 22px 'Fira Sans';color:#A79F8F;opacity:0;white-space:nowrap}
+.logo{position:absolute;padding:12px;background:#FFF;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.45);opacity:0}
+.logo img{display:block;width:100%}
+.stamp{position:absolute;padding:14px 34px 6px;border:7px solid #C7362B;border-radius:16px;color:#C7362B;background:rgba(244,234,215,.94);
+  font:800 92px/1.05 'Anek Gujarati';transform:rotate(-7deg);opacity:0;box-shadow:0 18px 40px rgba(0,0,0,.45);white-space:nowrap}
+.stamp small{display:block;font:700 26px 'Fira Sans';letter-spacing:3px;color:#7A2418;padding-bottom:6px}
+.quote{position:absolute;left:110px;width:860px;top:640px;padding:46px 54px 40px;border-radius:20px;background:#F4EAD7;color:#1A1720;box-shadow:0 26px 54px rgba(0,0,0,.5);opacity:0}
+.quote .q1{font:700 italic 58px/1.15 'Fraunces',serif;color:#1A1720}
+.quote .q2{margin-top:18px;font:800 56px/1.15 'Anek Gujarati';color:#7A2418}
+.quote .src{margin-top:26px;font:600 24px 'Fira Sans';letter-spacing:3px;color:#8A7A62}
+.quote .qm{position:absolute;right:40px;top:-46px;font:900 170px/1 'Fraunces',serif;color:#E8A317}
+.grid{position:absolute;left:120px;top:650px;width:840px;display:grid;grid-template-columns:repeat(8,1fr);gap:18px 14px}
+.shop{position:relative;height:84px;border-radius:10px 10px 6px 6px;background:#2B2620;opacity:0}
+.shop:before{content:'';position:absolute;left:-4px;right:-4px;top:0;height:22px;border-radius:8px 8px 3px 3px;background:repeating-linear-gradient(90deg,#E8A317 0 16px,#F4EAD7 16px 32px);opacity:.9}
+.shop .fl,.shop .em{position:absolute;left:28px;right:28px;bottom:10px;height:26px;border-radius:5px}
+.shop .fl{background:#F2C14E}.shop .em{border:3px dashed #E0574A;opacity:0}
+.big{position:absolute;left:0;right:0;text-align:center;font:900 132px/1 'Fraunces',serif;color:#E8A317;opacity:0;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.big.gu{font:800 120px/1 'Anek Gujarati'}
+.lbl{position:absolute;left:0;right:0;text-align:center;font:800 40px 'Anek Gujarati';color:#F4EAD7;opacity:0}
+.ttag{position:absolute;padding:8px 20px 4px;border-radius:8px;font:800 38px 'Anek Gujarati';box-shadow:0 8px 18px rgba(0,0,0,.35);opacity:0;z-index:6;white-space:nowrap}
+.dp{position:absolute;left:0;top:600px;width:1080px;height:700px;overflow:hidden;border-radius:0;opacity:0}
+.dp img{position:absolute;left:-7px;top:0;width:1566px;height:700px}
+.dp .giant{position:absolute;left:0;right:0;top:96px;text-align:center;font:800 230px/1 'Anek Gujarati';font-stretch:80%;color:#E8A317;opacity:0;text-shadow:0 8px 30px rgba(0,0,0,.35)}
+.dp .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,18,.35) 0,rgba(14,13,18,0) 30%,rgba(14,13,18,0) 75%,rgba(14,13,18,.8))}
+.tin{position:absolute;left:250px;top:660px;width:330px;height:430px;opacity:0}
+.tin .body{position:absolute;left:0;right:0;top:44px;bottom:0;border-radius:24px;background:linear-gradient(90deg,#9C6A12,#E8B84A 35%,#F6D27A 50%,#D69A2A 70%,#8A5A0E)}
+.tin .lid{position:absolute;left:-8px;right:-8px;top:14px;height:54px;border-radius:14px;background:linear-gradient(90deg,#8A5A0E,#E0AE45 40%,#F3CF78 55%,#B57D1C)}
+.tin .lab{position:absolute;left:0;right:0;top:170px;height:170px;background:#F4EAD7;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tin .lab b{font:800 86px/1 'Anek Gujarati';color:#7A2418}.tin .lab i{font:700 30px 'Fira Sans';font-style:normal;letter-spacing:4px;color:#8A7A62;margin-top:6px}
+.ptg{position:absolute;left:640px;top:760px;width:300px;height:190px;border-radius:16px 16px 16px 16px;background:#F4EAD7;box-shadow:0 18px 40px rgba(0,0,0,.5);transform-origin:50% -60px;opacity:0}
+.ptg:before{content:'';position:absolute;left:24px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:#0E0D12}
+.ptg .p{position:absolute;left:72px;right:10px;top:42px;text-align:center;font:900 92px/1 'Fraunces',serif;color:#1A1720}
+.ptg .u{position:absolute;left:62px;right:10px;bottom:20px;text-align:center;font:700 22px 'Fira Sans';letter-spacing:3px;color:#8A7A62}
+.was{position:absolute;left:640px;top:990px;width:300px;text-align:center;font:800 44px 'Anek Gujarati';color:#A79F8F;opacity:0}
+.brow{position:absolute;left:0;right:0;top:1180px;text-align:center;font:800 42px 'Anek Gujarati';color:#F4EAD7;opacity:0}
+.brow b{color:#E8A317;font-family:'Fraunces',serif;font-weight:900}
+.blocks{position:absolute;left:110px;top:700px;width:860px;display:flex;justify-content:space-between}
+.blk{width:150px;height:108px;border-radius:18px;border:5px solid #F4EAD7;background:transparent;opacity:0;position:relative}
+.blk .f{position:absolute;inset:0;border-radius:12px;background:#E8A317;transform:scaleY(0);transform-origin:50% 100%}
+.shelf{position:absolute;left:150px;top:560px;width:780px;height:170px;opacity:0}
+.shelf .board{position:absolute;left:0;right:0;bottom:0;height:22px;border-radius:6px;background:#6B4A2A}
+.shelf .sb{position:absolute;bottom:22px;width:170px;height:118px;border-radius:16px;background:#F2C14E;box-shadow:inset 0 -14px 0 rgba(0,0,0,.12)}
+.shelf .qq{position:absolute;bottom:22px;width:170px;height:118px;border-radius:16px;border:5px dashed #E8A317;display:flex;align-items:center;justify-content:center;font:900 90px/1 'Fraunces',serif;color:#E8A317}
+</style></head>
+<body class="studio" data-series="news"><div id="stage">
+<!-- scene windows: one per voice line (timing only); the last is the OTLO end card -->
+<div class="scene" data-s="0" data-e="4.36" data-trans="cut"></div>
+<div class="scene" data-s="4.36" data-e="10.64" data-trans="cut"></div>
+<div class="scene" data-s="10.64" data-e="16.82" data-trans="cut"></div>
+<div class="scene" data-s="16.82" data-e="23.5" data-trans="cut"></div>
+<div class="scene" data-s="23.5" data-e="32.58" data-trans="cut"></div>
+<div class="scene st-end" data-s="32.58" data-e="41.16" data-trans="cut" data-ident-at="38.95" data-cue-at="39.25">
+ <div class="st-tex"></div>
+ <div class="st-kick"><span class="tag">તમે</span>YOUR TURN</div>
+ <div class="hl" id="ehl" style="opacity:1"><span class="ln"><span>તમારી દુકાનમાં</span></span><span class="ln"><span><em>અમૂલ બટર</em> છે?</span></span></div>
+ <div class="shelf" id="shelf"><div class="sb" style="left:40px"></div><div class="qq" style="left:305px">?</div><div class="sb" style="left:570px"></div><div class="board"></div></div>
+ <div class="st-chips" data-at="35.42" data-stagger="1.1" style="top:770px"><span class="st-chip on">1 · હા</span><span class="st-chip">2 · ના</span><span class="st-chip">+ તમારું શહેર</span></div>
+</div>
+
+<div id="world"><div class="wbg"></div><div class="st-tex"></div>
+ <div class="kk" id="kick"><span class="tg">સમાચાર</span>OTLO NEWS · AMUL</div>
+ <div class="hl" id="hl1" style="opacity:1"><span class="ln"><span>અમૂલ બટર</span></span><span class="ln"><span><em>ખૂટ્યું?</em></span></span></div>
+ <div class="hl" id="hl2"><span class="ln"><span>જયેન મહેતા,</span></span><span class="ln"><span><em>અમૂલ</em>ના MD</span></span></div>
+ <div class="hl" id="hl3"><span class="ln"><span>સપ્લાયમાં નાની</span></span><span class="ln"><span><em>અડચણ</em></span></span></div>
+ <div class="hl" id="hl4"><span class="ln"><span>હવે ઉત્પાદન</span></span></div>
+ <div class="hl" id="hl5"><span class="ln"><span>પણ <em>ખિસ્સાની</em></span></span><span class="ln"><span>વાત જુદી</span></span></div>
+ <div class="hl" id="hl6"><span class="ln"><span>હાલ નવો</span></span><span class="ln"><span><em>ભાવવધારો નહીં</em></span></span></div>
+ <div class="hl" id="hl7"><span class="ln"><span>પેક બટરનું</span></span><span class="ln"><span><em>બજાર</em></span></span></div>
+ <div class="hl" id="hl8"><span class="ln"><span>આપણા <em>આણંદ</em>નું</span></span><span class="ln"><span>અમૂલ</span></span></div>
+
+ <!-- s1: the butter on a plate of pav bhaji, Amul's answer stamped on it -->
+ <div class="ph" id="p1" style="top:640px;height:700px"><img id="p1i" src="img/butter.jpg" style="object-position:70% 50%"><div class="sh"></div></div>
+ <div class="logo" id="lg1" style="left:770px;top:672px;width:220px"><img src="img/logo_amul.png"></div>
+ <div class="stamp" id="st1" style="left:150px;top:930px"><small>AMUL SAYS</small>અછત નથી</div>
+ <div class="cr" id="cr1" style="left:60px;top:1356px">Photo: Pav bhaji with butter, Mumbai · CC BY-SA 4.0, Wikimedia Commons</div>
+
+ <!-- s2: the quote, then 40 stores with 2 empty -->
+ <div class="quote" id="qt"><div class="qm">”</div><div class="q1">“There is no shortage anywhere.”</div><div class="q2">“ક્યાંય અછત નથી.”</div><div class="src">BUSINESS STANDARD · 8 DEC 2026</div></div>
+ <div class="grid" id="grid"></div>
+ <div class="big gu" id="n40" style="top:1150px">૪૦ માંથી ૨</div>
+ <div class="st-mark" id="mk1" data-shape="ellipse" data-at="9.3" data-col="#C7362B" style="position:absolute;opacity:0"></div>
+
+ <!-- s3: the Amul plant at Anand, the supply trucks; then production 'normal' behind the silos (depth) -->
+ <div class="dp" id="dp"><img src="img/dairy.jpg" id="dpb"><div class="giant" id="giant">નોર્મલ</div><img src="img/dairy_cut.png" id="dpf"><div class="sh"></div></div>
+ <div class="ttag" id="tg3" style="left:690px;top:1000px;background:#C7362B;color:#FFF6E8">સપ્લાય</div>
+ <div class="st-mark" data-shape="ellipse" data-at="12.6" data-col="#E8A317" style="position:absolute;left:820px;top:1060px;width:220px;height:150px"></div>
+ <div class="cr" id="cr3" style="left:60px;top:1322px">Photo: Amul plant, Anand · Notnarayan, CC BY-SA 3.0, Wikimedia Commons</div>
+
+ <!-- s4: a ghee tin and its price tag -->
+ <div class="tin" id="tin"><div class="body"></div><div class="lid"></div><div class="lab"><b>ઘી</b><i>1 KG</i></div></div>
+ <div class="ptg" id="ptag"><div class="p" id="pv">₹630</div><div class="u">1 KG GHEE</div></div>
+ <div class="ttag" id="t50" style="left:820px;top:720px;background:#C7362B;color:#FFF6E8">+₹50</div>
+ <div class="was" id="was">પહેલાં ₹630</div>
+ <div class="st-mark" data-shape="underline" data-at="22.2" data-col="#C7362B" data-w="6" style="position:absolute;left:690px;top:1000px;width:200px;height:44px"></div>
+ <div class="brow" id="brow">બટર 500 g: <b>₹310 → ₹325</b></div>
+ <div class="stamp" id="st5" style="left:560px;top:1010px;font-size:70px;border-color:#E8A317;color:#1A1720"><small style="color:#7A5A12">FOR NOW</small>વધારો નહીં</div>
+
+ <!-- s5: 4 of 5 blocks = about 80%, then Anand on the map -->
+ <div class="blocks" id="blocks"><div class="blk"><div class="f"></div></div><div class="blk"><div class="f"></div></div><div class="blk"><div class="f"></div></div><div class="blk"><div class="f"></div></div><div class="blk"><div class="f"></div></div></div>
+ <div class="big" id="n80" style="top:880px">≈80%</div>
+ <div class="lbl" id="l80" style="top:1030px">ભારતના પેક્ડ બ્રાન્ડેડ બટર બજારમાં</div>
+ <div class="st-map" id="map" data-at="30.4" style="left:140px;top:600px;width:800px;height:740px;opacity:0">
+   <i class="pin" data-ll="22.556,72.951" data-at="30.95" data-label="આણંદ" data-sub="Amul · GCMMF" data-side="r"></i>
+ </div>
+ <div class="logo" id="lg2" style="left:160px;top:1150px;width:200px"><img src="img/logo_amul.png"></div>
+ <div class="cr" id="cr5" style="left:60px;top:1356px">Map: DataMeet (MIT) · Logo used for identification</div>
+</div>
+</div>
+<script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
+<script src="../../toolkit/runtime/vendor/DrawSVGPlugin.min.js"></script>
+<script src="../../toolkit/runtime/vendor/d3-array.min.js"></script>
+<script src="../../toolkit/runtime/vendor/d3-geo.min.js"></script>
+<script src="../../toolkit/runtime/vendor/rough.js"></script>
+<script src="../../toolkit/runtime/geo/gujarat.js"></script>
+<script>
+gsap.registerPlugin(DrawSVGPlugin);
+const grid = document.getElementById('grid'); const shops = [];
+for (let i = 0; i < 40; i++) { const s = document.createElement('div'); s.className = 'shop'; s.innerHTML = '<div class="fl"></div><div class="em"></div>'; grid.appendChild(s); shops.push(s); }
+const OUT = [13, 30];
+// place the s2 marker around the two empty stores once layout is known
+(() => { const a = shops[OUT[0]].getBoundingClientRect(), b = shops[OUT[1]].getBoundingClientRect();
+  const m = document.getElementById('mk1'); const x0 = Math.min(a.left, b.left) - 30, y0 = Math.min(a.top, b.top) - 30;
+  Object.assign(m.style, {left: x0 + 'px', top: y0 + 'px', width: (Math.max(a.right, b.right) - x0 + 30) + 'px', height: (Math.max(a.bottom, b.bottom) - y0 + 30) + 'px'}); })();
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+  const E = 'power3.out', X = 'power2.in';
+  const lines = id => document.querySelectorAll(id + ' .ln>span');
+  const showHL = (id, t) => { tl.set(id, {opacity: 1}, t); tl.fromTo(lines(id), {y: 36, opacity: 0}, {y: 0, opacity: 1, duration: .55, stagger: .1, ease: E}, t); };
+  const hideHL = (id, t) => tl.to(lines(id), {y: -24, opacity: 0, duration: .35, stagger: .05, ease: X}, t);
+  const inn = (el, t, from = {y: 50}) => tl.fromTo(el, Object.assign({opacity: 0}, from), {opacity: 1, x: 0, y: 0, duration: .55, ease: E}, t);
+  const out = (el, t, to = {y: -40}) => tl.to(el, Object.assign({opacity: 0, duration: .4, ease: X}, to), t);
+
+  // s1 (0–4.36): frame 0 = real photo + claim already on screen; one slow push ≤3% on the photo
+  tl.fromTo('#p1i', {scale: 1.0}, {scale: 1.03, duration: 4.3, ease: 'sine.inOut'}, 0);
+  tl.fromTo('#cr1', {opacity: 0}, {opacity: 1, duration: .4}, .4);
+  tl.fromTo('#lg1', {opacity: 0, y: -30}, {opacity: 1, y: 0, duration: .5, ease: E}, 1.97);
+  tl.fromTo('#st1', {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: .45, ease: 'power4.out'}, 3.05);
+
+  // s2 (4.36–10.64): quote card, then 40 stores with 2 empty
+  hideHL('#hl1', 4.3); out(['#p1', '#lg1', '#st1', '#cr1'], 4.3, {y: -40});
+  showHL('#hl2', 4.6);
+  inn('#qt', 4.8, {y: 60});
+  out('#qt', 6.7, {y: -50});
+  tl.fromTo(shops, {opacity: 0, y: 24}, {opacity: 1, y: 0, duration: .45, stagger: {each: .018, from: 'start'}, ease: E}, 6.85);
+  tl.to(OUT.map(i => shops[i].querySelector('.fl')), {opacity: 0, duration: .3, stagger: .15}, 8.0);
+  tl.to(OUT.map(i => shops[i].querySelector('.em')), {opacity: 1, duration: .3, stagger: .15}, 8.05);
+  tl.fromTo(OUT.map(i => shops[i]), {backgroundColor: '#2B2620'}, {backgroundColor: '#4A1E1A', duration: .3, stagger: .15}, 8.0);
+  inn('#n40', 8.3, {y: 40});
+  tl.set('#mk1', {opacity: 1}, 9.25);
+
+  // s3 (10.64–16.82): the plant at Anand; supply trucks; production normal (depth)
+  hideHL('#hl2', 10.5); out(['#grid', '#n40', '#mk1'], 10.5, {y: -40});
+  inn('#dp', 10.85, {y: 60});
+  tl.fromTo('#cr3', {opacity: 0}, {opacity: 1, duration: .4}, 11.2);
+  showHL('#hl3', 11.83);
+  tl.fromTo('#tg3', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .45, ease: E}, 12.4);
+  tl.fromTo('#dpb', {scale: 1}, {scale: 1.03, duration: 5.8, ease: 'sine.inOut', transformOrigin: '50% 60%'}, 10.85);
+  tl.fromTo('#dpf', {scale: 1}, {scale: 1.03, duration: 5.8, ease: 'sine.inOut', transformOrigin: '50% 60%'}, 10.85);
+  hideHL('#hl3', 14.75); out('#tg3', 14.75, {y: -20});
+  tl.to(document.querySelectorAll('.st-mark[data-at="12.6"] svg'), {opacity: 0, duration: .35}, 14.75);
+  showHL('#hl4', 15.05);
+  tl.fromTo('#giant', {opacity: 0, y: 120}, {opacity: 1, y: 0, duration: .7, ease: E}, 15.15);
+
+  // s4 (16.82–23.5): ghee tin and the price tag
+  hideHL('#hl4', 16.7); out(['#dp', '#cr3'], 16.7, {y: -40});
+  showHL('#hl5', 17.0);
+  inn('#tin', 17.3, {y: 80});
+  tl.fromTo('#ptag', {opacity: 0, rotation: -12, y: -30}, {opacity: 1, rotation: 0, y: 0, duration: .6, ease: E}, 19.3);
+  const pv = {v: 630}; tl.to(pv, {v: 680, duration: .7, ease: 'power2.out', onUpdate: () => document.getElementById('pv').textContent = '₹' + Math.round(pv.v)}, 21.0);
+  tl.fromTo('#t50', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .45, ease: E}, 21.6);
+  inn('#was', 22.05, {y: 20});
+  inn('#brow', 22.6, {y: 30});
+
+  // s5 (23.5–32.58): no new hike; about 80%; Anand on the map
+  hideHL('#hl5', 24.55); showHL('#hl6', 24.75);
+  out(['#t50', '#was', '#brow'], 24.55, {y: -20});
+  tl.to(document.querySelectorAll('.st-mark[data-at="22.2"] svg'), {opacity: 0, duration: .3}, 24.55);
+  tl.fromTo('#st5', {opacity: 0, scale: 1.25}, {opacity: 1, scale: 1, duration: .45, ease: 'power4.out'}, 25.3);
+  hideHL('#hl6', 26.6); out(['#tin', '#ptag', '#st5'], 26.6, {y: -50});
+  showHL('#hl7', 26.85);
+  tl.fromTo('.blk', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, stagger: .08, ease: E}, 27.0);
+  tl.to([...document.querySelectorAll('.blk .f')].slice(0, 4), {scaleY: 1, duration: .45, stagger: .14, ease: E}, 29.15);
+  inn('#n80', 29.3, {y: 40}); inn('#l80', 29.55, {y: 30});
+  hideHL('#hl7', 30.3); out(['#blocks', '#n80', '#l80'], 30.2, {y: -40});
+  tl.fromTo('#map', {opacity: 0}, {opacity: 1, duration: .5}, 30.4);
+  showHL('#hl8', 30.55);
+  tl.fromTo('#lg2', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .5, ease: E}, 31.3);
+  tl.fromTo('#cr5', {opacity: 0}, {opacity: 1, duration: .4}, 31.3);
+
+  // the world fades for the end card
+  tl.to('#world', {opacity: 0, duration: .45, ease: X}, 32.4);
+  tl.fromTo(lines('#ehl'), {y: 36, opacity: 0}, {y: 0, opacity: 1, duration: .55, stagger: .1, ease: E}, 32.75);
+  tl.fromTo('#shelf', {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: .6, ease: E}, 33.2);
+});
+</script>
+<script src="../../toolkit/runtime/brand.js"></script>
+<script src="../../toolkit/runtime/otlo-fx.js"></script>
+<script src="../../toolkit/runtime/otlo.js"></script>
+<script src="../../toolkit/runtime/studio.js"></script>
+<script src="../../toolkit/runtime/otlo-map.js"></script>
+<script src="../../toolkit/runtime/otlo-rough.js"></script>
+</body></html>

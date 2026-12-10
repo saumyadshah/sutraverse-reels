@@ -1,0 +1,56 @@
+{
+ "starts": [
+  0.0,
+  4.36,
+  10.64,
+  16.82,
+  23.5,
+  32.58
+ ],
+ "ends": [
+  4.36,
+  10.64,
+  16.82,
+  23.5,
+  32.58,
+  41.16
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-amul-butter/vo/s1.wav",
+   "at": 0.01,
+   "on": 0.05,
+   "off": 4.05
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-amul-butter/vo/s2.wav",
+   "at": 4.19,
+   "on": 0.35000000000000003,
+   "off": 6.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-amul-butter/vo/s3.wav",
+   "at": 10.47,
+   "on": 0.35000000000000003,
+   "off": 6.050000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-amul-butter/vo/s4.wav",
+   "at": 16.95,
+   "on": 0.05,
+   "off": 6.25
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-amul-butter/vo/s5.wav",
+   "at": 23.33,
+   "on": 0.35000000000000003,
+   "off": 8.950000000000001
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-trend-amul-butter/vo/s6.wav",
+   "at": 32.36,
+   "on": 0.4,
+   "off": 6.2
+  }
+ ]
+}

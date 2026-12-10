@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Baloo Bhai 2 ExtraBold,60,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0,0,1,2.8,2,2,90,90,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.70,Sub,,0,0,0,,દુકાનમાં અમૂલ બટર નથી? અમૂલ\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}No Amul butter in your shop?
+Dialogue: 0,0:00:01.73,0:00:04.06,Sub,,0,0,0,,કહે છે, ક્યાંય અછત નથી.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Amul says there's no shortage anywhere.
+Dialogue: 0,0:00:04.54,0:00:07.44,Sub,,0,0,0,,અમૂલના એમડી જયેન મહેતાએ કહ્યું, ચાલીસમાંથી\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Amul MD Jayen Mehta said: stock running out
+Dialogue: 0,0:00:07.47,0:00:10.34,Sub,,0,0,0,,બે સ્ટોરમાં માલ ખૂટે, એટલે અછત ન કહેવાય.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}in 2 of 40 stores doesn't mean a shortage.
+Dialogue: 0,0:00:10.82,0:00:13.82,Sub,,0,0,0,,એમના કહેવા મુજબ, કારણ છે અમુક વિસ્તારોમાં સપ્લાયની\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}He says the cause is small supply bottlenecks
+Dialogue: 0,0:00:13.85,0:00:16.52,Sub,,0,0,0,,નાની અડચણ, ને હવે ઉત્પાદન નોર્મલ છે.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}in some areas, and production is normal now.
+Dialogue: 0,0:00:17.00,0:00:20.26,Sub,,0,0,0,,પણ ખિસ્સાની વાત જુદી છે. એક કિલો ઘી હવે છસો\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}But your wallet is another story:
+Dialogue: 0,0:00:20.29,0:00:23.20,Sub,,0,0,0,,એંશી રૂપિયા, પહેલાં છસો ત્રીસ હતું.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}1 kg of ghee is now ₹680, it was ₹630.
+Dialogue: 0,0:00:23.68,0:00:26.44,Sub,,0,0,0,,રાહત એટલી કે હાલ નવો ભાવવધારો નથી.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}The relief: no new price hike for now.
+Dialogue: 0,0:00:26.47,0:00:29.90,Sub,,0,0,0,,ને દેશના પેક બટર બજારનો લગભગ એંશી\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}And about 80% of India's packaged butter market
+Dialogue: 0,0:00:29.93,0:00:32.28,Sub,,0,0,0,,ટકા હિસ્સો, આપણા આણંદના અમૂલનો.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}belongs to our own Anand's Amul.
+Dialogue: 0,0:00:32.76,0:00:35.63,Sub,,0,0,0,,તમારા વિસ્તારમાં અમૂલ બટર મળે છે? કોમેન્ટમાં\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Is Amul butter in your shop?
+Dialogue: 0,0:00:35.66,0:00:38.56,Sub,,0,0,0,,એક એટલે હા, બે એટલે ના, ને સાથે તમારું શહેર.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Comment 1 for yes, 2 for no, plus your city.

@@ -1,0 +1,29 @@
+{
+ "dir": "otlo/work/2026-12-10-trend-amul-butter",
+ "time": "2026-12-10T17:40+05:30",
+ "caption_file": "otlo/work/2026-12-10-trend-amul-butter/caption.txt",
+ "proposal_id": "P1209P-2 (approved by Saumya in chat, 10 Dec ~16:10 IST)",
+ "title": "OTLO Trend · presenter (Sadaltager): Amul says no butter shortage, ghee ₹630 → ₹680",
+ "quality_bar": {
+  "studio_v5": true,
+  "topic_test": "6/6: pillar 2 (Anand's Amul, daily life) · peg (Amul MD's statement 8 Dec, reports 9 Dec) · named (Amul, Jayen Mehta) · number/conflict (no shortage vs empty shelves; ₹630 → ₹680; ~80%) · real visuals (Commons pav bhaji with butter, Amul plant Anand, Amul logo) · action (comment 1/2 + city)",
+  "frame0": "Pav bhaji with butter photo already pushing in (≤3%), 'અમૂલ બટર ખૂટ્યું?' on screen at t=0; designed cover 'અમૂલ બટર ખૂટ્યું?' + 'અછત નથી' stamp",
+  "treatment": "One persistent world, locked camera, objects carry motion. Scenes: photo + logo + stamp / quote card → 40-store grid with 2 empty + marker / Amul plant with supply-truck marker → depth shot ('નોર્મલ' behind the silos, sky-keyed cutout) / built ghee tin + price tag rolling ₹630→₹680 + strike marker / 5 butter blocks, 4 fill = ≈80% / Gujarat map with Anand pin + logo / end card shelf + 1·2·city chips + ident.",
+  "voice": "Sadaltager single take, gemini-3.1-flash-tts-preview, pauses tightened to 0.35 s, speed 1.0",
+  "music": "otlo-explainer",
+  "qa_warnings": 0,
+  "cutcheck": "clean (412 moments)",
+  "cover_check": "[] (inside 3:4)",
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 41.2,
+  "lufs": -14.4
+ },
+ "facts_checked": "Jayen Mehta (GCMMF MD) to Business Standard 8 Dec: 'There is no shortage anywhere'; 2 of 40 stores remark; localised supply-chain bottlenecks in small pockets; production normal; no further hike planned (BS 8 Dec + IANS via Punjab Kesari/Eastern Mirror 8 Dec). Ghee 1 kg ₹630→₹680, butter 500 g ₹310→₹325 (National Herald 9 Dec + FPJ 9 Dec; BS confirms ghee ~+₹50/kg, butter +₹3–15). ~80% of packaged branded butter (BS + NH/FPJ, industry estimate). No Gujarat shortage reported: not implied.",
+ "review": [
+  "Weakest 1: 41.2 s, above the 25–35 s retention target (inside STUDIO's 30–44). The take ran 40.8 s at natural pace; kept speed 1.0 rather than rushing the numbers. If shorter is wanted, cut s3 to one clause and re-record.",
+  "Weakest 2: the depth cutout is a colour key on the sky; the pale horizon band stays in the foreground layer, so 'નોર્મલ' sits above it. Overlap with the silos is partial, a lighter depth effect than the Manek Chowk build.",
+  "Weakest 3: the butter photo is a Mumbai pav bhaji (credited), used as 'butter on your plate', not as an Amul product shot; no free photo of an Amul pack was found. Ghee tin and store grid are OTLO illustrations, credited as such."
+ ],
+ "status": "AWAITING_SAUMYA (send-first rule: post only after she says 'Post it')"
+}
