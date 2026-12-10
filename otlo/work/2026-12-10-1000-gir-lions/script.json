@@ -8,24 +8,120 @@
   "track": "otlo-explainer"
  },
  "images": [
-  {"id": "lion", "source": "commons", "query": "Asiatic lion marking its territory", "min_width": 1000},
-  {"id": "lion", "source": "commons", "query": "Portrait of an Asiatic lion at Gir National Park", "min_width": 1000},
-  {"id": "amba", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg", "credit": "Official poster, Ambaa (via District)"}
+  {
+   "id": "lion",
+   "source": "commons",
+   "query": "Asiatic lion marking its territory",
+   "min_width": 1000
+  },
+  {
+   "id": "lion",
+   "source": "commons",
+   "query": "Portrait of an Asiatic lion at Gir National Park",
+   "min_width": 1000
+  },
+  {
+   "id": "amba",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg",
+   "credit": "Official poster, Ambaa (via District)"
+  },
+  {
+   "id": "pride",
+   "source": "commons",
+   "query": "Asiatic lions pride Gir",
+   "min_width": 1400
+  },
+  {
+   "id": "pride",
+   "source": "commons",
+   "query": "Asiatic lioness cubs Gir National Park",
+   "min_width": 1400
+  },
+  {
+   "id": "forest",
+   "source": "commons",
+   "query": "Gir forest landscape",
+   "min_width": 1400
+  },
+  {
+   "id": "forest",
+   "source": "commons",
+   "query": "Gir National Park forest",
+   "min_width": 1400
+  },
+  {
+   "id": "barda",
+   "source": "commons",
+   "query": "Barda hills Porbandar",
+   "min_width": 1200
+  },
+  {
+   "id": "barda",
+   "source": "commons",
+   "query": "Barda Wildlife Sanctuary",
+   "min_width": 1000
+  },
+  {
+   "id": "walk",
+   "source": "commons",
+   "query": "Asiatic lion walking",
+   "min_width": 1400
+  }
  ],
  "lines": [
-  {"id": "s1", "gu": "ગીરના અડધાથી વધુ સિંહ, હવે ગીરમાં રહેતા જ નથી!",
-   "en": ["More than half of Gir's lions", "no longer live in Gir!"]},
-  {"id": "s2", "gu": "ગુજરાતમાં હવે આઠસો એકાણું સિંહ. પાંચ વર્ષમાં બત્રીસ ટકા વધારો.",
-   "en": ["Gujarat now has 891 lions,", "up 32 percent in five years."]},
-  {"id": "s3", "gu": "ગીર ને આસપાસ લગભગ ચારસો. બાકીના આશરે પાંચસો, નવ નવા વિસ્તારોમાં.",
-   "en": ["About 400 in and around Gir.", "The other 500 or so, in nine new areas."]},
-  {"id": "s4", "gu": "તો સૌથી વધુ સિંહ કયા જિલ્લામાં? જૂનાગઢ નહીં, અમરેલી!",
-   "en": ["So which district has the most lions?", "Not Junagadh. Amreli!"]},
-  {"id": "s5", "gu": "ને પોરબંદર પાસે બરડા ડુંગરમાં, છેક અઢારસો ઓગણએંસી પછી ફરી સિંહ દેખાયા.",
-   "en": ["And in the Barda hills near Porbandar,", "lions are back for the first time since 1879."]},
-  {"id": "s6", "gu": "તમારા ગામ પાસે ક્યારેય સિંહ જોયો છે? હા કે ના, કોમેન્ટમાં લખો!",
-   "en": ["Ever seen a lion near your village?", "Comment yes or no!"], "tail": 2.6}
+  {
+   "id": "s1",
+   "gu": "ગીરના અડધાથી વધુ સિંહ, હવે ગીરમાં રહેતા જ નથી!",
+   "en": [
+    "More than half of Gir's lions",
+    "no longer live in Gir!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગુજરાતમાં હવે આઠસો એકાણું સિંહ. પાંચ વર્ષમાં બત્રીસ ટકા વધારો.",
+   "en": [
+    "Gujarat now has 891 lions,",
+    "up 32 percent in five years."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ગીર ને આસપાસ લગભગ ચારસો. બાકીના આશરે પાંચસો, નવ નવા વિસ્તારોમાં.",
+   "en": [
+    "About 400 in and around Gir.",
+    "The other 500 or so, in nine new areas."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "તો સૌથી વધુ સિંહ કયા જિલ્લામાં? જૂનાગઢ નહીં, અમરેલી!",
+   "en": [
+    "So which district has the most lions?",
+    "Not Junagadh. Amreli!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને પોરબંદર પાસે બરડા ડુંગરમાં, છેક અઢારસો ઓગણએંસી પછી ફરી સિંહ દેખાયા.",
+   "en": [
+    "And in the Barda hills near Porbandar,",
+    "lions are back for the first time since 1879."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમારા ગામ પાસે ક્યારેય સિંહ જોયો છે? હા કે ના, કોમેન્ટમાં લખો!",
+   "en": [
+    "Ever seen a lion near your village?",
+    "Comment yes or no!"
+   ],
+   "tail": 2.6
+  }
  ],
- "thumb": {"gu": "ગીરના સિંહ, ગીરની બહાર"},
+ "thumb": {
+  "gu": "ગીરના સિંહ, ગીરની બહાર"
+ },
  "speed": 1.08
 }
