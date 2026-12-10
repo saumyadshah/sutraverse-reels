@@ -59,6 +59,6 @@ jobs:
       - name: Commit outputs
         run: |
           git config user.name "Otlo bot"; git config user.email "saumyadshah@users.noreply.github.com"
-          git add -A otlo/work
+          git add -A otlo/work otlo/research
           git diff --cached --quiet || git commit -m "Otlo: build outputs via GitHub Actions"
           git checkout -- otlo/toolkit 2>/dev/null || true; git pull --rebase -X theirs --autostash && git push
