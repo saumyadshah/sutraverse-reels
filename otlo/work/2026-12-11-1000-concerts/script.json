@@ -13,7 +13,7 @@
  "music": {
   "track": "otlo-city"
  },
- "max_duration": 40,
+ "max_duration": 44,
  "images": [
   {
    "id": "nms",
@@ -22,18 +22,24 @@
    "min_width": 1000
   },
   {
-   "id": "gift",
+   "id": "eka",
    "source": "commons",
-   "query": "GIFT City Gandhinagar skyline",
+   "query": "EKA Arena TransStadia Ahmedabad",
    "min_width": 1000
+  },
+  {
+   "id": "crowd",
+   "source": "commons",
+   "query": "concert crowd stage lights India",
+   "min_width": 1200
   }
  ],
  "lines": [
   {
    "id": "s1",
-   "gu": "માર્ચ સુધીમાં અમદાવાદ આસપાસ ત્રણ મોટા કોન્સર્ટ આવી રહ્યા છે. આ રીલ સેવ કરી લો.",
+   "gu": "માર્ચ પહેલાં અમદાવાદમાં ત્રણ મોટા કોન્સર્ટ. આ રીલ સેવ કરી લો.",
    "en": [
-    "Three big concerts around Ahmedabad by March.",
+    "Three big concerts in Ahmedabad before March.",
     "Save this Reel."
    ]
   },
@@ -47,35 +53,44 @@
   },
   {
    "id": "s3",
-   "gu": "સત્તાવીસ ફેબ્રુઆરીએ શ્રેયા ઘોષાલ શંકુસ ફાર્મ પર ગાશે. ટિકિટ બે હજાર રૂપિયાથી શરૂ.",
+   "gu": "પછી ફેબ્રુઆરીનો છેલ્લો વીકએન્ડ: બે રાત, બે મોટા અવાજ.",
    "en": [
-    "On 27 February, Shreya Ghoshal sings at Shankus Farm.",
-    "Tickets from 2,000 rupees."
+    "Then February's last weekend:",
+    "two nights, two big voices."
    ]
   },
   {
    "id": "s4",
-   "gu": "ને સત્તાવીસ માર્ચે, એ. આર. રહેમાન ગિફ્ટ સિટીમાં એની વન્ડરમેન્ટ ટૂર લઈને આવે છે.",
+   "gu": "શનિવાર, સત્તાવીસ ફેબ્રુઆરીએ શ્રેયા ઘોષાલ, શંકુસ ફાર્મ પર.",
    "en": [
-    "And on 27 March, A.R. Rahman brings",
-    "his Wonderment Tour to GIFT City."
+    "Saturday 27 February: Shreya Ghoshal,",
+    "at Shankus Farm."
    ]
   },
   {
    "id": "s5",
-   "gu": "ટિકિટ ક્યાંથી લેવી, એ બધું કેપ્શનમાં છે.",
+   "gu": "ને રવિવાર, અઠ્ઠાવીસ ફેબ્રુઆરીએ સતિન્દર સરતાજ, એકા એરેનામાં.",
    "en": [
-    "Where to book tickets: it's all in the caption."
+    "And Sunday 28 February: Satinder Sartaaj,",
+    "at EKA Arena."
    ]
   },
   {
    "id": "s6",
+   "gu": "ટિકિટ ક્યાંથી લેવી ને ભાવ કેટલા, એ બધું કેપ્શનમાં છે.",
+   "en": [
+    "Where to book and what it costs:",
+    "it's all in the caption."
+   ]
+  },
+  {
+   "id": "s7",
    "gu": "તમે કયા કોન્સર્ટમાં જશો? જેની સાથે જશો, એને ટેગ કરો.",
    "en": [
     "Which concert are you going to?",
     "Tag the one you're going with."
    ],
-   "tail": 2.4
+   "tail": 2.6
   }
  ]
 }
