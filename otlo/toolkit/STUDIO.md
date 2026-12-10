@@ -3,7 +3,8 @@ Saumya rejected the 10 Dec pilot: voice "like a horror/suspense video", "random 
 camera shakes". Nothing is sent to her until it passes this section.
 
 ## v5.1 Voice profile (one presenter, one tone)
-- ONE presenter per Reel, chosen from the audition Saumya approves (`otlo/voicetest/presenter/`). Same voice all Reel.
+- **OTLO presenter = Gemini voice `Sadaltager`** (chosen 10 Dec after a measured audition of 8 voices: `otlo/voicetest/presenter/judge.md`). Google's character for it: Knowledgeable. Medium pitch (~156 Hz, not deep), most pitch variety of the male voices, top AI-listener scores for clarity, pronunciation and consistency, no long pauses. Female alternate only if Saumya asks: `Erinome` (Clear). Rejected: Charon (112 Hz, too deep: the 'horror' voice), Achird (dropped a syllable in 'Porbandar'), Sulafat (flattest). Every Reel uses Sadaltager unless Saumya says otherwise.
+- script.json for a presenter Reel: {"voice": "Sadaltager", "single_take": true, "persona": false, "direction": <the brief below>}
 - Brief (the only performance direction allowed): "A confident, warm professional presenter explaining an interesting
   story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice,
   emphasis only on the key number or name." Recorded as ONE take for the whole script (consistent tone), split at pauses.
