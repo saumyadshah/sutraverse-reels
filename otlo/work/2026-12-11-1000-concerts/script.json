@@ -1,0 +1,81 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key numbers and names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-city"
+ },
+ "max_duration": 40,
+ "images": [
+  {
+   "id": "nms",
+   "source": "commons",
+   "query": "Narendra Modi Stadium Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "gift",
+   "source": "commons",
+   "query": "GIFT City Gandhinagar skyline",
+   "min_width": 1000
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "માર્ચ સુધીમાં અમદાવાદ આસપાસ ત્રણ મોટા કોન્સર્ટ આવી રહ્યા છે. આ રીલ સેવ કરી લો.",
+   "en": [
+    "Three big concerts around Ahmedabad by March.",
+    "Save this Reel."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "નવ જાન્યુઆરીએ અરિજિત સિંહ એની ઇન્ડિયા ટૂર નરેન્દ્ર મોદી સ્ટેડિયમથી શરૂ કરે છે.",
+   "en": [
+    "On 9 January, Arijit Singh opens his India tour",
+    "at Narendra Modi Stadium."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સત્તાવીસ ફેબ્રુઆરીએ શ્રેયા ઘોષાલ શંકુસ ફાર્મ પર ગાશે. ટિકિટ બે હજાર રૂપિયાથી શરૂ.",
+   "en": [
+    "On 27 February, Shreya Ghoshal sings at Shankus Farm.",
+    "Tickets from 2,000 rupees."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને સત્તાવીસ માર્ચે, એ. આર. રહેમાન ગિફ્ટ સિટીમાં એની વન્ડરમેન્ટ ટૂર લઈને આવે છે.",
+   "en": [
+    "And on 27 March, A.R. Rahman brings",
+    "his Wonderment Tour to GIFT City."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ટિકિટ ક્યાંથી લેવી, એ બધું કેપ્શનમાં છે.",
+   "en": [
+    "Where to book tickets: it's all in the caption."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમે કયા કોન્સર્ટમાં જશો? જેની સાથે જશો, એને ટેગ કરો.",
+   "en": [
+    "Which concert are you going to?",
+    "Tag the one you're going with."
+   ],
+   "tail": 2.4
+  }
+ ]
+}
