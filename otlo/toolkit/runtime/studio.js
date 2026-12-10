@@ -23,7 +23,9 @@
   if (stage && !document.getElementById('st-wipe')) stage.insertAdjacentHTML('beforeend', '<div id="st-wipe"><div class="a2"></div><div class="a1"></div><div class="wm">ઓટલો</div></div>');
 
   // 2. tweens
-  (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push((tl) => {
+  // v4.1 sticker tags: <div class="st-tag" data-at>  pop with a slap
+document.querySelectorAll('.st-tag').forEach(t => (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => tl.fromTo(t, {scale: 1.8, opacity: 0}, {scale: 1, opacity: 1, duration: .22, ease: 'back.out(2.4)'}, +t.dataset.at || 0)));
+(window.OTLO_TWEENS = window.OTLO_TWEENS || []).push((tl) => {
     const first = el => { const [s] = sOf(el); return s === +scenes[0].dataset.s; };
     document.querySelectorAll('.st-head').forEach(h => {
       const at = atOf(h), sp = h.querySelectorAll('.ln>span');

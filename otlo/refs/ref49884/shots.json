@@ -1,0 +1,63 @@
+{
+ "facts": {
+  "duration": 87.25,
+  "shots": 8,
+  "avg_shot": 10.91,
+  "cuts_per_10s": 0.9,
+  "first_cut": 24.2,
+  "shortest": 1.77,
+  "longest": 35.17,
+  "visual_changes_per_10s": 11.9,
+  "mean_frame_change": 16.0
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 24.2,
+   "len": 24.2
+  },
+  {
+   "n": 2,
+   "start": 24.2,
+   "end": 59.37,
+   "len": 35.17
+  },
+  {
+   "n": 3,
+   "start": 59.37,
+   "end": 66.4,
+   "len": 7.03
+  },
+  {
+   "n": 4,
+   "start": 66.4,
+   "end": 68.17,
+   "len": 1.77
+  },
+  {
+   "n": 5,
+   "start": 68.17,
+   "end": 70.1,
+   "len": 1.93
+  },
+  {
+   "n": 6,
+   "start": 70.1,
+   "end": 72.1,
+   "len": 2.0
+  },
+  {
+   "n": 7,
+   "start": 72.1,
+   "end": 80.77,
+   "len": 8.67
+  },
+  {
+   "n": 8,
+   "start": 80.77,
+   "end": 87.252042,
+   "len": 6.48
+  }
+ ]
+}

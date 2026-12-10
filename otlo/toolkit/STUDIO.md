@@ -37,6 +37,17 @@ Output research_out.md: YouTube + Google autocomplete (gu/en), Google Trends 90-
 Gujarat, and (with the free YT_API_KEY secret) recent top YouTube videos ranked by outlier score. Use it for every
 trend proposal and weekly plan; cite what it found in the proposal.
 
+## v4.5 From the reference study (10 Dec: AmdaVaat pizza list, Otlo Talks bandhani) — see otlo/refs/
+- **Change rate ≥ 9 visible changes per 10 s** on our own export (`study_ref.py` → visual_changes_per_10s). Refs:
+  9.9 and 11.9. Ours were 3.0 (Gir v4) and 4.6 (kamurta). Below 9 = not ready.
+- **One world, one motif.** Decide the Reel's world (a street, an otlo, a cinema lobby, a kitchen) or its motif (a
+  dot, a kite string, a ticket) before scenes; scenes grow out of it and transitions travel through it.
+- **Sticker tags** (`.st-tag`, red/yellow/cream) land on the object as each key word is spoken, every 1–2 s.
+- **Bilingual subtitles** by default: `"subs": "bilingual"` in script.json (Gujarati Baloo Bhai 2 + small English).
+- **Arc:** hook (emotion or surprise about something the viewer knows) → process/story → a twist people repeat →
+  a practical test or list (utility) → share/save CTA with a reason → ident from the motif.
+- **End:** summary card for saves when the Reel is a list; "next Reel" tease when a series continues.
+
 # OTLO STUDIO v3 (Saumya, 8 Dec 2026): designed scenes, not slides. Applies from 9 Dec 10:00 onwards.
 v3 sits ON TOP of v2 below (identity, voice cast, sound, ready gate all still apply). Reference build:
 `otlo/work/2026-12-09-1000-ambaa-raam-mori` (map, 3D book, medal stamp, sliding timeline, letterbox, bubble).

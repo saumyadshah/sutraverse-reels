@@ -277,9 +277,9 @@ def sfx_events(d, T):
             if at < T['starts'][i] + 0.12 and i > 0: continue
             ev.append(('stamp' if re.search(r'o-(seal|badge-end|logo)\b', cls) else 'paper', max(0.0, at)))
         # OTLO STUDIO v2 elements (data-at): paper for frames/cutouts, stamp for numbers/logos/dates, pop for chips, sting for the ident
-        for cls, tin in re.findall(r'class="([^"]*\bst-(?:frame|cut|logo|date|num|chips|ident)\b[^"]*)"[^>]*data-at="([\d.]+)"', seg):
+        for cls, tin in re.findall(r'class="([^"]*\bst-(?:frame|cut|logo|date|num|chips|ident|tag|mark)\b[^"]*)"[^>]*data-at="([\d.]+)"', seg):
             at = T['starts'][i] + (float(tin)-os_)*k
-            kind = 'sting' if 'st-ident' in cls else 'stamp' if re.search(r'st-(num|logo|date)', cls) else 'pop' if 'st-chips' in cls else 'paper'
+            kind = 'sting' if 'st-ident' in cls else 'stamp' if re.search(r'st-(num|logo|date)', cls) else 'pop' if re.search(r'st-(chips|tag)', cls) else 'paper'
             ev.append((kind, max(0.0, at)))
         if 'st-end' in seg[:0] or re.search(r'class="scene[^"]*\bst-end', m.group(0)):
             ev.append(('sting', T['ends'][i] - 2.0))
@@ -323,6 +323,24 @@ def subs(d, T, S):
         tag = '{\\c&H17A3E8&}' if (S.get('speakers') and ln.get('speaker') == 'B') else ''   # dialogue: host B in haldi
         for x in ch:
             dd = (s1-s0)*len(x)/tot; ev.append([t, t+dd, tag + x.replace('\n', ' ')]); t += dd
+    if S.get('subs') == 'bilingual':
+        # Studio v4: Gujarati line on top (Baloo Bhai 2 ExtraBold), English underneath, small. Chunks follow the
+        # script's own 'en' chunks; the Gujarati words are split into the same number of groups (or 'gu_subs').
+        ev = []
+        for c, ln in zip(T['vo'], S['lines']):
+            s0 = c['at']+c['on']; s1 = c['at']+c['off']; en = ln.get('en') or ['']
+            gu = ln.get('gu_subs')
+            if not gu:
+                w = ln['gu'].split(); n = len(en); gu = []; tot = sum(len(x) for x in w) or 1; acc, cur = 0, []
+                for x in w:
+                    cur.append(x); acc += len(x)
+                    if len(gu) < n-1 and acc >= tot*(len(gu)+1)/n: gu.append(' '.join(cur)); cur = []
+                gu.append(' '.join(cur)); gu += [''] * (n-len(gu))
+            col = '{\\c&H17A3E8&}' if (S.get('speakers') and ln.get('speaker') == 'B') else ''
+            tot = sum(max(len(a), len(b)) for a, b in zip(gu, en)) or 1; t = s0
+            for g, e in zip(gu, en):
+                dd = (s1-s0)*max(len(g), len(e))/tot
+                ev.append([t, t+dd, f"{col}{g}\\N{{\\fnFira Sans SemiBold\\fs30\\c&HC2CFD9&}}{e}"]); t += dd
     for a, b in zip(ev, ev[1:]): a[1] = min(a[1], b[0]-.03)
     hdr = """[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -331,6 +349,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\
     if is_slideshow(d): hdr = hdr.replace(",2,90,170,450,1", ",2,90,170,440,1")
     if S.get('studio'): hdr = hdr.replace("Style: Sub,Fira Sans SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H004A2A1B,&H004A2A1B,0,0,0,0,100,100,0,0,3,18,0,2,90,170,450,1",
                                           "Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1")
+    if S.get('subs') == 'bilingual':
+        hdr = hdr.replace(hdr[hdr.index('Style: Sub,'):hdr.index('\n', hdr.index('Style: Sub,'))],
+                          "Style: Sub,Baloo Bhai 2 ExtraBold,54,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0,0,1,2.8,2,2,90,90,430,1")
     (d/'subs.ass').write_text(hdr+"\n".join(f"Dialogue: 0,{f(a)},{f(b)},Sub,,0,0,0,,{x}" for a, b, x in ev)+"\n")
 
 THUMB_LEAD = 1/30  # the designed thumbnail is the very first frame only (Instagram's API cover = first frame); the hook starts on frame 2

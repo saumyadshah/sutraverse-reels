@@ -45,10 +45,21 @@ lens = [s['len'] for s in shots]
 facts = {'duration': round(dur, 2), 'shots': len(shots), 'avg_shot': round(sum(lens) / len(lens), 2),
          'cuts_per_10s': round(len(shots) / dur * 10, 1), 'first_cut': shots[1]['start'] if len(shots) > 1 else None,
          'shortest': min(lens), 'longest': max(lens)}
+
+# change rate: many pro reels never hard-cut; they move a camera through one world and add a label every second.
+# Count seconds whose frame differs visibly from the previous second (mean abs diff on 64x114 greys).
+import tempfile, glob
+tmp = tempfile.mkdtemp(); sh(f'ffmpeg -v error -i "{vid}" -vf "fps=2,scale=64:114,format=gray" "{tmp}/%04d.png"')
+fr = sorted(glob.glob(tmp + '/*.png')); diffs = []
+for a, b in zip(fr, fr[1:]):
+    A, B = Image.open(a).getdata(), Image.open(b).getdata(); diffs.append(sum(abs(x - y) for x, y in zip(A, B)) / len(A))
+changes = sum(1 for d in diffs if d > 6.0)
+facts['visual_changes_per_10s'] = round(changes / dur * 10, 1)
+facts['mean_frame_change'] = round(sum(diffs) / max(len(diffs), 1), 2)
 json.dump({'facts': facts, 'shots': shots}, open(out + '/shots.json', 'w'), indent=1)
 json.dump(loud, open(out + '/audio.json', 'w'))
 md = f"""# Reference study: {os.path.basename(vid)}
-Measured: {facts['duration']} s · {facts['shots']} shots · average shot {facts['avg_shot']} s · {facts['cuts_per_10s']} cuts per 10 s ·
+Measured: {facts['duration']} s · {facts['visual_changes_per_10s']} visible changes per 10 s (half-second steps) · {facts['shots']} shots · average shot {facts['avg_shot']} s · {facts['cuts_per_10s']} cuts per 10 s ·
 first cut at {facts['first_cut']} s · shortest {facts['shortest']} s · longest {facts['longest']} s. Contact sheet: contact.jpg.
 
 Write each section from the frames + a full watch (never from memory):

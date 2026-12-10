@@ -125,3 +125,8 @@ body.studio .scene{top:0;height:1920px;padding:0;background:var(--ink);overflow:
 .st-backdrop:after{content:'';position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 50%,rgba(14,13,18,.1),rgba(14,13,18,.85))}
 .st-giant{position:absolute;left:0;right:0;text-align:center;font:900 420px/0.9 'Fraunces',serif;color:var(--accent);letter-spacing:-12px}
 .st-char{position:absolute;z-index:7}
+
+/* ===== v4.1 (10 Dec): sticker tags, after the reference study (a label lands on every key word) ===== */
+.st-tag{position:absolute;z-index:11;padding:8px 20px 4px;border-radius:8px;background:#C7362B;color:#FFF6E8;font:800 38px/1.15 'Anek Gujarati';font-stretch:88%;box-shadow:0 8px 18px rgba(0,0,0,.35);white-space:nowrap;transform:rotate(-4deg)}
+.st-tag.y{background:var(--accent,#E8A317);color:#1A1720}.st-tag.c{background:#F4EAD7;color:#7A2418}.st-tag.r{transform:rotate(3deg)}
+.st-tag small{display:block;font:700 18px 'Fira Sans';letter-spacing:3px;opacity:.85}

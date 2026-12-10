@@ -1,0 +1,39 @@
+{
+ "facts": {
+  "duration": 54.31,
+  "shots": 4,
+  "avg_shot": 13.58,
+  "cuts_per_10s": 0.7,
+  "first_cut": 14.67,
+  "shortest": 2.63,
+  "longest": 20.6,
+  "visual_changes_per_10s": 9.9,
+  "mean_frame_change": 12.05
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 14.67,
+   "len": 14.67
+  },
+  {
+   "n": 2,
+   "start": 14.67,
+   "end": 17.3,
+   "len": 2.63
+  },
+  {
+   "n": 3,
+   "start": 17.3,
+   "end": 37.9,
+   "len": 20.6
+  },
+  {
+   "n": 4,
+   "start": 37.9,
+   "end": 54.310068,
+   "len": 16.41
+  }
+ ]
+}
