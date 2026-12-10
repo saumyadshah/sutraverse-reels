@@ -1,10 +1,10 @@
 /* OTLO STUDIO v2 (6 Dec 2026): the house look for every OTLO Reel. Use with <body class="studio" data-series="…">.
    Idea: "ઓટલો: the stage where Gujarat talks." One ink-black stage, ivory type, one accent colour per series, the
    signature OTLA STEP (a two-tier haldi bar) under headlines, in lower thirds and as the scene transition.
-   Type: Anek Gujarati condensed for headlines, Noto Serif Gujarati for emotional/editorial lines, Fraunces for numbers,
+   Type: Anek Gujarati condensed for headlines, (10 Dec 2026, Saumya) Gujarati text uses ONLY Anek Gujarati or Baloo Bhai 2; the old decorative/serif face names are aliased to Anek, Fraunces for numbers,
    Fira Sans tracked caps for labels. Read otlo/toolkit/STUDIO.md before building. */
-@font-face{font-family:'Noto Serif Gujarati';src:url('../node_modules/@fontsource/noto-serif-gujarati/files/noto-serif-gujarati-gujarati-700-normal.woff2') format('woff2');font-weight:700}
-@font-face{font-family:'Noto Serif Gujarati';src:url('../node_modules/@fontsource/noto-serif-gujarati/files/noto-serif-gujarati-gujarati-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Noto Serif Gujarati';src:url('../node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2') format('woff2');font-weight:100 900;}
+@font-face{font-family:'Noto Serif Gujarati';src:url('../node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2') format('woff2');font-weight:100 900;}
 @font-face{font-family:'Fraunces';src:url('../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2') format('woff2');font-weight:100 900}
 
 body.studio{--ink:#0E0D12;--ink2:#17151C;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--peacock:#1F8A8A;--accent:var(--haldi)}
@@ -92,10 +92,10 @@ body.studio .scene{top:0;height:1920px;padding:0;background:var(--ink);overflow:
 .st-host small{font:600 18px 'Fira Sans',sans-serif;letter-spacing:3px;color:var(--mute);margin-left:4px}
 
 /* ===== OTLO STUDIO v3 (8 Dec 2026): display faces, maps, marker annotations, layered depth ===== */
-@font-face{font-family:'Shrikhand';src:url('fonts/shrikhand-gujarati-400-normal.woff2') format('woff2');unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC;}
-@font-face{font-family:'Farsan';src:url('fonts/farsan-gujarati-400-normal.woff2') format('woff2');unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC;}
-@font-face{font-family:'Rasa Guj';src:url('fonts/rasa-gujarati-400-normal.woff2') format('woff2');font-weight:400;}
-@font-face{font-family:'Rasa Guj';src:url('fonts/rasa-gujarati-700-normal.woff2') format('woff2');font-weight:700;}
+@font-face{font-family:'Shrikhand';src:url('../node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2') format('woff2');unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC;}
+@font-face{font-family:'Farsan';src:url('../node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2') format('woff2');unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC;}
+@font-face{font-family:'Rasa Guj';src:url('../node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2') format('woff2');font-weight:100 900;}
+@font-face{font-family:'Rasa Guj';src:url('../node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2') format('woff2');font-weight:100 900;}
 @font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo-bhai-2-gujarati-800-normal.woff2') format('woff2');font-weight:800;}
 .st-map{position:absolute;z-index:5}
 .st-map>.zoom,.st-map>.pin,.st-map>.route{display:none}

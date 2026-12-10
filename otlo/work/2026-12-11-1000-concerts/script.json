@@ -22,16 +22,22 @@
    "min_width": 1000
   },
   {
-   "id": "eka",
+   "id": "arijit",
    "source": "commons",
-   "query": "EKA Arena TransStadia Ahmedabad",
-   "min_width": 1000
+   "query": "Arijit Singh singer",
+   "min_width": 700
   },
   {
-   "id": "crowd",
+   "id": "shreya",
    "source": "commons",
-   "query": "concert crowd stage lights India",
-   "min_width": 1200
+   "query": "Shreya Ghoshal singer",
+   "min_width": 700
+  },
+  {
+   "id": "sartaaj",
+   "source": "commons",
+   "query": "Satinder Sartaaj",
+   "min_width": 600
   }
  ],
  "lines": [

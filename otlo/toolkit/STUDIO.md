@@ -30,6 +30,16 @@ camera shakes". Nothing is sent to her until it passes this section.
 - No overshoot (back.out) on anything inside a clipping box. Faded-out text goes to opacity 0, never a ghost behind other text.
 - `bin/cutcheck.py` scans every 0.1 s for clipped or off-stage text: must print nothing.
 
+## v5.2c Typography and people (Saumya, 10 Dec 23:14)
+- **Gujarati fonts: ONLY Anek Gujarati (headlines, labels) and Baloo Bhai 2 (subtitles, big display words).** Shrikhand,
+  Farsan, Mogra, Rasa and Noto Serif Gujarati are discontinued: their files are deleted and the names now alias to Anek,
+  so old reel.html files cannot load them. Do not add any other Gujarati face. Latin: Fira Sans for labels, Fraunces only
+  for numerals.
+- **Show the people the story is about.** A Reel about named artists, actors or public figures shows their real faces:
+  licensed photos (Wikimedia Commons CC-BY/CC-BY-SA with credit, cut out with `bin/cutout.py`) or official artwork/tour
+  posters used for news with credit. A Reel about people with no faces on screen is not appealing; never ship one.
+  Saumya stopped the 11 Dec concerts Reel for this.
+
 ## v5.3 Review before Saumya sees anything
 Watch the full export twice (once muted). Reject if: any camera move without a reason, any element popping in
 without easing, any tone shift in the voice, any pause that feels dramatic, any cut-off text, any frame held < 0.8 s
