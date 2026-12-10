@@ -1,12 +1,1 @@
-take 0 gemini-2.5-pro-preview-tts 429
-take 0 gemini-3.1-flash-tts-preview 503
-take 0 gemini-2.5-flash-preview-tts 200
-SINGLE TAKE OK gemini-2.5-flash-preview-tts 28.9 s, cuts [4.7, 8.76, 13.61, 18.23, 23.56]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
 ASSETS OK
