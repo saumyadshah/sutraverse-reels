@@ -1,3 +1,4 @@
+> **10 Dec 2026: OTLO STUDIO v4 is mandatory** (visual beat every 1.5–3 s, full-frame, one depth shot, characters, research desk). Read `otlo/toolkit/STUDIO.md` §v4 first.
 > **8 Dec 2026: OTLO STUDIO v3 is mandatory for every Reel from 9 Dec 10:00.** Read `otlo/toolkit/STUDIO.md` §v3 first (scene plan, scene-type library, variety rule, maps/timelines/objects, gate additions).
 
 # Otlo runbook: one post per run

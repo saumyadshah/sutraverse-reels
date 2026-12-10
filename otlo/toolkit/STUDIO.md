@@ -1,3 +1,42 @@
+# OTLO STUDIO v4 (Saumya, 10 Dec 2026): media-company production. Applies to every Reel from 10 Dec.
+v4 sits on top of v3 and v2 below. Reference build: `otlo/work/2026-12-10-1000-gir-lions` (rebuilt in v4).
+Samples: `otlo/work/_samples/v4-characters` (character kit), `_samples/v3-map-test` (maps).
+
+## v4.1 What was wrong with v3 output (measured, 10 Dec)
+- `bin/study_ref.py` on our own Gir Reel: 4 visual cuts in 34 s (one per 8.5 s). Professionally edited explainers
+  change the picture every 1.5–3 s. Our scenes animated inside one frame for 5–6 s = "slides".
+- Most scenes used only the top 40% of the frame; the rest was empty texture. One photo per Reel.
+
+## v4.2 Rules (all mandatory; the ready gate checks them)
+1. **Visual beat every 1.5–3 s.** Each voice line is 2–3 BEATS, not one scene: a camera cut, a reframe (punch-in
+   1.25×), a new layer arriving, a map camera move, a photo swap. `study_ref.py` on our own export must show
+   ≥ 8 cuts per 30 s (use `data-trans="cut"` sub-scenes or in-scene reframes).
+2. **Full frame.** The hero element sits in the middle band (y 560–1400). Nothing important only in the top third.
+   Backgrounds are never empty: `.st-backdrop` (dimmed, blurred photo), illustration, or a texture WITH a subject.
+3. **Depth.** At least one depth shot per Reel: `.st-depth` with `bin/cutout.py` (subject cut out of the photo;
+   headline or giant word BETWEEN background and subject; layers move at different speeds). Check the cutout edge
+   by eye; if the source photo crops the subject (flat edge), mask it (`mask-image` radial) or don't use it.
+4. **Purpose-built visuals by topic** (v3 table) plus now: **characters** (`runtime/otlo-char.js`: dada, ba, yuvak,
+   yuvati, baal; talk/wave/point/think/shrug) for everyday-life, comedy, family and explainer dialogue Reels;
+   characters never stand in for real named people.
+5. **Sound follows picture:** every beat change has a cue (whoosh on cuts, stamp on numbers, paper on frames,
+   pop on chips); music ducks under voice, swells on the payoff.
+6. **One display face per Reel, one accent colour, OTLO kick + step + ident unchanged** (brand stays constant;
+   the treatment changes by topic).
+
+## v4.3 Reference videos (Saumya uploads them)
+`python3 otlo/toolkit/bin/study_ref.py <video> otlo/refs/<name>/` → shots.json, contact.jpg, per-shot frames,
+loudness curve, STUDY.md template. Then WATCH it fully and write all 10 sections of STUDY.md (hook, scene
+construction, animation, transitions, typography, colour, sound, arc, why it works, OTLO translation). Add each
+adopted technique to `otlo/refs/TECHNIQUES.md` with the runtime component that builds it. Never reuse their assets,
+music, characters, layouts or wording: principles only.
+
+## v4.4 Research desk (free; replaces paid vidIQ lookups)
+Queue `otlo/research/<date>-<topic> research` with research.json {"seeds": [...], "geo": "IN-GJ", "days": 30}.
+Output research_out.md: YouTube + Google autocomplete (gu/en), Google Trends 90-day interest + rising queries in
+Gujarat, and (with the free YT_API_KEY secret) recent top YouTube videos ranked by outlier score. Use it for every
+trend proposal and weekly plan; cite what it found in the proposal.
+
 # OTLO STUDIO v3 (Saumya, 8 Dec 2026): designed scenes, not slides. Applies from 9 Dec 10:00 onwards.
 v3 sits ON TOP of v2 below (identity, voice cast, sound, ready gate all still apply). Reference build:
 `otlo/work/2026-12-09-1000-ambaa-raam-mori` (map, 3D book, medal stamp, sliding timeline, letterbox, bubble).
