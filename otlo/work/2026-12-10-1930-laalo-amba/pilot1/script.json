@@ -1,0 +1,76 @@
+{
+ "voice": "Charon",
+ "takes": "per_line",
+ "studio": true,
+ "subs": "bilingual",
+ "music": {
+  "track": "otlo-cinema"
+ },
+ "speed": 1.1,
+ "images": [
+  {
+   "id": "laalo",
+   "source": "wiki_poster",
+   "page": "Laalo – Krishna Sada Sahaayate"
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ઓક્ટોબર ૨૦૨૫. એક નાની ગુજરાતી ફિલ્મ રિલીઝ થઈ. પહેલા દિવસની કમાણી? ફક્ત બે લાખ રૂપિયા.",
+   "note": "Say this in Gujarati like a young man starting a true story for his friends at night, intriguing and low, a short pause before the question, then a dry, almost sad tone on the small number:",
+   "en": [
+    "October 2025. A small Gujarati film released.",
+    "Day one earnings? Just 2 lakh rupees."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "થિયેટર ખાલી. બધાએ માની લીધું, આ ફિલ્મ તો ગઈ.",
+   "note": "Say this in Gujarati quietly and slowly, a little sad, like describing an empty cinema hall:",
+   "en": [
+    "Empty theatres.",
+    "Everyone assumed the film was finished."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "પણ પછી... જેણે જોઈ, એણે બીજાને કહ્યું. બીજાએ ત્રીજાને.",
+   "note": "Say this in Gujarati with growing wonder, starting almost in a whisper and rising, like a secret spreading from person to person:",
+   "en": [
+    "But then... whoever saw it told someone.",
+    "They told someone else."
+   ],
+   "slow_ok": true
+  },
+  {
+   "id": "s4",
+   "gu": "ને પાંચમા શનિવારે, એક જ દિવસમાં પાંચ કરોડ! આખરે બની, ગુજરાતી સિનેમાની સૌથી મોટી ફિલ્મ.",
+   "note": "Say this in Gujarati with real excitement and pride, like announcing an unbelievable result, big energy on 'paanch karod':",
+   "en": [
+    "On its fifth Saturday, 5 crore in a single day!",
+    "It became Gujarati cinema's biggest film ever."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "એ ફિલ્મ હતી, લાલો. ને એની હિરોઈન રીવા રાછ, કાલે પાછી આવે છે, અંબામાં.",
+   "note": "Say this in Gujarati warmly, with a smile, like revealing the answer to a riddle and then sharing good news:",
+   "en": [
+    "That film was Laalo. And its heroine, Reeva Rachh,",
+    "returns tomorrow in Ambaa."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તો કહો, અંબા પહેલા દિવસે કેટલું કમાશે? તમારો આંકડો કોમેન્ટમાં લખો!",
+   "note": "Say this in Gujarati playfully, like challenging friends to a fun bet, friendly and energetic:",
+   "en": [
+    "So, how much will Ambaa make on day one?",
+    "Write your number in the comments!"
+   ],
+   "tail": 2.2
+  }
+ ],
+ "max_duration": 44
+}

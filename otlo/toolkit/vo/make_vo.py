@@ -28,6 +28,8 @@ def single_take(cfg, out, key):
         scene = "The host is telling friends something she or he just found out and can't wait to share."
     # performed from a director's brief (persona.md + this Reel's direction), in Google's recommended
     # audio-profile / scene / director's-notes / transcript structure. Before 6 Dec, single takes got no direction.
+    if not cfg.get("persona", True) and cfg.get("direction"):   # v5 presenter: the plain brief, no persona file
+        text = cfg["direction"].strip() + "\n\n" + text
     if cfg.get("persona", True):
         brief = (pathlib.Path(__file__).with_name("persona.md").read_text().replace("{HOSTS}", hosts).replace("{SCENE}", scene) + "\n" +
                  ("## THIS EPISODE\n" + cfg["direction"] + "\n" if cfg.get("direction") else ""))
