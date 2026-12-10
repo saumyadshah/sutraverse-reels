@@ -23,5 +23,7 @@
   "Weakest 1: no official AMC render exists, so the 'what's coming' scenes are OTLO illustrations (site plan, icons, schematic), each labelled 'diagram: OTLO / not to scale'. Only two real photos (both CC0) are reused across scenes with different crops.",
   "Weakest 2: the v4 cut detector reads 5 shots, not 8. I added contrast between beats (ivory vs dark cards, bright vs dim backdrops, punch-ins) over two rebuilds; the count did not move, so the measurement is recorded here rather than hidden.",
   "Weakest 3: the hook's depth layer uses a hand-traced mask of the stall's sign board (rembg found no subject in these crowded night photos); the stall name is incidental and not mentioned. The giant word was resized so it is never cut off after the punch-in."
- ]
+ ],
+ "container": "17897221029478630",
+ "uploadId": "6269eb33-5f7c-4845-abe1-82afd0b04015"
 }
