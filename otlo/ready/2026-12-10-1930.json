@@ -1,0 +1,41 @@
+{
+ "dir": "otlo/work/2026-12-10-1930-laalo-amba",
+ "time": "2026-12-10T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-10-1930-laalo-amba/caption.txt",
+ "title": "Friday ni Film: Laalo's ₹2 lakh day one → guess Ambaa's (STUDIO v5)",
+ "built_by": "chat session 10 Dec, STUDIO v5 rebuild; approved by Saumya 13:12 IST ('Post it')",
+ "replaces": "none (calendar row 53, package #8)",
+ "tags": [
+  "@reeva.rachh",
+  "@vijaygiribava",
+  "@neemtree_entertainment",
+  "@vijaygirifilmos"
+ ],
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "official Laalo and Ambaa posters (credited) inside an OTLO-built illustrated cinema hall; no AI images",
+  "voice": true,
+  "qa": true
+ },
+ "quality_bar": {
+  "studio_v5": true,
+  "voice": "Sadaltager single take, plain presenter brief, persona off, pauses <=0.35 s",
+  "music": "otlo-cinema",
+  "subs": "bilingual (Gujarati Baloo Bhai 2 + small English)",
+  "qa_warnings": 0,
+  "cutcheck": "400 moments clean",
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 40.7,
+  "lufs": -14.3,
+  "treatment": "Locked camera; persistent world layer: headlines, poster-to-screen morph, kinetic number roll-overs, seats filling gold, chat bubbles with drawn links, Laalo unblur then Ambaa slide-in, ticket end card."
+ },
+ "review": [
+  "Weakest 1: change rate 2.2/10 s (diagnostic only; motion is object-led by design).",
+  "Weakest 2: posters are small official images.",
+  "Weakest 3: 40.7 s, near the top of our range."
+ ],
+ "approved": "Saumya, 2026-12-10 13:12 IST"
+}
