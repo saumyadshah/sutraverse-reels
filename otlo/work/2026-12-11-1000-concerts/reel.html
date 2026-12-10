@@ -1,5 +1,5 @@
 <!doctype html><html lang="gu"><head><meta charset="utf-8">
-<!-- OTLO STUDIO v5 (+5.2c: Anek/Baloo only, real faces) · Amdavad ma Aa Weekend · presenter Sadaltager
+<!-- OTLO STUDIO v5 (+5.2c: Anek/Baloo only, real faces in portrait frames) · Amdavad ma Aa Weekend · presenter Sadaltager
  One persistent world: three artist portraits on a concert stage over a season timeline. Locked camera; portraits carry the motion. -->
 <link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
 <link rel="stylesheet" href="../../toolkit/runtime/studio.css">
@@ -21,8 +21,8 @@
 .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.9)}
 .panel.glow{background:radial-gradient(70% 80% at 50% 60%,#7A2418 0,#2A1430 70%)}
 .date{position:absolute;left:0;right:0;top:600px;text-align:center;font:800 230px/1 'Baloo Bhai 2';color:transparent;-webkit-text-stroke:4px rgba(244,234,215,.55);opacity:0}
-.hero{position:absolute;left:50%;top:560px;height:640px;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 24px 40px rgba(0,0,0,.6))}
-.hero img{height:100%;display:block}
+.hero{position:absolute;left:290px;top:600px;width:500px;height:620px;border-radius:18px;overflow:hidden;border:6px solid #E8A317;opacity:0;box-shadow:0 28px 50px rgba(0,0,0,.6);z-index:4}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ttag{position:absolute;padding:8px 22px 4px;border-radius:8px;font:800 42px 'Anek Gujarati';box-shadow:0 8px 18px rgba(0,0,0,.35);opacity:0;z-index:6}
 /* timeline */
 svg.tlsvg{position:absolute;inset:0;overflow:visible}
@@ -68,9 +68,9 @@ svg.tlsvg .wk{fill:rgba(232,163,23,.25);stroke:#E8A317;stroke-width:3}
  <div class="panel" id="pn1"><img src="img/nms.jpg"></div>
  <div class="panel glow" id="pn2"></div>
  <div class="date" id="dt1">૯ જાન્યુ.</div><div class="date" id="dt2">૨૭ ફેબ્રુ.</div><div class="date" id="dt3">૨૮ ફેબ્રુ.</div>
- <div class="hero" id="h1"><img src="img/arijit_cut.png"></div>
- <div class="hero" id="h2"><img src="img/shreya_cut.png"></div>
- <div class="hero" id="h3"><img src="img/sartaaj_cut.png"></div>
+ <div class="hero" id="h1"><img src="img/arijit.jpg" style="object-position:38% 30%"></div>
+ <div class="hero" id="h2"><img src="img/shreya.jpg" style="object-position:50% 18%"></div>
+ <div class="hero" id="h3"><img src="img/sartaaj.jpg" style="object-position:50% 25%"></div>
  <div class="ttag" id="tg1" style="left:110px;top:1090px;background:#E8A317;color:#0B0F1C">નરેન્દ્ર મોદી સ્ટેડિયમ</div>
  <div class="ttag" id="tg2" style="left:110px;top:1090px;background:#E8A317;color:#0B0F1C">શંકુસ ફાર્મ · ₹2,000થી</div>
  <div class="ttag" id="tg3" style="left:110px;top:1090px;background:#E8A317;color:#0B0F1C">એકા એરેના</div>
