@@ -36,5 +36,7 @@
   "Weakest 2: length 33.9 s, about 2 s over the 32 s target (under the 40 s ceiling); the Barda line carries the payoff, so it stayed.",
   "Weakest 3: the ask line came out of TTS fast (17.5 chars/s warning); pause map confirmed no truncation (three phrases intact), and the clip was eased to 0.9x tempo, now 15.7 chars/s, zero warnings. Calendar sheet not updated (no Sheets access in this run).",
   "10 Dec 08:30 rebuilt in STUDIO v4 after Saumya's brief: depth layers and full-frame photography replace 'charts on black'. Backdrop photos are dimmed and blurred so data stays legible; all four new photos credited in the caption."
- ]
+ ],
+ "container": "17897234349478630",
+ "uploadId": "f364432c-d492-493b-9f17-7fba6a518af9"
 }
