@@ -1,0 +1,64 @@
+{
+ "starts": [
+  0.0,
+  4.81,
+  10.34,
+  15.22,
+  19.5,
+  24.03,
+  27.66
+ ],
+ "ends": [
+  4.81,
+  10.34,
+  15.22,
+  19.5,
+  24.03,
+  27.66,
+  33.89
+ ],
+ "vo": [
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s1.wav",
+   "at": -0.24,
+   "on": 0.30000000000000004,
+   "off": 4.75
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s2.wav",
+   "at": 4.69,
+   "on": 0.30000000000000004,
+   "off": 5.3500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s3.wav",
+   "at": 10.07,
+   "on": 0.45,
+   "off": 4.8500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s4.wav",
+   "at": 15.05,
+   "on": 0.35000000000000003,
+   "off": 4.15
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s5.wav",
+   "at": 19.38,
+   "on": 0.30000000000000004,
+   "off": 4.3500000000000005
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s6.wav",
+   "at": 23.71,
+   "on": 0.5,
+   "off": 3.6500000000000004
+  },
+  {
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-11-1000-concerts/vo/s7.wav",
+   "at": 27.59,
+   "on": 0.25,
+   "off": 3.7
+  }
+ ]
+}

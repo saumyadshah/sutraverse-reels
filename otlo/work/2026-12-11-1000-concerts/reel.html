@@ -59,7 +59,7 @@ svg.tlsvg .wk{fill:rgba(232,163,23,.25);stroke:#E8A317;stroke-width:3}
  <div class="hl" id="hl6"><span class="ln"><span>ટિકિટ ને ભાવ</span></span><span class="ln"><span><em>કેપ્શનમાં</em></span></span></div>
 
  <!-- trio chips -->
- <div class="ch" id="c1" style="left:230px;top:650px"><img src="img/arijit.jpg"></div>
+ <div class="ch" id="c1" style="left:230px;top:650px"><img src="img/arijit_crop.jpg" style="object-position:45% 10%"></div>
  <div class="ch" id="c2" style="left:540px;top:650px"><img src="img/shreya.jpg"></div>
  <div class="ch" id="c3" style="left:850px;top:650px"><img src="img/sartaaj.jpg"></div>
  <div class="chn" id="cn1" style="left:230px;top:920px">અરિજિત</div><div class="chn" id="cn2" style="left:540px;top:920px">શ્રેયા</div><div class="chn" id="cn3" style="left:850px;top:920px">સરતાજ</div>
@@ -67,8 +67,8 @@ svg.tlsvg .wk{fill:rgba(232,163,23,.25);stroke:#E8A317;stroke-width:3}
  <!-- heroes -->
  <div class="panel" id="pn1"><img src="img/nms.jpg"></div>
  <div class="panel glow" id="pn2"></div>
- <div class="date" id="dt1">૯ જાન્યુ.</div><div class="date" id="dt2">૨૭ ફેબ્રુ.</div><div class="date" id="dt3">૨૮ ફેબ્રુ.</div>
- <div class="hero" id="h1"><img src="img/arijit.jpg" style="object-position:38% 30%"></div>
+ <div class="date" id="dt1"></div><div class="date" id="dt2"></div><div class="date" id="dt3"></div>
+ <div class="hero" id="h1"><img src="img/arijit_crop.jpg" style="object-position:50% 20%"></div>
  <div class="hero" id="h2"><img src="img/shreya.jpg" style="object-position:50% 18%"></div>
  <div class="hero" id="h3"><img src="img/sartaaj.jpg" style="object-position:50% 25%"></div>
  <div class="ttag" id="tg1" style="left:110px;top:1090px;background:#E8A317;color:#0B0F1C">નરેન્દ્ર મોદી સ્ટેડિયમ</div>
@@ -87,7 +87,7 @@ svg.tlsvg .wk{fill:rgba(232,163,23,.25);stroke:#E8A317;stroke-width:3}
  <div class="mo" style="left:243px">ડિસે.</div><div class="mo" style="left:430px">જાન્યુ.</div><div class="mo" style="left:608px">ફેબ્રુ.</div><div class="mo" style="left:786px">માર્ચ</div>
  <div class="today" id="today" style="left:210px">▼ આજે</div>
  <div class="dot" id="d1" style="left:385px"></div><div class="dot" id="d2" style="left:681px"></div><div class="dot" id="d3" style="left:687px"></div>
- <div class="st-credit" id="cr" style="left:96px;top:1150px;opacity:0">Photos: Wikimedia Commons (credits in caption)</div>
+ <div class="st-credit" id="cr" style="left:96px;top:1150px;opacity:0">Photos: credits in caption</div>
 </div>
 </div>
 <script src="../../toolkit/runtime/vendor/gsap.min.js"></script>
@@ -129,7 +129,7 @@ gsap.registerPlugin(DrawSVGPlugin);
   // s3 (10.5–15.5): February's last weekend: two nights, two voices
   hideHL('#hl2', 10.3); out(['#pn1', '#dt1', '#h1', '#tg1'], 10.3);
   showHL('#hl3', 10.8);
-  gsap.set('#c2', {left: 380}); gsap.set('#cn2', {left: 380}); gsap.set('#c3', {left: 700}); gsap.set('#cn3', {left: 700});
+  tl.set(['#c2', '#cn2'], {left: 380}, 10.9); tl.set(['#c3', '#cn3'], {left: 700}, 10.9);
   tl.fromTo(['#c2', '#c3'], {opacity: 0, scale: .85, y: 40}, {opacity: 1, scale: 1, y: 0, duration: .6, stagger: .2, ease: E}, 11.2);
   up(['#cn2', '#cn3'], 11.5, .45);
   tl.fromTo('#wk', {opacity: 0, scaleX: .2}, {opacity: 1, scaleX: 1, transformOrigin: '50% 50%', duration: .5, ease: E}, 12.0);

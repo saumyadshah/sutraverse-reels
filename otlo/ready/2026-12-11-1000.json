@@ -1,0 +1,25 @@
+{
+ "dir": "otlo/work/2026-12-11-1000-concerts",
+ "time": "2026-12-11T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-11-1000-concerts/caption.txt",
+ "title": "Amdavad ma Aa Weekend: 3 big concerts before March (STUDIO v5 + 5.2c)",
+ "built_by": "chat session 10 Dec 23:15-00:30 IST after Saumya stopped the PREP cut (no faces, decorative fonts)",
+ "tags": [],
+ "status": "AWAITING_SAUMYA",
+ "quality_bar": {
+  "studio_v5": true,
+  "fonts": "Anek Gujarati + Baloo Bhai 2 only",
+  "faces": "Arijit (photo supplied by Saumya), Shreya + Sartaaj (Commons CC BY / CC BY-SA)",
+  "voice": "Sadaltager single take; s5/s6 re-cut at the real pause, s6 slowed 8%",
+  "qa_warnings": 0,
+  "cutcheck": "350 moments clean",
+  "cover_check": [],
+  "duration_s": 33.9,
+  "lufs": -14.4
+ },
+ "review": [
+  "Weakest 1: Arijit photo has no known photographer credit yet.",
+  "Weakest 2: lower third of the frame is quiet (subtitles only).",
+  "Weakest 3: Shreya/Sartaaj photos are award-event portraits, not concert shots."
+ ]
+}

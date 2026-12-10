@@ -87,7 +87,9 @@
    "en": [
     "Where to book and what it costs:",
     "it's all in the caption."
-   ]
+   ],
+   "slow_ok": true,
+   "note_qa": "10 Dec: boundary verified at the 24.26-24.57 s pause (s6's first 0.9 s was s5's 'એકા એરેનામાં'); delivered fast, slowed 8% with atempo; complete sentence."
   },
   {
    "id": "s7",

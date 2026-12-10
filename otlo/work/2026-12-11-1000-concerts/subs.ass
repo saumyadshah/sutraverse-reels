@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Baloo Bhai 2 ExtraBold,60,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0,0,1,2.8,2,2,90,90,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.81,Sub,,0,0,0,,માર્ચ પહેલાં અમદાવાદમાં ત્રણ મોટા\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Three big concerts in Ahmedabad before March.
+Dialogue: 0,0:00:02.84,0:00:04.51,Sub,,0,0,0,,કોન્સર્ટ. આ રીલ સેવ કરી લો.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Save this Reel.
+Dialogue: 0,0:00:04.99,0:00:07.82,Sub,,0,0,0,,નવ જાન્યુઆરીએ અરિજિત સિંહ એની ઇન્ડિયા ટૂર\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}On 9 January, Arijit Singh opens his India tour
+Dialogue: 0,0:00:07.85,0:00:10.04,Sub,,0,0,0,,નરેન્દ્ર મોદી સ્ટેડિયમથી શરૂ કરે છે.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}at Narendra Modi Stadium.
+Dialogue: 0,0:00:10.52,0:00:12.84,Sub,,0,0,0,,પછી ફેબ્રુઆરીનો છેલ્લો વીકએન્ડ:\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Then February's last weekend:
+Dialogue: 0,0:00:12.87,0:00:14.92,Sub,,0,0,0,,બે રાત, બે મોટા અવાજ.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}two nights, two big voices.
+Dialogue: 0,0:00:15.40,0:00:17.50,Sub,,0,0,0,,શનિવાર, સત્તાવીસ ફેબ્રુઆરીએ\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Saturday 27 February: Shreya Ghoshal,
+Dialogue: 0,0:00:17.53,0:00:19.20,Sub,,0,0,0,,શ્રેયા ઘોષાલ, શંકુસ ફાર્મ પર.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}at Shankus Farm.
+Dialogue: 0,0:00:19.68,0:00:22.06,Sub,,0,0,0,,ને રવિવાર, અઠ્ઠાવીસ ફેબ્રુઆરીએ\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}And Sunday 28 February: Satinder Sartaaj,
+Dialogue: 0,0:00:22.09,0:00:23.73,Sub,,0,0,0,,સતિન્દર સરતાજ, એકા એરેનામાં.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}at EKA Arena.
+Dialogue: 0,0:00:24.21,0:00:25.98,Sub,,0,0,0,,ટિકિટ ક્યાંથી લેવી ને ભાવ કેટલા,\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Where to book and what it costs:
+Dialogue: 0,0:00:26.01,0:00:27.36,Sub,,0,0,0,,એ બધું કેપ્શનમાં છે.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}it's all in the caption.
+Dialogue: 0,0:00:27.84,0:00:29.56,Sub,,0,0,0,,તમે કયા કોન્સર્ટમાં જશો? જેની\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Which concert are you going to?
+Dialogue: 0,0:00:29.59,0:00:31.29,Sub,,0,0,0,,સાથે જશો, એને ટેગ કરો.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Tag the one you're going with.
