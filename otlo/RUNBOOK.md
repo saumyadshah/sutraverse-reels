@@ -369,6 +369,11 @@ Not sponsored.                              (when the subject could look promoti
   post; it is not a retry), then record it.
 - Then this slot: read `otlo/ready/<today>-<HHMM>.json`. Missing → log "NOT READY", set the row `Skipped`, stop.
   Already has a `permalink` → stop.
+- **Approval gate (Saumya, 10 Dec 2026: every Reel is sent to her and posts only after she says "Post it").** The
+  ready file must have an `"approved"` field naming Saumya's approval (e.g. `"Saumya, 2026-12-11 08:40 IST"`). No
+  `approved` field → do NOT upload or publish: log "HELD: awaiting Saumya's approval" in otlo/logs/<today>.md, push, and
+  end the run's reply with "OTLO ACTION NEEDED: <slot> Reel is ready but not approved. Open the Otlo chat and say
+  'Post it' (or what to change)." Only a chat session where Saumya approved adds `approved`. PREP runs never add it.
 - Wait until the slot time, then `vidiq_video_upload` with the raw URL of `reel.mp4`, then
   `vidiq_instagram_publish_reel` (account `29167885212872260`, that videoUrl, the caption from `caption_file`).
   **Write the returned `containerId` into the ready file and push before continuing.** Continue with the
