@@ -5,7 +5,7 @@ Engines run only if their key/package is present: Gemini (GEMINI_API_KEY), Micro
 Sarvam Bulbul v3 (SARVAM_API_KEY), ElevenLabs (ELEVEN_API_KEY). Writes <dir>/bakeoff/<engine>.mp3 (all lines, 0.8 s
 apart) and bakeoff_log.txt. Never prints keys."""
 import sys, os, json, base64, subprocess, pathlib, time, wave, requests, asyncio
-wd = pathlib.Path(sys.argv[1]); cfg = json.load(open(wd / 'bakeoff.json')); out = wd / 'bakeoff'; out.mkdir(exist_ok=True)
+wd = pathlib.Path(sys.argv[1]).resolve(); cfg = json.load(open(wd / 'bakeoff.json')); out = wd / 'bakeoff'; out.mkdir(exist_ok=True)
 log = []
 def sh(c): return subprocess.run(c, shell=True, capture_output=True, text=True)
 def join(engine, files):
