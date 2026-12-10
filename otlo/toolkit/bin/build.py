@@ -351,7 +351,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\
                                           "Style: Sub,Fira Sans SemiBold,50,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0.5,0,1,2.6,2,2,96,170,455,1")
     if S.get('subs') == 'bilingual':
         hdr = hdr.replace(hdr[hdr.index('Style: Sub,'):hdr.index('\n', hdr.index('Style: Sub,'))],
-                          "Style: Sub,Baloo Bhai 2 ExtraBold,54,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0,0,1,2.8,2,2,90,90,430,1")
+                          "Style: Sub,Baloo Bhai 2 ExtraBold,60,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000,0,0,0,0,100,100,0,0,1,2.8,2,2,90,90,430,1")
     (d/'subs.ass').write_text(hdr+"\n".join(f"Dialogue: 0,{f(a)},{f(b)},Sub,,0,0,0,,{x}" for a, b, x in ev)+"\n")
 
 THUMB_LEAD = 1/30  # the designed thumbnail is the very first frame only (Instagram's API cover = first frame); the hook starts on frame 2

@@ -1,0 +1,40 @@
+{
+ "dir": "otlo/work/2026-12-10-1930-laalo-amba",
+ "time": "2026-12-10T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-10-1930-laalo-amba/caption.txt",
+ "title": "Friday ni Film: Laalo's ₹2 lakh day one → guess Ambaa's (STUDIO v4.5)",
+ "built_by": "chat session 10 Dec 08:50-10:30 IST, first Reel built on the reference-study techniques",
+ "replaces": "none (calendar row 53, package #8)",
+ "tags": [
+  "@reeva.rachh",
+  "@vijaygiribava",
+  "@neemtree_entertainment",
+  "@vijaygirifilmos"
+ ],
+ "ready_gate": {
+  "professional": true,
+  "clear_on_mute": true,
+  "studio_system": true,
+  "authentic_visuals": "official Laalo and Ambaa posters (credited) inside an OTLO-built illustrated cinema hall; no AI images",
+  "voice": true,
+  "qa": true
+ },
+ "quality_bar": {
+  "studio_v4_5": true,
+  "voice": "dialogue: Riya (Aoede) A + Kavan (Charon) B, per-host takes, speed 1.08",
+  "music": "otlo-cinema",
+  "subs": "bilingual (Gujarati Baloo Bhai 2 + small English)",
+  "qa_warnings": 0,
+  "proofread": true,
+  "previews_checked": true,
+  "duration_s": 37.0,
+  "lufs": -14.1,
+  "change_rate_per_10s": 10.8,
+  "treatment": "ONE world (a cinema hall: screen + 45 seats) and ONE motif (the seats): empty on day 1, dim at week 1 with a 'પૂરી?' stamp, filling gold row by row as the chart spikes on the 5th Saturday, all gold for ₹120 crore, Ambaa on the screen, then a blank ticket 'Ambaa · day 1 · ₹ ?' with guess chips. Hard punch-in reframes on key words + travelling camera; sticker tags on every number."
+ },
+ "review": [
+  "Weakest 1: 37 s, at the top of our range; the guessing CTA needs the full story, so it stays.",
+  "Weakest 2: posters are small official images shown letterboxed on the hall screen with a blurred fill.",
+  "Weakest 3: the chart is a shape (flat, then a spike), not plotted to scale; the caption gives the real figures."
+ ]
+}

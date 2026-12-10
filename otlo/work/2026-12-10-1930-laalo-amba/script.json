@@ -12,7 +12,7 @@
  "music": {
   "track": "otlo-cinema"
  },
- "speed": 1.04,
+ "speed": 1.08,
  "direction": "Friday ni Film, told as an excited chat between two film buffs. Riya (A) is bright and playful, asks and teases; Kavan (B) has the numbers and tells them like a thriller, building suspense, a small pause before each big number. Natural Gujarati, how friends talk about films.",
  "images": [
   {
@@ -81,7 +81,7 @@
     "So, how much will Ambaa make on day one?",
     "Your number in the comments!"
    ],
-   "tail": 2.6
+   "tail": 2.2
   }
  ]
 }
