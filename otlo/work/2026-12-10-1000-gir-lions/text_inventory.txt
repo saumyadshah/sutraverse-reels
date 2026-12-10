@@ -1,8 +1,8 @@
 On-screen text by scene (proofread every word: spelling, names, numbers, dates):
-scene 1: AE KEM? · WILDLIFE · એ કેમ? · ગીરના સિંહ, · ગીરની બહાર! · Asiatic lion, Gir · Photo: Wikimedia Commons (credit in caption) · 891 lions in Gujarat. · More than half now live outside Gir.
-scene 2: LION ESTIMATION · MAY 2025 · ગણતરી · ગુજરાતમાં સિંહ · 864 · 2020 · 674 · 2025 · 16th Asiatic Lion Population Estimation, Gujarat Forest Department (May 2025) · 891 · +32% · IN 5 YEARS
+scene 1: ગીર · AE KEM? · WILDLIFE · એ કેમ? · ગીરના સિંહ, · ગીરની બહાર! · Asiatic lion, Gir · Photo: Wikimedia Commons (credit in caption)
+scene 2: LION ESTIMATION · MAY 2025 · ગણતરી · ગુજરાતમાં સિંહ · 872 · 2020 · 674 · 2025 · 16th Asiatic Lion Population Estimation, Gujarat Forest Department (May 2025) · 891 · +32% · IN 5 YEARS
 scene 3: WHERE THEY LIVE NOW · ક્યાં? · નવાં ઘર · નવ · ≈400 in & around Gir · · ≈500 in nine satellite areas · ગીર · ≈400 · અમરેલી · રાજુલા · coast · ભાવનગર · બરડા · near Porbandar · ગીર ને આસપાસ ≈૪૦૦ · બહાર ≈૫૦૦
-scene 4: MOST LIONS · DISTRICT TOTALS 2025 · જિલ્લો · સૌથી વધુ સિંહ · ક્યાં? · જૂનાગઢ · 118 · ગીર સોમનાથ · 55 · અમરેલી · 0 · District totals, 2025 estimation (Gujarat Samachar; DeshGujarat) · 191 · 222 · 339 · નંબર ૧
+scene 4: MOST LIONS · DISTRICT TOTALS 2025 · જિલ્લો · સૌથી વધુ સિંહ · ક્યાં? · જૂનાગઢ · 142 · ગીર સોમનાથ · 100 · અમરેલી · 0 · District totals, 2025 estimation (Gujarat Samachar; DeshGujarat) · 191 · 222 · 339 · નંબર ૧
 scene 5: BARDA HILLS · NEAR PORBANDAR · બરડા · બરડામાં  સિંહ · ફરી · 1879 · છેલ્લી નોંધ · Barda Wildlife Sanctuary: lions last recorded 1879; 17 counted in 2025 · 17 · સિંહ, 2025 · 146 YEARS · 2025 · ફરી દેખાયા
 scene 6: YOUR TURN · તમે · તમારા ગામ પાસે સિંહ જોયો છે? · હા 🦁 · ના · ઓટ · લો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
 

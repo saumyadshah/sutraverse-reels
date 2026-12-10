@@ -5,7 +5,9 @@
  "title": "Ae Kem?: most of Gir's lions no longer live in Gir — STUDIO v3",
  "built_by": "PREP run 9 Dec 21:15 IST (unattended)",
  "replaces": "none (weekly plan 2026-12-07, package #7)",
- "tags": ["@gujarattourism"],
+ "tags": [
+  "@gujarattourism"
+ ],
  "why_send": "A surprising, proud Gujarat fact (the lions have spread to Amreli, the coast and Barda) with a yes/no comment hook; pegged to Ambaa (a Gir-lion film) opening Friday.",
  "ready_gate": {
   "professional": true,
@@ -25,12 +27,14 @@
   "previews_checked": true,
   "duration_s": 33.9,
   "lufs": -14.2,
-  "treatment": "S1 photo + marker underline; S2 count-up 674→891 with 2020/2025 bars and +32% stamp; S3 animated map: Gujarat draws, camera flies to Saurashtra, routes fan out from Gir to Amreli, Rajula coast, Bhavnagar, Barda + ≈400/≈500 chips; S4 district race bars (Junagadh struck out by marker, Amreli stamped નંબર ૧); S5 Barda hills draw + 1879→2025 timeline with paw prints and a 17 count-up; S6 speech-bubble ask with yes/no chips and an Ambaa ticket, ident held 2.6 s",
-  "facts_verified_today": "891/674/+32%: Gujarat Samachar, DeshGujarat, Down To Earth, Tribune · ≈400 in/around Gir (384 GS & DTE; 394 Mongabay) · nine satellite populations: GS + Mongabay · Amreli 339, Gir Somnath 222, Junagadh 191: GS + DeshGujarat · Barda 17, last recorded 1879: GS/Tribune/Mongabay · coastal lions near Rajula & Jafrabad: Scroll(Mongabay) + DeshGujarat Jul 2026 study (SE coast) · Ambaa 11 Dec: DeshGujarat 7 Dec 2026"
+  "treatment": "v4 rebuild 10 Dec 08:30: hook = lion cutout IN FRONT of a giant 'ગીર' (text-behind-subject depth), blurred-photo backdrops on every data scene, walking-lion cutout emerging beside the district bars, real Barda hills photo under the 1879→2025 timeline; map, count-ups, stamps kept",
+  "facts_verified_today": "891/674/+32%: Gujarat Samachar, DeshGujarat, Down To Earth, Tribune · ≈400 in/around Gir (384 GS & DTE; 394 Mongabay) · nine satellite populations: GS + Mongabay · Amreli 339, Gir Somnath 222, Junagadh 191: GS + DeshGujarat · Barda 17, last recorded 1879: GS/Tribune/Mongabay · coastal lions near Rajula & Jafrabad: Scroll(Mongabay) + DeshGujarat Jul 2026 study (SE coast) · Ambaa 11 Dec: DeshGujarat 7 Dec 2026",
+  "studio_v4": true
  },
  "review": [
   "Weakest 1: the hook photo (Rohit Sharma's Gir portrait) was already used in the 1 Dec and 8 Dec Ambaa Reels; the new Commons search ('marking its territory') found no freely licensed match. Kept it because it is the strongest real Gir lion image available; everything after frame 2 is new.",
   "Weakest 2: length 33.9 s, about 2 s over the 32 s target (under the 40 s ceiling); the Barda line carries the payoff, so it stayed.",
-  "Weakest 3: the ask line came out of TTS fast (17.5 chars/s warning); pause map confirmed no truncation (three phrases intact), and the clip was eased to 0.9x tempo, now 15.7 chars/s, zero warnings. Calendar sheet not updated (no Sheets access in this run)."
+  "Weakest 3: the ask line came out of TTS fast (17.5 chars/s warning); pause map confirmed no truncation (three phrases intact), and the clip was eased to 0.9x tempo, now 15.7 chars/s, zero warnings. Calendar sheet not updated (no Sheets access in this run).",
+  "10 Dec 08:30 rebuilt in STUDIO v4 after Saumya's brief: depth layers and full-frame photography replace 'charts on black'. Backdrop photos are dimmed and blurred so data stays legible; all four new photos credited in the caption."
  ]
 }

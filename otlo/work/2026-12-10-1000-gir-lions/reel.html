@@ -3,6 +3,13 @@
 <link rel="stylesheet" href="../../toolkit/runtime/otlo.css">
 <link rel="stylesheet" href="../../toolkit/runtime/studio.css">
 <style>
+/* v4 layers */
+.gl-s1 .bg{top:0!important;left:0!important;width:1080px!important;height:1920px!important;object-fit:cover;object-position:50% 50%}
+.gl-s1 .fg{top:960px!important;left:-130px!important;width:1340px!important;height:1340px!important;object-fit:contain}
+.gl-s1 .bg{filter:brightness(.35) blur(14px)!important}
+.gl-giant{position:absolute;left:0;right:0;top:640px;text-align:center;font:400 470px/1 'Shrikhand','Anek Gujarati';color:var(--accent);opacity:.95;text-shadow:0 10px 40px rgba(0,0,0,.4)}
+.gl-walk{position:absolute;z-index:6;left:400px;top:960px;width:1100px;height:auto;-webkit-mask-image:radial-gradient(ellipse 55% 62% at 52% 58%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 55% 62% at 52% 58%,#000 62%,transparent 100%);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.st-num{font-size:330px!important}
 /* S2 census meter */
 .gl-meter{position:absolute;z-index:8;left:96px;width:830px;top:960px}
 .gl-row{position:relative;height:110px;margin-bottom:34px}
@@ -16,7 +23,7 @@
 .gl-pct b{font:900 92px/1 'Fraunces',serif}
 .gl-pct small{font:700 22px 'Fira Sans';letter-spacing:4px;margin-top:6px}
 /* S4 district ranking */
-.gl-rank{position:absolute;z-index:8;left:96px;width:820px;top:640px}
+.gl-rank{position:absolute;z-index:8;left:96px;width:600px;top:600px}
 .gl-d{position:relative;height:170px}
 .gl-d .nm{font:800 60px/1 'Anek Gujarati';font-stretch:85%;color:#F4EAD7}
 .gl-d .trk{position:absolute;left:0;right:0;top:78px;height:56px;border-radius:10px;background:rgba(244,234,215,.08)}
@@ -53,18 +60,19 @@
 
 <!-- S1 hook: a real Gir lion already moving + the claim, marker under "ગીરની બહાર" -->
 <div class="scene" data-s="0" data-e="4.4">
- <div class="st-photo" data-kb="in" style="top:330px"><img src="img/lion.jpg" style="object-position:50% 30%"></div>
- <div class="st-shade-top" style="height:700px"></div><div class="st-shade-bot" style="height:640px"></div>
+ <div class="st-depth gl-s1" data-at="0" data-dur="4.6" data-move="in" data-blur="off">
+   <img class="bg" src="img/lion.jpg"><div class="mid"><div class="gl-giant">ગીર</div></div><img class="fg" src="img/lion_cut.png"><div class="shade"></div></div>
+ <div class="st-shade-top" style="height:520px;z-index:5"></div>
  <div class="st-kick"><span class="tag">એ કેમ?</span>AE KEM? · WILDLIFE</div>
  <div class="st-head"><span class="ln">ગીરના સિંહ,</span><span class="ln"><em>ગીરની બહાર!</em></span></div>
  <div class="st-mark" data-shape="underline" data-at="0.9" style="left:90px;top:560px;width:560px;height:60px"></div>
- <div class="st-en" data-at="1.6" style="top:1200px;font-size:36px;color:var(--ivory)">891 lions in Gujarat. <b>More than half now live outside Gir.</b></div>
- <div class="st-credit lc" style="left:96px;top:1330px">Asiatic lion, Gir · Photo: Wikimedia Commons (credit in caption)</div>
+ <div class="st-credit lc" style="left:96px;top:1620px;z-index:6">Asiatic lion, Gir · Photo: Wikimedia Commons (credit in caption)</div>
 </div>
 
 <!-- S2 the number: 674 counts up to 891, two bars, +32% stamp -->
 <div class="scene" data-s="4.4" data-e="10.2" data-trans="cut">
  <div class="st-tex"></div>
+ <div class="st-backdrop"><img src="img/walk.jpg" style="object-position:30% 40%"></div>
  <div class="st-kick"><span class="tag">ગણતરી</span>LION ESTIMATION · MAY 2025</div>
  <div class="st-head md" data-at="4.5"><span class="ln">ગુજરાતમાં સિંહ</span></div>
  <div class="st-num" data-at="4.6" data-count="891" data-from="674" data-dur="1.8" style="left:84px;top:520px">891</div>
@@ -79,6 +87,7 @@
 <!-- S3 where: Gujarat draws itself, camera flies to Saurashtra, lions spread out from Gir along routes -->
 <div class="scene" data-s="10.2" data-e="16.2">
  <div class="st-tex"></div>
+ <div class="st-backdrop"><img src="img/forest.jpg" style="transform:scale(1.5);transform-origin:0 0;object-position:20% 50%"></div>
  <div class="st-kick"><span class="tag">ક્યાં?</span>WHERE THEY LIVE NOW</div>
  <div class="st-head md"><span class="ln"><em>નવ</em> નવાં ઘર</span></div>
  <div class="st-en" data-at="10.8" style="top:470px;font-size:34px;color:var(--ivory)">≈400 in &amp; around Gir · <b style="color:var(--accent)">≈500 in nine satellite areas</b></div>
@@ -100,6 +109,8 @@
 <!-- S4 the turn: which district? bars race, Junagadh struck out, Amreli stamped No. 1 -->
 <div class="scene" data-s="16.2" data-e="21.4" data-trans="cut">
  <div class="st-tex"></div>
+ <div class="st-backdrop"><img src="img/forest.jpg" style="transform:scale(1.6);transform-origin:0 0;object-position:60% 50%"></div>
+ <img class="gl-walk" id="walk" src="img/walk_cut.png">
  <div class="st-kick"><span class="tag">જિલ્લો</span>MOST LIONS · DISTRICT TOTALS 2025</div>
  <div class="st-head md"><span class="ln">સૌથી વધુ સિંહ <em>ક્યાં?</em></span></div>
  <div class="gl-rank">
@@ -117,7 +128,9 @@
  <div class="st-tex"></div>
  <div class="st-kick"><span class="tag">બરડા</span>BARDA HILLS · NEAR PORBANDAR</div>
  <div class="st-head md"><span class="ln">બરડામાં <em>ફરી</em> સિંહ</span></div>
- <svg class="gl-hills" viewBox="0 0 1080 420">
+ <div class="st-depth" data-at="21.4" data-dur="6.4" data-move="left"><img class="bg" src="img/barda.jpg" style="transform-origin:0 0;object-position:70% 50%"></div>
+ <div class="st-shade-top" style="height:620px;z-index:5"></div><div class="st-shade-bot" style="height:1000px;z-index:5"></div>
+ <svg class="gl-hills" viewBox="0 0 1080 420" style="display:none">
   <path class="f" d="M0 400 L0 300 L120 230 L210 270 L330 120 L430 210 L520 150 L640 260 L740 190 L860 280 L960 230 L1080 300 L1080 400 Z"/>
   <path id="hl" d="M0 300 L120 230 L210 270 L330 120 L430 210 L520 150 L640 260 L740 190 L860 280 L960 230 L1080 300"/>
  </svg>
@@ -139,6 +152,7 @@
 <!-- S6 ask: a speech-bubble card, yes/no chips, the Ambaa ticket, then the OTLO ident -->
 <div class="scene st-end" data-s="27.8" data-e="35" data-ident-at="31.7" data-cue-at="32.1">
  <div class="st-tex"></div>
+ <div class="st-backdrop"><img src="img/lion.jpg" style="object-position:50% 30%"></div>
  <div class="st-kick"><span class="tag">તમે</span>YOUR TURN</div>
  <div class="gl-card" id="card"><span>તમારા ગામ પાસે સિંહ જોયો છે?</span></div>
  <div class="st-chips" data-at="29.4" style="top:640px;left:96px"><span class="st-chip on">હા 🦁</span><span class="st-chip">ના</span></div>
@@ -165,6 +179,8 @@
   [['#r3', 17.0, 1.1], ['#r2', 17.2, 1.1], ['#r1', 17.4, 1.4]].forEach(([b, at, d]) => tl.fromTo(b, {scaleX: 0}, {scaleX: 1, duration: d, ease: 'power2.out'}, at));
   tl.to('#d3', {opacity: .45, duration: .4}, 19.0);
   tl.fromTo('#stp', {scale: 2.4, opacity: 0, rotation: -28}, {scale: 1, opacity: 1, rotation: -8, duration: .32, ease: 'power4.in'}, 20.0);
+  tl.fromTo('#walk', {x: 260, opacity: 0}, {x: 0, opacity: 1, duration: 1.0, ease: 'power3.out'}, 16.3);
+  tl.to('#walk', {x: -40, scale: 1.05, duration: 4.0, ease: 'none'}, 17.3);
   // S5: hills draw, axis draws, nodes pop, paws walk in
   tl.fromTo('#hl', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.6, ease: 'power2.inOut'}, 21.6);
   tl.fromTo('.gl-hills', {y: 30}, {y: -20, duration: 6.4, ease: 'none'}, 21.4);
@@ -185,4 +201,5 @@
 <script src="../../toolkit/runtime/studio.js"></script>
 <script src="../../toolkit/runtime/otlo-map.js"></script>
 <script src="../../toolkit/runtime/otlo-rough.js"></script>
+<script src="../../toolkit/runtime/otlo-depth.js"></script>
 </body></html>
