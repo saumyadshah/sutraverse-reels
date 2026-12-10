@@ -5,7 +5,7 @@
   "gir lion",
   "uttarayan 2027"
  ],
- "when": "2026-12-10T02:47:29.852093Z",
+ "when": "2026-12-10T02:56:18.947218Z",
  "suggest": {
   "gujarati movie": {
    "YouTube-gu": [
@@ -201,73 +201,69 @@
  },
  "trends": {
   "gujarati movie": {
-   "first2w": 54.3,
-   "last2w": 49.2
+   "first2w": 55.9,
+   "last2w": 57.6
   },
   "ambaa": {
    "first2w": 0.0,
-   "last2w": 0.1
+   "last2w": 0.0
   },
   "gir lion": {
    "first2w": 0.0,
-   "last2w": 2.6
+   "last2w": 3.1
   },
   "uttarayan 2027": {
    "first2w": 0.0,
-   "last2w": 1.7
+   "last2w": 2.0
   }
  },
  "rising": {
   "gujarati movie": [
    {
-    "query": "amba movie gujarati",
-    "value": 116850
+    "query": "mitrata gujarati movie",
+    "value": 434750
    },
    {
     "query": "mitrata gujarati movie download",
-    "value": 81150
+    "value": 76150
    },
    {
     "query": "paatki gujarati movie",
-    "value": 54200
-   },
-   {
-    "query": "pidha pachi gujarati movie cast",
-    "value": 28400
-   },
-   {
-    "query": "firki gujarati movie",
-    "value": 1450
-   },
-   {
-    "query": "malhar thakar all gujarati movie list",
-    "value": 1450
-   },
-   {
-    "query": "pidha pachi gujarati movie",
-    "value": 1250
+    "value": 51350
    },
    {
     "query": "chatni gujarati movie download",
-    "value": 1050
+    "value": 44250
+   },
+   {
+    "query": "pidha pachi gujarati movie cast",
+    "value": 26450
+   },
+   {
+    "query": "patki gujarati movie ott",
+    "value": 12350
+   },
+   {
+    "query": "chor no 1 gujarati movie",
+    "value": 11350
+   },
+   {
+    "query": "chatni gujarati movie",
+    "value": 2000
    }
   ],
   "gir lion": [
    {
-    "query": "gir lion safari booking",
-    "value": 494700
-   },
-   {
     "query": "gir lion safari online booking",
-    "value": 12650
+    "value": 117550
    },
    {
-    "query": "lion safari gir",
-    "value": 80
+    "query": "gir lion safari booking",
+    "value": 200
    },
    {
-    "query": "kavish gir lion resort sasan gir",
-    "value": 70
+    "query": "gir lion safari",
+    "value": 160
    }
   ]
  }

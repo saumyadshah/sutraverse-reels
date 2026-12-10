@@ -28,12 +28,12 @@
 
 ## 2. Google Trends (90 days, IN-GJ)
 
-- gujarati movie: 54.3 → 49.2 (avg interest, first vs last 2 weeks)
-- ambaa: 0.0 → 0.1 (avg interest, first vs last 2 weeks)
-- gir lion: 0.0 → 2.6 (avg interest, first vs last 2 weeks)
-- uttarayan 2027: 0.0 → 1.7 (avg interest, first vs last 2 weeks)
-- rising with *gujarati movie*: amba movie gujarati (+116850) · mitrata gujarati movie download (+81150) · paatki gujarati movie (+54200) · pidha pachi gujarati movie cast (+28400) · firki gujarati movie (+1450) · malhar thakar all gujarati movie list (+1450) · pidha pachi gujarati movie (+1250) · chatni gujarati movie download (+1050)
-- rising with *gir lion*: gir lion safari booking (+494700) · gir lion safari online booking (+12650) · lion safari gir (+80) · kavish gir lion resort sasan gir (+70)
+- gujarati movie: 55.9 → 57.6 (avg interest, first vs last 2 weeks)
+- ambaa: 0.0 → 0.0 (avg interest, first vs last 2 weeks)
+- gir lion: 0.0 → 3.1 (avg interest, first vs last 2 weeks)
+- uttarayan 2027: 0.0 → 2.0 (avg interest, first vs last 2 weeks)
+- rising with *gujarati movie*: mitrata gujarati movie (+434750) · mitrata gujarati movie download (+76150) · paatki gujarati movie (+51350) · chatni gujarati movie download (+44250) · pidha pachi gujarati movie cast (+26450) · patki gujarati movie ott (+12350) · chor no 1 gujarati movie (+11350) · chatni gujarati movie (+2000)
+- rising with *gir lion*: gir lion safari online booking (+117550) · gir lion safari booking (+200) · gir lion safari (+160)
 
 ## 3. YouTube: recent top videos + outliers
 
