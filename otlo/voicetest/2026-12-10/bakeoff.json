@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "label": "Jhanvi, warm storytelling (culture)",
+   "gu": "ઓટલે બેઠેલાં બા હંમેશાં કહેતાં: વાર્તા સાંભળવી હોય ને, તો પહેલાં ચા મૂકો!",
+   "note": "Say this in Gujarati like a young woman lovingly remembering her grandmother, smiling, warm and a little playful, unhurried, with a soft laugh on the last words:",
+   "gemini": "Sulafat",
+   "edge": "gu-IN-DhwaniNeural",
+   "edge_rate": "-6%",
+   "sarvam": "ishita",
+   "eleven": "EXAVITQu4vr4xnSDxMaL"
+  },
+  {
+   "label": "Kavan, excited film news (cinema)",
+   "gu": "લાલો યાદ છે? પહેલા દિવસે ફક્ત બે લાખ... ને પછી? એકસો વીસ કરોડ!",
+   "note": "Say this in Gujarati like an excited young man telling his friends the most unbelievable box-office story, building suspense, a pause before the big number, then real excitement:",
+   "gemini": "Charon",
+   "edge": "gu-IN-NiranjanNeural",
+   "edge_rate": "+4%",
+   "sarvam": "shubh",
+   "eleven": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  {
+   "label": "Riya, bright city news",
+   "gu": "ગુજરાતમાં હવે આઠસો એકાણું સિંહ છે, ને એમાંથી અડધાથી વધુ તો ગીરની બહાર રહે છે!",
+   "note": "Say this in Gujarati like a bright, curious young woman sharing a surprising fact with friends, clear and lively, a little amazed at the end:",
+   "gemini": "Aoede",
+   "edge": "gu-IN-DhwaniNeural",
+   "edge_rate": "+2%",
+   "sarvam": "shreya",
+   "eleven": "EXAVITQu4vr4xnSDxMaL"
+  }
+ ],
+ "gemini_models": [
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview"
+ ]
+}
