@@ -10,15 +10,15 @@ Style: Sub,Baloo Bhai 2 ExtraBold,60,&H00D7EAF4,&H00D7EAF4,&H00120D0E,&H96000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.06,0:00:04.29,Sub,,0,0,0,,ઓક્ટોબર ૨૦૨૫. એક નાની ગુજરાતી ફિલ્મ રિલીઝ થઈ.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}October 2025. A small Gujarati film released.
-Dialogue: 0,0:00:04.32,0:00:08.01,Sub,,0,0,0,,પહેલા દિવસની કમાણી? ફક્ત બે લાખ રૂપિયા.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Day one earnings? Just 2 lakh rupees.
-Dialogue: 0,0:00:08.49,0:00:10.05,Sub,,0,0,0,,થિયેટર ખાલી. બધાએ માની\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Empty theatres.
-Dialogue: 0,0:00:10.08,0:00:12.89,Sub,,0,0,0,,લીધું, આ ફિલ્મ તો ગઈ.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Everyone assumed the film was finished.
-Dialogue: 0,0:00:13.37,0:00:17.34,Sub,,0,0,0,,પણ પછી... જેણે જોઈ, એણે બીજાને\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}But then... whoever saw it told someone.
-Dialogue: 0,0:00:17.37,0:00:19.67,Sub,,0,0,0,,કહ્યું. બીજાએ ત્રીજાને.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}They told someone else.
-Dialogue: 0,0:00:20.15,0:00:24.59,Sub,,0,0,0,,ને પાંચમા શનિવારે, એક જ દિવસમાં પાંચ કરોડ! આખરે\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}On its fifth Saturday, 5 crore in a single day!
-Dialogue: 0,0:00:24.62,0:00:29.00,Sub,,0,0,0,,બની, ગુજરાતી સિનેમાની સૌથી મોટી ફિલ્મ.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}It became Gujarati cinema's biggest film ever.
-Dialogue: 0,0:00:29.48,0:00:33.34,Sub,,0,0,0,,એ ફિલ્મ હતી, લાલો. ને એની હિરોઈન રીવા\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}That film was Laalo. And its heroine, Reeva Rachh,
-Dialogue: 0,0:00:33.37,0:00:35.78,Sub,,0,0,0,,રાછ, કાલે પાછી આવે છે, અંબામાં.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}returns tomorrow in Ambaa.
-Dialogue: 0,0:00:36.26,0:00:38.55,Sub,,0,0,0,,તો કહો, અંબા પહેલા દિવસે કેટલું કમાશે?\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}So, how much will Ambaa make on day one?
-Dialogue: 0,0:00:38.58,0:00:40.56,Sub,,0,0,0,,તમારો આંકડો કોમેન્ટમાં લખો!\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Write your number in the comments!
+Dialogue: 0,0:00:00.06,0:00:04.06,Sub,,0,0,0,,ઓક્ટોબર ૨૦૨૫માં એક નાની ગુજરાતી ફિલ્મ રિલીઝ થઈ,\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}In October 2025 a small Gujarati film released.
+Dialogue: 0,0:00:04.09,0:00:08.21,Sub,,0,0,0,,ને પહેલા દિવસે એની કમાણી હતી ફક્ત બે લાખ રૂપિયા.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Its first-day earnings: just 2 lakh rupees.
+Dialogue: 0,0:00:08.69,0:00:11.03,Sub,,0,0,0,,થિયેટર લગભગ ખાલી હતાં, ને પહેલા અઠવાડિયામાં\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Theatres were almost empty;
+Dialogue: 0,0:00:11.06,0:00:12.99,Sub,,0,0,0,,માંડ ચાલીસ લાખ આવ્યા.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}week one brought in barely 40 lakh.
+Dialogue: 0,0:00:13.47,0:00:16.42,Sub,,0,0,0,,પણ જેણે ફિલ્મ જોઈ, એણે બીજાને કહ્યું,\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}But everyone who saw it told someone,
+Dialogue: 0,0:00:16.45,0:00:18.62,Sub,,0,0,0,,ને ધીમે ધીમે ભીડ વધવા લાગી.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}and slowly the crowds grew.
+Dialogue: 0,0:00:19.10,0:00:23.45,Sub,,0,0,0,,પાંચમા શનિવારે તો એક જ દિવસમાં પાંચ કરોડ! ને આખરે\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}On its fifth Saturday: 5 crore in a single day!
+Dialogue: 0,0:00:23.48,0:00:27.15,Sub,,0,0,0,,એ બની ગુજરાતી સિનેમાની સૌથી મોટી ફિલ્મ.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}It became Gujarati cinema's biggest film.
+Dialogue: 0,0:00:27.63,0:00:30.61,Sub,,0,0,0,,એ ફિલ્મ હતી લાલો. ને એની હિરોઈન રીવા\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}That film was Laalo. Its heroine, Reeva Rachh,
+Dialogue: 0,0:00:30.64,0:00:32.53,Sub,,0,0,0,,રાછ, કાલે અંબામાં આવી રહી છે.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}arrives tomorrow in Ambaa.
+Dialogue: 0,0:00:33.01,0:00:36.08,Sub,,0,0,0,,તો તમને શું લાગે છે, અંબા પહેલા દિવસે કેટલું\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}So what do you think Ambaa will earn on day one?
+Dialogue: 0,0:00:36.11,0:00:38.31,Sub,,0,0,0,,કમાશે? તમારો અંદાજ કોમેન્ટમાં લખો.\N{\fnFira Sans SemiBold\fs30\c&HC2CFD9&}Write your guess in the comments.

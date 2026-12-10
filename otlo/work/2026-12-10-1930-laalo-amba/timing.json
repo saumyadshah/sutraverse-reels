@@ -1,56 +1,56 @@
 {
  "starts": [
   0.0,
-  8.31,
-  13.19,
-  19.97,
-  29.3,
-  36.08
+  8.51,
+  13.29,
+  18.92,
+  27.45,
+  32.83
  ],
  "ends": [
-  8.31,
-  13.19,
-  19.97,
-  29.3,
-  36.08,
-  42.76
+  8.51,
+  13.29,
+  18.92,
+  27.45,
+  32.83,
+  40.71
  ],
  "vo": [
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s1.wav",
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo/s1.wav",
    "at": 0.01,
    "on": 0.05,
-   "off": 8.0
+   "off": 8.200000000000001
   },
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s2.wav",
-   "at": 8.44,
-   "on": 0.05,
-   "off": 4.45
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo/s2.wav",
+   "at": 8.29,
+   "on": 0.4,
+   "off": 4.7
   },
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s3.wav",
-   "at": 13.32,
-   "on": 0.05,
-   "off": 6.3500000000000005
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo/s3.wav",
+   "at": 13.12,
+   "on": 0.35000000000000003,
+   "off": 5.5
   },
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s4.wav",
-   "at": 20.1,
-   "on": 0.05,
-   "off": 8.9
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo/s4.wav",
+   "at": 18.75,
+   "on": 0.35000000000000003,
+   "off": 8.4
   },
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s5.wav",
-   "at": 29.43,
-   "on": 0.05,
-   "off": 6.3500000000000005
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo/s5.wav",
+   "at": 27.18,
+   "on": 0.45,
+   "off": 5.3500000000000005
   },
   {
-   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo_fast_1.10/s6.wav",
-   "at": 36.21,
-   "on": 0.05,
-   "off": 4.3500000000000005
+   "file": "/home/claude/sutraverse-reels/otlo/work/2026-12-10-1930-laalo-amba/vo/s6.wav",
+   "at": 32.61,
+   "on": 0.4,
+   "off": 5.7
   }
  ]
 }

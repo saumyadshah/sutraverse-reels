@@ -11,7 +11,7 @@ JS = '''(() => { const out = []; const els = [...document.querySelectorAll('body
 async def m(url):
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
-        await pg.goto(url, wait_until='domcontentloaded'); await pg.wait_for_timeout(800); dur = await pg.evaluate('window.DUR'); bad = {}
+        await pg.goto(url, wait_until='domcontentloaded'); await pg.wait_for_timeout(800); dur = await pg.evaluate('window.DUR || (window.ORIG ? window.ORIG[window.ORIG.length-1][1] : 0)'); bad = {}
         t = 0.0
         while t < dur:
             await pg.evaluate(f'window.render({t})'); r = await pg.evaluate(JS)
