@@ -167,8 +167,8 @@ print('sound design cues:', len(ev))
 
 # 6. ffmpeg-skill: loudness to Reels target, platform compliance, contact sheet
 run(['python3', str(FF / 'loudness.py'), str(d / 'reel_raw.mp4'), '-I', '-14', '--tp', '-1.5', '-o', str(d / 'reel.mp4'), '--overwrite'])
-# delivery encode: HyperFrames writes a very high bitrate; re-encode the picture once at CRF 18 (visually lossless), audio copied
-run(['ffmpeg', '-v', 'error', '-y', '-i', str(d / 'reel.mp4'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p',
+# delivery encode: HyperFrames writes a very high bitrate; re-encode the picture once at CRF 20 capped at 8 Mb/s (grain is otherwise incompressible), audio copied
+run(['ffmpeg', '-v', 'error', '-y', '-i', str(d / 'reel.mp4'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p',
      '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'copy', '-movflags', '+faststart', str(d / 'reel_c.mp4')])
 (d / 'reel_c.mp4').replace(d / 'reel.mp4')
 c = subprocess.run(['python3', str(FF / 'check.py'), str(d / 'reel.mp4'), '--platform', 'reels'], capture_output=True, text=True)
