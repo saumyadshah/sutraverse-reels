@@ -51,7 +51,7 @@ for l in lines:
 hf = d / 'hf'; hf.mkdir(exist_ok=True)
 import html as _h
 subs_html = ''.join(f'<div class="sub clip" id="sub{i}" data-start="{x["s"]}" data-duration="{round(x["e"] - x["s"], 3)}" data-track-index="{20 + i % 2}">'
-                    f'<div class="g">{_h.escape(x["g"])}</div><div class="e">{_h.escape(x["e2"])}</div></div>' for i, x in enumerate(subs))
+                    f'<div class="g">{_h.escape(x["g"])}</div><div class="e"><span>{_h.escape(x["e2"])}</span></div></div>' for i, x in enumerate(subs))
 (hf / 'timings.js').write_text('window.LINES=' + json.dumps(lines, ensure_ascii=False) + ';\nwindow.SUBS=' +
     json.dumps([{'s': x['s'], 'e': x['e'], 'g': x['g'], 'e': x['e2']} for x in subs], ensure_ascii=False) +
     f';\nwindow.DUR={DUR};window.END_AT={END_AT};\n', encoding='utf-8')
@@ -64,7 +64,8 @@ html = shell.replace('{{DUR}}', str(DUR)).replace('{{STYLE}}', part('STYLE')).re
             .replace('{{HUD}}', part('HUD')).replace('{{SUBS}}', subs_html).replace('{{BUILD}}', part('BUILD'))
 (hf / 'index.html').write_text(html, encoding='utf-8')
 for sub in ('vendor', 'fonts'): (hf / sub).mkdir(exist_ok=True)
-for f in ('gsap.min.js', 'DrawSVGPlugin.min.js', 'MotionPathPlugin.min.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
+for f in ('gsap.min.js', 'DrawSVGPlugin.min.js', 'MotionPathPlugin.min.js', 'd3-array.min.js', 'd3-geo.min.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
+shutil.copy(ROOT / 'runtime/geo/gujarat.js', hf / 'vendor/gujarat.js'); shutil.copy(ROOT / 'runtime/otlo-char.js', hf / 'vendor/otlo-char.js')
 fsrc = {'anek.woff2': ROOT / 'node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2',
         'baloo800.woff2': ROOT / 'runtime/fonts/baloo-bhai-2-gujarati-800-normal.woff2',
         'fira600.ttf': ROOT / 'fonts/FiraSans-SemiBold.ttf',
@@ -93,21 +94,76 @@ if '--no-render' in args: sys.exit(0)
 if not ('--reuse-video' in args and (d / 'video.mp4').exists()):
     run(['npx', '-y', 'hyperframes@0.10.33', 'render', '-o', str(d / 'video.mp4')], cwd=hf)
 
-# 5. audio: voice in order + music ducked under it, faded out
 ff = ['ffmpeg', '-v', 'error', '-y']
-vo_list = d / 'vo_list.txt'; vo_list.write_text(''.join(f"file '{(d / 'vo' / (l['id'] + '.wav')).as_posix()}'\n" for l in lines))
-run(ff + ['-f', 'concat', '-safe', '0', '-i', str(vo_list), '-ar', '48000', '-ac', '2', str(d / 'vo_all.wav')])
-mus = S.get('music', {}).get('track')
+# 5. audio: broadcast voice chain + music bed ducked under the voice + synthesized sound design from window.SFX
+import numpy as np
+SR = 48000
+def rd(p):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(p), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32).copy()
+N = int(DUR * SR); t = np.arange(N) / SR
+vo = np.zeros(N, np.float32)
+for l in lines:
+    x = rd(d / 'vo' / f"{l['id']}.wav"); i = int(l['s'] * SR); n = min(len(x), N - i); vo[i:i + n] += x[:n]
+tmp = d / '_vo_raw.wav'; tmp2 = d / '_vo_chain.wav'
+import wave as _w
+def wr(p, x, ch=1):
+    x = np.clip(x, -1, 1); w = _w.open(str(p), 'wb'); w.setnchannels(ch); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x * 32767).astype(np.int16).tobytes()); w.close()
+wr(tmp, vo / (np.abs(vo).max() + 1e-9) * .9)
+chain = ("highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=420:t=q:w=1.4:g=-2.5,equalizer=f=3300:t=q:w=1.2:g=3,"
+         "equalizer=f=10000:t=h:w=1:g=2.5,deesser=i=0.35,acompressor=threshold=-21dB:ratio=3.2:attack=6:release=140:makeup=3,"
+         "aecho=0.85:0.6:18|31:0.07|0.04,alimiter=limit=0.95")
+run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-af', chain, '-ar', str(SR), '-ac', '1', str(tmp2)])
+v = rd(tmp2)[:N]; v = np.pad(v, (0, N - len(v))); v /= np.abs(v).max() + 1e-9
+mus = S.get('music', {}).get('track'); m = np.zeros(N, np.float32)
 mp = ROOT.parent / 'work/_library/music' / f'{mus}.wav' if mus else None
 if mp and mp.exists():
-    run(ff + ['-i', str(d / 'vo_all.wav'), '-stream_loop', '-1', '-i', str(mp), '-filter_complex',
-        f"[1:a]atrim=0:{DUR},volume=0.30,afade=t=in:d=0.8,afade=t=out:st={DUR - 2.2}:d=2.2,aresample=48000[m];"
-        f"[0:a]apad=whole_dur={DUR},asplit=2[vo1][vo2];[m][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
-        f"[vo2][md]amix=inputs=2:normalize=0:duration=first[a]", '-map', '[a]', '-t', str(DUR), str(d / 'mix.wav')])
-else:
-    run(ff + ['-i', str(d / 'vo_all.wav'), '-af', f'apad=whole_dur={DUR}', '-t', str(DUR), str(d / 'mix.wav')])
+    x = rd(mp); off = int(float(S.get('music', {}).get('start', 0)) * SR); x = x[off:off + N]; x = np.pad(x, (0, N - len(x)))
+    m = x / (np.abs(x).max() + 1e-9) * np.minimum(1, np.minimum(t / .6, (DUR - t) / 2.2))
+env = np.convolve(np.abs(v), np.ones(2400) / 2400, 'same'); env = np.clip(env / .05, 0, 1); env = np.convolve(env, np.ones(9600) / 9600, 'same')
+music = m * (1 - .72 * env) * .5 * (1 + .35 * (t >= END_AT))          # ducks ~11 dB under the voice, lifts for the ident
+# sound design cues from the page (window.SFX), synthesized so they are original and always identical
+import asyncio
+from playwright.async_api import async_playwright
+async def cues():
+    async with async_playwright() as p:
+        b = await p.chromium.launch(); pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
+        await pg.goto((hf / 'index.html').as_uri()); await pg.wait_for_timeout(600)
+        r = await pg.evaluate('JSON.stringify(window.SFX || [])'); await b.close(); return json.loads(r)
+ev = asyncio.run(cues()); rng = np.random.default_rng(7); fx = np.zeros(N, np.float32)
+def add(at, y):
+    i = int(at * SR); n = min(len(y), N - i)
+    if 0 <= i < N: fx[i:i + n] += y[:n]
+for kind, at in ev:
+    if kind == 'whoosh':
+        n = int(.55 * SR); x = np.arange(n) / SR; nz = np.convolve(rng.standard_normal(n), np.ones(18) / 18, 'same')
+        add(at - .2, .30 * nz * np.sin(np.pi * np.clip(x / .55, 0, 1)) ** 2)
+    elif kind == 'pop':
+        n = int(.09 * SR); x = np.arange(n) / SR; add(at, .30 * np.sin(2 * np.pi * (900 - 5000 * x) * x) * np.exp(-x * 45))
+    elif kind == 'paper':
+        n = int(.22 * SR); x = np.arange(n) / SR; nz = np.convolve(rng.standard_normal(n), np.ones(6) / 6, 'same')
+        add(at, .20 * nz * np.minimum(1, x / .02) * np.exp(-x * 16))
+    elif kind == 'stamp':
+        n = int(.28 * SR); x = np.arange(n) / SR
+        add(at, .50 * np.sin(2 * np.pi * (140 - 260 * x) * x) * np.exp(-x * 18) + .10 * rng.standard_normal(n) * np.exp(-x * 120))
+    elif kind == 'chime':      # soft santoor-like pluck for reveals (Bhoopali notes)
+        n = int(1.2 * SR); x = np.arange(n) / SR
+        add(at, .16 * sum(np.sin(2 * np.pi * 587.33 * h * x) * (.5 ** h) for h in (1, 2, 3)) * np.exp(-x * 4) * np.minimum(x / .003, 1))
+    elif kind == 'grain':      # dry grains pouring: dense soft clicks
+        n = int(1.1 * SR); x = np.arange(n) / SR; cl = (rng.random(n) > .985) * rng.standard_normal(n)
+        add(at, .5 * np.convolve(cl, np.ones(3) / 3, 'same') * np.sin(np.pi * np.clip(x / 1.1, 0, 1)))
+    elif kind == 'sting':      # OTLO sonic logo (same recipe as build.py): santoor S-G-P-S' + low dhum
+        for k_, (f_, dt) in enumerate([(293.66, 0), (369.99, .11), (440.0, .22), (587.33, .36)]):
+            n = int(1.8 * SR); x = np.arange(n) / SR
+            add(at + dt, .22 * sum(np.sin(2 * np.pi * f_ * h * x) * (.55 ** h) for h in (1, 2, 3)) * np.exp(-x * (3.2 - k_ * .4)) * np.minimum(x / .003, 1))
+        n = int(.9 * SR); x = np.arange(n) / SR; add(at, .45 * np.sin(2 * np.pi * (95 - 40 * x) * x) * np.exp(-x * 5))
+out = v * .9 + music + fx * .8; out /= np.abs(out).max() * 1.05
+st = np.stack([out, np.roll(out, 90)], 1).reshape(-1)
+wr(d / 'mix.wav', st, 2)
+for p in (tmp, tmp2): p.unlink(missing_ok=True)
 run(ff + ['-i', str(d / 'video.mp4'), '-i', str(d / 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
           '-ar', '48000', '-movflags', '+faststart', '-t', str(DUR), str(d / 'reel_raw.mp4')])
+print('sound design cues:', len(ev))
 
 # 6. ffmpeg-skill: loudness to Reels target, platform compliance, contact sheet
 run(['python3', str(FF / 'loudness.py'), str(d / 'reel_raw.mp4'), '-I', '-14', '--tp', '-1.5', '-o', str(d / 'reel.mp4'), '--overwrite'])

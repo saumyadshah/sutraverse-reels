@@ -1,0 +1,136 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 41.0,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.54,
+   "gu": "તમારાં દાદીમાના રસોડામાં જે અનાજ રોજ વપરાતાં, એમાંથી કેટલાંનાં નામ તમને યાદ છે?",
+   "en": [
+    "The grains your grandmother cooked every day:",
+    "how many can you still name?"
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 5.54,
+   "e": 13.4,
+   "gu": "નાગલી, બાજરી, કોદરા, સામો. આ જ ભૂલાયેલાં અનાજ માટે અમદાવાદમાં પાંચ દિવસનો મેળો ભરાય છે, સાત્વિક.",
+   "en": [
+    "Nagli, bajra, kodo, samo.",
+    "Ahmedabad holds a five-day fair for these forgotten grains: Sattvik."
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 13.4,
+   "e": 20.56,
+   "gu": "પચીસથી ઓગણત્રીસ ડિસેમ્બર, સોલાના ભાગવત વિદ્યાપીઠમાં, સવારે અગિયારથી રાત્રે નવ.",
+   "en": [
+    "25 to 29 December, Bhagwat Vidyapith, Sola,",
+    "11 am to 9 pm."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 20.56,
+   "e": 27.4,
+   "gu": "બે હજાર ચોવીસમાં અહીં સાઇઠ સ્ટોલ હતા, ચારસોથી વધુ વાનગીઓ, ને પંચોતેર હજારથી વધુ લોકો.",
+   "en": [
+    "In 2024: 60 stalls, 400+ dishes,",
+    "and over 75,000 visitors."
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 27.4,
+   "e": 32.68,
+   "gu": "ને દરેક સ્ટોલ પર ઓછામાં ઓછી બે વાનગી મિલેટની, જેમ કે મિલેટના ઢોકળાં.",
+   "en": [
+    "Every stall served at least two millet dishes,",
+    "like millet dhokla."
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 32.68,
+   "e": 38.4,
+   "gu": "પ્રવેશ બધા માટે ખુલ્લો છે. તમે સૌથી પહેલાં શું ચાખશો? જેની સાથે જશો, એને ટેગ કરો.",
+   "en": [
+    "Entry is open to all. What will you taste first?",
+    "Tag the one you're going with."
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "console_warning",
+  "console_warning",
+  "console_warning",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  14.3,
+  12.2,
+  10.9,
+  12.4,
+  12.9,
+  14.2
+ ]
+}

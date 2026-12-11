@@ -45,6 +45,14 @@ Reference build: `otlo/work/_samples/v6-sattvik/` (comp.html + reel.mp4 + qa_v6.
 on screen has its year and source in the caption. Then send to Saumya and post only after "Post it" (RUNBOOK 8-PUBLISH gate).
 
 ## v6.4 Pitfalls already hit (11 Dec test)
+- The shell is the OTLO brand stage (ink, ivory, series accent, grain, vignette, jaali, kicker, OTLA step, ident + sonic logo).
+  Never put a light/unbranded world in it again (the first Sattvik test was off-brand). Reference: `_samples/v6b-sattvik`.
+- Never reuse brand class names in comp.html (`.tag`, `.step`, `.kick`, `.sub`): a jar `.tag` once restyled the kicker.
+- Anek Gujarati's default line box is huge: set `line-height` on every Gujarati text block or `hyperframes check` reports overlaps.
+- Move things with x/y/scale, never left/top or letter-spacing (they snap to whole pixels and stutter in the render).
+- Fade a zone's text out before the camera travels away, so nothing slides off the frame edge half-read.
+- Sound design is part of the comp: call `sfx(kind, at)` (whoosh, paper, stamp, pop, chime, grain, sting); hfbuild
+  synthesises them, runs the broadcast voice chain and ducks the library bed ~11 dB under the voice.
 - Never put `{{PLACEHOLDER}}` names inside an HTML comment in the shell: an injected `<!-- -->` ends the comment and duplicates the world.
 - `page.evaluate(tl.seek(...))` returns the timeline and hangs Playwright: wrap in `void`.
 - A label under a photo can collide with a fixed credit line: credits live at y 222 (top-left) and only before the headline.
