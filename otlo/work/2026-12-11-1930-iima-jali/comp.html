@@ -1,0 +1,166 @@
+<!-- OTLO STUDIO v6 · "The window in the logo" · series: OTLO Trend (culture) · haldi + kumkum on the ink stage
+ Concept: an archive desk at night. The hook shows IIM-A's official wordmark as the thing you know, then the camera pulls
+ back through an arch to reveal the 450-year-old stone window it comes from. The world is laid out like an archivist's
+ table: a campus press plate with a 65-year counter, the window annotated like a museum print, the 1964 design brief with
+ its ADOPTED stamp, the Sanskrit motto set like an inscription, and the mosque in the old city with the share ask.
+ Path: A hook (540,960) ↓ B 65 (540,2880) → C window (1620,2880) ↓ D 1964 (1620,4800) ← E motto (540,4800) ↓ F share (540,6720).
+ Respectful framing: architecture only. -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:2160px;height:7680px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 12% at 25% 13%,rgba(232,163,23,.16),transparent 70%),
+  radial-gradient(35% 11% at 30% 38%,rgba(199,54,43,.09),transparent 70%),radial-gradient(35% 11% at 75% 38%,rgba(232,163,23,.10),transparent 70%),
+  radial-gradient(35% 11% at 75% 63%,rgba(232,163,23,.09),transparent 70%),radial-gradient(35% 11% at 25% 63%,rgba(199,54,43,.08),transparent 70%),
+  radial-gradient(35% 11% at 25% 88%,rgba(232,163,23,.14),transparent 70%)}
+.jaali{position:absolute;inset:-1200px;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23E8A317' stroke-width='2'><circle cx='60' cy='60' r='34'/><circle cx='0' cy='0' r='34'/><circle cx='120' cy='0' r='34'/><circle cx='0' cy='120' r='34'/><circle cx='120' cy='120' r='34'/><path d='M60 10 L110 60 L60 110 L10 60Z'/></g></svg>")}
+.hl{position:absolute;font:800 112px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;letter-spacing:-.5px}
+.hl em{font-style:normal;color:var(--haldi)}
+.hl .ln{display:block;line-height:1.22}.hl .wd{line-height:1.05}
+.lab{position:absolute;font:600 30px 'Fira Sans';letter-spacing:7px;text-transform:uppercase;color:#D3C9B6;opacity:0;white-space:nowrap}
+.plate{position:absolute;background:#F4EAD7;padding:14px 14px 56px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0}
+.plate img{display:block;width:100%;height:100%;object-fit:cover}
+.plate .pc{position:absolute;left:18px;right:18px;bottom:12px;font:600 24px 'Fira Sans';letter-spacing:2px;color:#6E5A44;white-space:nowrap;overflow:hidden}
+.tape{position:absolute;width:150px;height:40px;background:rgba(232,215,170,.75);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.arch{position:absolute;overflow:hidden;border-radius:430px 430px 18px 18px;box-shadow:0 0 0 14px #2A241C,0 40px 80px rgba(0,0,0,.7);opacity:0}
+.arch img{width:100%;height:100%;object-fit:cover}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,140,.35),rgba(232,163,23,.08) 60%,transparent);opacity:0}
+.wcard{position:absolute;background:#fff;border-radius:16px;padding:40px 46px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0}
+.wcard img{display:block;width:100%}
+.qm{position:absolute;font:800 200px/1 'Baloo Bhai 2';color:var(--haldi);opacity:0}
+.big{position:absolute;font:800 330px/1 'Baloo Bhai 2';color:var(--haldi);opacity:0;white-space:nowrap}
+.bigl{position:absolute;font:800 60px 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+.doc{position:absolute;background:#F4EAD7;color:#2A1A10;border-radius:10px;padding:28px 34px;box-shadow:0 20px 36px rgba(0,0,0,.55);opacity:0}
+.doc .t{font:800 50px/1.3 'Anek Gujarati'}.doc .t em{font-style:normal;color:var(--kumkum)}
+.doc .s{font:600 26px 'Fira Sans';letter-spacing:4px;color:#7A5C3E;margin-top:10px}
+.seal{position:absolute;padding:12px 28px 4px;border:6px solid var(--kumkum);border-radius:16px;color:var(--kumkum);font:800 54px/1.25 'Anek Gujarati';background:rgba(14,13,18,.55);opacity:0;white-space:nowrap}
+.sealen{position:absolute;padding:10px 26px;border:6px solid var(--kumkum);border-radius:12px;color:var(--kumkum);font:800 44px 'Fira Sans';letter-spacing:6px;opacity:0;white-space:nowrap}
+svg.ov{position:absolute;left:0;top:0;overflow:visible}
+svg.ov .ln{fill:none;stroke:var(--haldi);stroke-width:5;stroke-linecap:round;opacity:0}
+svg.ov .dot{fill:var(--haldi);opacity:0}
+svg.ov .axis{fill:none;stroke:var(--ivory);stroke-width:5;stroke-linecap:round;opacity:0}
+.note{position:absolute;font:800 50px/1.2 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.note small{display:block;font:600 26px 'Fira Sans';letter-spacing:5px;color:#D3C9B6}
+.yr{position:absolute;text-align:center;width:220px;margin-left:-110px;font:800 56px 'Baloo Bhai 2';color:var(--ivory);opacity:0}
+.yr small{display:block;font:800 34px/1.2 'Anek Gujarati';color:#D3C9B6}
+.yr.on{color:var(--haldi)}
+.motto{position:absolute;left:0;width:1080px;text-align:center;font:800 128px/1.15 'Anek Gujarati';font-stretch:82%;color:var(--ivory);opacity:0}
+.motto em{font-style:normal;color:var(--haldi)}
+.chip{position:absolute;display:flex;align-items:center;gap:16px;padding:16px 34px 10px;border-radius:60px;background:var(--haldi);color:var(--ink);font:800 50px 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 24px rgba(0,0,0,.5)}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div><div class="jaali"></div>
+ <!-- ===== A · hook (540,960) ===== -->
+ <div class="glow" id="gA" style="left:40px;top:380px;width:1000px;height:1000px"></div>
+ <div class="arch" id="arA" style="left:110px;top:520px;width:860px;height:760px"><img src="img/mosque.jpg" style="object-position:50% 70%"></div>
+ <div class="wcard" id="wc" style="left:140px;top:700px;width:800px"><img src="img/logo.png"></div>
+ <div class="qm" id="qm" style="left:470px;top:960px">?</div>
+ <div class="hl" id="hA" style="left:96px;top:300px"><span class="ln">૪૫૦ વર્ષ જૂની</span><span class="ln"><em>પથ્થરની જાળી</em></span></div>
+ <div class="step" id="stA" style="left:100px;top:576px;opacity:0"><b></b><i></i></div>
+ <!-- ===== B · 65 (540,2880): frame top 1920 ===== -->
+ <div class="plate" id="pB" style="left:130px;top:2240px;width:560px;height:430px;transform:rotate(-3deg)"><img src="img/campus.jpg"><div class="pc">IIMA · LOUIS KAHN PLAZA</div></div>
+ <div class="tape" style="left:330px;top:2222px;transform:rotate(-6deg)" id="tpB"></div>
+ <div class="big" id="n65" style="left:610px;top:2300px">0</div><div class="bigl" id="n65l" style="left:640px;top:2640px">વર્ષ</div>
+ <div class="doc" id="dB" style="left:130px;top:2790px;width:820px;transform:rotate(1deg)"><div class="t">૧૧ ડિસેમ્બર ૧૯૬૧:<br>સંસ્થા તરીકે નોંધણી</div><div class="s">IIMA SOCIETY REGISTERED</div></div>
+ <div class="sealen" id="sB" style="left:560px;top:3110px;transform:rotate(-6deg)">INSTITUTE DAY</div>
+ <!-- ===== C · the window (1620,2880) ===== -->
+ <div class="plate" id="pC" style="left:1150px;top:2240px;width:940px;height:730px;padding-bottom:60px"><img src="img/jali.jpg"><div class="pc">SIDI SAIYYED MOSQUE · c. 1572–73</div></div>
+ <svg class="ov" width="2160" height="7680"><path class="ln" id="aC1" d="M1700 2330 C 1760 2260, 1880 2230, 1950 2232"/><circle class="dot" id="dC1" cx="1700" cy="2330" r="12"/>
+  <path class="ln" id="aC2" d="M1520 2740 C 1430 2820, 1330 2880, 1250 2900"/><circle class="dot" id="dC2" cx="1520" cy="2740" r="12"/></svg>
+ <div class="note" id="nC1" style="left:1640px;top:2120px">તાડનું ઝાડ<small>PALM TREE</small></div>
+ <div class="note" id="nC2" style="left:1150px;top:2930px">ફરતે વેલ<small>THE VINE</small></div>
+ <div class="seal" id="sC" style="left:1730px;top:3060px;transform:rotate(-6deg)">~૧૫૭૨</div>
+ <!-- ===== D · 1964 (1620,4800): frame top 3840 ===== -->
+ <svg class="ov" width="2160" height="7680"><path class="axis" id="axD" d="M1190 4150 L2050 4150"/>
+  <circle class="dot" id="dd1" cx="1230" cy="4150" r="14"/><circle class="dot" id="dd2" cx="1560" cy="4150" r="14"/><circle class="dot" id="dd3" cx="1720" cy="4150" r="14"/><circle class="dot" id="dd4" cx="2010" cy="4150" r="14"/></svg>
+ <div class="yr" id="y1" style="left:1230px;top:4190px">૧૫૭૨<small>જાળી</small></div>
+ <div class="yr on" id="y2" style="left:1560px;top:4190px">૧૯૬૪<small>લોગો</small></div>
+ <div class="yr" id="y3" style="left:1720px;top:4050px">૧૯૬૭<small>શ્લોક</small></div>
+ <div class="yr" id="y4" style="left:2010px;top:4190px">૨૦૨૬<small>૬૫ વર્ષ</small></div>
+ <div class="doc" id="dD" style="left:1190px;top:4400px;width:820px;transform:rotate(-1.5deg)"><div class="t">લિન્ટાસ: જાળી પરથી ડિઝાઇન<br>અપનાવ્યો: <em>૧ જુલાઈ ૧૯૬૪</em></div><div class="s">DESIGN BRIEF · IIMA ARCHIVES</div></div>
+ <div class="sealen" id="sD" style="left:1560px;top:4740px;transform:rotate(-7deg)">ADOPTED</div>
+ <div class="wcard" id="wcD" style="left:1250px;top:4950px;width:700px;padding:30px 36px"><img src="img/logo.png"></div>
+ <!-- ===== E · motto (540,4800) ===== -->
+ <svg class="ov" width="2160" height="7680"><path class="ln" id="arE" style="stroke-width:6" d="M150 5250 L150 4500 C 150 4170, 360 4040, 540 4040 C 720 4040, 930 4170, 930 4500 L930 5250"/></svg>
+ <div class="lab" id="lE" style="left:0;width:1080px;text-align:center;top:4250px">ON THE LOGO · IN SANSKRIT</div>
+ <div class="motto" id="mE" style="top:4350px"><span class="ln">વિદ્યાવિનિયોગાદ્</span><span class="ln"><em>વિકાસઃ</em></span></div>
+ <div class="step" id="stE" style="left:370px;top:4690px;opacity:0"><b></b><i></i></div>
+ <div class="note" id="nE" style="left:0;width:1080px;text-align:center;top:4760px">જ્ઞાનના ઉપયોગથી વિકાસ<small>PROGRESS THROUGH THE APPLICATION OF KNOWLEDGE</small></div>
+ <!-- ===== F · still there; share (540,6720): frame top 5760 ===== -->
+ <div class="hl" id="hF" style="left:96px;top:6090px"><span class="ln">આજે પણ</span><span class="ln"><em>ત્યાં જ</em></span></div>
+ <div class="plate" id="pF" style="left:120px;top:6400px;width:840px;height:520px;transform:rotate(2deg)"><img src="img/jali2.jpg"><div class="pc">SIDI SAIYYED MOSQUE · NEAR LAL DARWAZA</div></div>
+ <div class="tape" style="left:470px;top:6382px;transform:rotate(4deg)" id="tpF"></div>
+ <div class="chip" id="chF" style="left:150px;top:7010px">📤 IIMના મિત્રને મોકલો</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">સંસ્કૃતિ</span>IIMA · 65 YEARS</div>
+<div class="credit" id="crA" style="position:absolute;left:96px;top:1350px;font:600 28px 'Fira Sans';color:rgba(167,159,143,.85);opacity:0">Photos: Wikimedia Commons · logo: IIMA · credits in caption</div>
+<!--/HUD-->
+<!--BUILD-->
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+// ---------- s1 · the logo you know → the window it really is ----------
+cut(0, 540, 960, 1.12);
+tl.fromTo('#wc', {opacity: 0, y: 40, scale: .94}, {opacity: 1, y: 0, scale: 1, duration: .6, ease: E}, .05); sfx('paper', .1);
+tl.fromTo('#qm', {opacity: 0, scale: .6, rotation: -12}, {opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'back.out(2)'}, .9); sfx('pop', .95);
+look(.3, 540, 960, 1.0, 2.2, 'sine.inOut');
+const turn = s1 + .36 * D('s1');
+tl.to('#qm', {opacity: 0, scale: .6, duration: .3, ease: I}, turn - .35);
+tl.to('#wc', {y: 470, scale: .62, opacity: .0, duration: .7, ease: 'power3.inOut'}, turn - .2);
+leak(turn - .1, .5, 1.2); sfx('whoosh', turn);
+tl.fromTo('#gA', {opacity: 0}, {opacity: 1, duration: 1.2, ease: 'sine.out'}, turn);
+tl.fromTo('#arA', {opacity: 0, scale: 1.08, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 1.0, ease: 'power3.out'}, turn + .05);
+tl.fromTo('#arA img', {scale: 1.15}, {scale: 1.03, duration: 4.5, ease: 'sine.out'}, turn + .05);
+kicker(turn + .6);
+words('#hA', turn + .75, .1); step('#stA', turn + 1.4);
+tl.fromTo('#crA', {opacity: 0}, {opacity: 1, duration: .4}, turn + 1.2); tl.to('#crA', {opacity: 0, duration: .3}, s2 - .3);
+// ---------- s2 · 65 years: campus plate, counter, the founding record ----------
+tl.to(['#hA', '#stA'], {opacity: 0, duration: .3, ease: I}, s2 - .75);
+travel(s2 - .7, 540, 2880, 1, 1.1);
+tl.fromTo(['#pB', '#tpB'], {opacity: 0, y: 60, rotation: -8}, {opacity: 1, y: 0, rotation: (i) => i ? -6 : -3, duration: .6, ease: E}, s2 - .1); sfx('paper', s2);
+tl.fromTo('#pB img', {scale: 1.08}, {scale: 1, duration: 4, ease: 'sine.out'}, s2);
+tl.fromTo(['#n65', '#n65l'], {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, stagger: .15, ease: E}, s2 + .3);
+count('#n65', s2 + .3, 65, 1.4); sfx('stamp', s2 + 1.6);
+const regAt = s2 + .45 * D('s2');
+tl.fromTo('#dB', {opacity: 0, y: 60, rotation: 4}, {opacity: 1, y: 0, rotation: 1, duration: .6, ease: E}, regAt); sfx('paper', regAt + .05);
+stamp('#sB', regAt + 1.3, -6);
+// ---------- s3 · the window itself, annotated like a museum print ----------
+tl.to(['#pB', '#tpB', '#n65', '#n65l', '#dB', '#sB'], {opacity: 0, duration: .3, ease: I}, s3 - .75);
+travel(s3 - .7, 1620, 2880, 1, 1.0);
+tl.fromTo('#pC', {opacity: 0, y: 50, scale: .97}, {opacity: 1, y: 0, scale: 1, duration: .6, ease: E}, s3 - .15); sfx('paper', s3);
+look(s3 + .4, 1640, 2650, 1.35, 1.4, 'sine.inOut');          // lean in on the tree
+stamp('#sC', s3 + .42 * D('s3'), -6);
+const treeAt = s3 + .57 * D('s3'), vineAt = s3 + .84 * D('s3');
+draw('#aC1', treeAt, .6); tl.fromTo('#dC1', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(3)'}, treeAt);
+tl.fromTo('#nC1', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: E}, treeAt + .35); sfx('chime', treeAt + .05);
+look(vineAt - .5, 1620, 2880, 1, 1.0, 'sine.inOut');           // ease back to the whole window
+draw('#aC2', vineAt, .6); tl.fromTo('#dC2', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(3)'}, vineAt);
+tl.fromTo('#nC2', {opacity: 0, x: 20}, {opacity: 1, x: 0, duration: .45, ease: E}, vineAt + .35); sfx('chime', vineAt + .05);
+// ---------- s4 · 1964: the design brief and the stamp ----------
+tl.to(['#pC', '#aC1', '#aC2', '#dC1', '#dC2', '#nC1', '#nC2', '#sC'], {opacity: 0, duration: .3, ease: I}, s4 - .75);
+travel(s4 - .7, 1620, 4800, 1, 1.1);
+draw('#axD', s4 - .1, .9);
+['#dd1', '#dd2', '#dd3', '#dd4'].forEach((d, i) => tl.fromTo(d, {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(3)'}, s4 + .1 + i * .15));
+enter(['#y1', '#y2', '#y4'], s4 + .2, {y: 20, st: .15});
+tl.fromTo('#dD', {opacity: 0, y: 70, rotation: 3}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: E}, s4 + .35); sfx('paper', s4 + .4);
+stamp('#sD', s4 + .55 * D('s4'), -7);
+tl.fromTo('#wcD', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .55, ease: E}, s4 + .7 * D('s4')); sfx('paper', s4 + .7 * D('s4'));
+// ---------- s5 · the motto, set like an inscription under an arch ----------
+tl.to(['#axD', '#dd1', '#dd2', '#dd3', '#dd4', '#y1', '#y2', '#y4', '#dD', '#sD', '#wcD'], {opacity: 0, duration: .3, ease: I}, s5 - .75);
+travel(s5 - .7, 540, 4800, 1, 1.0);
+draw('#arE', s5 - .1, 1.6, 'power2.inOut');
+tl.fromTo('#lE', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .5, ease: E}, s5 + .2);
+const mottoAt = s5 + .25 * D('s5');
+tl.fromTo('#mE', {opacity: 0, y: 40, scale: .96}, {opacity: 1, y: 0, scale: 1, duration: .8, ease: 'power3.out'}, mottoAt); sfx('chime', mottoAt + .1);
+step('#stE', mottoAt + .7);
+tl.fromTo('#nE', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .55, ease: E}, s5 + .6 * D('s5'));
+// ---------- s6 · still there, near Lal Darwaza; send it to an IIM friend ----------
+tl.to(['#arE', '#lE', '#mE', '#stE', '#nE'], {opacity: 0, duration: .3, ease: I}, s6 - .75);
+travel(s6 - .7, 540, 6720, 1, 1.1); leak(s6 - .5, .35, 1.0);
+words('#hF', s6 - .05, .1);
+tl.fromTo(['#pF', '#tpF'], {opacity: 0, y: 60, rotation: 6}, {opacity: 1, y: 0, rotation: (i) => i ? 4 : 2, duration: .6, ease: E}, s6 + .2); sfx('paper', s6 + .25);
+tl.fromTo('#pF img', {scale: 1.08}, {scale: 1, duration: 4, ease: 'sine.out'}, s6 + .2);
+const askAt = s6 + .5 * D('s6');
+tl.fromTo('#chF', {opacity: 0, y: 30, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.8)'}, askAt); sfx('pop', askAt + .05);
+tl.to('#chF', {scale: 1.05, duration: .5, ease: 'sine.inOut', yoyo: true, repeat: 3}, askAt + .6);
+tl.to(['#hF', '#pF', '#tpF', '#chF'], {opacity: 0, duration: .3}, window.END_AT - .05);
+<!--/BUILD-->

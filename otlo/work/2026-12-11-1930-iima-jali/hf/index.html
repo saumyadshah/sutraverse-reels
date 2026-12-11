@@ -1,0 +1,257 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+#world{position:absolute;left:0;top:0;width:2160px;height:7680px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 12% at 25% 13%,rgba(232,163,23,.16),transparent 70%),
+  radial-gradient(35% 11% at 30% 38%,rgba(199,54,43,.09),transparent 70%),radial-gradient(35% 11% at 75% 38%,rgba(232,163,23,.10),transparent 70%),
+  radial-gradient(35% 11% at 75% 63%,rgba(232,163,23,.09),transparent 70%),radial-gradient(35% 11% at 25% 63%,rgba(199,54,43,.08),transparent 70%),
+  radial-gradient(35% 11% at 25% 88%,rgba(232,163,23,.14),transparent 70%)}
+.jaali{position:absolute;inset:-1200px;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23E8A317' stroke-width='2'><circle cx='60' cy='60' r='34'/><circle cx='0' cy='0' r='34'/><circle cx='120' cy='0' r='34'/><circle cx='0' cy='120' r='34'/><circle cx='120' cy='120' r='34'/><path d='M60 10 L110 60 L60 110 L10 60Z'/></g></svg>")}
+.hl{position:absolute;font:800 112px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;letter-spacing:-.5px}
+.hl em{font-style:normal;color:var(--haldi)}
+.hl .ln{display:block;line-height:1.22}.hl .wd{line-height:1.05}
+.lab{position:absolute;font:600 30px 'Fira Sans';letter-spacing:7px;text-transform:uppercase;color:#D3C9B6;opacity:0;white-space:nowrap}
+.plate{position:absolute;background:#F4EAD7;padding:14px 14px 56px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0}
+.plate img{display:block;width:100%;height:100%;object-fit:cover}
+.plate .pc{position:absolute;left:18px;right:18px;bottom:12px;font:600 24px 'Fira Sans';letter-spacing:2px;color:#6E5A44;white-space:nowrap;overflow:hidden}
+.tape{position:absolute;width:150px;height:40px;background:rgba(232,215,170,.75);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.arch{position:absolute;overflow:hidden;border-radius:430px 430px 18px 18px;box-shadow:0 0 0 14px #2A241C,0 40px 80px rgba(0,0,0,.7);opacity:0}
+.arch img{width:100%;height:100%;object-fit:cover}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,140,.35),rgba(232,163,23,.08) 60%,transparent);opacity:0}
+.wcard{position:absolute;background:#fff;border-radius:16px;padding:40px 46px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0}
+.wcard img{display:block;width:100%}
+.qm{position:absolute;font:800 200px/1 'Baloo Bhai 2';color:var(--haldi);opacity:0}
+.big{position:absolute;font:800 330px/1 'Baloo Bhai 2';color:var(--haldi);opacity:0;white-space:nowrap}
+.bigl{position:absolute;font:800 60px 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+.doc{position:absolute;background:#F4EAD7;color:#2A1A10;border-radius:10px;padding:28px 34px;box-shadow:0 20px 36px rgba(0,0,0,.55);opacity:0}
+.doc .t{font:800 50px/1.3 'Anek Gujarati'}.doc .t em{font-style:normal;color:var(--kumkum)}
+.doc .s{font:600 26px 'Fira Sans';letter-spacing:4px;color:#7A5C3E;margin-top:10px}
+.seal{position:absolute;padding:12px 28px 4px;border:6px solid var(--kumkum);border-radius:16px;color:var(--kumkum);font:800 54px/1.25 'Anek Gujarati';background:rgba(14,13,18,.55);opacity:0;white-space:nowrap}
+.sealen{position:absolute;padding:10px 26px;border:6px solid var(--kumkum);border-radius:12px;color:var(--kumkum);font:800 44px 'Fira Sans';letter-spacing:6px;opacity:0;white-space:nowrap}
+svg.ov{position:absolute;left:0;top:0;overflow:visible}
+svg.ov .ln{fill:none;stroke:var(--haldi);stroke-width:5;stroke-linecap:round;opacity:0}
+svg.ov .dot{fill:var(--haldi);opacity:0}
+svg.ov .axis{fill:none;stroke:var(--ivory);stroke-width:5;stroke-linecap:round;opacity:0}
+.note{position:absolute;font:800 50px/1.2 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.note small{display:block;font:600 26px 'Fira Sans';letter-spacing:5px;color:#D3C9B6}
+.yr{position:absolute;text-align:center;width:220px;margin-left:-110px;font:800 56px 'Baloo Bhai 2';color:var(--ivory);opacity:0}
+.yr small{display:block;font:800 34px/1.2 'Anek Gujarati';color:#D3C9B6}
+.yr.on{color:var(--haldi)}
+.motto{position:absolute;left:0;width:1080px;text-align:center;font:800 128px/1.15 'Anek Gujarati';font-stretch:82%;color:var(--ivory);opacity:0}
+.motto em{font-style:normal;color:var(--haldi)}
+.chip{position:absolute;display:flex;align-items:center;gap:16px;padding:16px 34px 10px;border-radius:60px;background:var(--haldi);color:var(--ink);font:800 50px 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 24px rgba(0,0,0,.5)}
+
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="46.6" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world"><div class="wall"></div><div class="jaali"></div>
+ <!-- ===== A · hook (540,960) ===== -->
+ <div class="glow" id="gA" style="left:40px;top:380px;width:1000px;height:1000px"></div>
+ <div class="arch" id="arA" style="left:110px;top:520px;width:860px;height:760px"><img src="img/mosque.jpg" style="object-position:50% 70%"></div>
+ <div class="wcard" id="wc" style="left:140px;top:700px;width:800px"><img src="img/logo.png"></div>
+ <div class="qm" id="qm" style="left:470px;top:960px">?</div>
+ <div class="hl" id="hA" style="left:96px;top:300px"><span class="ln">૪૫૦ વર્ષ જૂની</span><span class="ln"><em>પથ્થરની જાળી</em></span></div>
+ <div class="step" id="stA" style="left:100px;top:576px;opacity:0"><b></b><i></i></div>
+ <!-- ===== B · 65 (540,2880): frame top 1920 ===== -->
+ <div class="plate" id="pB" style="left:130px;top:2240px;width:560px;height:430px;transform:rotate(-3deg)"><img src="img/campus.jpg"><div class="pc">IIMA · LOUIS KAHN PLAZA</div></div>
+ <div class="tape" style="left:330px;top:2222px;transform:rotate(-6deg)" id="tpB"></div>
+ <div class="big" id="n65" style="left:610px;top:2300px">0</div><div class="bigl" id="n65l" style="left:640px;top:2640px">વર્ષ</div>
+ <div class="doc" id="dB" style="left:130px;top:2790px;width:820px;transform:rotate(1deg)"><div class="t">૧૧ ડિસેમ્બર ૧૯૬૧:<br>સંસ્થા તરીકે નોંધણી</div><div class="s">IIMA SOCIETY REGISTERED</div></div>
+ <div class="sealen" id="sB" style="left:560px;top:3110px;transform:rotate(-6deg)">INSTITUTE DAY</div>
+ <!-- ===== C · the window (1620,2880) ===== -->
+ <div class="plate" id="pC" style="left:1150px;top:2240px;width:940px;height:730px;padding-bottom:60px"><img src="img/jali.jpg"><div class="pc">SIDI SAIYYED MOSQUE · c. 1572–73</div></div>
+ <svg class="ov" width="2160" height="7680"><path class="ln" id="aC1" d="M1700 2330 C 1760 2260, 1880 2230, 1950 2232"/><circle class="dot" id="dC1" cx="1700" cy="2330" r="12"/>
+  <path class="ln" id="aC2" d="M1520 2740 C 1430 2820, 1330 2880, 1250 2900"/><circle class="dot" id="dC2" cx="1520" cy="2740" r="12"/></svg>
+ <div class="note" id="nC1" style="left:1640px;top:2120px">તાડનું ઝાડ<small>PALM TREE</small></div>
+ <div class="note" id="nC2" style="left:1150px;top:2930px">ફરતે વેલ<small>THE VINE</small></div>
+ <div class="seal" id="sC" style="left:1730px;top:3060px;transform:rotate(-6deg)">~૧૫૭૨</div>
+ <!-- ===== D · 1964 (1620,4800): frame top 3840 ===== -->
+ <svg class="ov" width="2160" height="7680"><path class="axis" id="axD" d="M1190 4150 L2050 4150"/>
+  <circle class="dot" id="dd1" cx="1230" cy="4150" r="14"/><circle class="dot" id="dd2" cx="1560" cy="4150" r="14"/><circle class="dot" id="dd3" cx="1720" cy="4150" r="14"/><circle class="dot" id="dd4" cx="2010" cy="4150" r="14"/></svg>
+ <div class="yr" id="y1" style="left:1230px;top:4190px">૧૫૭૨<small>જાળી</small></div>
+ <div class="yr on" id="y2" style="left:1560px;top:4190px">૧૯૬૪<small>લોગો</small></div>
+ <div class="yr" id="y3" style="left:1720px;top:4050px">૧૯૬૭<small>શ્લોક</small></div>
+ <div class="yr" id="y4" style="left:2010px;top:4190px">૨૦૨૬<small>૬૫ વર્ષ</small></div>
+ <div class="doc" id="dD" style="left:1190px;top:4400px;width:820px;transform:rotate(-1.5deg)"><div class="t">લિન્ટાસ: જાળી પરથી ડિઝાઇન<br>અપનાવ્યો: <em>૧ જુલાઈ ૧૯૬૪</em></div><div class="s">DESIGN BRIEF · IIMA ARCHIVES</div></div>
+ <div class="sealen" id="sD" style="left:1560px;top:4740px;transform:rotate(-7deg)">ADOPTED</div>
+ <div class="wcard" id="wcD" style="left:1250px;top:4950px;width:700px;padding:30px 36px"><img src="img/logo.png"></div>
+ <!-- ===== E · motto (540,4800) ===== -->
+ <svg class="ov" width="2160" height="7680"><path class="ln" id="arE" style="stroke-width:6" d="M150 5250 L150 4500 C 150 4170, 360 4040, 540 4040 C 720 4040, 930 4170, 930 4500 L930 5250"/></svg>
+ <div class="lab" id="lE" style="left:0;width:1080px;text-align:center;top:4250px">ON THE LOGO · IN SANSKRIT</div>
+ <div class="motto" id="mE" style="top:4350px"><span class="ln">વિદ્યાવિનિયોગાદ્</span><span class="ln"><em>વિકાસઃ</em></span></div>
+ <div class="step" id="stE" style="left:370px;top:4690px;opacity:0"><b></b><i></i></div>
+ <div class="note" id="nE" style="left:0;width:1080px;text-align:center;top:4760px">જ્ઞાનના ઉપયોગથી વિકાસ<small>PROGRESS THROUGH THE APPLICATION OF KNOWLEDGE</small></div>
+ <!-- ===== F · still there; share (540,6720): frame top 5760 ===== -->
+ <div class="hl" id="hF" style="left:96px;top:6090px"><span class="ln">આજે પણ</span><span class="ln"><em>ત્યાં જ</em></span></div>
+ <div class="plate" id="pF" style="left:120px;top:6400px;width:840px;height:520px;transform:rotate(2deg)"><img src="img/jali2.jpg"><div class="pc">SIDI SAIYYED MOSQUE · NEAR LAL DARWAZA</div></div>
+ <div class="tape" style="left:470px;top:6382px;transform:rotate(4deg)" id="tpF"></div>
+ <div class="chip" id="chF" style="left:150px;top:7010px">📤 IIMના મિત્રને મોકલો</div>
+</div>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="3.251" data-track-index="20"><div class="g">આઈઆઈએમ અમદાવાદનો લોગો તો તમે જોયો હશે.</div><div class="e"><span>You&#x27;ve probably seen IIM Ahmedabad&#x27;s logo.</span></div></div><div class="sub clip" id="sub1" data-start="3.251" data-duration="4.449" data-track-index="21"><div class="g">પણ એ ખરેખર સાડા ચારસો વર્ષ જૂની, પથ્થરની એક જાળી છે.</div><div class="e"><span>It&#x27;s really a 450-year-old stone window.</span></div></div><div class="sub clip" id="sub2" data-start="7.7" data-duration="3.0" data-track-index="20"><div class="g">આજે આઈઆઈએમ અમદાવાદ પાંસઠ વર્ષનું થયું.</div><div class="e"><span>Today IIM Ahmedabad turns 65.</span></div></div><div class="sub clip" id="sub3" data-start="10.7" data-duration="4.42" data-track-index="21"><div class="g">ઓગણીસો એકસઠમાં, અગિયાર ડિસેમ્બરે, એની સંસ્થા નોંધાઈ હતી.</div><div class="e"><span>It was registered as a society on 11 December 1961.</span></div></div><div class="sub clip" id="sub4" data-start="15.12" data-duration="5.323" data-track-index="20"><div class="g">લોગોની જાળી છે સીદી સૈયદની મસ્જિદની, જે લગભગ પંદરસો બોંતેરમાં બની.</div><div class="e"><span>The window is from the Sidi Saiyyed Mosque, built around 1572:</span></div></div><div class="sub clip" id="sub5" data-start="20.443" data-duration="4.597" data-track-index="21"><div class="g">પથ્થરમાં કોતરેલું તાડનું ઝાડ, ને એની ફરતે વીંટળાયેલી વેલ.</div><div class="e"><span>a palm tree carved in stone, with a vine wrapped around it.</span></div></div><div class="sub clip" id="sub6" data-start="25.04" data-duration="2.753" data-track-index="20"><div class="g">લિન્ટાસે આ જાળી પરથી ડિઝાઇન બનાવી,</div><div class="e"><span>Lintas designed it from this window,</span></div></div><div class="sub clip" id="sub7" data-start="27.793" data-duration="3.967" data-track-index="21"><div class="g">ને પહેલી જુલાઈ, ઓગણીસો ચોસઠે એ આઈઆઈએમનો લોગો બની.</div><div class="e"><span>and on 1 July 1964 it became IIM&#x27;s logo.</span></div></div><div class="sub clip" id="sub8" data-start="31.76" data-duration="4.416" data-track-index="20"><div class="g">નીચે સંસ્કૃતમાં લખ્યું છે, વિદ્યાવિનિયોગાદ્ વિકાસઃ.</div><div class="e"><span>Below it, in Sanskrit: Vidyaviniyogad Vikasah:</span></div></div><div class="sub clip" id="sub9" data-start="36.176" data-duration="2.424" data-track-index="21"><div class="g">એટલે, જ્ઞાનના ઉપયોગથી વિકાસ.</div><div class="e"><span>progress through the application of knowledge.</span></div></div><div class="sub clip" id="sub10" data-start="38.6" data-duration="2.583" data-track-index="20"><div class="g">એ જાળી આજે પણ લાલ દરવાજા પાસે છે.</div><div class="e"><span>The window still stands near Lal Darwaza.</span></div></div><div class="sub clip" id="sub11" data-start="41.183" data-duration="2.817" data-track-index="21"><div class="g">આઈઆઈએમમાં ભણેલા કોઈ મિત્રને આ મોકલો.</div><div class="e"><span>Send this to a friend who studied at IIM.</span></div></div></div>
+<div class="kick"><span class="tag">સંસ્કૃતિ</span>IIMA · 65 YEARS</div>
+<div class="credit" id="crA" style="position:absolute;left:96px;top:1350px;font:600 28px 'Fira Sans';color:rgba(167,159,143,.85);opacity:0">Photos: Wikimedia Commons · logo: IIMA · credits in caption</div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- the film
+
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+// ---------- s1 · the logo you know → the window it really is ----------
+cut(0, 540, 960, 1.12);
+tl.fromTo('#wc', {opacity: 0, y: 40, scale: .94}, {opacity: 1, y: 0, scale: 1, duration: .6, ease: E}, .05); sfx('paper', .1);
+tl.fromTo('#qm', {opacity: 0, scale: .6, rotation: -12}, {opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'back.out(2)'}, .9); sfx('pop', .95);
+look(.3, 540, 960, 1.0, 2.2, 'sine.inOut');
+const turn = s1 + .36 * D('s1');
+tl.to('#qm', {opacity: 0, scale: .6, duration: .3, ease: I}, turn - .35);
+tl.to('#wc', {y: 470, scale: .62, opacity: .0, duration: .7, ease: 'power3.inOut'}, turn - .2);
+leak(turn - .1, .5, 1.2); sfx('whoosh', turn);
+tl.fromTo('#gA', {opacity: 0}, {opacity: 1, duration: 1.2, ease: 'sine.out'}, turn);
+tl.fromTo('#arA', {opacity: 0, scale: 1.08, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 1.0, ease: 'power3.out'}, turn + .05);
+tl.fromTo('#arA img', {scale: 1.15}, {scale: 1.03, duration: 4.5, ease: 'sine.out'}, turn + .05);
+kicker(turn + .6);
+words('#hA', turn + .75, .1); step('#stA', turn + 1.4);
+tl.fromTo('#crA', {opacity: 0}, {opacity: 1, duration: .4}, turn + 1.2); tl.to('#crA', {opacity: 0, duration: .3}, s2 - .3);
+// ---------- s2 · 65 years: campus plate, counter, the founding record ----------
+tl.to(['#hA', '#stA'], {opacity: 0, duration: .3, ease: I}, s2 - .75);
+travel(s2 - .7, 540, 2880, 1, 1.1);
+tl.fromTo(['#pB', '#tpB'], {opacity: 0, y: 60, rotation: -8}, {opacity: 1, y: 0, rotation: (i) => i ? -6 : -3, duration: .6, ease: E}, s2 - .1); sfx('paper', s2);
+tl.fromTo('#pB img', {scale: 1.08}, {scale: 1, duration: 4, ease: 'sine.out'}, s2);
+tl.fromTo(['#n65', '#n65l'], {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, stagger: .15, ease: E}, s2 + .3);
+count('#n65', s2 + .3, 65, 1.4); sfx('stamp', s2 + 1.6);
+const regAt = s2 + .45 * D('s2');
+tl.fromTo('#dB', {opacity: 0, y: 60, rotation: 4}, {opacity: 1, y: 0, rotation: 1, duration: .6, ease: E}, regAt); sfx('paper', regAt + .05);
+stamp('#sB', regAt + 1.3, -6);
+// ---------- s3 · the window itself, annotated like a museum print ----------
+tl.to(['#pB', '#tpB', '#n65', '#n65l', '#dB', '#sB'], {opacity: 0, duration: .3, ease: I}, s3 - .75);
+travel(s3 - .7, 1620, 2880, 1, 1.0);
+tl.fromTo('#pC', {opacity: 0, y: 50, scale: .97}, {opacity: 1, y: 0, scale: 1, duration: .6, ease: E}, s3 - .15); sfx('paper', s3);
+look(s3 + .4, 1640, 2650, 1.35, 1.4, 'sine.inOut');          // lean in on the tree
+stamp('#sC', s3 + .42 * D('s3'), -6);
+const treeAt = s3 + .57 * D('s3'), vineAt = s3 + .84 * D('s3');
+draw('#aC1', treeAt, .6); tl.fromTo('#dC1', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(3)'}, treeAt);
+tl.fromTo('#nC1', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: E}, treeAt + .35); sfx('chime', treeAt + .05);
+look(vineAt - .5, 1620, 2880, 1, 1.0, 'sine.inOut');           // ease back to the whole window
+draw('#aC2', vineAt, .6); tl.fromTo('#dC2', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(3)'}, vineAt);
+tl.fromTo('#nC2', {opacity: 0, x: 20}, {opacity: 1, x: 0, duration: .45, ease: E}, vineAt + .35); sfx('chime', vineAt + .05);
+// ---------- s4 · 1964: the design brief and the stamp ----------
+tl.to(['#pC', '#aC1', '#aC2', '#dC1', '#dC2', '#nC1', '#nC2', '#sC'], {opacity: 0, duration: .3, ease: I}, s4 - .75);
+travel(s4 - .7, 1620, 4800, 1, 1.1);
+draw('#axD', s4 - .1, .9);
+['#dd1', '#dd2', '#dd3', '#dd4'].forEach((d, i) => tl.fromTo(d, {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(3)'}, s4 + .1 + i * .15));
+enter(['#y1', '#y2', '#y4'], s4 + .2, {y: 20, st: .15});
+tl.fromTo('#dD', {opacity: 0, y: 70, rotation: 3}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: E}, s4 + .35); sfx('paper', s4 + .4);
+stamp('#sD', s4 + .55 * D('s4'), -7);
+tl.fromTo('#wcD', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .55, ease: E}, s4 + .7 * D('s4')); sfx('paper', s4 + .7 * D('s4'));
+// ---------- s5 · the motto, set like an inscription under an arch ----------
+tl.to(['#axD', '#dd1', '#dd2', '#dd3', '#dd4', '#y1', '#y2', '#y4', '#dD', '#sD', '#wcD'], {opacity: 0, duration: .3, ease: I}, s5 - .75);
+travel(s5 - .7, 540, 4800, 1, 1.0);
+draw('#arE', s5 - .1, 1.6, 'power2.inOut');
+tl.fromTo('#lE', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .5, ease: E}, s5 + .2);
+const mottoAt = s5 + .25 * D('s5');
+tl.fromTo('#mE', {opacity: 0, y: 40, scale: .96}, {opacity: 1, y: 0, scale: 1, duration: .8, ease: 'power3.out'}, mottoAt); sfx('chime', mottoAt + .1);
+step('#stE', mottoAt + .7);
+tl.fromTo('#nE', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .55, ease: E}, s5 + .6 * D('s5'));
+// ---------- s6 · still there, near Lal Darwaza; send it to an IIM friend ----------
+tl.to(['#arE', '#lE', '#mE', '#stE', '#nE'], {opacity: 0, duration: .3, ease: I}, s6 - .75);
+travel(s6 - .7, 540, 6720, 1, 1.1); leak(s6 - .5, .35, 1.0);
+words('#hF', s6 - .05, .1);
+tl.fromTo(['#pF', '#tpF'], {opacity: 0, y: 60, rotation: 6}, {opacity: 1, y: 0, rotation: (i) => i ? 4 : 2, duration: .6, ease: E}, s6 + .2); sfx('paper', s6 + .25);
+tl.fromTo('#pF img', {scale: 1.08}, {scale: 1, duration: 4, ease: 'sine.out'}, s6 + .2);
+const askAt = s6 + .5 * D('s6');
+tl.fromTo('#chF', {opacity: 0, y: 30, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.8)'}, askAt); sfx('pop', askAt + .05);
+tl.to('#chF', {scale: 1.05, duration: .5, ease: 'sine.inOut', yoyo: true, repeat: 3}, askAt + .6);
+tl.to(['#hF', '#pF', '#tpF', '#chF'], {opacity: 0, duration: .3}, window.END_AT - .05);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
