@@ -1,0 +1,127 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 46.9,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 7.53,
+   "gu": "આઈઆઈએમ અમદાવાદનો લોગો તો તમે જોયો હશે. પણ એ ખરેખર સાડા ચારસો વર્ષ જૂની, પથ્થરની એક જાળી છે.",
+   "en": [
+    "You've probably seen IIM Ahmedabad's logo.",
+    "It's really a 450-year-old stone window."
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 7.53,
+   "e": 14.162,
+   "gu": "આજે આઈઆઈએમ અમદાવાદ પાંસઠ વર્ષનું થયું. ઓગણીસો એકસઠમાં આ જ દિવસે એની સંસ્થા નોંધાઈ હતી.",
+   "en": [
+    "Today IIM Ahmedabad turns 65.",
+    "It was registered on this day in 1961."
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 14.162,
+   "e": 22.603,
+   "gu": "એ જાળી સીદી સૈયદની મસ્જિદની છે, લગભગ પંદરસો બોંતેરની. પથ્થરમાં કોતરેલું તાડનું ઝાડ, ને એની ફરતે વેલ.",
+   "en": [
+    "The window is in the Sidi Saiyyed Mosque, from around 1572:",
+    "a palm tree carved in stone, with a vine around it."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 22.603,
+   "e": 29.943,
+   "gu": "વિક્રમ સારાભાઈએ આ જાળી પસંદ કરી. લિન્ટાસે ડિઝાઇન બનાવી, ને પહેલી જુલાઈ, ઓગણીસો ચોસઠે એ લોગો બની.",
+   "en": [
+    "Vikram Sarabhai chose this window. Lintas drew the design,",
+    "and on 1 July 1964 it became the logo."
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 29.943,
+   "e": 38.592,
+   "gu": "પછી શ્લોક માટે સ્પર્ધા થઈ, ઇનામ સો રૂપિયા. જીત્યો આ: વિદ્યાવિનિયોગાદ્ વિકાસઃ. એટલે, જ્ઞાનના ઉપયોગથી વિકાસ.",
+   "en": [
+    "Then a contest for a motto, prize: 100 rupees. The winner:",
+    "Vidyaviniyogad Vikasah, progress through applying knowledge."
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 38.592,
+   "e": 44.305,
+   "gu": "એ જાળી આજે પણ લાલ દરવાજા પાસે છે. આઈઆઈએમમાં ભણેલા કોઈ મિત્રને આ મોકલો.",
+   "en": [
+    "The window still stands near Lal Darwaza.",
+    "Send this to a friend who studied at IIM."
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.1,
+  13.0,
+  11.8,
+  13.1,
+  12.3,
+  12.3
+ ]
+}

@@ -1,6 +1,20 @@
 {
  "dir": "otlo/work/2026-12-11-1930-iima-jali",
  "time": "2026-12-11T19:30+05:30",
- "status": "BUILDING in the chat session (Saumya asked at 12:58). PREP run: do not build; nothing to re-check yet.",
- "caption_file": "otlo/work/2026-12-11-1930-iima-jali/caption.txt"
+ "caption_file": "otlo/work/2026-12-11-1930-iima-jali/caption.txt",
+ "title": "IIM Ahmedabad turns 65: the logo is a 450-year-old stone window (Sidi Saiyyed jali) (STUDIO v6b)",
+ "series": "Otlo Itihas",
+ "event": "IIMA Institute Day, registered 11 Dec 1961",
+ "status": "READY, sent to Saumya for approval 11 Dec ~14:00 IST. PUBLISH holds until an 'approved' field is added from the chat.",
+ "tags": [],
+ "quality_bar": {
+  "studio": "v6b (approved standard)",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed",
+  "true_peak_dbtp": -1.4,
+  "duration_s": 46.9,
+  "frame_review": "every 0.5 s, clean",
+  "cover": "designed cover on frame 1, cover_check []",
+  "caption_chars": 2008
+ }
 }
