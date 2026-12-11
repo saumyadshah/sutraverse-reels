@@ -1,0 +1,105 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key numbers and names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-folk"
+ },
+ "max_duration": 40,
+ "images": [
+  {
+   "id": "ragi",
+   "source": "commons",
+   "query": "finger millet ragi grains",
+   "min_width": 800
+  },
+  {
+   "id": "bajra",
+   "source": "commons",
+   "query": "pearl millet bajra grains",
+   "min_width": 800
+  },
+  {
+   "id": "kodo",
+   "source": "commons",
+   "query": "kodo millet grains",
+   "min_width": 600
+  },
+  {
+   "id": "nagli",
+   "source": "commons",
+   "query": "Eleusine coracana seeds",
+   "min_width": 600
+  },
+  {
+   "id": "dhokla",
+   "source": "commons",
+   "query": "Dhokla Gujarati snack",
+   "min_width": 800
+  },
+  {
+   "id": "thali",
+   "source": "commons",
+   "query": "brass thali plate",
+   "min_width": 800
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "રાગી, બાજરી, કોદરા ને નાગલી. આ ભૂલાયેલાં અનાજ માટે અમદાવાદમાં પાંચ દિવસનો ફૂડ ફેસ્ટિવલ આવી રહ્યો છે.",
+   "en": [
+    "Ragi, bajra, kodo and nagli.",
+    "A five-day food festival for these forgotten grains is coming to Ahmedabad."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "નામ છે સાત્વિક. પચીસથી ઓગણત્રીસ ડિસેમ્બર, સોલાના ભાગવત વિદ્યાપીઠમાં, સવારે અગિયારથી રાત્રે નવ.",
+   "en": [
+    "It's called Sattvik. 25 to 29 December,",
+    "Bhagwat Vidyapith, Sola, 11 am to 9 pm."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "બે હજાર ચોવીસમાં અહીં સાઇઠ સ્ટોલ પર ચારસોથી વધુ વાનગીઓ હતી, ને પંચોતેર હજારથી વધુ લોકો આવ્યા.",
+   "en": [
+    "In 2024: 60 stalls, 400+ dishes,",
+    "and more than 75,000 visitors."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને નિયમ હતો: દરેક સ્ટોલ પર ઓછામાં ઓછી બે વાનગી મિલેટની. જેમ કે મિલેટના ઢોકળાં.",
+   "en": [
+    "The rule: every stall serves at least two millet dishes.",
+    "Like millet dhokla."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "પ્રવેશ બધા માટે ખુલ્લો છે, ને બધી વિગત કેપ્શનમાં છે.",
+   "en": [
+    "Entry is open to all. Details in the caption."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમે સૌથી પહેલાં શું ચાખશો? જેની સાથે જશો, એને ટેગ કરો.",
+   "en": [
+    "What will you taste first?",
+    "Tag the one you're going with."
+   ],
+   "tail": 2.4
+  }
+ ]
+}
