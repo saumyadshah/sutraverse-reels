@@ -1,7 +1,19 @@
 {
  "dir": "otlo/work/2026-12-12-1000-naliya",
  "time": "2026-12-12T10:00+05:30",
- "status": "BUILDING in the chat session (Saumya asked 11 Dec 20:47). PREP run: do not build this slot.",
- "hold": "building",
- "caption_file": "otlo/work/2026-12-12-1000-naliya/caption.txt"
+ "caption_file": "otlo/work/2026-12-12-1000-naliya/caption.txt",
+ "title": "Ae Kem?: Why Naliya is Gujarat's freezer (14.7°C, coldest on Fri 11 Dec) (STUDIO v6b)",
+ "series": "Ae Kem?",
+ "plan": "otlo/plans/2026-12-07.md #11 (condition met: IMD 11 Dec table, Naliya lowest at 14.7°C; Rajkot City Guide 9 Dec, Nalia lowest at 14°C)",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026 20:47: only news/trend Reels need approval)",
+ "tags": [],
+ "quality_bar": {
+  "studio": "v6b (approved standard)",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed",
+  "duration_s": 39.0,
+  "frame_review": "every 0.5 s, clean after 3 rounds",
+  "cover": "designed cover on frame 1, cover_check []",
+  "caption_chars": 1629
+ }
 }
