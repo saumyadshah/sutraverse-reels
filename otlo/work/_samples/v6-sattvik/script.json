@@ -11,16 +11,10 @@
  ],
  "speed": 1.0,
  "music": {
-  "track": "otlo-folk"
+  "track": "otlo-culture"
  },
  "max_duration": 40,
  "images": [
-  {
-   "id": "ragi",
-   "source": "commons",
-   "query": "finger millet ragi grains",
-   "min_width": 800
-  },
   {
    "id": "bajra",
    "source": "commons",
@@ -46,18 +40,18 @@
    "min_width": 800
   },
   {
-   "id": "thali",
+   "id": "samo",
    "source": "commons",
-   "query": "brass thali plate",
-   "min_width": 800
+   "query": "Echinochloa frumentacea barnyard millet",
+   "min_width": 600
   }
  ],
  "lines": [
   {
    "id": "s1",
-   "gu": "રાગી, બાજરી, કોદરા ને નાગલી. આ ભૂલાયેલાં અનાજ માટે અમદાવાદમાં પાંચ દિવસનો ફૂડ ફેસ્ટિવલ આવી રહ્યો છે.",
+   "gu": "નાગલી, બાજરી, કોદરા ને સામો. આ ભૂલાયેલાં અનાજ માટે અમદાવાદમાં પાંચ દિવસનો ફૂડ ફેસ્ટિવલ આવી રહ્યો છે.",
    "en": [
-    "Ragi, bajra, kodo and nagli.",
+    "Nagli (ragi), bajra, kodo and samo.",
     "A five-day food festival for these forgotten grains is coming to Ahmedabad."
    ]
   },

@@ -1,12 +1,5 @@
 [
  {
-  "id": "ragi",
-  "title": "File:Food grain finger millet.jpg",
-  "author": "Sengai Podhuvan",
-  "licence": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Food_grain_finger_millet.jpg"
- },
- {
   "id": "bajra",
   "title": "File:Grain millet, early grain fill, Tifton, 7-3-02.jpg",
   "author": "unknown",
@@ -33,12 +26,5 @@
   "author": "BhargavVora",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Dhokla_(Gujarati_snack).jpg"
- },
- {
-  "id": "thali",
-  "title": "File:Traditional Bengali Prawn Curry and Fish Thali Served on a Brass Plate.jpg",
-  "author": "Compassfoodie",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Traditional_Bengali_Prawn_Curry_and_Fish_Thali_Served_on_a_Brass_Plate.jpg"
  }
 ]
