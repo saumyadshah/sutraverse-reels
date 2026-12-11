@@ -1,6 +1,6 @@
 # OTLO STUDIO v6 (11 Dec 2026): ONE WORLD, ONE CAMERA, VOICE-CLOCKED. Mandatory for every new Reel; v5 voice rules still apply.
 Built after Saumya's 11 Dec brief (audit of 10 tools, professional motion design, one explainer identity).
-Reference build: `otlo/work/_samples/v6-sattvik/` (comp.html + reel.mp4 + qa_v6.json). Build: `python3 otlo/toolkit/bin/hfbuild.py <dir>`.
+**Approved standard (Saumya, 11 Dec 2026 12:54, "Perfect and approved"): `otlo/work/_samples/v6b-sattvik/`** (comp.html + reel.mp4 + qa_v6.json). Match it. Build: `python3 otlo/toolkit/bin/hfbuild.py <dir>`.
 
 ## v6.1 Pipeline (each tool has one job)
 | Stage | Tool | Job |
