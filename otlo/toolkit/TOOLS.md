@@ -38,3 +38,17 @@ Repeat an id with a second source to make a fallback, e.g. `wiki_poster` then `o
 `runtime/doc.css` + `<body class="doc">`: full-bleed real photographs (`.docbg img.kb`, Ken Burns), dark cinematic
 shade, film grain, vignette, gold type. Every AI image is labelled on screen ("Illustrative reconstruction (AI)").
 Examples: `otlo/work/2026-11-28-1230-rani-ki-vav-note/`, `otlo/work/2026-11-28-1930-manthan-farmers/`.
+
+## 11 Dec 2026 audit of 10 requested repositories (Saumya's OTLO Studio upgrade brief)
+| Repo | What it really is | Status before | Decision | Role in OTLO |
+|---|---|---|---|---|
+| heygen-com/hyperframes (v0.10.33, Apache-2.0) | HTML+CSS+GSAP → deterministic MP4 framework + CLI + 9 agent skills | not installed | **Adopted** (`npx hyperframes@0.10.33`, skills vendored in `vendor-skills/hyperframes/`) | v6 composition + render + `check` layout gate; `measure`/`reverse` for studying reference Reels; catalog blocks for charts/maps |
+| bangtutorial/bang-motion (MIT) | Motion-design skill: anti-PPT laws, camera rig, 6 explainer styles, starters (single index.html, GSAP) | not installed | **Adopted** as the creative-direction method (`vendor-skills/bang-motion/`; docs are in Indonesian, laws translated into STUDIO v6.2) | concept, world, camera, accretion, legibility rules |
+| kajisho5/ffmpeg-skill (MIT; the brief's `kajishho5` is a typo) | 41 typed ffmpeg tools + MCP + platform checks | not installed | **Adopted** (`vendor-skills/ffmpeg-skill/`; `npx ffmpeg-skill doctor` ok: 94 capabilities) | loudness (-14 LUFS), `check --platform reels`, contact sheets; later: captions mux, report |
+| remotion-dev/skills (Remotion 4.0.549 skills) | Remotion best-practice skills | **already available** (remotion-* skills in sessions; `toolkit/remotion/` template, tested 28 Nov) | kept, not reinstalled | footage edits; three.js character pieces |
+| OpenMontageInc/OpenMontage (AGPL-3.0) | Full agent production studio (pipelines, 100+ skills) | **already used** as the SutraVerse overlay (`toolkit/` at repo root, from calesthio/OpenMontage) | not added to OTLO (duplicates OTLO's own pipeline; 165 MB) | stays the SutraVerse engine |
+| mromidev/claude-animated-shorts (MIT) | three.js + Remotion 2D-characters-in-3D-world shorts (55–70 s), measured style bible | not installed | **Reference only** (`vendor-skills/refs/animated-shorts-*`); runtime not installed: needs ~1.3 GB public assets and GPU-class rendering, too slow on 2 CPUs for daily Reels | character-led history/folk stories, planned one-offs |
+| nateherkai/herk-edit-kit (MIT) | HyperFrames kit for editing your own talking-head footage | not installed | **Rejected as a tool** (OTLO is faceless; 790 MB); `MOTION_PHILOSOPHY.md` kept in refs | motion principles reference |
+| Vincentwei1021/video-shotcraft (Apache-2.0) | Remotion product-promo studio from website screenshots, 150 shot recipes | not installed | **Rejected for now**: built for product/SaaS promos; its Remotion runtime (≈760 MB) duplicates HyperFrames | gallery is a shot-idea reference only |
+| Vincentwei1021/video-talkcraft | Narration-locked Remotion talking-video studio (108 recipe cards) | not installed | **Rejected: PolyForm Noncommercial licence** (commercial use needs the author's permission; OTLO is commercial) | — (ask the author if ever needed) |
+| Vincentwei1021/anything2explainer | 2–8 min 16:9 English/Chinese explainers, 1–3 h agent runs | not installed | **Rejected: PolyForm Noncommercial licence + wrong format** (long landscape, no Gujarati) | — |

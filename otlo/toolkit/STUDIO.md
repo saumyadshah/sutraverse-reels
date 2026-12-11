@@ -1,3 +1,55 @@
+# OTLO STUDIO v6 (11 Dec 2026): ONE WORLD, ONE CAMERA, VOICE-CLOCKED. Mandatory for every new Reel; v5 voice rules still apply.
+Built after Saumya's 11 Dec brief (audit of 10 tools, professional motion design, one explainer identity).
+Reference build: `otlo/work/_samples/v6-sattvik/` (comp.html + reel.mp4 + qa_v6.json). Build: `python3 otlo/toolkit/bin/hfbuild.py <dir>`.
+
+## v6.1 Pipeline (each tool has one job)
+| Stage | Tool | Job |
+|---|---|---|
+| Research, facts | OTLO research desk + web | two sources per fact; dates checked on official pages |
+| Script + voice | `vo/make_vo.py` (Gemini, presenter **Sadaltager**, single take, v5.1 brief) + `vo/tighten.py 0.35` | one consistent explainer voice; lines split at real pauses (check chars/s 11–14) |
+| Creative direction | **Bang Motion** method (`vendor-skills/bang-motion/`, MIT) | anti-PPT laws, explainer styles, one continuous world, camera rig, accretion per phrase |
+| Composition | **HyperFrames** 0.10.33 (`vendor-skills/hyperframes/`, Apache-2.0) via `hf-template/shell.html` | deterministic HTML + GSAP 3.15 → MP4; subtitles as timed clips; OTLO ident |
+| Layout gate | `hyperframes check` (inside hfbuild) | overlaps, text hidden/cut, overflow, runtime errors: **0 errors or no build** |
+| Mix | ffmpeg (inside hfbuild) | voice + library music ducked by sidechain, faded |
+| Delivery | **ffmpeg-skill** (`vendor-skills/ffmpeg-skill/`, MIT) `loudness.py` + `check.py --platform reels` + `look.py` | -14 LUFS / -1.5 dBTP, 1080×1920 30 fps H.264 yuv420p bt709, contact sheet |
+| Character / 3D stories (when the story needs it) | Remotion + three.js (refs: `vendor-skills/refs/animated-shorts-*`) | 2D characters in a 3D world; render cost is high on 2 CPUs: plan it, don't default to it |
+
+## v6.2 Laws (from Bang Motion, adapted to OTLO; check the code, not the feeling)
+1. **A video, not slides.** One world bigger than the frame (`#world` 2160×3840 in `#cam`). Beats change because the CAMERA
+   travels the world (`look()`), never because sections fade in and out. 3+ full-frame scenes swapped by opacity = rebuild.
+2. **Camera with a reason.** Open a beat in close-up on its first object (z 1.3–1.55), glide to the next object as the voice
+   names it, settle at the zone HOME (z 1), then HOLD. Text appears only after the settle. Transitions = push-through/travel
+   across the same surface (`look(next zone, ~1 s, power2.inOut)`). No random zooms, no shakes, no breathing camera, no
+   Ken Burns as the only motion. This REPLACES v5.2's locked camera: the camera now moves, but only along this pattern; v5.2's bans on random zooms, pans and shakes stay.
+3. **Max two text tiers per beat**: one big line + one label. Calendars, stamps, documents, tickets of ≤3 short lines count as
+   OBJECTS. Kicker + headline + body + chips = PPT.
+4. **Accretion per phrase.** Each phrase of the voice ADDS one element; old ones stay. A beat ends with 3–5 elements:
+   subject (photo/cut-out) + proof (document/clipping/official artwork) + scale (number or a grid of repeats) + date/place
+   block + mark. Repetition shows scale (60 stalls = 60 awnings).
+5. **Every named entity is on screen** (person = real face, place = photo/map, product = pack shot, dish = photo labelled
+   "example" if not the exact one). Order: Commons/official artwork → photos Saumya sends → none (never AI faces).
+6. **Style comes from the topic** (pick one per Reel and write it in comp.html's header): paper table / journalism collage /
+   catalogue cut-outs on white / vintage sketchbook / continuous action / stage cartoon / night stage (cinema). Two Reels in
+   a row never share style, palette and transition family.
+7. **Deterministic.** Everything is a function of timeline time: tween DOM properties (camera = tween on `#cam`; counters =
+   tween `innerText` with snap + modifiers). Never rely on onUpdate/call callbacks (seeks suppress them).
+8. **Mobile legibility** (1080 px stage): titles ≥100 px, labels ≥34 px, credits ≥30 px, no text below 30 px. Content band
+   y 210–1390; subtitles 1420+ (Baloo Bhai 2 54 px + Fira 32 px on a dark plate on light worlds).
+9. **Fonts**: Anek Gujarati + Baloo Bhai 2 only (v5.2c); Fira Sans for English labels; Fraunces only for Latin numerals.
+   Counters use Gujarati numerals (`Intl.NumberFormat('gu-IN-u-nu-gujr')`).
+
+## v6.3 Gates before Saumya sees it
+`hfbuild.py` prints: `hyperframes check` 0 errors (warnings about off-frame world elements are expected) · ffmpeg-skill
+`check.py --platform reels` 0 failed · chars/s 11–14 per line · then look at `sheet.png` AND 8+ full-size frames
+(hook frame, each zone HOME, the overview, the CTA, the ident). Proofread every Gujarati word on screen. Facts: every number
+on screen has its year and source in the caption. Then send to Saumya and post only after "Post it" (RUNBOOK 8-PUBLISH gate).
+
+## v6.4 Pitfalls already hit (11 Dec test)
+- Never put `{{PLACEHOLDER}}` names inside an HTML comment in the shell: an injected `<!-- -->` ends the comment and duplicates the world.
+- `page.evaluate(tl.seek(...))` returns the timeline and hangs Playwright: wrap in `void`.
+- A label under a photo can collide with a fixed credit line: credits live at y 222 (top-left) and only before the headline.
+- `nagli` IS ragi (finger millet): check grain/dish names against a botanical source before scripting.
+
 # OTLO STUDIO v5 (Saumya, 10 Dec 2026 11:17): PROFESSIONAL EXPLAINER IDENTITY. Overrides anything below that conflicts.
 Saumya rejected the 10 Dec pilot: voice "like a horror/suspense video", "random zooming, awkward panning, artificial
 camera shakes". Nothing is sent to her until it passes this section.

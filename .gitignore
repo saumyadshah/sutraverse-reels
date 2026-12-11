@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 otlo/toolkit/node_modules
 otlo/toolkit/remotion/node_modules
+otlo/work/**/hf/.hyperframes/
+otlo/work/**/hf/node_modules/
+otlo/work/**/hf/vendor/
+otlo/work/**/hf/fonts/
+otlo/work/**/hf/img/

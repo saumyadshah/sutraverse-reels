@@ -10,7 +10,7 @@ img/ and comp.html, the film itself, written in four marked parts:
 L.s1.s / L.s1.e are the real voice start/end of line s1, so motion is designed on the voice clock (no remap).
 Steps: timings.js + subtitles -> hf/index.html -> `hyperframes check` (errors stop the build) -> `hyperframes render`
 -> mix voice + ducked music -> mux -> ffmpeg-skill loudness (-14 LUFS, -1.5 dBTP) -> ffmpeg-skill check --platform reels
--> contact sheet. Outputs reel.mp4, qa_v6.json, sheet.png in <reel_dir>.
+-> stills. Outputs reel.mp4, qa_v6.json, stills/f_<t>s.png in <reel_dir>.
 """
 import json, re, shutil, subprocess, sys, wave, pathlib
 
@@ -49,6 +49,9 @@ for l in lines:
     for g, e in zip(gs, en):
         b = a + (l['e'] - l['s']) * len(g) / tot; subs.append({'s': round(a, 3), 'e': round(b, 3), 'g': g, 'e2': e}); a = b
 hf = d / 'hf'; hf.mkdir(exist_ok=True)
+import html as _h
+subs_html = ''.join(f'<div class="sub clip" id="sub{i}" data-start="{x["s"]}" data-duration="{round(x["e"] - x["s"], 3)}" data-track-index="{20 + i % 2}">'
+                    f'<div class="g">{_h.escape(x["g"])}</div><div class="e">{_h.escape(x["e2"])}</div></div>' for i, x in enumerate(subs))
 (hf / 'timings.js').write_text('window.LINES=' + json.dumps(lines, ensure_ascii=False) + ';\nwindow.SUBS=' +
     json.dumps([{'s': x['s'], 'e': x['e'], 'g': x['g'], 'e': x['e2']} for x in subs], ensure_ascii=False) +
     f';\nwindow.DUR={DUR};window.END_AT={END_AT};\n', encoding='utf-8')
@@ -58,7 +61,7 @@ comp = (d / 'comp.html').read_text(encoding='utf-8')
 part = lambda k: (re.search(rf'<!--{k}-->(.*?)<!--/{k}-->', comp, re.S) or [None, ''])[1]
 shell = (ROOT / 'hf-template/shell.html').read_text(encoding='utf-8')
 html = shell.replace('{{DUR}}', str(DUR)).replace('{{STYLE}}', part('STYLE')).replace('{{WORLD}}', part('WORLD')) \
-            .replace('{{HUD}}', part('HUD')).replace('{{BUILD}}', part('BUILD'))
+            .replace('{{HUD}}', part('HUD')).replace('{{SUBS}}', subs_html).replace('{{BUILD}}', part('BUILD'))
 (hf / 'index.html').write_text(html, encoding='utf-8')
 for sub in ('vendor', 'fonts'): (hf / sub).mkdir(exist_ok=True)
 for f in ('gsap.min.js', 'DrawSVGPlugin.min.js', 'MotionPathPlugin.min.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
@@ -87,7 +90,8 @@ if errs and '--force' not in args: sys.exit('hyperframes check failed: fix the e
 if '--no-render' in args: sys.exit(0)
 
 # 4. render picture
-run(['npx', '-y', 'hyperframes@0.10.33', 'render', '-o', str(d / 'video.mp4')], cwd=hf)
+if not ('--reuse-video' in args and (d / 'video.mp4').exists()):
+    run(['npx', '-y', 'hyperframes@0.10.33', 'render', '-o', str(d / 'video.mp4')], cwd=hf)
 
 # 5. audio: voice in order + music ducked under it, faded out
 ff = ['ffmpeg', '-v', 'error', '-y']
@@ -98,8 +102,8 @@ mp = ROOT.parent / 'work/_library/music' / f'{mus}.wav' if mus else None
 if mp and mp.exists():
     run(ff + ['-i', str(d / 'vo_all.wav'), '-stream_loop', '-1', '-i', str(mp), '-filter_complex',
         f"[1:a]atrim=0:{DUR},volume=0.30,afade=t=in:d=0.8,afade=t=out:st={DUR - 2.2}:d=2.2,aresample=48000[m];"
-        f"[0:a]apad=whole_dur={DUR}[v];[m][v]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
-        f"[v][md]amix=inputs=2:normalize=0:duration=first[a]", '-map', '[a]', '-t', str(DUR), str(d / 'mix.wav')])
+        f"[0:a]apad=whole_dur={DUR},asplit=2[vo1][vo2];[m][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
+        f"[vo2][md]amix=inputs=2:normalize=0:duration=first[a]", '-map', '[a]', '-t', str(DUR), str(d / 'mix.wav')])
 else:
     run(ff + ['-i', str(d / 'vo_all.wav'), '-af', f'apad=whole_dur={DUR}', '-t', str(DUR), str(d / 'mix.wav')])
 run(ff + ['-i', str(d / 'video.mp4'), '-i', str(d / 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
@@ -111,7 +115,8 @@ c = subprocess.run(['python3', str(FF / 'check.py'), str(d / 'reel.mp4'), '--pla
 print(c.stdout[-1400:])
 stills = next((a.split('=', 1)[1] for a in args if a.startswith('--stills=')), None)
 ats = [float(x) for x in stills.split(',')] if stills else [round(l['s'] + (l['e'] - l['s']) * .7, 2) for l in lines] + [round(DUR - .8, 2)]
-look = ['python3', str(FF / 'look.py'), str(d / 'reel.mp4'), '-o', str(d / 'sheet.png'), '--width', '2160', '--safe', 'reels', '--overwrite']
+(d / 'stills').mkdir(exist_ok=True)
+look = ['python3', str(FF / 'look.py'), str(d / 'reel.mp4'), '-o', str(d / 'stills' / 'f.png'), '--width', '2160', '--safe', 'reels', '--overwrite']
 for a in ats: look += ['--at', str(a)]
 subprocess.run(look, capture_output=True, text=True)
 qa = {'engine': 'hyperframes 0.10.33 + ffmpeg-skill', 'duration': DUR, 'lines': lines, 'check_errors': len(errs),

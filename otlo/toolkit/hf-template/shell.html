@@ -1,6 +1,5 @@
 <!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
-<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills {{DUR}}, {{STYLE}}, {{WORLD}}, {{BUILD}} and timings.js.
- Layers: #bg (fixed surface) > #cam (camera rig: world bigger than frame) > #hud (subtitles, credits, brand) > #end (ident). -->
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Layers: #bg > #cam (camera rig, world bigger than frame) > #hud (subtitles, credits, brand) > #end (ident). -->
 <script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
 <script src="timings.js"></script>
 <style>
@@ -31,17 +30,18 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--night)}
 <div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="1080" data-height="1920">
  <div id="bg"></div>
  <div id="cam">{{WORLD}}</div>
- <div id="hud"><div class="mark">ઓટ<b>લો</b></div><div id="subs"></div>{{HUD}}</div>
+ <div id="hud"><div class="mark">ઓટ<b>લો</b></div><div id="subs">{{SUBS}}</div>{{HUD}}</div>
  <div id="end"><div class="logo">ઓટ<b>લો</b></div><div class="tag">GUJARAT'S STORIES · @OTLO.GUJARAT</div><div class="cue">📖 પૂરી વાત કેપ્શનમાં · Full story in the caption</div></div>
 </div>
 <script>
 const tl = gsap.timeline({paused: true});
 const L = {}; window.LINES.forEach(l => L[l.id] = l);
 // ---- camera rig (Bang Motion collage rig): focus point (x,y) in world px + zoom z. HOME = (540,960,1).
-const C = {x: 540, y: 960, z: 1};
-const applyCam = () => gsap.set('#cam', {x: 540 - C.x * C.z, y: 960 - C.y * C.z, scale: C.z});
-const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to(C, {x, y, z, duration: dur, ease, onUpdate: applyCam}, at);
-const cut = (at, x, y, z = 1) => tl.set(C, {x, y, z, onComplete: applyCam, onReverseComplete: applyCam}, at);
+// The rig tweens #cam itself (x, y, scale with transform-origin 0 0), so every seek renders the right framing (no callbacks).
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+const applyCam = () => {};
 // ---- helpers (all deterministic from tl time)
 const E = 'power3.out', I = 'power2.in';
 const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, opacity: 0, scale: o.s ?? 1}, {y: 0, opacity: 1, scale: 1, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
@@ -49,18 +49,18 @@ const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, durati
 const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
     el.innerHTML = el.innerHTML.split(/(\s+|<br>)/).map(w => w.trim() && w !== '<br>' ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join(''); });
   tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {yPercent: 40, opacity: 0}, {yPercent: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
-const count = (sel, at, to, dur = 1.2, fmt = v => Math.round(v).toLocaleString('en-IN')) => { const o = {v: 0};
-  tl.to(o, {v: to, duration: dur, ease: 'power2.out', onUpdate: () => document.querySelector(sel).textContent = fmt(o.v)}, at); };
+// counters tween innerText (a property, so it renders on every seek; callbacks do not). suffix is appended after.
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel); el.dataset.suffix = suffix;
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
 const draw = (sel, at, dur = .8) => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease: 'power2.out'}, at);
 const sway = (sel, at, dur, amp = 22, rot = 1.5) => tl.fromTo(sel, {y: -amp / 2, rotation: -rot}, {y: amp / 2, rotation: rot, duration: 1.6, ease: 'sine.inOut', repeat: Math.max(0, Math.round(dur / 1.6) - 1), yoyo: true}, at);
 gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
-applyCam();
+gsap.set('#cam', camTo(540, 960, 1));
 // ---- subtitles from timings.js
-(() => { const box = document.getElementById('subs');
-  window.SUBS.forEach((s, i) => { const d = document.createElement('div'); d.className = 'sub'; d.id = 'sub' + i;
-    d.innerHTML = `<div class="g">${s.g}</div><div class="e">${s.e}</div>`; box.appendChild(d);
-    tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, s.s);
-    tl.to(d, {opacity: 0, duration: .12}, Math.max(s.s + .2, s.e - .12)); }); })();
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
 // ---- the film
 {{BUILD}}
 // ---- end ident
