@@ -1,0 +1,19 @@
+{
+ "dir": "otlo/work/_samples/v6b-sattvik",
+ "time": "2026-12-19T10:00+05:30",
+ "caption_file": "otlo/work/_samples/v6b-sattvik/caption.txt",
+ "title": "Amdavad ma Aa Weekend (food): Sattvik, the forgotten-grains festival, 25–29 Dec (STUDIO v6b)",
+ "series": "Amdavad ma Aa Weekend",
+ "approved": "Saumya, 2026-12-11 12:54 IST ('Perfect and approved'); slot chosen 12:57: Sat 19 Dec 10:00",
+ "tags": [],
+ "recheck_before_post": "sattvik.sristi.org still shows 25–29 Dec, 11 am–9 pm, Bhagwat Vidyapith Sola",
+ "quality_bar": {
+  "studio": "v6b (approved standard)",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed",
+  "lufs": -14.1,
+  "duration_s": 41.0,
+  "frame_review": "every 0.5 s, clean",
+  "cover_check": []
+ }
+}
