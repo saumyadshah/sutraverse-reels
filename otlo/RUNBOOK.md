@@ -354,7 +354,9 @@ Not sponsored.                              (when the subject could look promoti
   in chat): don't make a new post. Pull, open the files, re-check QA, `thumb.jpg` and `contact_safezones.jpg`, and that
   the topic is still current, then send the email package below for it.
 - Write `otlo/ready/<YYYY-MM-DD>-<HHMM>.json`: `{"dir": "otlo/work/<dir>", "time": "<YYYY-MM-DD>T<HH:MM>+05:30",
-  "caption_file": "otlo/work/<dir>/caption.txt", "row": <calendar row>}`; set the calendar Status to `Ready`;
+  "caption_file": "otlo/work/<dir>/caption.txt", "row": <calendar row>, "approved": "auto: planned Reel (standing rule,
+  Saumya 11 Dec 2026)"}` (for a news/trend Reel write `"needs_approval": true` instead of `approved`; see 8-PUBLISH);
+  set the calendar Status to `Ready`;
   commit and push.
 - If QA failed after 2 rebuilds: make the backup (rule 9) instead; if that also fails, write no ready file and say so.
 - **Your final reply is emailed to Saumya.** Make it exactly this package (plain text, no tool chatter):
@@ -373,11 +375,17 @@ Not sponsored.                              (when the subject could look promoti
   post; it is not a retry), then record it.
 - Then this slot: read `otlo/ready/<today>-<HHMM>.json`. Missing → log "NOT READY", set the row `Skipped`, stop.
   Already has a `permalink` → stop.
-- **Approval gate (Saumya, 10 Dec 2026: every Reel is sent to her and posts only after she says "Post it").** The
-  ready file must have an `"approved"` field naming Saumya's approval (e.g. `"Saumya, 2026-12-11 08:40 IST"`). No
-  `approved` field → do NOT upload or publish: log "HELD: awaiting Saumya's approval" in otlo/logs/<today>.md, push, and
-  end the run's reply with "OTLO ACTION NEEDED: <slot> Reel is ready but not approved. Open the Otlo chat and say
-  'Post it' (or what to change)." Only a chat session where Saumya approved adds `approved`. PREP runs never add it.
+- **Approval gate (Saumya, 11 Dec 2026 20:47, replaces the 10 Dec "approve every Reel" rule): only NEWS/TREND
+  Reels need her approval.** A news/trend Reel is one made from a TREND-run proposal or breaking news, or any ready
+  file with `"needs_approval": true`. Every other Reel (planned items from the APPROVED weekly plan, their reserves,
+  evergreen and event Reels) posts automatically once QA passes: the PREP run writes
+  `"approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)"` itself and still emails the READY package
+  so she can stop it.
+  For a news/trend Reel: PREP writes `"needs_approval": true` and never adds `approved`. If the ready file has
+  `needs_approval` but no `approved` → do NOT upload or publish: log "HELD: awaiting Saumya's approval" in
+  otlo/logs/<today>.md, push, and end the run's reply with "OTLO ACTION NEEDED: <slot> news Reel is ready but not
+  approved. Open the Otlo chat and say 'Post it' (or what to change)." Only a chat session where Saumya approved adds
+  `approved` to a news/trend Reel. A ready file with `"hold"` is never published.
 - Wait until the slot time, then `vidiq_video_upload` with the raw URL of `reel.mp4`, then
   `vidiq_instagram_publish_reel` (account `29167885212872260`, that videoUrl, the caption from `caption_file`).
   **Write the returned `containerId` into the ready file and push before continuing.** Continue with the
