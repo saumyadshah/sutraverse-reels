@@ -1,0 +1,40 @@
+{
+ "dir": "otlo/work/2026-12-13-1000-gir-safari",
+ "time": "2026-12-13T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-13-1000-gir-safari/caption.txt",
+ "row": 58,
+ "title": "Amdavad ma Aa Weekend: Gir safari ₹800, for six people (and the real bill) (STUDIO v6)",
+ "series": "Amdavad ma Aa Weekend (holiday edition)",
+ "plan": "otlo/plans/2026-12-07.md #13 (APPROVED 6 Dec). Angle sharpened at PREP: the official permit covers up to 6 people, so the Reel adds the real total (permit + gypsy + guide). Dropped the plan's '45 days ahead' line: the official FAQ says 45 days but the official Terms say three months, so the Reel says neither.",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": ["@gujarattourism"],
+ "concept": "Safari paperwork desk over real Gir photos: a lioness by a Gir track with '₹૮૦૦' (frame 0); the e-permit fills with six people, weekday/weekend rows; re-hook 'પણ… ખર્ચ અલગ' with a walking lion in front of the word (depth); a receipt counts to ₹4,700 and divides by six; the map dives to Sasan and Devalia (13 km) with the ₹150 bus ticket and the Wednesday stamp; the official gate, then a family for the send ask.",
+ "why_send": "A family trip plan in numbers: what six people really pay for a Gir safari this Christmas break, and the cheaper fallback if permits run out.",
+ "hooks": {"picked": "ગીરમાં સિંહ સફારીની પરમિટ, આઠસો રૂપિયા. ને એ પણ છ જણ માટે.", "others": ["ક્રિસમસમાં ગીર? છ જણનો કુલ ખર્ચ આટલો.", "ગીર સફારી ₹૮૦૦? પણ બિલ જુઓ."]},
+ "quality_bar": {
+  "topic_test": "5/6: pillar (a thing to do), peg (Christmas–New Year holidays, winter season), named (Gir, Sasan, Devalia), number (₹800/₹1,000/₹3,500/₹400/₹4,700/₹150, 13 km), real visual (4 Commons photos), action (send/save); peg is seasonal, not dated news",
+  "frame0": "real photo of a lioness by a Gir track, already pushing in, with 'ગીર સિંહ સફારી ₹૮૦૦' on screen from t=0; the number spoken at ~2.5 s",
+  "art_direction": "safari paperwork desk (e-permit, till receipt, bus ticket, forest-green seal), haldi + leaf on the ink stage; differs from the last Reel (teal night sky)",
+  "studio": "v6 (HyperFrames shell, one world 2160x5760, camera rig), Sadaltager single take, otlo-explainer bed",
+  "no_static_over_2s": "push-ins on every photo, parallax depth layers, count-up, staggered entries",
+  "transitions": "camera travel with whoosh, two light leaks, map dive, paper drops, stamp hits",
+  "sound_design": "chime, paper, pop, stamp, grain (count), whoosh, sting; music ducked under voice",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; subtitles are burned in)",
+  "cutcheck": "356 moments clean (seek-based run on hf/index.html)",
+  "chars_per_sec": [10.9, 12.9, 11.8, 9.8, 12.6, 13.9],
+  "voice_note": "s4 reads 9.8 chars/s because it is mostly spoken numbers ('ચાર હજાર સાતસો'); its one internal pause sits at the sentence break, so the split is right. The take could not be listened to in this unattended run.",
+  "duration_s": 35.56,
+  "lufs": -14.1,
+  "cover_check": [],
+  "frame_review": "full export every 0.5 s, 5 rounds; fixed: claim overlapping subtitles at frame 0, 'ખર્ચ અલગ' fully hidden behind the lion, hard photo edge, characters' arm across a face, text entering during camera travel, receipt covering the kicker, prices in the right-side UI zone, weekend label touching its price",
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2120
+ },
+ "review": [
+  "Weakest 1: the voice take was checked by numbers (chars/s, pause map), not by ear; listen once before 10:00 if possible.",
+  "Weakest 2: zone travels show the next zone's photo edge for ~0.3 s mid-move (same as earlier v6 Reels).",
+  "Weakest 3: lions also featured on Thu 10 Dec (different photos and a money angle this time); 'Christmas' is said only in the ask, so the peg is soft."
+ ]
+}

@@ -1,0 +1,17 @@
+On-screen text (proofread word by word, 12 Dec 2026 PREP for 13 Dec 10:00)
+Kicker: ગીર સફારી · SASAN GIR · 2026 FEES
+A: ગીર સિંહ સફારી · ₹૮૦૦ · six person icons · ONE PERMIT · 6 PEOPLE · Photo: Devnayak / Wikimedia Commons, CC BY-SA 4.0
+B: ઈ-પરમિટ · GIR JUNGLE SAFARI · એક પરમિટ = ૬ જણ · સોમ–શુક્ર MON–FRI ₹૮૦૦ · શનિ–રવિ, તહેવાર SAT–SUN · FESTIVALS ₹૧,૦૦૦ · INDIAN VISITORS · PER E-PERMIT
+C: પણ · ખર્ચ અલગ · જીપ્સી 6 SEATS ₹૩,૫૦૦ · ગાઇડ ₹૪૦૦થી · Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 3.0
+D: 6 PEOPLE · ONE WEEKDAY SAFARI · પરમિટ ₹૮૦૦ · જીપ્સી ₹૩,૫૦૦ · ગાઇડ ₹૪૦૦ · કુલ ABOUT ₹૪,૭૦૦ (count-up) · ÷ six icons · માથાદીઠ ₹૮૦૦થી ઓછા
+E: પરમિટ ન મળી? · map · સાસણ GIR JUNGLE SAFARI · દેવળિયા SAFARI PARK · આશરે ૧૩ કિમી · polaroid દેવળિયા સફારી પાર્ક · બસ ₹૧૫૦થી MON–FRI · બુધવારે બંધ
+F: SASAN GIR · OFFICIAL GATE · બુકિંગ: ફક્ત સરકારી સાઇટ · girlion.gujarat.gov.in · ગ્રુપમાં મોકલો · paper plane · family (dada, yuvati, yuvak, baal)
+End: ઓટલો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
+Subtitles (Gujarati / English), from script.json:
+s1 ગીરમાં સિંહ સફારીની પરમિટ, આઠસો રૂપિયા. ને એ પણ છ જણ માટે. / Gir's lion safari permit: ₹800. And that covers six people.
+s2 આ સોમથી શુક્રનો ભાવ છે. શનિ-રવિ ને તહેવારના દિવસે, હજાર રૂપિયા. / That's the Monday-to-Friday rate. Weekends and festival days: ₹1,000.
+s3 પણ જીપ્સી ને ગાઇડ અલગ. છ સીટની જીપ્સી પાંત્રીસો, ને ગાઇડ ચારસોથી. / But the gypsy and guide are extra: a six-seat gypsy ₹3,500, a guide from ₹400.
+s4 એટલે છ જણ, સોમથી શુક્ર, આશરે ચાર હજાર સાતસો. માથાદીઠ આઠસોથી ઓછા. / So six people on a weekday: about ₹4,700. Under ₹800 a head.
+s5 ગીરની પરમિટ ન મળી? તો દેવળિયા સફારી પાર્ક, બસ દોઢસો રૂપિયાથી. બુધવારે બંધ. / No Gir permit? Devalia Safari Park: the bus from ₹150. Closed on Wednesdays.
+s6 બુકિંગ ફક્ત સરકારી સાઇટ પર. ક્રિસમસની ટ્રિપ માટે, આ ગ્રુપમાં મોકલો. / Book only on the official site. Send this to your Christmas trip group.
+Checks: 800+3,500+400 = 4,700; 4,700 ÷ 6 = 783 (< 800). Fees = Indian visitors, weekday, per e-permit (official booking page + Chal Banjare Aug 2026). Devalia bus ₹150 weekdays (official About Devalia + Big Cats India). 13 km (official About Devalia).

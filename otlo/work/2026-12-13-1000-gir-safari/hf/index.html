@@ -1,0 +1,364 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+:root{--leaf:#5E9C4A;--paper:#F4EAD7;--pink:#14121A}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 16% at 30% 14%,rgba(232,163,23,.12),transparent 70%),
+  radial-gradient(35% 14% at 75% 18%,rgba(94,156,74,.10),transparent 70%),radial-gradient(40% 14% at 30% 50%,rgba(232,163,23,.08),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(94,156,74,.08),transparent 70%),radial-gradient(40% 16% at 50% 84%,rgba(232,163,23,.10),transparent 70%)}
+.gs-hl{position:absolute;font:800 120px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.7)}
+.gs-hl em{font-style:normal;color:var(--haldi)}
+.gs-hl .ln{display:block;line-height:1.22}
+.gs-hl .wd{line-height:1.05}
+.gs-big{position:absolute;font:800 230px/1.1 'Baloo Bhai 2';color:var(--haldi);opacity:0;white-space:nowrap;text-shadow:0 10px 34px rgba(0,0,0,.7)}
+.gs-lab{position:absolute;font:600 30px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:#D9D1C1;opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.gs-photo{position:absolute;overflow:hidden;opacity:0}
+.gs-photo img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.gs-shade{position:absolute;opacity:0;pointer-events:none}
+.gs-ppl{position:absolute;display:flex;gap:14px;opacity:0}
+.gs-ppl svg{width:64px;height:96px;opacity:0}
+.gs-chip{position:absolute;display:flex;align-items:center;gap:16px;padding:8px 30px 2px;border-radius:50px;background:var(--paper);color:#14121A;font:800 54px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.55)}
+.gs-chip b{font-weight:800;color:#2F6B2A}
+.gs-chip small{font:600 30px 'Fira Sans';letter-spacing:3px;color:#5A5560}
+/* B: the e-permit */
+.gs-permit{position:absolute;left:1170px;top:330px;width:790px;height:930px;background:var(--paper);color:#14121A;border-radius:18px;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.6);overflow:hidden}
+.gs-permit .hd{position:absolute;left:0;right:0;top:0;height:150px;background:#2F5D34;color:var(--paper);padding:18px 40px 0}
+.gs-permit .hd .t{font:800 64px/1.25 'Anek Gujarati'}
+.gs-permit .hd .s{font:600 30px 'Fira Sans';letter-spacing:5px;color:#CFE3C4}
+.gs-permit .eq{position:absolute;left:40px;top:186px;font:800 56px/1.3 'Anek Gujarati';color:#14121A;opacity:0}
+.gs-permit .eq em{font-style:normal;color:#2F6B2A}
+.gs-permit .gs-ppl{left:40px;top:270px}
+.gs-permit .gs-ppl svg{width:96px;height:132px}
+.gs-row{position:absolute;left:40px;right:40px;height:190px;border-top:4px dashed rgba(20,18,26,.25);opacity:0}
+.gs-row .d{position:absolute;left:0;top:30px;font:800 56px/1.3 'Anek Gujarati';color:#3A3640}
+.gs-row .d small{display:block;font:600 30px 'Fira Sans';letter-spacing:4px;color:#6A6470}
+.gs-row .p{position:absolute;right:0;top:24px;font:800 96px/1.2 'Baloo Bhai 2';color:#14121A}
+.gs-stampbox{position:absolute;padding:10px 26px 2px;border:7px solid #B23A2E;border-radius:12px;color:#B23A2E;font:800 52px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;background:rgba(244,234,215,.06)}
+.gs-stampbox.lf{border-color:#2F6B2A;color:#2F6B2A}
+/* C: lion depth */
+.gs-layer{position:absolute;left:-90px;top:2440px;width:1640px;height:1056px;opacity:0}
+.gs-layer img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;transform-origin:20% 50%}
+.gs-layer.back{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 88%,transparent);mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 88%,transparent)}
+.gs-layer.back img{filter:brightness(.62) saturate(.85) contrast(1.05)}
+.gs-layer.front img{filter:brightness(.66) saturate(.85) contrast(1.05)}
+.gs-bgC{position:absolute;left:0;top:1920px;width:1080px;height:1920px;overflow:hidden;opacity:0}
+.gs-bgC img{width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.38) saturate(.7);transform:scale(1.1)}
+/* D: receipt */
+.gs-rc{position:absolute;left:1210px;top:2250px;width:720px;height:790px;background:var(--paper);color:#14121A;opacity:0;box-shadow:0 30px 56px rgba(0,0,0,.6);
+  -webkit-mask-image:linear-gradient(180deg,#000 97%,transparent);mask-image:linear-gradient(180deg,#000 97%,transparent)}
+.gs-rc .hd{position:absolute;left:40px;right:40px;top:30px;font:600 30px 'Fira Sans';letter-spacing:6px;color:#6A6470;text-align:center}
+.gs-rl{position:absolute;left:40px;right:40px;height:130px;opacity:0}
+.gs-rl .d{position:absolute;left:0;top:26px;font:800 54px/1.3 'Anek Gujarati';color:#3A3640}
+.gs-rl .p{position:absolute;right:0;top:14px;font:800 80px/1.2 'Baloo Bhai 2';color:#14121A}
+.gs-rule{position:absolute;left:40px;right:40px;top:520px;height:6px;background:#14121A;transform-origin:left center;opacity:0}
+.gs-tot{position:absolute;left:40px;right:40px;top:550px;height:200px;opacity:0}
+.gs-tot .d{position:absolute;left:0;top:40px;font:800 60px/1.3 'Anek Gujarati';color:#14121A}
+.gs-tot .d small{display:block;font:600 30px 'Fira Sans';letter-spacing:4px;color:#6A6470}
+.gs-tot .p{position:absolute;right:0;top:10px;font:800 128px/1.2 'Baloo Bhai 2';color:#2F6B2A}
+.gs-div{position:absolute;left:1210px;top:3070px;display:flex;align-items:center;gap:22px;opacity:0}
+.gs-div .x{font:800 80px/1.2 'Baloo Bhai 2';color:var(--haldi)}
+.gs-div .gs-ppl{position:relative;opacity:1}
+/* E: map */
+svg.gs-map{position:absolute;left:0;top:0;overflow:visible}
+svg.gs-map .st{fill:#2A2A1E;stroke:#F4EAD7;stroke-width:3;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+svg.gs-map .ds{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1.4;vector-effect:non-scaling-stroke}
+svg.gs-map .nb{fill:#17161A;stroke:rgba(244,234,215,.10);stroke-width:1.5;vector-effect:non-scaling-stroke}
+svg.gs-map .gir{fill:rgba(94,156,74,.32);stroke:none}
+.gs-pin{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--haldi);box-shadow:0 0 0 8px rgba(232,163,23,.3);opacity:0}
+.gs-pin.lf{background:var(--leaf);box-shadow:0 0 0 8px rgba(94,156,74,.35)}
+.gs-pinl{position:absolute;font:800 56px/1.25 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 18px rgba(0,0,0,.9)}
+.gs-pinl small{display:block;font:600 30px 'Fira Sans';letter-spacing:5px;color:#D9D1C1}
+.gs-pol{position:absolute;width:560px;height:420px;background:var(--paper);padding:14px 14px 0;opacity:0;box-shadow:0 26px 46px rgba(0,0,0,.6)}
+.gs-pol img{display:block;width:100%;height:340px;object-fit:cover}
+.gs-pol .c{font:800 40px/1.6 'Anek Gujarati';color:#14121A;text-align:center}
+.gs-tk{position:absolute;display:flex;align-items:center;gap:20px;padding:12px 34px 4px;background:var(--haldi);color:#14121A;border-radius:14px;font:800 60px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 14px 28px rgba(0,0,0,.55)}
+.gs-tk small{font:600 30px 'Fira Sans';letter-spacing:4px;color:#3A3020}
+/* F: the ask */
+.gs-gate{position:absolute;left:1190px;top:4110px;width:860px;height:640px;background:var(--paper);padding:16px 16px 0;opacity:0;box-shadow:0 28px 50px rgba(0,0,0,.6)}
+.gs-gate img{display:block;width:100%;height:540px;object-fit:cover;object-position:50% 30%}
+.gs-gate .c{font:600 30px/2.2 'Fira Sans';letter-spacing:4px;color:#5A5560;text-align:center}
+.gs-seal{position:absolute;left:1236px;top:4790px;display:flex;flex-direction:column;gap:4px;padding:16px 34px 12px;background:#2F5D34;border-radius:16px;opacity:0;box-shadow:0 14px 28px rgba(0,0,0,.55)}
+.gs-seal .g{font:800 54px/1.3 'Anek Gujarati';color:var(--paper)}
+.gs-seal .u{font:600 34px 'Fira Sans';letter-spacing:1px;color:#CFE3C4}
+.charw{position:absolute;opacity:0}
+.charw .st-char{position:absolute;left:0;top:0}
+.gs-plane{position:absolute;width:120px;height:120px;opacity:0}
+
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35.56" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world"><div class="wall"></div>
+ <!-- ===== A · a lioness by a real Gir track (frame = world here) ===== -->
+ <div class="gs-photo" id="aPh" style="left:0;top:0;width:1080px;height:1920px"><img src="img/jeep.jpg" style="object-position:64% 50%;filter:brightness(.78) saturate(.95) contrast(1.05)"></div>
+ <div class="gs-shade" id="aSh" style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.55),rgba(14,13,18,0) 22%,rgba(14,13,18,0) 45%,rgba(14,13,18,.82) 66%,rgba(14,13,18,.9))"></div>
+ <div class="gs-hl" id="hA" style="left:96px;top:950px;font-size:118px"><span class="ln">ગીર <em>સિંહ સફારી</em></span></div>
+ <div class="gs-big" id="bA" style="left:90px;top:1120px;font-size:200px">₹૮૦૦</div>
+ <div class="gs-ppl" id="pA" style="left:610px;top:1160px"></div>
+ <div class="gs-lab" id="lA" style="left:616px;top:1280px">one permit · 6 people</div>
+ <!-- ===== B · the e-permit (centre 1620,960) ===== -->
+ <div class="gs-photo" id="bPh" style="left:1080px;top:0;width:1080px;height:1920px"><img src="img/track.jpg" style="object-position:50% 40%;filter:blur(10px) brightness(.32) saturate(.7);transform:scale(1.08)"></div>
+ <div class="gs-permit" id="pm">
+  <div class="hd"><div class="t">ઈ-પરમિટ</div><div class="s">GIR JUNGLE SAFARI</div></div>
+  <div class="eq" id="pmEq">એક પરમિટ = <em>૬ જણ</em></div>
+  <div class="gs-ppl" id="pB"></div>
+  <div class="gs-row" id="r1" style="top:470px"><div class="d">સોમ–શુક્ર<small>MON–FRI</small></div><div class="p">₹૮૦૦</div></div>
+  <div class="gs-row" id="r2" style="top:690px"><div class="d">શનિ–રવિ, તહેવાર<small>SAT–SUN · FESTIVALS</small></div><div class="p">₹૧,૦૦૦</div></div>
+ </div>
+ <div class="gs-lab" id="lB" style="left:1174px;top:1300px">Indian visitors · per e-permit</div>
+ <!-- ===== C · a walking lion; "extra" sits between the sky and the lion (centre 540,2880) ===== -->
+ <div class="gs-bgC" id="cBg"><img src="img/lion.jpg"></div>
+ <div class="gs-layer back" id="cBack"><img src="img/lion.jpg"></div>
+ <div class="gs-hl" id="hC" style="left:96px;top:2595px;font-size:200px;font-family:'Baloo Bhai 2';color:var(--haldi)"><span class="ln">ખર્ચ અલગ</span></div>
+ <div class="gs-layer front" id="cFront"><img src="img/lion_cut.png"></div>
+ <div class="gs-hl" id="hC0" style="left:96px;top:2200px;font-size:104px"><span class="ln">પણ</span></div>
+ <div class="gs-chip" id="cJ" style="left:96px;top:3100px">જીપ્સી <small>6 SEATS</small> <b>₹૩,૫૦૦</b></div>
+ <div class="gs-chip" id="cG" style="left:96px;top:3220px">ગાઇડ <b>₹૪૦૦થી</b></div>
+ <!-- ===== D · the receipt (centre 1620,2880) ===== -->
+ <div class="gs-rc" id="rc"><div class="hd">6 PEOPLE · ONE WEEKDAY SAFARI</div>
+  <div class="gs-rl" id="q1" style="top:96px"><div class="d">પરમિટ</div><div class="p">₹૮૦૦</div></div>
+  <div class="gs-rl" id="q2" style="top:236px"><div class="d">જીપ્સી</div><div class="p">₹૩,૫૦૦</div></div>
+  <div class="gs-rl" id="q3" style="top:376px"><div class="d">ગાઇડ</div><div class="p">₹૪૦૦</div></div>
+  <div class="gs-rule" id="rr"></div>
+  <div class="gs-tot" id="tt"><div class="d">કુલ<small>ABOUT</small></div><div class="p">₹<span id="ttN">0</span></div></div>
+ </div>
+ <div class="gs-div" id="dv"><div class="x">÷</div><div class="gs-ppl" id="pD"></div></div>
+ <div class="gs-stampbox lf" id="st1" style="left:1230px;top:3190px">માથાદીઠ ₹૮૦૦થી ઓછા</div>
+ <!-- ===== E · map (centre 540,4800) ===== -->
+ <svg class="gs-map" id="map" width="2160" height="5760"></svg>
+ <div class="gs-hl" id="hE" style="left:96px;top:4110px"><span class="ln">પરમિટ <em>ન મળી?</em></span></div>
+ <!-- ===== F · the ask (centre 1620,4800) ===== -->
+ <div class="gs-gate" id="gt"><img src="img/track.jpg"><div class="c">SASAN GIR · OFFICIAL GATE</div></div>
+ <div class="gs-seal" id="sl"><div class="g">બુકિંગ: ફક્ત સરકારી સાઇટ</div><div class="u">girlion.gujarat.gov.in</div></div>
+ <div class="gs-hl" id="hF" style="left:1176px;top:4120px;font-size:112px"><span class="ln">ગ્રુપમાં <em>મોકલો</em></span></div>
+ <svg class="gs-plane" id="pl" style="left:1900px;top:4130px" viewBox="0 0 120 120"><path d="M8 58 L112 10 L84 110 L58 72 Z M58 72 L112 10" fill="#E8A317" stroke="#F4EAD7" stroke-width="6" stroke-linejoin="round"/></svg>
+ <div class="charw" id="cw1" style="left:1120px;top:4440px;width:290px;height:660px"><div class="st-char" data-look="dada" data-at="0" style="width:290px;height:660px"></div></div>
+ <div class="charw" id="cw2" style="left:1390px;top:4420px;width:300px;height:680px"><div class="st-char" data-look="yuvati" data-at="0" style="width:300px;height:680px"></div></div>
+ <div class="charw" id="cw3" style="left:1660px;top:4400px;width:310px;height:700px"><div class="st-char" data-look="yuvak" data-at="0" data-flip="1" style="width:310px;height:700px"></div></div>
+ <div class="charw" id="cw4" style="left:1930px;top:4720px;width:180px;height:400px"><div class="st-char" data-look="baal" data-at="0" data-flip="1" style="width:180px;height:400px"></div></div>
+</div>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="2.436" data-track-index="20"><div class="g">ગીરમાં સિંહ સફારીની પરમિટ,</div><div class="e"><span>Gir&#x27;s lion safari permit: ₹800.</span></div></div><div class="sub clip" id="sub1" data-start="2.436" data-duration="2.904" data-track-index="21"><div class="g">આઠસો રૂપિયા. ને એ પણ છ જણ માટે.</div><div class="e"><span>And that covers six people.</span></div></div><div class="sub clip" id="sub2" data-start="5.34" data-duration="1.81" data-track-index="20"><div class="g">આ સોમથી શુક્રનો ભાવ છે.</div><div class="e"><span>That&#x27;s the Monday-to-Friday rate.</span></div></div><div class="sub clip" id="sub3" data-start="7.15" data-duration="3.07" data-track-index="21"><div class="g">શનિ-રવિ ને તહેવારના દિવસે, હજાર રૂપિયા.</div><div class="e"><span>Weekends and festival days: ₹1,000.</span></div></div><div class="sub clip" id="sub4" data-start="10.22" data-duration="1.891" data-track-index="20"><div class="g">પણ જીપ્સી ને ગાઇડ અલગ.</div><div class="e"><span>But the gypsy and guide are extra:</span></div></div><div class="sub clip" id="sub5" data-start="12.111" data-duration="3.609" data-track-index="21"><div class="g">છ સીટની જીપ્સી પાંત્રીસો, ને ગાઇડ ચારસોથી.</div><div class="e"><span>a six-seat gypsy ₹3,500, a guide from ₹400.</span></div></div><div class="sub clip" id="sub6" data-start="15.72" data-duration="2.395" data-track-index="20"><div class="g">એટલે છ જણ, સોમથી શુક્ર,</div><div class="e"><span>So six people on a weekday: about ₹4,700.</span></div></div><div class="sub clip" id="sub7" data-start="18.115" data-duration="4.165" data-track-index="21"><div class="g">આશરે ચાર હજાર સાતસો. માથાદીઠ આઠસોથી ઓછા.</div><div class="e"><span>Under ₹800 a head.</span></div></div><div class="sub clip" id="sub8" data-start="22.28" data-duration="3.372" data-track-index="20"><div class="g">ગીરની પરમિટ ન મળી? તો દેવળિયા સફારી પાર્ક,</div><div class="e"><span>No Gir permit? Devalia Safari Park:</span></div></div><div class="sub clip" id="sub9" data-start="25.652" data-duration="2.488" data-track-index="21"><div class="g">બસ દોઢસો રૂપિયાથી. બુધવારે બંધ.</div><div class="e"><span>the bus from ₹150. Closed on Wednesdays.</span></div></div><div class="sub clip" id="sub10" data-start="28.14" data-duration="1.972" data-track-index="20"><div class="g">બુકિંગ ફક્ત સરકારી સાઇટ પર.</div><div class="e"><span>Book only on the official site.</span></div></div><div class="sub clip" id="sub11" data-start="30.112" data-duration="2.848" data-track-index="21"><div class="g">ક્રિસમસની ટ્રિપ માટે, આ ગ્રુપમાં મોકલો.</div><div class="e"><span>Send this to your Christmas trip group.</span></div></div></div>
+<div class="kick"><span class="tag">ગીર સફારી</span>Sasan Gir · 2026 fees</div>
+<div class="gs-lab" id="crA" style="left:96px;top:1340px;letter-spacing:2px;text-transform:none">Photo: Devnayak / Wikimedia Commons, CC BY-SA 4.0</div>
+<div class="gs-lab" id="crC" style="left:96px;top:1340px;letter-spacing:2px;text-transform:none">Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 3.0</div>
+<div class="gs-pin" id="pSa"></div><div class="gs-pin lf" id="pDe"></div>
+<div class="gs-pinl" id="lSa">સાસણ<small>GIR JUNGLE SAFARI</small></div>
+<div class="gs-pinl" id="lDe">દેવળિયા<small>SAFARI PARK</small></div>
+<div class="gs-pinl" id="lKm" style="font-size:44px;color:var(--haldi)">આશરે ૧૩ કિમી</div>
+<div class="gs-pol" id="pol" style="left:96px;top:262px"><img src="img/devalia.jpg"><div class="c">દેવળિયા સફારી પાર્ક</div></div>
+<div class="gs-tk" id="tk" style="left:96px;top:1222px">બસ ₹૧૫૦થી <small>MON–FRI</small></div>
+<div class="gs-stampbox" id="st2" style="left:660px;top:1222px">બુધવારે બંધ</div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- the film
+
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+const at = (id, f) => L[id].s + f * D(id);
+// ---------- build-time geometry ----------
+const PERSON = c => `<svg viewBox="0 0 64 96"><circle cx="32" cy="20" r="15" fill="${c}"/><path d="M8 92 V62 Q8 40 32 40 Q56 40 56 62 V92 Z" fill="${c}"/></svg>`;
+const people = (id, c) => { document.getElementById(id).innerHTML = PERSON(c).repeat(6); };
+people('pA', '#F4EAD7'); people('pB', '#2F5D34'); people('pD', '#F4EAD7');
+document.querySelectorAll('#pD svg').forEach(s => { s.style.width = '64px'; s.style.height = '96px'; });
+// Gujarat map (E), drawn into world coordinates; Gir highlighted
+const MAPBOX = [[540 - 440, 3840 + 330], [540 + 440, 3840 + 1250]];
+const G = window.OTLO_GEO, guj = G.features.find(f => f.properties.name === 'Gujarat');
+const proj = d3.geoMercator().fitExtent(MAPBOX, guj), gp = d3.geoPath(proj), NS = 'http://www.w3.org/2000/svg';
+(() => { const svg = document.getElementById('map'); const add = (f, c) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', gp(f)); p.setAttribute('class', c); svg.appendChild(p); return p; };
+  G.features.filter(f => f.properties.kind === 'state' && f !== guj).forEach(f => add(f, 'nb'));
+  add(guj, 'st').id = 'gujS'; G.features.filter(f => f.properties.kind === 'district').forEach(f => add(f, 'ds'));
+  // Gir forest: a soft schematic patch around Sasan (not a boundary)
+  const c = proj([70.75, 21.13]), e = document.createElementNS(NS, 'ellipse');
+  e.setAttribute('cx', c[0]); e.setAttribute('cy', c[1]); e.setAttribute('rx', 26); e.setAttribute('ry', 13); e.setAttribute('class', 'gir'); e.id = 'girP'; svg.appendChild(e); })();
+const sa = proj([70.605, 21.168]), de = proj([70.505, 21.128]);
+const MZ = 7.0, mfx = (sa[0] + de[0]) / 2, mfy = (sa[1] + de[1]) / 2 - 100 / MZ;
+const scr = p => [540 + (p[0] - mfx) * MZ, 960 + (p[1] - mfy) * MZ];
+const sS = scr(sa), sD = scr(de);
+gsap.set('#pSa', {left: sS[0], top: sS[1]}); gsap.set('#pDe', {left: sD[0], top: sD[1]});
+gsap.set('#lSa', {left: sS[0] + 44, top: sS[1] - 44}); gsap.set('#lDe', {left: sD[0] - 300, top: sD[1] - 40});
+gsap.set('#lKm', {left: (sS[0] + sD[0]) / 2 - 150, top: (sS[1] + sD[1]) / 2 - 150});
+
+// ---------- s1 · frame 0: the lioness by the track is already moving; the claim is on screen ----------
+cut(0, 560, 940, 1.06);
+tl.set(['#aPh', '#aSh', '#hA', '#bA'], {opacity: 1}, 0);
+tl.fromTo('#aPh img', {scale: 1.0}, {scale: 1.04, duration: 5.6, ease: 'none'}, 0);
+look(.1, 540, 960, 1.0, 3.0, 'sine.inOut');
+kicker(.4); sfx('chime', .05);
+const sixAt = at('s1', .62);
+tl.set('#pA', {opacity: 1}, sixAt - .05);
+tl.fromTo('#pA svg', {opacity: 0, y: 24, scale: .7}, {opacity: 1, y: 0, scale: 1, duration: .35, stagger: .07, ease: 'back.out(2)'}, sixAt); sfx('pop', sixAt + .05);
+tl.fromTo('#lA', {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .4, ease: E}, sixAt + .45);
+tl.fromTo('#crA', {opacity: 0}, {opacity: .9, duration: .4}, 2.2);
+tl.to('#crA', {opacity: 0, duration: .3}, sixAt - .4);
+// ---------- s2 · the e-permit: one permit = six people; weekday ₹800, weekend ₹1,000 ----------
+tl.to(['#hA', '#bA', '#pA', '#lA'], {opacity: 0, y: -30, duration: .35, ease: I}, s2 - .55);
+travel(s2 - .45, 1620, 960, 1, 1.0);
+tl.fromTo('#bPh', {opacity: 0}, {opacity: 1, duration: .6}, s2 - .4);
+tl.to(['#aPh', '#aSh'], {opacity: 0, duration: .4}, s2 + .5);
+tl.fromTo('#pm', {opacity: 0, y: 140, rotation: 4}, {opacity: 1, y: 0, rotation: -1.2, duration: .6, ease: E}, s2 + .5); sfx('paper', s2 + .55);
+tl.fromTo('#pmEq', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, ease: E}, s2 + .8);
+tl.set('#pB', {opacity: 1}, s2 + .85);
+tl.fromTo('#pB svg', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .3, stagger: .06, ease: E}, s2 + .9);
+const wkAt = at('s2', .12);
+tl.fromTo('#r1', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .45, ease: E}, s2 + 1.35); sfx('pop', s2 + 1.4);
+const weAt = at('s2', .52);
+tl.fromTo('#r2', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .45, ease: E}, weAt); sfx('pop', weAt + .05);
+tl.fromTo('#lB', {opacity: 0}, {opacity: 1, duration: .4}, weAt + .4);
+// ---------- s3 · re-hook: "but…" the gypsy and guide are extra; the lion walks in front of the word ----------
+tl.to(['#pm', '#lB'], {opacity: 0, y: -20, duration: .35, ease: I}, s3 - .55);
+travel(s3 - .5, 540, 2880, 1, 1.1); leak(s3 - .2, .35, 1.1);
+tl.fromTo(['#cBg', '#cBack', '#cFront'], {opacity: 0}, {opacity: 1, duration: .6}, s3 - .4);
+tl.to('#bPh', {opacity: 0, duration: .4}, s3 + .4);
+tl.fromTo('#cBack', {x: 0}, {x: -40, duration: 6.4, ease: 'none'}, s3 - .4);
+tl.fromTo('#cFront', {x: 0}, {x: -110, duration: 6.4, ease: 'none'}, s3 - .4);
+words('#hC0', s3 + .6, .08);
+tl.to('#hC0', {opacity: 0, duration: .3}, at('s3', .32));
+const exAt = at('s3', .27);
+tl.fromTo('#hC', {opacity: 0, scale: .92, y: 30}, {opacity: 1, scale: 1, y: 0, duration: .6, ease: E}, exAt); sfx('stamp', exAt + .15);
+tl.fromTo('#crC', {opacity: 0}, {opacity: .9, duration: .4}, s3 + .3); tl.to('#crC', {opacity: 0, duration: .3}, at('s3', .5));
+const jAt = at('s3', .5), gAt = at('s3', .8);
+tl.fromTo('#cJ', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, ease: E}, jAt); sfx('pop', jAt + .05);
+tl.fromTo('#cG', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, ease: E}, gAt - .1); sfx('pop', gAt - .05);
+// ---------- s4 · the receipt adds up to ₹4,700, then divides by six ----------
+tl.to(['#hC', '#cJ', '#cG'], {opacity: 0, duration: .35, ease: I}, s4 - .6);
+travel(s4 - .5, 1620, 2880, 1, 1.0);
+tl.to(['#cBg', '#cBack', '#cFront'], {opacity: 0, duration: .5}, s4 + .3);
+tl.fromTo('#rc', {opacity: 0, y: -160}, {opacity: 1, y: 0, duration: .6, ease: E}, s4 + .45); sfx('paper', s4 + .5);
+[['#q1', s4 + .8], ['#q2', s4 + 1.05], ['#q3', s4 + 1.3]].forEach(([q, t]) => { tl.fromTo(q, {opacity: 0, x: 24}, {opacity: 1, x: 0, duration: .35, ease: E}, t); sfx('pop', t + .05); });
+tl.fromTo('#rr', {opacity: 1, scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power3.out'}, s4 + 1.6);
+const totAt = at('s4', .3);
+tl.fromTo('#tt', {opacity: 0}, {opacity: 1, duration: .3}, totAt - .2);
+count('#ttN', totAt, 4700, 1.3);
+sfx('grain', totAt); sfx('stamp', totAt + 1.3);
+const divAt = at('s4', .66);
+tl.fromTo('#dv', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .45, ease: E}, divAt - .3);
+tl.fromTo('#pD svg', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .3, stagger: .05, ease: E}, divAt - .2);
+stamp('#st1', divAt + .5, -4);
+// ---------- s5 · no permit? the map dives to Sasan and Devalia; the bus ticket and the Wednesday stamp ----------
+tl.to(['#rc', '#dv', '#st1'], {opacity: 0, duration: .35, ease: I}, s5 - .6);
+travel(s5 - .5, 540, 4800, 1, 1.0);
+words('#hE', s5 + .1, .1); sfx('paper', s5 + .1);
+draw('#gujS', s5 - .3, 1.0, 'power2.inOut');
+tl.fromTo('#map .ds, #map .nb', {opacity: 0}, {opacity: 1, duration: .6}, s5 + .1);
+tl.fromTo('#girP', {opacity: 0}, {opacity: 1, duration: .5}, s5 + .6);
+const diveAt = at('s5', .3);
+tl.to('#hE', {opacity: 0, duration: .3, ease: I}, diveAt - .35);
+look(diveAt - .2, mfx, mfy, MZ, 1.1);
+tl.fromTo('#pSa', {opacity: 0, scale: 0}, {opacity: 1, scale: 1, duration: .4, ease: 'back.out(3)'}, diveAt + .6);
+tl.fromTo('#lSa', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, ease: E}, diveAt + .65);
+tl.fromTo('#pDe', {opacity: 0, scale: 0}, {opacity: 1, scale: 1, duration: .4, ease: 'back.out(3)'}, diveAt + .85); sfx('pop', diveAt + .9);
+tl.fromTo('#lDe', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, ease: E}, diveAt + .9);
+tl.fromTo('#lKm', {opacity: 0}, {opacity: 1, duration: .4}, diveAt + 1.1);
+tl.fromTo('#pol', {opacity: 0, y: 120, rotation: 4}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: E}, diveAt + 1.0); sfx('paper', diveAt + 1.05);
+const busAt = at('s5', .62);
+tl.fromTo('#tk', {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: .45, ease: E}, busAt); sfx('pop', busAt + .05);
+stamp('#st2', at('s5', .84), -6);
+// ---------- s6 · the ask: book only on the official site, send it to the trip group ----------
+tl.to(['#pSa', '#pDe', '#lSa', '#lDe', '#lKm', '#pol', '#tk', '#st2'], {opacity: 0, duration: .3, ease: I}, s6 - .6);
+travel(s6 - .5, 1620, 4800, 1, 1.1); leak(s6 - .25, .28, 1.0);
+tl.to('#map', {opacity: 0, duration: .4}, s6);
+tl.fromTo('#gt', {opacity: 0, y: 100, rotation: 3}, {opacity: 1, y: 0, rotation: -1, duration: .55, ease: E}, s6 + .6); sfx('paper', s6 + .65);
+tl.fromTo('#gt img', {scale: 1}, {scale: 1.04, duration: 5, ease: 'none'}, s6 - .2);
+tl.fromTo('#sl', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .45, ease: E}, s6 + .95); sfx('pop', s6 + 1.0);
+const sendAt = at('s6', .52);
+tl.to(['#gt', '#sl'], {opacity: 0, y: -40, duration: .4, ease: I}, sendAt - .55);
+words('#hF', sendAt, .1); sfx('paper', sendAt);
+tl.fromTo('#pl', {opacity: 0, x: -60, y: 40}, {opacity: 1, x: 0, y: 0, duration: .5, ease: E}, sendAt + .35); sfx('whoosh', sendAt + .35);
+tl.fromTo(['#cw1', '#cw2', '#cw3', '#cw4'], {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .55, stagger: .1, ease: E}, sendAt - .2);
+document.querySelector('#cw3 .st-char').dataset.gesture = `wave@${(sendAt + .3).toFixed(2)}`;
+document.querySelector('#cw2 .st-char').dataset.gesture = `wave@${(sendAt + .1).toFixed(2)}`;
+document.querySelector('#cw4 .st-char').dataset.gesture = `wave@${(sendAt + .4).toFixed(2)}`;
+tl.to(['#gt', '#sl', '#hF', '#pl', '#cw1', '#cw2', '#cw3', '#cw4'], {opacity: 0, duration: .3}, window.END_AT - .05);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
