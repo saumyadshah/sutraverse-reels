@@ -1,0 +1,11 @@
+On-screen text (proofread word by word, 12 Dec 2026 PREP)
+Kicker: રણ ઉત્સવ · KUTCH · FULL MOON
+A: વર્ષનો સૌથી / મોટો ચાંદ · ૨૩ ડિસેમ્બર · રાતે · Photos: Wikimedia Commons · composite
+B: સુપરમૂન · DIAGRAM · NOT TO SCALE · પૃથ્વી · દૂર · નજીક · સામાન્ય · સુપરમૂન
+C: કચ્છનું સફેદ રણ · KUTCH · THE WHITE RANN
+D: ધોરડો / RANN UTSAV · TENT CITY · ભુજ · આશરે ૮૫ કિમી · ટેન્ટ · PHOTO: EXAMPLE
+E: આ પૂનમ ચૂકી ગયા? · બે જ બાકી · ડિસેમ્બર ૨૩ બુધવાર · જાન્યુઆરી ૨૨ શુક્રવાર · ફેબ્રુઆરી ૨૦ શનિવાર · પીક ભાવ ×2 · સસ્તી · ૧ નવેમ્બર · ૭ માર્ચ: પૂરો
+F: સેવ કરો, / ટેગ કરો
+End: ઓટલો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
+Checks: weekdays verified (23 Dec 2026 Wed, 22 Jan 2027 Fri, 20 Feb 2027 Sat); 85 km = Business Today ~85 km, Wego 80–85 km; Wikipedia ~86 km.
+Subtitles = script.json lines (bilingual).

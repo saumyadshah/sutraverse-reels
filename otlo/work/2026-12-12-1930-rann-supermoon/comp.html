@@ -1,0 +1,301 @@
+<!-- OTLO STUDIO v6 · "The year's biggest moon, over the White Rann" · series: city/travel · peacock accent on the ink stage
+ Style: night sky chart → moonlit salt (astronomy plate + travel calendar). Differs from the morning Naliya weather desk:
+ peacock accent (not haldi/ice-blue), moon-silver objects, vertical moonrise and calendar-drop transitions.
+ Concept: one night world, 2160×5760. A real moon rises over the salt (frame 0) with the claim; the camera glides to an
+ orbit chart where the moon slides to its closest point and grows; then down to the White Rann, where the moon rises
+ BETWEEN the sky and the salt (depth shot); the map finds Bhuj → Dhordo (85 km); three calendar pages hold the season's
+ full moons, two remain, price tags land, the season bar ends on 7 March; two friends look up at the moon for the ask.
+ Path: A moonrise (540,960) → B orbit (1620,960) ↙ C White Rann (540,2880) → D map (1620,2880) ↙ E calendar (540,4800) → F ask (1620,4800).
+ Photos (Wikimedia Commons, graded for night; composites labelled in the caption): moon Luc Viatour CC BY-SA 3.0,
+ White Desert at Dhordo (CC0), Mesmerizing Rann (CC BY-SA 4.0). -->
+<!--STYLE-->
+:root{--accent:var(--teal)}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 16% at 30% 14%,rgba(43,179,166,.14),transparent 70%),
+  radial-gradient(35% 14% at 75% 18%,rgba(220,227,232,.08),transparent 70%),radial-gradient(40% 14% at 30% 50%,rgba(43,179,166,.08),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(220,227,232,.06),transparent 70%),radial-gradient(40% 16% at 50% 84%,rgba(43,179,166,.10),transparent 70%)}
+.rm-stars{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.rm-st{position:absolute;width:5px;height:5px;border-radius:50%;background:#F4EAD7;opacity:0}
+.rm-hl{position:absolute;font:800 116px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;letter-spacing:-.5px}
+.rm-hl em{font-style:normal;color:var(--teal)}
+.rm-hl .ln{display:block;line-height:1.22}
+.rm-hl .wd{line-height:1.05}
+.rm-lab{position:absolute;font:600 30px 'Fira Sans';letter-spacing:7px;text-transform:uppercase;color:#C9D3D6;opacity:0;white-space:nowrap}
+.rm-moon{position:absolute;border-radius:50%;opacity:0;overflow:hidden;box-shadow:0 0 60px rgba(220,232,236,.25)}
+.rm-moon img{position:absolute;left:-8%;top:-8.6%;width:116%;height:116%;object-fit:cover}
+.rm-glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(220,232,236,.34),rgba(43,179,166,.10) 60%,transparent);opacity:0}
+.rm-photo{position:absolute;overflow:hidden;opacity:0}
+.rm-photo img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;filter:brightness(.52) saturate(.45) contrast(1.08)}
+.rm-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,18,.75),rgba(27,42,74,.35) 40%,rgba(14,13,18,.55));mix-blend-mode:multiply}
+.rm-chip{position:absolute;display:flex;align-items:center;gap:14px;padding:6px 28px 2px;border-radius:50px;background:#F4EAD7;color:#14121A;font:800 52px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 24px rgba(0,0,0,.5)}
+.rm-chip b{font-weight:800;color:#167A71}
+.rm-credit{position:absolute;font:600 30px 'Fira Sans';color:rgba(201,211,214,.8);opacity:0;white-space:nowrap}
+/* B: orbit */
+svg.rm-orb{position:absolute;left:1080px;top:0;overflow:visible}
+svg.rm-orb .o{fill:none;stroke:rgba(244,234,215,.45);stroke-width:4;stroke-dasharray:14 12}
+.rm-earth{position:absolute;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;opacity:0;
+  background:radial-gradient(circle at 35% 30%,#7FD8CF 0,#2BB3A6 35%,#1B4E6B 75%,#10273A 100%);box-shadow:0 0 40px rgba(43,179,166,.45)}
+.rm-lb{position:absolute;font:800 46px/1.25 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-align:center}
+.rm-lb em{font-style:normal;color:var(--teal)}
+.rm-lb small{display:block;font:600 30px 'Fira Sans';letter-spacing:5px;color:var(--mute)}
+/* C: White Rann depth (back photo, moon, front salt) */
+.rm-layer{position:absolute;left:0;top:1920px;width:1080px;height:1920px;overflow:hidden;opacity:0}
+.rm-layer img{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;object-position:50% 50%;filter:brightness(.5) saturate(.4) contrast(1.1);transform-origin:50% 43%}
+.rm-layer.front{-webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 43.2%,#000 45.2%);mask-image:linear-gradient(180deg,transparent 0,transparent 43.2%,#000 45.2%)}
+.rm-tint{position:absolute;left:0;top:1920px;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.82),rgba(27,42,74,.30) 42%,rgba(14,13,18,.10) 55%,rgba(14,13,18,.7));opacity:0}
+.rm-sheen{position:absolute;left:140px;top:2860px;width:800px;height:340px;border-radius:50%;background:radial-gradient(closest-side,rgba(226,236,240,.38),transparent);opacity:0}
+/* D: map */
+svg.rm-map{position:absolute;left:0;top:0;overflow:visible}
+svg.rm-map .st{fill:#1A1F2A;stroke:#F4EAD7;stroke-width:3;stroke-linejoin:round}
+svg.rm-map .ds{fill:none;stroke:rgba(244,234,215,.12);stroke-width:1.2}
+svg.rm-map .nb{fill:#14161C;stroke:rgba(244,234,215,.10);stroke-width:1.5}
+svg.rm-map .rt{fill:none;stroke:var(--teal);stroke-width:5;stroke-linecap:round;opacity:0}
+.rm-pin{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 7px rgba(43,179,166,.3);opacity:0}
+.rm-pinl{position:absolute;font:800 54px/1.25 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+.rm-pinl small{display:block;font:600 30px 'Fira Sans';letter-spacing:5px;color:#C9D3D6}
+.rm-pol{position:absolute;left:220px;top:930px;width:640px;height:430px;background:#F4EAD7;padding:14px 14px 0;box-sizing:border-box;opacity:0;box-shadow:0 26px 46px rgba(0,0,0,.6)}
+.rm-pol img{display:block;width:100%;height:356px;object-fit:cover;object-position:50% 60%}
+.rm-pol .c{font:800 40px/1.35 'Anek Gujarati';color:#14121A;text-align:center}
+/* E: calendar pages */
+.rm-cal{position:absolute;width:296px;height:420px;border-radius:16px;background:#F4EAD7;color:#14121A;opacity:0;box-shadow:0 26px 44px rgba(0,0,0,.6);overflow:hidden}
+.rm-cal .m{position:absolute;left:0;right:0;top:0;height:78px;background:#1B2A4A;color:#F4EAD7;font:800 42px/78px 'Anek Gujarati';text-align:center}
+.rm-cal .d{position:absolute;left:0;right:0;top:104px;text-align:center;font:800 150px/1 'Baloo Bhai 2';color:#14121A}
+.rm-cal .w{position:absolute;left:0;right:0;top:262px;text-align:center;font:800 40px/1.3 'Anek Gujarati';color:#4A4650}
+.rm-cal .mo{position:absolute;left:113px;top:326px;width:70px;height:70px;border-radius:50%;overflow:hidden;background:#0E0D12}
+.rm-cal .mo img{width:100%;height:100%;object-fit:cover}
+.rm-pt{position:absolute;padding:6px 22px 0;border-radius:10px;font:800 44px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 10px 18px rgba(0,0,0,.45)}
+.rm-pt.pk{background:#0E0D12;color:#F4EAD7;border:4px solid #F4EAD7}
+.rm-pt.lo{background:var(--teal);color:#0E0D12;border:4px solid var(--teal)}
+.rm-bar{position:absolute;left:80px;top:5096px;width:920px;height:14px;border-radius:7px;background:rgba(244,234,215,.28);transform-origin:left center;opacity:0}
+.rm-band{position:absolute;top:5090px;height:26px;border-radius:6px;background:rgba(244,234,215,.85);opacity:0;transform-origin:left center}
+.rm-dot{position:absolute;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;overflow:hidden;opacity:0;box-shadow:0 0 18px rgba(220,232,236,.6)}
+.rm-dot img{width:100%;height:100%;object-fit:cover}
+.rm-bl{position:absolute;font:800 40px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+.rm-bl small{font:600 30px 'Fira Sans';color:var(--mute);letter-spacing:3px}
+.rm-flag{position:absolute;left:986px;top:5040px;width:6px;height:90px;background:var(--teal);opacity:0;transform-origin:50% 100%}
+/* F: the ask */
+.rm-salt{position:absolute;left:1080px;top:5120px;width:1080px;height:640px;overflow:hidden;opacity:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%)}
+.rm-salt img{width:100%;height:100%;object-fit:cover;object-position:50% 80%;filter:brightness(.45) saturate(.35)}
+.charw{position:absolute;opacity:0}
+.charw .st-char{position:absolute;left:0;top:0}
+.rm-bm{position:absolute;width:84px;height:110px;opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div><div class="rm-stars" id="stars"></div>
+ <!-- ===== A · moonrise over the salt (frame = world here) ===== -->
+ <div class="rm-glow" id="glA" style="left:40px;top:340px;width:1000px;height:1000px"></div>
+ <div class="rm-moon" id="mA" style="left:215px;top:515px;width:650px;height:650px"><img src="img/moon.jpg"></div>
+ <div class="rm-photo" id="hzA" style="left:-110px;top:1150px;width:1190px;height:770px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 26%);mask-image:linear-gradient(180deg,transparent,#000 26%)"><img src="img/rann_c.jpg" style="object-position:50% 70%"></div>
+ <div class="rm-sheen" id="shA" style="left:140px;top:1240px;width:800px;height:260px"></div>
+ <div class="rm-hl" id="hA" style="left:120px;top:320px"><span class="ln">વર્ષનો સૌથી</span><span class="ln"><em>મોટો ચાંદ</em></span></div>
+ <div class="rm-chip" id="dA" style="left:120px;top:1186px">૨૩ ડિસેમ્બર <b>· રાતે</b></div>
+ <!-- ===== B · orbit chart (centre 1620,960) ===== -->
+ <div class="rm-hl" id="hB" style="left:1176px;top:250px;font-size:150px"><span class="ln"><em>સુપર</em>મૂન</span></div>
+ <div class="rm-lab" id="lB" style="left:1180px;top:470px">Diagram · not to scale</div>
+ <svg class="rm-orb" id="orb" width="1080" height="1920"><ellipse class="o" id="orbE" cx="600" cy="880" rx="420" ry="300"/></svg>
+ <div class="rm-earth" id="eB" style="left:1386px;top:880px"></div>
+ <div class="rm-lb" id="eBl" style="left:1306px;top:945px;width:160px">પૃથ્વી</div>
+ <div class="rm-moon" id="mk" style="left:0;top:0;width:96px;height:96px"><img src="img/moon.jpg"></div>
+ <div class="rm-lb" id="farB" style="left:1960px;top:960px;width:160px">દૂર</div>
+ <div class="rm-lb" id="nearB" style="left:1150px;top:760px;width:150px"><em>નજીક</em></div>
+ <div class="rm-moon" id="cm1" style="left:1290px;top:1110px;width:200px;height:200px"><img src="img/moon.jpg"></div>
+ <div class="rm-glow" id="cg2" style="left:1650px;top:1035px;width:350px;height:350px"></div>
+ <div class="rm-moon" id="cm2" style="left:1710px;top:1095px;width:230px;height:230px"><img src="img/moon.jpg"></div>
+ <div class="rm-lb" id="cl1" style="left:1240px;top:1330px;width:300px">સામાન્ય</div>
+ <div class="rm-lb" id="cl2" style="left:1675px;top:1330px;width:300px"><em>સુપરમૂન</em></div>
+ <!-- ===== C · White Rann: the moon rises between the sky and the salt (centre 540,2880) ===== -->
+ <div class="rm-layer" id="cBack"><img src="img/rannmoon.jpg"></div>
+ <div class="rm-glow" id="cGl" style="left:250px;top:2350px;width:580px;height:580px"></div>
+ <div class="rm-moon" id="cM" style="left:350px;top:2450px;width:380px;height:380px"><img src="img/moon.jpg"></div>
+ <div class="rm-layer front" id="cFront"><img src="img/rannmoon.jpg"></div>
+ <div class="rm-tint" id="cTint"></div>
+ <div class="rm-sheen" id="cSh"></div>
+ <div class="rm-hl" id="hC" style="left:96px;top:2210px;font-size:112px"><span class="ln">કચ્છનું <em>સફેદ રણ</em></span></div>
+ <div class="rm-lab" id="lC" style="left:100px;top:2375px">Kutch · the White Rann</div>
+ <!-- ===== D · map (centre 1620,2880) ===== -->
+ <svg class="rm-map" id="map" width="2160" height="5760"></svg>
+ <div class="rm-pin" id="pBhuj"></div><div class="rm-pin" id="pDh"></div>
+ <!-- ===== E · the season's full moons (centre 540,4800) ===== -->
+ <div class="rm-hl" id="hE1" style="left:96px;top:4110px"><span class="ln">આ પૂનમ <em>ચૂકી ગયા?</em></span></div>
+ <div class="rm-hl" id="hE2" style="left:96px;top:4110px"><span class="ln"><em>બે જ</em> બાકી</span></div>
+ <div class="rm-cal" id="k1" style="left:62px;top:4380px"><div class="m">ડિસેમ્બર</div><div class="d">૨૩</div><div class="w">બુધવાર</div><div class="mo"><img src="img/moon.jpg"></div></div>
+ <div class="rm-cal" id="k2" style="left:392px;top:4380px"><div class="m">જાન્યુઆરી</div><div class="d">૨૨</div><div class="w">શુક્રવાર</div><div class="mo"><img src="img/moon.jpg"></div></div>
+ <div class="rm-cal" id="k3" style="left:722px;top:4380px"><div class="m">ફેબ્રુઆરી</div><div class="d">૨૦</div><div class="w">શનિવાર</div><div class="mo"><img src="img/moon.jpg"></div></div>
+ <div class="rm-pt pk" id="t1" style="left:98px;top:4830px">પીક ભાવ</div>
+ <div class="rm-pt pk" id="t2" style="left:428px;top:4830px">પીક ભાવ</div>
+ <div class="rm-pt lo" id="t3" style="left:790px;top:4830px">સસ્તી</div>
+ <div class="rm-bar" id="bar"></div>
+ <div class="rm-band" id="band"></div>
+ <div class="rm-dot" id="bd1"><img src="img/moon.jpg"></div><div class="rm-dot" id="bd2"><img src="img/moon.jpg"></div><div class="rm-dot" id="bd3"><img src="img/moon.jpg"></div>
+ <div class="rm-bl" id="bl0" style="left:80px;top:5150px">૧ નવેમ્બર</div>
+ <div class="rm-flag" id="flag"></div>
+ <div class="rm-bl" id="bl1" style="left:640px;top:5150px"><em style="font-style:normal;color:var(--teal)">૭ માર્ચ</em>: પૂરો</div>
+ <!-- ===== F · the ask (centre 1620,4800) ===== -->
+ <div class="rm-glow" id="fGl" style="left:1610px;top:4170px;width:500px;height:500px"></div>
+ <div class="rm-moon" id="fM" style="left:1700px;top:4260px;width:320px;height:320px"><img src="img/moon.jpg"></div>
+ <div class="rm-salt" id="fSalt"><img src="img/rannmoon.jpg"></div>
+ <div class="rm-hl" id="hF" style="left:1176px;top:4150px"><span class="ln" id="hF1"><em>સેવ</em> કરો,</span><span class="ln" id="hF2"><em>ટેગ</em> કરો</span></div>
+ <svg class="rm-bm" id="bm" style="left:1600px;top:4180px" viewBox="0 0 84 110"><path d="M6 6 H78 V104 L42 78 L6 104 Z" fill="#2BB3A6" stroke="#F4EAD7" stroke-width="6" stroke-linejoin="round"/></svg>
+ <div class="charw" id="cwA" style="left:1230px;top:4700px;width:280px;height:630px"><div class="st-char" data-look="yuvati" data-at="0" style="width:280px;height:630px"></div></div>
+ <div class="charw" id="cwB" style="left:1520px;top:4690px;width:280px;height:640px"><div class="st-char" data-look="yuvak" data-at="0" data-flip="1" style="width:280px;height:640px"></div></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">રણ ઉત્સવ</span>Kutch · full moon</div>
+<div class="rm-credit" id="crA" style="left:96px;top:1340px">Photos: Wikimedia Commons · composite</div>
+<div class="rm-pinl" id="lBhuj">ભુજ</div>
+<div class="rm-pinl" id="lDh">ધોરડો<small>RANN UTSAV · TENT CITY</small></div>
+<div class="rm-pinl" id="lKm" style="color:var(--teal)">આશરે ૮૫ કિમી</div>
+<div class="rm-pol" id="pol"><img src="img/tents.jpg"><div class="c">ટેન્ટ <small style="font:600 30px 'Fira Sans';letter-spacing:4px;color:#6A6470">· PHOTO: EXAMPLE</small></div></div>
+<!--/HUD-->
+<!--BUILD-->
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+const at = (id, f) => L[id].s + f * D(id);
+const rnd = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+// ---------- build-time geometry ----------
+// stars over the sky zones (A, B, the top of C and F)
+(() => { const P = document.getElementById('stars'); const boxes = [[0, 0, 1080, 1100], [1080, 0, 2160, 1900], [0, 1920, 1080, 2700], [1080, 3840, 2160, 4700], [0, 3840, 1080, 4100]];
+  let i = 0; boxes.forEach(b => { for (let k = 0; k < 46; k++, i++) { const d = document.createElement('div'); d.className = 'rm-st';
+    d.style.left = (b[0] + rnd(i, 1) * (b[2] - b[0])) + 'px'; d.style.top = (b[1] + rnd(i, 2) * (b[3] - b[1])) + 'px';
+    const s = 2 + rnd(i, 3) * 5; d.style.width = d.style.height = s + 'px'; P.appendChild(d); } }); })();
+// Gujarat map (D): drawn into world coordinates, zone D
+const MAPBOX = [[1620 - 440, 1920 + 330], [1620 + 440, 1920 + 1250]];
+const G = window.OTLO_GEO, guj = G.features.find(f => f.properties.name === 'Gujarat');
+const proj = d3.geoMercator().fitExtent(MAPBOX, guj), gp = d3.geoPath(proj), NS = 'http://www.w3.org/2000/svg';
+(() => { const svg = document.getElementById('map'); const add = (f, c) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', gp(f)); p.setAttribute('class', c); svg.appendChild(p); return p; };
+  G.features.filter(f => f.properties.kind === 'state' && f !== guj).forEach(f => add(f, 'nb'));
+  add(guj, 'st').id = 'gujS'; G.features.filter(f => f.properties.kind === 'district').forEach(f => add(f, 'ds')); })();
+const bhuj = proj([69.669, 23.242]), dh = proj([69.657, 23.826]);
+gsap.set('#pBhuj', {left: bhuj[0], top: bhuj[1]}); gsap.set('#pDh', {left: dh[0], top: dh[1]});
+(() => { const svg = document.getElementById('map'); const p = document.createElementNS(NS, 'path'); const mx = (bhuj[0] + dh[0]) / 2 + 28, my = (bhuj[1] + dh[1]) / 2;
+  p.setAttribute('d', `M${bhuj[0]} ${bhuj[1]} Q${mx} ${my} ${dh[0]} ${dh[1]}`); p.setAttribute('class', 'rt'); p.id = 'route'; svg.appendChild(p); })();
+// map camera: dive so the Bhuj–Dhordo pair sits in the upper half of the frame
+const MZ = 3.2, mfx = (bhuj[0] + dh[0]) / 2, mfy = (bhuj[1] + dh[1]) / 2 + 330 / MZ;
+const scr = p => [540 + (p[0] - mfx) * MZ, 960 + (p[1] - mfy) * MZ];
+const sB = scr(bhuj), sD = scr(dh);
+gsap.set('#lBhuj', {left: sB[0] + 48, top: sB[1] - 36}); gsap.set('#lDh', {left: sD[0] + 48, top: sD[1] - 72});
+gsap.set('#lKm', {left: (sB[0] + sD[0]) / 2 + 84, top: (sB[1] + sD[1]) / 2 - 30});
+// orbit (B): world ellipse centre (1680, 880), rx 400, ry 260; Earth sits at the left focus
+const OX = 1680, OY = 880, RX = 420, RY = 300, MK = 48;
+const orbitPts = []; for (let a = 0; a <= 180; a += 6) { const r = a * Math.PI / 180; orbitPts.push({x: OX + RX * Math.cos(r) - MK, y: OY - RY * Math.sin(r) - MK}); }
+gsap.set('#mk', {x: orbitPts[0].x, y: orbitPts[0].y});
+// season bar (E): 1 Nov 2026 → 7 Mar 2027 = 126 days
+const bx = d => 80 + d / 126 * 920;
+gsap.set('#band', {left: bx(47), width: bx(62) - bx(47)});
+[[52, '#bd1'], [82, '#bd2'], [111, '#bd3']].forEach(([d, s]) => gsap.set(s, {left: bx(d), top: 5103}));
+
+// ---------- s1 · frame 0: the real moon is already rising over the salt; the claim is on screen ----------
+cut(0, 540, 900, 1.12);
+tl.set('#hA', {opacity: 1}, 0);
+tl.fromTo('#mA', {opacity: 1, y: 150, scale: .94}, {y: 0, scale: 1, duration: 3.6, ease: 'power2.out'}, 0);
+tl.fromTo('#glA', {opacity: .5, y: 150}, {opacity: 1, y: 0, duration: 3.6, ease: 'power2.out'}, 0);
+tl.fromTo('#hzA', {opacity: 1, y: 0}, {y: -40, duration: 4.5, ease: 'sine.out'}, 0);
+tl.fromTo('#shA', {opacity: 0}, {opacity: 1, duration: 2.2, ease: 'sine.out'}, .3);
+tl.fromTo('.rm-st', {opacity: 0}, {opacity: .75, duration: .8, stagger: {each: .004, from: 'random'}}, .1);
+look(.2, 540, 960, 1.0, 3.2, 'sine.inOut');
+kicker(.5);
+sfx('chime', .05);
+const dateAt = at('s1', .55);
+tl.fromTo('#dA', {opacity: 0, y: 30, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.6)'}, dateAt); sfx('pop', dateAt + .1);
+tl.fromTo('#crA', {opacity: 0}, {opacity: 1, duration: .4}, 1.2); tl.to('#crA', {opacity: 0, duration: .3}, s2 - .4);
+// ---------- s2 · the supermoon: the moon slides along its orbit to the closest point, and grows ----------
+tl.to(['#hA', '#dA'], {opacity: 0, y: -30, duration: .35, ease: I}, s2 - .55);
+travel(s2 - .45, 1620, 960, 1, 1.0);
+words('#hB', s2 + .25, .1); sfx('paper', s2 + .25);
+tl.fromTo('#lB', {opacity: 0}, {opacity: 1, duration: .4}, s2 + .7);
+draw('#orbE', s2 + .1, 1.0, 'power2.inOut');
+tl.fromTo('#eB', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .5, ease: 'back.out(1.6)'}, s2 + .35);
+tl.fromTo('#eBl', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, ease: E}, s2 + .55);
+tl.fromTo('#mk', {opacity: 0}, {opacity: 1, duration: .3}, s2 + .5);
+tl.fromTo('#farB', {opacity: 0}, {opacity: 1, duration: .35}, s2 + .6); tl.to('#farB', {opacity: 0, duration: .3}, at('s2', .5));
+const nearAt = at('s2', .30);
+tl.to('#mk', {motionPath: {path: orbitPts, curviness: 0}, duration: 1.5, ease: 'power1.inOut'}, nearAt - .3);
+tl.to('#mk', {scale: 1.2, duration: 1.5, ease: 'power1.in'}, nearAt - .3);
+tl.fromTo('#nearB', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, ease: E}, nearAt + 1.1); sfx('pop', nearAt + 1.15);
+const cmpAt = at('s2', .62);
+tl.to(['#orbE', '#eB', '#eBl', '#mk', '#nearB'], {opacity: .25, duration: .4}, cmpAt - .2);
+tl.fromTo('#cm1', {opacity: 0, y: 40}, {opacity: .78, y: 0, duration: .5, ease: E}, cmpAt);
+tl.fromTo('#cl1', {opacity: 0}, {opacity: 1, duration: .35}, cmpAt + .15);
+tl.fromTo('#cm2', {opacity: 0, scale: .87}, {opacity: 1, scale: 1, duration: .7, ease: 'power3.out'}, cmpAt + .35);
+tl.fromTo('#cg2', {opacity: 0}, {opacity: 1, duration: .8}, cmpAt + .45);
+tl.fromTo('#cl2', {opacity: 0}, {opacity: 1, duration: .35}, cmpAt + .6); sfx('chime', cmpAt + .4);
+// ---------- s3 · the White Rann: the moon rises between the sky and the salt (depth), then the map ----------
+const B2 = ['#hB', '#lB', '#orbE', '#eB', '#eBl', '#mk', '#nearB', '#cm1', '#cm2', '#cg2', '#cl1', '#cl2'];
+tl.to(B2, {opacity: 0, duration: .35, ease: I}, s3 - .6);
+travel(s3 - .5, 540, 2880, 1, 1.2); leak(s3 - .2, .3, 1.1);
+tl.fromTo(['#cBack', '#cFront'], {opacity: 0}, {opacity: 1, duration: .6}, s3 - .4);
+tl.fromTo('#cTint', {opacity: 0}, {opacity: 1, duration: .6}, s3 - .4);
+tl.fromTo('#cBack img', {scale: 1}, {scale: 1.03, duration: 6.2, ease: 'none'}, s3 - .4);
+tl.fromTo('#cFront img', {scale: 1}, {scale: 1.07, duration: 6.2, ease: 'none'}, s3 - .4);
+const riseAt = s3 + .2;
+tl.fromTo('#cM', {opacity: 1, y: 330}, {y: 0, duration: 3.4, ease: 'power2.out'}, riseAt);
+tl.fromTo('#cGl', {opacity: 0, y: 330}, {opacity: 1, y: 0, duration: 3.4, ease: 'power2.out'}, riseAt);
+tl.fromTo('#cSh', {opacity: 0}, {opacity: 1, duration: 2.0}, riseAt + 1.2);
+sfx('chime', riseAt + .6);
+const rannAt = at('s3', .28);
+words('#hC', rannAt, .1); sfx('paper', rannAt);
+tl.fromTo('#lC', {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, ease: E}, rannAt + .45);
+// the map: Bhuj → Dhordo
+const mapAt = at('s3', .56);
+tl.to(['#hC', '#lC'], {opacity: 0, duration: .3, ease: I}, mapAt - .5);
+travel(mapAt - .55, 1620, 2880, 1, 1.0);
+tl.to(['#cBack', '#cFront', '#cTint', '#cM', '#cGl', '#cSh'], {opacity: 0, duration: .5}, mapAt);
+draw('#gujS', mapAt - .3, 1.0, 'power2.inOut');
+tl.fromTo('#map .ds, #map .nb', {opacity: 0}, {opacity: 1, duration: .6}, mapAt + .2);
+look(mapAt + .2, mfx, mfy, MZ, 1.1);
+tl.fromTo('#pDh', {opacity: 0, scale: 0}, {opacity: 1, scale: 1, duration: .4, ease: 'back.out(3)'}, mapAt + .9); sfx('pop', mapAt + .95);
+tl.fromTo('#lDh', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .45, ease: E}, mapAt + 1.0);
+tl.fromTo('#pol', {opacity: 0, y: 120, rotation: 4}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: E}, mapAt + 1.15); sfx('paper', mapAt + 1.2);
+const kmAt = at('s3', .75);
+tl.fromTo('#pBhuj', {opacity: 0, scale: 0}, {opacity: 1, scale: 1, duration: .4, ease: 'back.out(3)'}, kmAt - .2); sfx('pop', kmAt - .15);
+tl.fromTo('#lBhuj', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .4, ease: E}, kmAt - .1);
+tl.set('#route', {opacity: 1}, kmAt); draw('#route', kmAt, .9);
+tl.fromTo('#lKm', {opacity: 0, x: -16}, {opacity: 1, x: 0, duration: .45, ease: E}, kmAt + .6);
+// ---------- s4 · the calendar: miss this one? two left ----------
+tl.to(['#lBhuj', '#lDh', '#lKm', '#pol'], {opacity: 0, duration: .3, ease: I}, s4 - .95);
+travel(s4 - .75, 540, 4800, 1, 1.0);
+tl.to(['#map', '#pBhuj', '#pDh'], {opacity: 0, duration: .4}, s4 - .1);
+tl.fromTo('#k1', {opacity: 0, y: -120, rotation: -6}, {opacity: 1, y: 0, rotation: -2, duration: .6, ease: E}, s4 + .3); sfx('paper', s4 + .35);
+words('#hE1', s4 + .3, .1);
+const missAt = at('s4', .29);
+tl.to('#k1', {opacity: .4, rotation: -3, y: 14, duration: .5, ease: 'power2.inOut'}, missAt);
+tl.to('#hE1', {opacity: 0, duration: .3}, missAt - .1);
+words('#hE2', missAt + .2, .12); sfx('paper', missAt + .2);
+[['#k2', at('s4', .60), 1], ['#k3', at('s4', .80), 2.5]].forEach(([k, t, r]) => {
+  tl.fromTo(k, {opacity: 0, y: -140, rotation: r * 2}, {opacity: 1, y: 0, rotation: r - 1.5, duration: .6, ease: E}, t - .15); sfx('chime', t); });
+// ---------- s5 · price tags land, then the season bar ends on 7 March ----------
+look(s5 - .1, 540, 4640, 1.06, .9);
+const pkAt = at('s5', .36);
+stamp('#t1', pkAt, -6); stamp('#t2', pkAt + .25, 4);
+const loAt = at('s5', .56);
+stamp('#t3', loAt, -4);
+const endAt = at('s5', .74);
+look(endAt - .5, 540, 4800, 1.0, .9);
+tl.to('#hE2', {opacity: 0, duration: .3}, endAt - .5);
+tl.fromTo('#bar', {opacity: 1, scaleX: 0}, {scaleX: 1, duration: .7, ease: 'power3.out'}, endAt - .3);
+tl.fromTo('#bl0', {opacity: 0}, {opacity: 1, duration: .35}, endAt - .2);
+tl.fromTo('#band', {opacity: 0, scaleX: 0}, {opacity: 1, scaleX: 1, duration: .45, ease: E}, endAt + .1);
+tl.fromTo(['#bd1', '#bd2', '#bd3'], {opacity: 0, scale: 0}, {opacity: 1, scale: 1, duration: .35, stagger: .12, ease: 'back.out(2)'}, endAt + .25);
+tl.fromTo('#flag', {opacity: 1, scaleY: 0}, {scaleY: 1, duration: .4, ease: E}, endAt + .45);
+tl.fromTo('#bl1', {opacity: 0, x: 20}, {opacity: 1, x: 0, duration: .45, ease: E}, endAt + .55); sfx('stamp', endAt + .6);
+// ---------- s6 · the ask: save it, tag the one you'd watch the moon with ----------
+const E2 = ['#k1', '#k2', '#k3', '#t1', '#t2', '#t3', '#bar', '#band', '#bd1', '#bd2', '#bd3', '#bl0', '#bl1', '#flag'];
+tl.to(E2, {opacity: 0, duration: .35, ease: I}, s6 - .6);
+travel(s6 - .5, 1620, 4800, 1, 1.1); leak(s6 - .25, .28, 1.0);
+tl.fromTo('#fSalt', {opacity: 0}, {opacity: 1, duration: .6}, s6 - .3);
+tl.fromTo('#fM', {opacity: 1, y: 200}, {y: 0, duration: 2.2, ease: 'power2.out'}, s6 - .3);
+tl.fromTo('#fGl', {opacity: 0, y: 200}, {opacity: 1, y: 0, duration: 2.2, ease: 'power2.out'}, s6 - .3);
+tl.fromTo(['#cwA', '#cwB'], {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .6, stagger: .12, ease: E}, s6 - .1);
+// split the two-line ask into words up front (helper `words` animates every line at once)
+document.querySelectorAll('#hF .ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join(''));
+tl.set('#hF', {opacity: 1}, s6);
+tl.fromTo('#hF1 .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: .08, ease: E}, s6 + .1);
+tl.fromTo('#bm', {opacity: 0, y: -30}, {opacity: 1, y: 0, duration: .45, ease: 'back.out(1.8)'}, s6 + .35); sfx('pop', s6 + .4);
+const tagAt = at('s6', .42);
+tl.fromTo('#hF2 .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: .08, ease: E}, tagAt); sfx('paper', tagAt);
+document.querySelector('#cwA .st-char').dataset.gesture = `point@${(tagAt + .2).toFixed(2)}`;
+document.querySelector('#cwB .st-char').dataset.gesture = `wave@${(s6 + .4).toFixed(2)}`;
+tl.to(['#hF', '#bm', '#cwA', '#cwB', '#fM', '#fGl', '#fSalt'], {opacity: 0, duration: .3}, window.END_AT - .05);
+<!--/BUILD-->

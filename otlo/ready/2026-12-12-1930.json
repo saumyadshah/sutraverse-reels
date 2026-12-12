@@ -1,0 +1,36 @@
+{
+ "dir": "otlo/work/2026-12-12-1930-rann-supermoon",
+ "time": "2026-12-12T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-12-1930-rann-supermoon/caption.txt",
+ "row": 62,
+ "title": "Rann Utsav: 2026's biggest full moon (supermoon) on 23 Dec + the season's last two full moons (STUDIO v6)",
+ "series": "OTLO Trend (city/travel) · plan Reserve A",
+ "plan": "otlo/plans/2026-12-07.md #12 failed its condition (Amba day-1 net not published on 2 sources at 14:15: Sacnilk day-1 page 'No day figures yet', no Koimoi/Pinkvilla report). Reserve B invalid: Sonu Nigam's 'Satrangi Re' Ahmedabad show was 21 Dec 2025, not 2026. Built Reserve A with a sharper peg (supermoon). Amba payoff moves to Sun 19:30 per the plan's swap rule.",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": ["@gujarattourism"],
+ "concept": "One night world: a real moon rises over the salt with the claim; an orbit chart shows why a supermoon looks bigger; the moon rises between sky and salt at the White Rann (depth shot); map Bhuj → Dhordo (~85 km); three calendar pages (23 Dec, 22 Jan, 20 Feb), price tags, season bar to 7 March; two friends look up for the save + tag ask.",
+ "why_send": "A dated, save-worthy plan for a Kutch trip: the year's biggest moon on a specific night, plus the only two full moons left in Rann Utsav and which one costs less.",
+ "hooks": {"picked": "આ વર્ષનો સૌથી મોટો ચાંદ, ત્રેવીસ ડિસેમ્બરની રાતે ઊગશે.", "others": ["રણ ઉત્સવમાં હવે ત્રણ જ પૂનમ બાકી.", "સફેદ રણ પર પૂનમ જોવી છે? તારીખો સેવ કરો."]},
+ "quality_bar": {
+  "topic_test": "6/6: pillar (Gujarat this week + culture with a peg), peg (supermoon 23 Dec, booking season), named (Rann Utsav, Dhordo, Bhuj), number (biggest moon of 2026, 3 dates, 85 km), real visual (Commons moon + White Rann photos), action (save + tag)",
+  "frame0": "designed cover frame, then the real moon photo already rising over the salt with 'વર્ષનો સૌથી મોટો ચાંદ' on screen from t=0",
+  "studio": "v6 (HyperFrames shell, one world 2160x5760, camera rig), peacock accent (city), Sadaltager single take",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; subtitles are burned in)",
+  "cutcheck": "398 moments clean (seek-based run on hf/index.html)",
+  "chars_per_sec": [11.6, 11.6, 11.4, 12.4, 12.9, 12.7],
+  "voice_fix": "s4/s5 re-cut at the real pause (27.2 s in the take) after the auto split put 'વીસ ફેબ્રુઆરી' into s5",
+  "duration_s": 39.8,
+  "lufs": -14.2,
+  "cover_check": [],
+  "frame_review": "full export every 0.5 s, 2 rounds; fixed black moon rings, polaroid covering Bhuj, offstage calendar text during travel",
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2154
+ },
+ "review": [
+  "Weakest 1: the Rann photos are daytime Commons shots graded for night with our moon composited in; labelled 'composite' on screen and in the caption.",
+  "Weakest 2: the tent photo is a Commons example tent, not verified as Tent City; labelled 'PHOTO: EXAMPLE' instead of naming Dhordo.",
+  "Weakest 3: the calendar beat (25–28 s) holds the three cards with only the push-in and price-tag stamps moving; acceptable but the quietest stretch. Same-day overlap: the 10:00 Naliya Reel was also Kutch, so tonight uses a different accent, style and angle (trip planning, not weather)."
+ ]
+}
