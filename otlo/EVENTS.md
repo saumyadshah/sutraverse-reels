@@ -14,14 +14,18 @@ CONFIRMED = official page or two independent sources for this year's dates. EXPE
 | When | Event | Where | Status | Source(s) | Reel angle |
 |---|---|---|---|---|---|
 | 25–29 Dec 2026, 11:00–21:00 | Sattvik Traditional Food Festival (SRISTI) | Shri Bhagwat Vidyapith, Sola, Ahmedabad | CONFIRMED (official site) | sattvik.sristi.org; 2024 report: 75,000+ visitors | "Millet jalebi and forgotten grains: 5 days only" – dishes you won't find anywhere else; recipe competition 23 Dec |
-| last week of Dec (25–31 in 2025) | Kankaria Carnival (AMC) | Kankaria Lakefront | EXPECTED | DeshGujarat 24 Dec 2025; Gujarat Samachar 2025 (free 16:00–22:00) | food courts + free concerts line-up, once AMC announces |
+| last week of Dec (25–31 in 2025) | Kankaria Carnival (AMC) | Kankaria Lakefront | EXPECTED (not announced at 12 Dec; ahmedabad2go) | DeshGujarat 24 Dec 2025; Gujarat Samachar 2025 (free 16:00–22:00) | food courts + free concerts line-up, once AMC announces |
 | 25–31 Dec in 2025 | Hungrito Food Fest | Ahmedabad (Vivenza by Gopi Farm in 2024) | EXPECTED (2026 not announced) | Curly Tales; Gujpreneur (40+ food stalls, 80+ flea stalls in 2025) | year-end food fest guide |
 | ongoing, Tent City 1 Nov 2026 – 7 Mar 2027 | Rann Utsav | Dhordo, Kutch | CONFIRMED (season) | TBO Academy; Gujarat Tourism | Kutchi food: dabeli, bajra rotla, kadhi; full-moon nights |
 | Dec–Jan season | Ponk (Surat), undhiyu + jalebi (Uttarayan) | Surat, Ahmedabad | SEASON | n/a, peg needed | only with a dated peg: Uttarayan 14 Jan undhiyu prices; ponk-nagar opening |
 | 14 Jan 2027 | Uttarayan | all Gujarat | CONFIRMED (fixed date) | n/a | "Undhiyu by the kilo: this year's price" (sweet-shop price boards, 2 sources) |
-| Jan 2027 | Ahmedabad International Flower Show (AMC) | Sabarmati Riverfront | EXPECTED (1–22 Jan in 2026) | India TV; Curly Tales (2026 edition) | ticket price + theme, once announced |
+| 1–18 Jan 2027 (GS English; Sandesh says "likely") | Ahmedabad International Flower Show (AMC) | Sabarmati Riverfront | EXPECTED dates; tickets CONFIRMED ₹100 weekdays / ₹120 weekends, Atal Bridge bundled | Gujarat Samachar English 25 Nov 2026; Sandesh; Gujarat First | 30 m+ whale (record attempt), ~60 sculptures, ~₹25 cr: planned Tue 15 Dec 10:00 |
 | Feb–Mar (9 Feb–10 Mar in 2026) | brand-led food fests (e.g. biryani, mango in May) | Ahmedabad | WATCH | Lokmat Times | only if a named, sourced event |
 | May 2027 | Kesar Mango Festival (farmers sell direct) | Vastrapur Haat | EXPECTED | IANS 15 May 2026 | mango prices from the farm |
+
+| 25 Dec 2026 – 17 Jan 2027 | Ahmedabad Shopping Festival (AMC), six themed streets | Ahmedabad | CONFIRMED (two sources) | Gujarat Samachar English 25 Nov 2026; Connect Gujarat | 25-day calendar Reel Fri 18 Dec; Reserve A |
+| 10–12 Jan 2027 | Vibrant Gujarat Global Summit | Gandhinagar | CONFIRMED | Outlook India; Indian Embassy Budapest advisory | city angle only (roads, traffic) |
+| 14 Jan 2027 (Uttarayan) / 15 Jan (Makar Sankranti per panchang; Sun enters Makar ~21:14 IST on 14 Jan) | Uttarayan | all Gujarat | date nuance CONFIRMED (Prokerala; Hindutone/Drik) | – | "14 or 15?" Reel Tue 15 Dec |
 
 ## Process
 - WEEKLY PLAN (Saturday): read this file after STRATEGY.md; re-check every EXPECTED row in the next 21 days; update Status and sources here; plan ≥2 pegged food/festival Reels when one qualifies.
