@@ -1,0 +1,35 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting fact to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key dates and place names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-city"},
+ "max_duration": 42,
+ "lines": [
+  {"id": "s1", "gu": "આ વર્ષનો સૌથી મોટો ચાંદ, ત્રેવીસ ડિસેમ્બરની રાતે ઊગશે.",
+   "en": ["2026's biggest full moon rises on the night of 23 December."]},
+  {"id": "s2", "gu": "એ સુપરમૂન છે. ચાંદ પૃથ્વીની નજીક હોય, એટલે મોટો ને વધુ ચમકતો દેખાય.",
+   "en": ["It's a supermoon: the moon is close to Earth,", "so it looks bigger and brighter."]},
+  {"id": "s3", "gu": "ગુજરાતમાં એ જોવાની એક ખાસ જગ્યા: કચ્છનું સફેદ રણ. ધોરડોમાં રણ ઉત્સવ, ભુજથી આશરે પંચ્યાસી કિલોમીટર.",
+   "en": ["One special place to see it in Gujarat: Kutch's White Rann.", "Rann Utsav at Dhordo, about 85 km from Bhuj."]},
+  {"id": "s4", "gu": "આ પૂનમ ચૂકી ગયા? તો રણ ઉત્સવમાં બે જ બાકી: બાવીસ જાન્યુઆરી ને વીસ ફેબ્રુઆરી.",
+   "en": ["Miss this one? Only two more at Rann Utsav:", "22 January and 20 February."]},
+  {"id": "s5", "gu": "ટેન્ટ સિટીમાં ડિસેમ્બર ને જાન્યુઆરીની પૂનમે પીક ભાવ. ફેબ્રુઆરીની સસ્તી, ને ઉત્સવ સાત માર્ચે પૂરો.",
+   "en": ["At Tent City, the Dec and Jan full moons are peak-priced.", "February's costs less; the festival ends on 7 March."]},
+  {"id": "s6", "gu": "આ વીડિયો સેવ કરો, ને જેની સાથે ચાંદ જોવો છે, એને ટેગ કરો.",
+   "en": ["Save this, and tag the one you'd watch the moon with."], "tail": 2.6}
+ ],
+ "images": [
+  {"id": "moon", "source": "commons", "query": "Full Moon Luc Viatour", "min_width": 1200},
+  {"id": "moon", "source": "commons", "query": "full moon photograph", "min_width": 1200},
+  {"id": "rann", "source": "commons", "query": "White Rann Dhordo", "min_width": 1400},
+  {"id": "rann2", "source": "commons", "query": "Great Rann of Kutch salt flat", "min_width": 1400},
+  {"id": "rannmoon", "source": "commons", "query": "Rann of Kutch moon night", "min_width": 1000},
+  {"id": "tents", "source": "commons", "query": "Rann Utsav tent city", "min_width": 1000},
+  {"id": "tents", "source": "commons", "query": "Dhordo tents Kutch", "min_width": 1000}
+ ]
+}
