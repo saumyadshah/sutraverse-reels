@@ -5,45 +5,180 @@
  "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting fact to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key dates, street names and college names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
  "studio": true,
  "subs": "bilingual",
- "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
  "speed": 1.0,
- "music": {"track": "otlo-city"},
+ "music": {
+  "track": "otlo-city"
+ },
  "max_duration": 36,
  "lines": [
-  {"id": "s1", "gu": "આ વખતે અમદાવાદ શોપિંગ ફેસ્ટિવલની છ સ્ટ્રીટ, છ અલગ કોલેજો ડિઝાઇન કરે છે!",
-   "en": ["This year, six streets of the Ahmedabad Shopping Festival", "are designed by six different colleges!"]},
-  {"id": "s2", "gu": "પચીસ ડિસેમ્બરથી સત્તર જાન્યુઆરી, ચોવીસ દિવસ. તો કઈ સ્ટ્રીટ કોની?",
-   "en": ["25 December to 17 January, 24 days.", "So which street belongs to whom?"]},
-  {"id": "s3", "gu": "સિંધુ ભવન રોડ પર ફેશન સ્ટ્રીટ, એનઆઈડીની. રિવરફ્રન્ટ પર ફ્લાવર સ્ટ્રીટ, નિફ્ટની.",
-   "en": ["Fashion Street on Sindhu Bhavan Road: NID.", "Flower Street on the Riverfront: NIFT."]},
-  {"id": "s4", "gu": "નિકોલમાં ક્રાફ્ટ સ્ટ્રીટ, સેપ્ટની. વસ્ત્રાપુરમાં સેન્ટ્રલ પાર્ક, નિરમાનો.",
-   "en": ["Craft Street in Nikol: CEPT.", "Central Park in Vastrapur: Nirma."]},
-  {"id": "s5", "gu": "માણેકચોક ને રતનપોળમાં હેરિટેજ પોળ, અનંતની. ને સીજી રોડ પર જ્વેલરી સ્ટ્રીટ, કર્ણાવતીની.",
-   "en": ["Heritage Pol in Manek Chowk and Ratanpol: Anant.", "Jewellery Street on CG Road: Karnavati."]},
-  {"id": "s6", "gu": "તમે પહેલાં કઈ સ્ટ્રીટ પર જશો? સેવ કરો, ને સાથે જનારને મોકલો.",
-   "en": ["Which street will you visit first?", "Save this, and send it to whoever's going with you."], "tail": 2.6}
+  {
+   "id": "s1",
+   "gu": "આ વખતે શોપિંગ ફેસ્ટિવલની છ સ્ટ્રીટ, છ કોલેજો ડિઝાઇન કરે છે!",
+   "en": [
+    "This year, six streets of the Shopping Festival",
+    "are designed by six colleges!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પચીસ ડિસેમ્બરથી, ચોવીસ દિવસ. તો કઈ સ્ટ્રીટ કોની?",
+   "en": [
+    "From 25 December, for 24 days.",
+    "So which street belongs to whom?"
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સિંધુ ભવન રોડ પર ફેશન સ્ટ્રીટ, એનઆઈડીની. રિવરફ્રન્ટ પર ફ્લાવર સ્ટ્રીટ, નિફ્ટની.",
+   "en": [
+    "Fashion Street on Sindhu Bhavan Road: NID.",
+    "Flower Street on the Riverfront: NIFT."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "નિકોલમાં ક્રાફ્ટ સ્ટ્રીટ, સેપ્ટની. વસ્ત્રાપુરમાં સેન્ટ્રલ પાર્ક, નિરમાનો.",
+   "en": [
+    "Craft Street in Nikol: CEPT.",
+    "Central Park in Vastrapur: Nirma."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "માણેકચોકમાં હેરિટેજ પોળ, અનંતની. સીજી રોડ પર જ્વેલરી સ્ટ્રીટ, કર્ણાવતીની.",
+   "en": [
+    "Heritage Pol around Manek Chowk: Anant.",
+    "Jewellery Street on CG Road: Karnavati."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમે પહેલાં ક્યાં જશો? સેવ કરો, ને સાથે જનારને મોકલો.",
+   "en": [
+    "Where will you go first?",
+    "Save this, and send it to whoever's going with you."
+   ],
+   "tail": 2.6
+  }
  ],
  "images": [
-  {"id": "cgroad", "source": "commons", "query": "C G Road Ahmedabad", "min_width": 1000},
-  {"id": "cgroad", "source": "commons", "query": "CG Road Navrangpura Ahmedabad", "min_width": 900},
-  {"id": "cgroad", "source": "commons", "query": "Ahmedabad street shops night", "min_width": 900},
-  {"id": "riverfront", "source": "commons", "query": "Sabarmati Riverfront Flower Park", "min_width": 1000},
-  {"id": "riverfront", "source": "commons", "query": "Ahmedabad flower show riverfront", "min_width": 900},
-  {"id": "riverfront", "source": "commons", "query": "Sabarmati Riverfront", "min_width": 1000},
-  {"id": "manek", "source": "commons", "query": "Manek Chowk Ahmedabad", "min_width": 900},
-  {"id": "pol", "source": "commons", "query": "pol house Ahmedabad heritage", "min_width": 900},
-  {"id": "pol", "source": "commons", "query": "Ahmedabad pol old city", "min_width": 900},
-  {"id": "vastrapur", "source": "commons", "query": "Vastrapur Lake Ahmedabad", "min_width": 900},
-  {"id": "craft", "source": "commons", "query": "Gujarat handicraft stall textiles", "min_width": 900},
-  {"id": "craft", "source": "commons", "query": "Gujarati handicraft market", "min_width": 900},
-  {"id": "fashion", "source": "commons", "query": "Sindhu Bhavan Road Ahmedabad", "min_width": 900},
-  {"id": "fashion", "source": "commons", "query": "Law Garden market Ahmedabad", "min_width": 900},
-  {"id": "jewel", "source": "commons", "query": "Indian gold jewellery shop display", "min_width": 900},
-  {"id": "nid", "source": "wiki_logo", "page": "National Institute of Design"},
-  {"id": "nift", "source": "wiki_logo", "page": "National Institute of Fashion Technology"},
-  {"id": "cept", "source": "wiki_logo", "page": "CEPT University"},
-  {"id": "nirma", "source": "wiki_logo", "page": "Nirma University"},
-  {"id": "anant", "source": "wiki_logo", "page": "Anant National University"},
-  {"id": "karnavati", "source": "wiki_logo", "page": "Karnavati University"}
+  {
+   "id": "riverfront",
+   "source": "commons",
+   "query": "Sabarmati Riverfront Flower Park",
+   "min_width": 1000
+  },
+  {
+   "id": "riverfront",
+   "source": "commons",
+   "query": "Ahmedabad flower show riverfront",
+   "min_width": 900
+  },
+  {
+   "id": "riverfront",
+   "source": "commons",
+   "query": "Sabarmati Riverfront",
+   "min_width": 1000
+  },
+  {
+   "id": "manek",
+   "source": "commons",
+   "query": "Manek Chowk Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "pol house Ahmedabad heritage",
+   "min_width": 900
+  },
+  {
+   "id": "pol",
+   "source": "commons",
+   "query": "Ahmedabad pol old city",
+   "min_width": 900
+  },
+  {
+   "id": "vastrapur",
+   "source": "commons",
+   "query": "Vastrapur Lake Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "fashion",
+   "source": "commons",
+   "query": "Sindhu Bhavan Road Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "fashion",
+   "source": "commons",
+   "query": "Law Garden market Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "rf2",
+   "source": "commons",
+   "query": "Sabarmati Riverfront Ahmedabad promenade",
+   "min_width": 1200
+  },
+  {
+   "id": "rf3",
+   "source": "commons",
+   "query": "Sabarmati riverfront Ellis bridge",
+   "min_width": 1200
+  },
+  {
+   "id": "cg1",
+   "source": "commons",
+   "query": "C.G. Road Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "cg2",
+   "source": "commons",
+   "query": "Chimanlal Girdharlal Road",
+   "min_width": 900
+  },
+  {
+   "id": "craft1",
+   "source": "commons",
+   "query": "Kutch embroidery textile",
+   "min_width": 900
+  },
+  {
+   "id": "craft2",
+   "source": "commons",
+   "query": "bandhani fabric Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "craft3",
+   "source": "commons",
+   "query": "Gujarat handicrafts",
+   "min_width": 900
+  },
+  {
+   "id": "jewel1",
+   "source": "commons",
+   "query": "gold jewellery India",
+   "min_width": 900
+  },
+  {
+   "id": "jewel2",
+   "source": "commons",
+   "query": "Indian gold necklace",
+   "min_width": 900
+  },
+  {
+   "id": "jewel3",
+   "source": "commons",
+   "query": "jewellery shop India",
+   "min_width": 900
+  }
  ]
 }

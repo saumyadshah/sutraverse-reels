@@ -1,0 +1,262 @@
+<!-- OTLO STUDIO v6 · "Six streets, six colleges: who designs what at the Ahmedabad Shopping Festival 2026–27" · plan 2026-12-14 Reserve A (slot #1 Chamunda underpass had one source only)
+ Series: OTLO Trend (city). Style: shop-window catalogue: paper swing tags on strings over real street photos and a schematic city map.
+ Accent: sale-tag vermilion #E5533D + paper ivory, river teal. Differs from the last three Reels (Arijit: rani night stage + beams;
+ Gir safari: haldi + leaf paperwork; Rann: peacock night sky): swing-tag objects, a city map, sideways tag-flip transitions.
+ Concept: a real CG Road street moves under the claim (frame 0); six blank swing tags drop onto a string; the camera slides to a
+ festival calendar that counts 24 days; the tags spin into "?" for the re-hook; down to a city map where six pins drop and the first
+ two tags tie themselves to their pins; across to two photo cards (Nikol craft, Vastrapur park); down to a heritage pol where
+ the fifth tag hangs, then a gold frame for CG Road; across to the board of all six tags (the screenshot) and the save ask.
+ Path: A street (540,960) → B calendar (1620,960) ↙ C map (540,2880) → D two cards (1620,2880) ↙ E pol + gold (540,4800) → F board (1620,4800).
+ Photos: Wikimedia Commons (credits in img/credits.json and the caption); college logos from their Wikipedia infoboxes (identification only). -->
+<!--STYLE-->
+:root{--accent:#E5533D;--sale:#E5533D;--paper:#F4EAD7;--river:#4FB3C8}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.sx-wall{position:absolute;inset:-1200px;background:radial-gradient(40% 16% at 70% 14%,rgba(229,83,61,.12),transparent 70%),
+  radial-gradient(40% 14% at 30% 50%,rgba(79,179,200,.08),transparent 70%),radial-gradient(40% 14% at 75% 50%,rgba(229,83,61,.08),transparent 70%),
+  radial-gradient(40% 16% at 70% 84%,rgba(232,163,23,.10),transparent 70%)}
+.sx-photo{position:absolute;overflow:hidden;opacity:0}
+.sx-photo img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.sx-shade{position:absolute;opacity:0;pointer-events:none}
+.sx-hl{position:absolute;font:800 150px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.sx-hl em{font-style:normal;color:var(--sale)}
+.sx-hl .ln{display:block;line-height:1.22}
+.sx-hl .wd{line-height:1.05}
+.sx-lab{position:absolute;font:600 32px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:#E6DECF;opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.sx-credit{position:absolute;font:600 30px 'Fira Sans';color:rgba(214,206,190,.9);opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+/* the string and the blank tags (A) */
+svg.sx-str{position:absolute;overflow:visible}
+svg.sx-str path{fill:none;stroke:#E6DECF;stroke-width:4;stroke-linecap:round;opacity:0}
+.sx-blank{position:absolute;width:130px;height:190px;opacity:0;transform-origin:50% 0}
+.sx-blank .p{position:absolute;left:0;top:26px;width:130px;height:164px;background:var(--paper);border-radius:10px 10px 14px 14px;
+  clip-path:polygon(22% 0,78% 0,100% 16%,100% 100%,0 100%,0 16%);box-shadow:0 14px 24px rgba(0,0,0,.5)}
+.sx-blank .p:before{content:'';position:absolute;left:52px;top:14px;width:26px;height:26px;border-radius:50%;background:#2A2630}
+.sx-blank .cord{position:absolute;left:63px;top:0;width:4px;height:44px;background:#E6DECF}
+.sx-blank .f,.sx-blank .q{position:absolute;left:0;top:76px;width:130px;text-align:center;font:800 76px/1.3 'Baloo Bhai 2';color:var(--sale)}
+.sx-blank .q{color:#2A2630;opacity:0}
+/* B: calendar */
+.sx-cal{position:absolute;width:330px;height:370px;background:var(--paper);border-radius:20px;overflow:hidden;opacity:0;box-shadow:0 24px 44px rgba(0,0,0,.6)}
+.sx-cal .m{height:100px;background:var(--sale);color:#14121A;text-align:center;font:800 54px/100px 'Anek Gujarati'}
+.sx-cal .d{text-align:center;font:800 170px/1.3 'Baloo Bhai 2';color:#14121A}
+.sx-cal .y{position:absolute;left:0;right:0;bottom:18px;text-align:center;font:600 32px 'Fira Sans';letter-spacing:5px;color:#6A6470}
+svg.sx-arc{position:absolute;overflow:visible}
+svg.sx-arc path{fill:none;stroke:var(--sale);stroke-width:7;stroke-dasharray:2 18;stroke-linecap:round;opacity:0}
+.sx-sq{position:absolute;width:96px;height:66px;border-radius:10px;background:rgba(244,234,215,.14);border:3px solid rgba(244,234,215,.35);opacity:0}
+.sx-sq.on{background:var(--sale);border-color:var(--sale)}
+.sx-num{position:absolute;font:800 200px/1.15 'Baloo Bhai 2';color:var(--sale);opacity:0;white-space:nowrap}
+.sx-numl{position:absolute;font:800 70px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+/* C: map */
+svg.sx-map{position:absolute;left:0;top:0;overflow:visible}
+svg.sx-map .blk{fill:none;stroke:rgba(244,234,215,.07);stroke-width:2}
+svg.sx-map .ring{fill:rgba(244,234,215,.035);stroke:rgba(244,234,215,.30);stroke-width:3;stroke-dasharray:14 12}
+svg.sx-map .rv{fill:none;stroke:var(--river);stroke-width:16;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+svg.sx-map .ln{fill:none;stroke:rgba(244,234,215,.75);stroke-width:4;stroke-dasharray:6 10;opacity:0}
+.sx-pin{position:absolute;width:44px;height:44px;margin:-44px 0 0 -22px;opacity:0;transform-origin:50% 100%}
+.sx-pin i{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--sale);box-shadow:0 6px 12px rgba(0,0,0,.5)}
+.sx-pin b{position:absolute;left:14px;top:13px;width:16px;height:16px;border-radius:50%;background:var(--paper)}
+.sx-rvl{position:absolute;font:800 40px/1.3 'Anek Gujarati';color:var(--river);opacity:0;white-space:nowrap}
+.sx-mapl{position:absolute;font:600 30px 'Fira Sans';letter-spacing:5px;color:var(--mute);opacity:0;white-space:nowrap}
+/* the street tag (big swing tag with photo + logo) */
+.sx-tag{position:absolute;width:440px;height:230px;opacity:0;transform-origin:50% 0}
+.sx-tag .p{position:absolute;left:0;top:0;width:440px;height:230px;background:var(--paper);border-radius:14px;box-shadow:0 18px 30px rgba(0,0,0,.55);
+  clip-path:polygon(0 0,86% 0,100% 50%,86% 100%,0 100%)}
+.sx-tag .p:after{content:'';position:absolute;left:392px;top:103px;width:24px;height:24px;border-radius:50%;background:#2A2630}
+.sx-tag .ph{position:absolute;left:18px;top:18px;width:150px;height:194px;border-radius:10px;overflow:hidden}
+.sx-tag .ph img{width:100%;height:100%;object-fit:cover}
+.sx-tag .n{position:absolute;left:186px;top:20px;width:190px;font:800 46px/1.18 'Anek Gujarati';color:#14121A;white-space:normal}
+.sx-tag .lg{position:absolute;left:186px;top:146px;height:66px;width:190px;display:flex;align-items:center;gap:10px}
+.sx-tag .lg img{max-height:62px;max-width:96px;object-fit:contain}
+.sx-tag .lg span{font:800 34px/1.3 'Fira Sans';color:var(--sale);white-space:nowrap}
+/* D: photo cards */
+.sx-pol{position:absolute;background:var(--paper);padding:14px;opacity:0;box-shadow:0 26px 46px rgba(0,0,0,.6)}
+.sx-pol .w{position:relative;width:100%;height:100%;overflow:hidden}
+.sx-pol img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+/* E: gold frame */
+.sx-gold{position:absolute;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;overflow:hidden;opacity:0;
+  box-shadow:0 0 0 16px #D9A441,0 0 0 22px #7A5418,0 30px 60px rgba(0,0,0,.7)}
+.sx-gold img{width:100%;height:100%;object-fit:cover}
+/* F: the board */
+.sx-mini{position:absolute;width:420px;height:150px;background:var(--paper);border-radius:12px;opacity:0;box-shadow:0 12px 22px rgba(0,0,0,.5);
+  clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
+.sx-mini .k{position:absolute;left:0;top:0;width:86px;height:150px;background:var(--sale);color:#14121A;font:800 64px/150px 'Baloo Bhai 2';text-align:center}
+.sx-mini .n{position:absolute;left:104px;top:16px;font:800 44px/1.25 'Anek Gujarati';color:#14121A;white-space:nowrap}
+.sx-mini .c{position:absolute;left:106px;top:90px;font:600 30px/1.3 'Fira Sans';letter-spacing:2px;color:#6A6470;white-space:nowrap}
+.sx-seal{position:absolute;padding:12px 30px 4px;border:7px solid var(--sale);border-radius:14px;color:var(--sale);font:800 60px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;background:rgba(14,13,18,.55)}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="sx-wall"></div>
+ <!-- ===== A · CG Road, the claim, six blank tags ===== -->
+ <div class="sx-photo" id="aBg" style="left:-60px;top:-60px;width:1200px;height:2040px"><img src="img/cgroad.jpg" style="object-position:50% 50%;filter:brightness(.62) saturate(1.05)"></div>
+ <div class="sx-shade" id="aSh" style="left:-60px;top:-60px;width:1200px;height:2040px;background:linear-gradient(180deg,rgba(14,13,18,.72),rgba(14,13,18,.15) 34%,rgba(14,13,18,.15) 50%,rgba(14,13,18,.86) 74%,rgba(14,13,18,.95))"></div>
+ <div class="sx-hl" id="hA" style="left:90px;top:300px"><span class="ln">૬ સ્ટ્રીટ,</span><span class="ln">૬ <em>કોલેજ</em></span></div>
+ <div class="sx-lab" id="lA" style="left:96px;top:690px">Ahmedabad Shopping Festival 2026–27</div>
+ <svg class="sx-str" id="strA" style="left:0;top:800px" width="1080" height="120"><path d="M-20 20 Q 540 110 1100 20"/></svg>
+ <div class="sx-blank" id="b1" style="left:75px;top:812px"><div class="cord"></div><div class="p"></div><div class="f">૧</div><div class="q">?</div></div>
+ <div class="sx-blank" id="b2" style="left:235px;top:838px"><div class="cord"></div><div class="p"></div><div class="f">૨</div><div class="q">?</div></div>
+ <div class="sx-blank" id="b3" style="left:395px;top:854px"><div class="cord"></div><div class="p"></div><div class="f">૩</div><div class="q">?</div></div>
+ <div class="sx-blank" id="b4" style="left:555px;top:854px"><div class="cord"></div><div class="p"></div><div class="f">૪</div><div class="q">?</div></div>
+ <div class="sx-blank" id="b5" style="left:715px;top:838px"><div class="cord"></div><div class="p"></div><div class="f">૫</div><div class="q">?</div></div>
+ <div class="sx-blank" id="b6" style="left:875px;top:812px"><div class="cord"></div><div class="p"></div><div class="f">૬</div><div class="q">?</div></div>
+ <!-- ===== B · the calendar (centre 1620,960) ===== -->
+ <div class="sx-cal" id="cal1" style="left:1180px;top:300px;transform:rotate(-4deg)"><div class="m">ડિસેમ્બર</div><div class="d">૨૫</div><div class="y">2026</div></div>
+ <div class="sx-cal" id="cal2" style="left:1730px;top:300px;transform:rotate(3deg)"><div class="m">જાન્યુઆરી</div><div class="d">૧૭</div><div class="y">2027</div></div>
+ <svg class="sx-arc" id="arcB" style="left:1340px;top:200px" width="560" height="140"><path d="M20 120 Q 280 -40 540 120"/></svg>
+ <div id="sqs"></div>
+ <div class="sx-num" id="n24" style="left:1180px;top:1010px">0</div><div class="sx-numl" id="n24l" style="left:1460px;top:1080px">દિવસ</div>
+ <div class="sx-hl" id="hB" style="left:1176px;top:1010px;font-size:120px"><span class="ln">કઈ સ્ટ્રીટ <em>કોની?</em></span></div>
+ <!-- ===== C · the map (centre 540,2880) ===== -->
+ <svg class="sx-map" id="map" width="2160" height="5760"></svg>
+ <div class="sx-rvl" id="rvl" style="left:640px;top:3120px">સાબરમતી</div>
+ <div class="sx-mapl" id="mapl" style="left:96px;top:3290px">Schematic map · Ahmedabad</div>
+ <div class="sx-tag" id="t1" style="left:70px;top:2300px"><div class="p"></div><div class="ph"><img src="img/fashion.jpg"></div><div class="n">ફેશન<br>સ્ટ્રીટ</div><div class="lg"><img src="img/nid.png"><span>NID</span></div></div>
+ <div class="sx-tag" id="t2" style="left:570px;top:2300px"><div class="p"></div><div class="ph"><img src="img/riverfront.jpg"></div><div class="n">ફ્લાવર<br>સ્ટ્રીટ</div><div class="lg"><img src="img/nift.png"><span>NIFT</span></div></div>
+ <div class="sx-lab" id="l1" style="left:80px;top:2550px;font-size:30px;letter-spacing:3px">Sindhu Bhavan Rd</div>
+ <div class="sx-lab" id="l2" style="left:580px;top:2550px;font-size:30px;letter-spacing:3px">Riverfront</div>
+ <!-- ===== D · two photo cards (centre 1620,2880) ===== -->
+ <div class="sx-pol" id="p3" style="left:1150px;top:2190px;width:420px;height:360px;transform:rotate(-3deg)"><div class="w"><img src="img/craft.jpg"></div></div>
+ <div class="sx-tag" id="t3" style="left:1600px;top:2250px"><div class="p"></div><div class="ph"><img src="img/craft.jpg"></div><div class="n">ક્રાફ્ટ<br>સ્ટ્રીટ</div><div class="lg"><img src="img/cept.png"><span>CEPT</span></div></div>
+ <div class="sx-lab" id="l3" style="left:1610px;top:2500px;font-size:30px;letter-spacing:3px">Nikol</div>
+ <div class="sx-pol" id="p4" style="left:1150px;top:2640px;width:420px;height:360px;transform:rotate(2deg)"><div class="w"><img src="img/vastrapur.jpg"></div></div>
+ <div class="sx-tag" id="t4" style="left:1600px;top:2700px"><div class="p"></div><div class="ph"><img src="img/vastrapur.jpg"></div><div class="n">સેન્ટ્રલ<br>પાર્ક</div><div class="lg"><img src="img/nirma.png"><span>Nirma</span></div></div>
+ <div class="sx-lab" id="l4" style="left:1610px;top:2950px;font-size:30px;letter-spacing:3px">Vastrapur</div>
+ <!-- ===== E · heritage pol, then gold (centre 540,4800) ===== -->
+ <div class="sx-photo" id="eBg" style="left:-60px;top:3780px;width:1200px;height:2040px"><img src="img/pol.jpg" style="object-position:50% 50%;filter:brightness(.6)"></div>
+ <div class="sx-shade" id="eSh" style="left:-60px;top:3780px;width:1200px;height:2040px;background:linear-gradient(180deg,rgba(14,13,18,.7),rgba(14,13,18,.1) 30%,rgba(14,13,18,.2) 55%,rgba(14,13,18,.9) 76%,rgba(14,13,18,.96))"></div>
+ <div class="sx-tag" id="t5" style="left:80px;top:4150px"><div class="p"></div><div class="ph"><img src="img/pol.jpg"></div><div class="n">હેરિટેજ<br>પોળ</div><div class="lg"><img src="img/anant.png"><span>Anant</span></div></div>
+ <div class="sx-lab" id="l5" style="left:90px;top:4400px;font-size:30px;letter-spacing:3px">Manek Chowk · Ratanpol</div>
+ <div class="sx-gold" id="gold" style="left:760px;top:4790px"><img src="img/jewel.jpg"></div>
+ <div class="sx-tag" id="t6" style="left:80px;top:4930px"><div class="p"></div><div class="ph"><img src="img/cgroad.jpg"></div><div class="n">જ્વેલરી<br>સ્ટ્રીટ</div><div class="lg"><img src="img/karnavati.png"><span>Karnavati</span></div></div>
+ <div class="sx-lab" id="l6" style="left:90px;top:5180px;font-size:30px;letter-spacing:3px">CG Road</div>
+ <!-- ===== F · the board (centre 1620,4800) ===== -->
+ <div class="sx-hl" id="hF" style="left:1176px;top:4060px;font-size:110px"><span class="ln">પહેલાં <em>કઈ</em> સ્ટ્રીટ?</span></div>
+ <div class="sx-mini" id="m1" style="left:1170px;top:4300px"><div class="k">૧</div><div class="n">ફેશન સ્ટ્રીટ</div><div class="c">Sindhu Bhavan · NID</div></div>
+ <div class="sx-mini" id="m2" style="left:1630px;top:4300px"><div class="k">૨</div><div class="n">ફ્લાવર સ્ટ્રીટ</div><div class="c">Riverfront · NIFT</div></div>
+ <div class="sx-mini" id="m3" style="left:1170px;top:4480px"><div class="k">૩</div><div class="n">ક્રાફ્ટ સ્ટ્રીટ</div><div class="c">Nikol · CEPT</div></div>
+ <div class="sx-mini" id="m4" style="left:1630px;top:4480px"><div class="k">૪</div><div class="n">સેન્ટ્રલ પાર્ક</div><div class="c">Vastrapur · Nirma</div></div>
+ <div class="sx-mini" id="m5" style="left:1170px;top:4660px"><div class="k">૫</div><div class="n">હેરિટેજ પોળ</div><div class="c">Manek Chowk · Anant</div></div>
+ <div class="sx-mini" id="m6" style="left:1630px;top:4660px"><div class="k">૬</div><div class="n">જ્વેલરી સ્ટ્રીટ</div><div class="c">CG Road · Karnavati</div></div>
+ <div class="sx-seal" id="sF" style="left:1440px;top:4870px;transform:rotate(-5deg)">સેવ કરો</div>
+ <div class="sx-lab" id="lF" style="left:1176px;top:4990px;font-size:30px;letter-spacing:4px">25 Dec – 17 Jan · AMC</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">અમદાવાદ</span>OTLO Trend · City</div>
+<div class="sx-credit" id="crA" style="left:96px;top:1340px">Photo: Wikimedia Commons · credits in caption</div>
+<div class="sx-credit" id="crE" style="left:96px;top:1340px">Photos: Wikimedia Commons · credits in caption</div>
+<!--/HUD-->
+<!--BUILD-->
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+// ---------- build-time geometry ----------
+// 24 day squares (B): 6 × 4 under the calendars; Dec 25–31 = 7 squares, Jan 1–17 = 17 squares
+(() => { const g = document.getElementById('sqs'); for (let i = 0; i < 24; i++) { const a = document.createElement('div'); a.className = 'sx-sq';
+  a.style.left = (1186 + (i % 6) * 118) + 'px'; a.style.top = (720 + Math.floor(i / 6) * 84) + 'px'; g.appendChild(a); } })();
+// schematic city map (C): street-block texture, ring, river, six pins
+const NS = 'http://www.w3.org/2000/svg';
+const bbox = {type: 'Feature', geometry: {type: 'LineString', coordinates: [[72.485, 22.985], [72.695, 23.105]]}};
+const proj = d3.geoMercator().fitExtent([[90, 2600], [990, 3240]], bbox);
+const P = ll => proj(ll);
+const PLACES = [[72.500, 23.042], [72.574, 23.021], [72.672, 23.047], [72.528, 23.037], [72.588, 23.024], [72.560, 23.030]];
+(() => { const svg = document.getElementById('map'); const add = (d, c) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('class', c); svg.appendChild(p); return p; };
+  let blk = ''; for (let x = 110; x < 1000; x += 64) blk += `M${x} 2620 L${x + 40} 3230 `; for (let y = 2630; y < 3240; y += 58) blk += `M100 ${y} L990 ${y - 30} `;
+  add(blk, 'blk').id = 'blk';
+  const c = P([72.585, 23.040]); add(`M${c[0] - 430} ${c[1]} a430 300 0 1 0 860 0 a430 300 0 1 0 -860 0`, 'ring').id = 'ring';
+  const rv = [[72.600, 23.110], [72.590, 23.085], [72.580, 23.065], [72.575, 23.045], [72.572, 23.030], [72.573, 23.015], [72.570, 23.000], [72.560, 22.980]].map(P);
+  add('M' + rv.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L'), 'rv').id = 'rv';
+  // leader lines from the first two tags to their pins
+  const a = P(PLACES[0]), b = P(PLACES[1]);
+  add(`M290 2530 L${a[0].toFixed(1)} ${(a[1] - 46).toFixed(1)}`, 'ln').id = 'ln1';
+  add(`M790 2530 L${b[0].toFixed(1)} ${(b[1] - 46).toFixed(1)}`, 'ln').id = 'ln2'; })();
+(() => { const w = document.getElementById('world'); PLACES.forEach((ll, i) => { const p = P(ll), d = document.createElement('div'); d.className = 'sx-pin'; d.id = 'pin' + (i + 1);
+  d.innerHTML = '<i></i><b></b>'; d.style.left = p[0] + 'px'; d.style.top = p[1] + 'px'; w.appendChild(d); }); })();
+
+// ---------- s1 · frame 0: CG Road is already moving, the claim is already there ----------
+tl.set(['#aBg', '#aSh'], {opacity: 1}, 0);
+tl.fromTo('#aBg', {scale: 1.0, x: 0}, {scale: 1.09, x: -40, duration: s2 + .6, ease: 'none'}, 0);
+tl.set('#hA', {opacity: 1}, 0);
+tl.fromTo('#hA .ln', {y: 14, opacity: .85}, {y: 0, opacity: 1, duration: .6, stagger: .08, ease: E}, 0);
+kicker(.5);
+tl.fromTo('#lA', {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: .5, ease: E}, .9);
+tl.fromTo('#crA', {opacity: 0}, {opacity: 1, duration: .4}, 1.2); tl.to('#crA', {opacity: 0, duration: .3}, s2 - .3);
+// the string draws, six blank tags drop on as the voice says "six streets, six colleges"
+tl.set('#strA path', {opacity: 1}, s1 + .3 * D('s1'));
+draw('#strA path', s1 + .3 * D('s1'), .6, 'power2.inOut');
+['#b1', '#b2', '#b3', '#b4', '#b5', '#b6'].forEach((b, i) => { const t = s1 + .42 * D('s1') + i * .12;
+  tl.fromTo(b, {opacity: 0, y: -90, rotation: -18}, {opacity: 1, y: 0, rotation: 0, duration: .55, ease: 'power3.out'}, t);
+  tl.to(b, {rotation: (i % 2 ? 4 : -4), duration: .5, ease: 'sine.inOut', yoyo: true, repeat: 3}, t + .55);
+  sfx('pop', t + .15); });
+look(.2, 540, 960, 1.04, 1.6, 'sine.inOut');
+look(s1 + .5 * D('s1'), 540, 960, 1.0, 1.2, 'sine.inOut');
+// ---------- s2 · 24 days: two calendar pages and a run of squares ----------
+leave(['#hA', '#lA'], s2 - .4);
+travel(s2 - .25, 1620, 960, 1, 1.0);
+tl.to('#aBg', {opacity: 0, duration: .6}, s2 + .4);
+tl.fromTo('#cal1', {opacity: 0, y: -120, rotation: -14}, {opacity: 1, y: 0, rotation: -4, duration: .6, ease: E}, s2 + .05); sfx('paper', s2 + .1);
+tl.fromTo('#cal2', {opacity: 0, y: -120, rotation: 12}, {opacity: 1, y: 0, rotation: 3, duration: .6, ease: E}, s2 + .22 * D('s2')); sfx('paper', s2 + .22 * D('s2') + .05);
+draw('#arcB path', s2 + .14 * D('s2'), .7, 'power2.inOut');
+tl.fromTo('.sx-sq', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .25, stagger: .03, ease: 'back.out(1.8)'}, s2 + .3 * D('s2'));
+tl.to('.sx-sq', {backgroundColor: '#E5533D', borderColor: '#E5533D', duration: .12, stagger: .035, ease: 'none'}, s2 + .38 * D('s2'));
+enter(['#n24', '#n24l'], s2 + .38 * D('s2'), {y: 30}); count('#n24', s2 + .38 * D('s2'), 24, .9); sfx('stamp', s2 + .38 * D('s2') + .8);
+// re-hook: the numbers leave, the six tags flip to "?" and the question lands
+const qAt = s2 + .62 * D('s2');
+leave(['#n24', '#n24l'], qAt - .3);
+words('#hB', qAt, .1); sfx('whoosh', qAt);
+look(qAt - .2, 1620, 900, 1.06, .9, 'power2.inOut');
+// ---------- s3 · the map: six pins drop, the first two tags tie themselves to their pins ----------
+leave(['#hB', '#cal1', '#cal2', '.sx-sq', '#arcB path'], s3 - .55);
+travel(s3 - .45, 540, 2880, 1, 1.0); leak(s3 - .3, .3, 1.0);
+tl.fromTo(['#blk', '#ring'], {opacity: 0}, {opacity: 1, duration: .6}, s3 - .1);
+tl.set('#rv', {opacity: 1}, s3); draw('#rv', s3, 1.0, 'power2.inOut');
+tl.fromTo('#rvl', {opacity: 0}, {opacity: 1, duration: .4}, s3 + .8);
+['#pin1', '#pin2', '#pin3', '#pin4', '#pin5', '#pin6'].forEach((p, i) => { tl.fromTo(p, {opacity: 0, y: -60, scale: .6}, {opacity: 1, y: 0, scale: 1, duration: .45, ease: 'back.out(2.2)'}, s3 + .15 + i * .09); });
+sfx('pop', s3 + .2);
+tl.fromTo('#mapl', {opacity: 0}, {opacity: 1, duration: .4}, s3 + .9);
+const t1At = s3 + .08 * D('s3'), t2At = s3 + .52 * D('s3');
+look(t1At - .1, 330, 2620, 1.3, .9);
+tl.fromTo('#t1', {opacity: 0, y: -60, rotation: -10}, {opacity: 1, y: 0, rotation: 0, duration: .6, ease: E}, t1At + .2); sfx('paper', t1At + .25);
+draw('#ln1', t1At + .6, .5); tl.fromTo('#l1', {opacity: 0}, {opacity: 1, duration: .4}, t1At + .7);
+tl.to('#pin1', {scale: 1.35, duration: .3, yoyo: true, repeat: 1, ease: 'power2.out'}, t1At + 1.0);
+look(t2At - .2, 760, 2650, 1.3, .9);
+tl.fromTo('#t2', {opacity: 0, y: -60, rotation: 10}, {opacity: 1, y: 0, rotation: 0, duration: .6, ease: E}, t2At + .1); sfx('paper', t2At + .15);
+draw('#ln2', t2At + .5, .5); tl.fromTo('#l2', {opacity: 0}, {opacity: 1, duration: .4}, t2At + .6);
+tl.to('#pin2', {scale: 1.35, duration: .3, yoyo: true, repeat: 1, ease: 'power2.out'}, t2At + .9);
+look(t2At + 1.3, 540, 2800, 1.0, 1.0, 'sine.inOut');
+// ---------- s4 · across to two photo cards: Nikol craft, Vastrapur park ----------
+leave(['#t1', '#t2', '#l1', '#l2', '#ln1', '#ln2', '#mapl', '#rvl'], s4 - .5);
+tl.to(['#blk', '#ring', '#rv', '.sx-pin'], {opacity: .0, duration: .4}, s4 - .45);
+travel(s4 - .4, 1620, 2880, 1, 1.0);
+const t3At = s4 + .03 * D('s4'), t4At = s4 + .5 * D('s4');
+look(t3At - .2, 1560, 2480, 1.25, .8);
+tl.fromTo('#p3', {opacity: 0, x: -120, rotation: -9}, {opacity: 1, x: 0, rotation: -3, duration: .6, ease: E}, t3At); sfx('paper', t3At + .05);
+tl.fromTo('#p3 img', {scale: 1.12}, {scale: 1.0, duration: 3, ease: 'sine.out'}, t3At);
+tl.fromTo('#t3', {opacity: 0, x: 80, rotation: 8}, {opacity: 1, x: 0, rotation: 0, duration: .55, ease: E}, t3At + .35);
+tl.fromTo('#l3', {opacity: 0}, {opacity: 1, duration: .4}, t3At + .7);
+look(t4At - .2, 1560, 2900, 1.25, .9);
+tl.fromTo('#p4', {opacity: 0, x: -120, rotation: 8}, {opacity: 1, x: 0, rotation: 2, duration: .6, ease: E}, t4At); sfx('paper', t4At + .05);
+tl.fromTo('#p4 img', {scale: 1.12}, {scale: 1.0, duration: 3, ease: 'sine.out'}, t4At);
+tl.fromTo('#t4', {opacity: 0, x: 80, rotation: -8}, {opacity: 1, x: 0, rotation: 0, duration: .55, ease: E}, t4At + .35);
+tl.fromTo('#l4', {opacity: 0}, {opacity: 1, duration: .4}, t4At + .7);
+look(t4At + 1.2, 1620, 2860, 1.0, 1.0, 'sine.inOut');
+// ---------- s5 · down to the old city: a heritage pol, then a gold frame for CG Road ----------
+leave(['#p3', '#t3', '#l3', '#p4', '#t4', '#l4'], s5 - .5);
+travel(s5 - .45, 540, 4800, 1.12, 1.1); leak(s5 - .3, .3, 1.0);
+tl.set(['#eBg', '#eSh'], {opacity: 1}, s5 - .45);
+tl.fromTo('#eBg', {scale: 1.0}, {scale: 1.08, duration: D('s5') + 1, ease: 'none'}, s5 - .45);
+look(s5 + .5, 540, 4800, 1.0, 1.6, 'sine.inOut');
+tl.fromTo('#crE', {opacity: 0}, {opacity: 1, duration: .4}, s5 + .3); tl.to('#crE', {opacity: 0, duration: .3}, s6 - .5);
+const t5At = s5 + .06 * D('s5'), t6At = s5 + .52 * D('s5');
+tl.fromTo('#t5', {opacity: 0, y: -80, rotation: -12}, {opacity: 1, y: 0, rotation: 0, duration: .6, ease: E}, t5At + .2); sfx('paper', t5At + .25);
+tl.fromTo('#l5', {opacity: 0}, {opacity: 1, duration: .4}, t5At + .6);
+tl.to('#eBg img', {filter: 'brightness(.3)', duration: .5}, t6At - .2);
+tl.fromTo('#gold', {opacity: 0, scale: .6, rotation: -30}, {opacity: 1, scale: 1, rotation: 0, duration: .7, ease: 'back.out(1.4)'}, t6At); sfx('chime', t6At + .1);
+tl.fromTo('#t6', {opacity: 0, y: -80, rotation: 12}, {opacity: 1, y: 0, rotation: 0, duration: .6, ease: E}, t6At + .3); sfx('paper', t6At + .35);
+tl.fromTo('#l6', {opacity: 0}, {opacity: 1, duration: .4}, t6At + .7);
+// ---------- s6 · the board of all six tags (the screenshot) and the save ask ----------
+leave(['#t5', '#l5', '#t6', '#l6', '#gold'], s6 - .45);
+tl.to(['#eBg', '#eSh'], {opacity: 0, duration: .5}, s6 - .3);
+travel(s6 - .4, 1620, 4800, 1, 1.0);
+words('#hF', s6 + .05, .1);
+['#m1', '#m2', '#m3', '#m4', '#m5', '#m6'].forEach((m, i) => { tl.fromTo(m, {opacity: 0, x: i % 2 ? 60 : -60}, {opacity: 1, x: 0, duration: .45, ease: E}, s6 + .3 + i * .12); sfx('pop', s6 + .35 + i * .12); });
+stamp('#sF', s6 + .55 * D('s6'), -5);
+tl.fromTo('#lF', {opacity: 0}, {opacity: 1, duration: .4}, s6 + .55 * D('s6') + .3);
+tl.to(['#hF', '#m1', '#m2', '#m3', '#m4', '#m5', '#m6', '#sF', '#lF'], {opacity: 0, duration: .3}, window.END_AT - .05);
+<!--/BUILD-->
