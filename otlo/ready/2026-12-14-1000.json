@@ -1,0 +1,55 @@
+{
+ "dir": "otlo/work/2026-12-14-1000-asf-six-streets",
+ "time": "2026-12-14T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-14-1000-asf-six-streets/caption.txt",
+ "row": 78,
+ "title": "Six streets, six colleges: who designs what at the Ahmedabad Shopping Festival 2026–27 (STUDIO v6)",
+ "series": "OTLO Trend (city) · plan 2026-12-14 Reserve A",
+ "plan": "otlo/plans/2026-12-14.md #1 (Chamunda underpass) failed its condition: no second source by the Sun 13 21:15 PREP (only DeshGujarat 12 Dec; Gujarat Samachar/Akila/GSTV report a different closure, Makarba underpass 21-A). Swap rule applied: Reserve A.",
+ "needs_approval": true,
+ "approval_note": "This run did not self-approve; Saumya's 'Post it' (or 'Approve') in an Otlo chat adds `approved`.",
+ "tags": [
+  "@ahmedabadshoppingfest"
+ ],
+ "concept": "Shop-window catalogue world: Manek Chowk's night market moves under the claim (frame 0); six blank swing tags drop onto a string; two calendar pages and 24 squares count to 24 days; re-hook 'કઈ સ્ટ્રીટ કોની?'; a schematic city map draws the Sabarmati and drops six pins, the first two tags tie to their pins; photo cards for Nikol/CEPT and Vastrapur/Nirma; a heritage pol for Manek Chowk/Anant and a gold frame for CG Road/Karnavati; the board of all six tags with a 'સેવ કરો' stamp.",
+ "why_send": "A save-and-send list for the festival season: which street, where, and which campus made it.",
+ "hooks": {
+  "picked": "આ વખતે શોપિંગ ફેસ્ટિવલની છ સ્ટ્રીટ, છ કોલેજો ડિઝાઇન કરે છે!",
+  "others": [
+   "૨૫ ડિસેમ્બરથી ૨૪ દિવસ: કઈ સ્ટ્રીટ ક્યાં? સેવ કરો.",
+   "એનઆઈડીથી નિરમા સુધી: શોપિંગ ફેસ્ટિવલની સ્ટ્રીટ કોણે બનાવી?"
+  ]
+ },
+ "facts_verified_13_dec": [
+  "Dates 25 Dec 2026 – 17 Jan 2027, 24 days, AMC: Gujarat Samachar English 25 Nov + Connect Gujarat 25 Nov",
+  "Six streets, locations and institutions: both sources",
+  "Hotspots, lucky draws, online passes/vendor registration: both sources"
+ ],
+ "quality_bar": {
+  "topic_test": "5/6: pillar city ✓, peg (opens in 11 days) ✓, named ✓, number (6, 24 days) ✓, real visual ~ (Commons photos; two labelled example photos), action save + send ✓",
+  "frame0": "Manek Chowk night-market photo already pushing in, '૬ સ્ટ્રીટ, ૬ કોલેજ' on screen at t=0",
+  "art_direction": "shop-window catalogue (swing tags, calendar pages, schematic map, photo cards), sale-tag vermilion accent; not the cream toran look",
+  "no_static_over_2s": "photos push in, tags swing, an element every 0.5–1.5 s",
+  "transitions": "camera travel with whoosh, close-up-to-home settles, light leaks, tag drops, stamp",
+  "sound_design": "31 cues + ducked otlo-city bed",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; burned in)",
+  "cutcheck": "307 moments clean (seek-based on hf/index.html)",
+  "chars_per_sec": [
+   11.8,
+   12.1,
+   14.0,
+   15.7,
+   13.6,
+   14.8
+  ],
+  "voice_split": "s2/s3 re-cut at the real pause; s4/s6 fast natural delivery, splits verified",
+  "duration_s": 30.74,
+  "loudness": "-14.2 LUFS, -1.5 dBTP",
+  "cover_check": "inside 3:4 grid; readable at grid size",
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 1915,
+  "review": "Clear list Reel with a real moving frame 0 and a screenshot-able board. Not perfect: no licensed Commons photos of CG Road or Nikol craft, so Craft and Jewellery use labelled example photos; Riverfront thumbnail is the Flower Park map board; map is schematic (labelled); ~0.5 s near-empty frames during two camera travels."
+ }
+}

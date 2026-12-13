@@ -1,0 +1,137 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 30.74,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.02,
+   "gu": "આ વખતે શોપિંગ ફેસ્ટિવલની છ સ્ટ્રીટ, છ કોલેજો ડિઝાઇન કરે છે!",
+   "en": [
+    "This year, six streets of the Shopping Festival",
+    "are designed by six colleges!"
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 5.02,
+   "e": 8.98,
+   "gu": "પચીસ ડિસેમ્બરથી, ચોવીસ દિવસ. તો કઈ સ્ટ્રીટ કોની?",
+   "en": [
+    "From 25 December, for 24 days.",
+    "So which street belongs to whom?"
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 8.98,
+   "e": 14.62,
+   "gu": "સિંધુ ભવન રોડ પર ફેશન સ્ટ્રીટ, એનઆઈડીની. રિવરફ્રન્ટ પર ફ્લાવર સ્ટ્રીટ, નિફ્ટની.",
+   "en": [
+    "Fashion Street on Sindhu Bhavan Road: NID.",
+    "Flower Street on the Riverfront: NIFT."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 14.62,
+   "e": 19.26,
+   "gu": "નિકોલમાં ક્રાફ્ટ સ્ટ્રીટ, સેપ્ટની. વસ્ત્રાપુરમાં સેન્ટ્રલ પાર્ક, નિરમાનો.",
+   "en": [
+    "Craft Street in Nikol: CEPT.",
+    "Central Park in Vastrapur: Nirma."
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 19.26,
+   "e": 24.62,
+   "gu": "માણેકચોકમાં હેરિટેજ પોળ, અનંતની. સીજી રોડ પર જ્વેલરી સ્ટ્રીટ, કર્ણાવતીની.",
+   "en": [
+    "Heritage Pol around Manek Chowk: Anant.",
+    "Jewellery Street on CG Road: Karnavati."
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 24.62,
+   "e": 28.14,
+   "gu": "તમે પહેલાં ક્યાં જશો? સેવ કરો, ને સાથે જનારને મોકલો.",
+   "en": [
+    "Where will you go first?",
+    "Save this, and send it to whoever's going with you."
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "content_overlap",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.8,
+  12.1,
+  14.0,
+  15.7,
+  13.6,
+  14.8
+ ]
+}
