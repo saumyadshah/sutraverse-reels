@@ -1,0 +1,17 @@
+On-screen text (proofread word by word, 13 Dec 2026 14:15 PREP for 13 Dec 19:30)
+Kicker: અરિજીત લાઇવ · AHMEDABAD · 9 JAN 2027
+A: અરિજીત સિંહ · ફિલ્મોમાં ગાવાનું બંધ · ANNOUNCED 27 JAN 2026 · Photo: Tarunsamanta / Wikimedia Commons, CC BY-SA 4.0 · સ્ટેજ નહીં!
+B: ૨૦ (count-up) · વર્ષ · IN MUSIC · INDIA TOUR 2027 · અમદાવાદ ૯ જાન્યુ · ચંડીગઢ ૨૩ જાન્યુ · જયપુર ૭ ફેબ્રુ · મુંબઈ ૨૦ ફેબ્રુ · બેંગલુરુ ૧૩ માર્ચ · દિલ્હી ૨૭ માર્ચ · પુણે ૧૦ એપ્રિલ · ઇન્દોર ૧ મે · હૈદરાબાદ ૧૫ મે · પહેલો શો
+C: જાન્યુઆરી ૯ શનિવાર · નરેન્દ્ર મોદી સ્ટેડિયમ · દુનિયાનું સૌથી મોટું ક્રિકેટ સ્ટેડિયમ · SEATS ABOUT ૧,૩૨,૦૦૦ (count-up) · Photo: Brihaspati / Wikimedia Commons, CC BY-SA 4.0
+D: ARIJIT SINGH · INDIA TOUR 2027 · અમદાવાદ · ૯ જાન્યુ · ટિકિટ STARTING PRICE (REPORTED) · ₹૯૯૯થી · GENERAL SALE OPENED 13 OCT 2026 · ફક્ત thumpN પર
+E: મુંબઈનો શો · MAHALAXMI RACECOURSE · 20 FEB 2027 · table + 15 seat icons · ૧ ટેબલ · ૧૫ જણ · ₹૧૧,૮૦,૦૦૦ (count-up) · REPORTED · HOSPITALITY PACKAGE
+F: stadium polaroid · AHMEDABAD · 9 JAN 2027 · કોની સાથે જશો? · @ · એને ટેગ કરો · two characters (yuvati waves, yuvak points)
+End: ઓટલો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
+Subtitles (Gujarati / English), from script.json:
+s1 અરિજીત સિંહે ફિલ્મો માટે ગાવાનું છોડી દીધું. પણ સ્ટેજ નહીં! / Arijit Singh has quit singing for films. But not the stage!
+s2 સંગીતનાં વીસ વર્ષનો ઇન્ડિયા ટૂર આવે છે, ને પહેલો શો આપણા અમદાવાદમાં. / His 20-years-in-music India tour is coming, and the first show is in Ahmedabad.
+s3 નવ જાન્યુઆરી, શનિવાર. નરેન્દ્ર મોદી સ્ટેડિયમ, દુનિયાનું સૌથી મોટું ક્રિકેટ સ્ટેડિયમ. / Saturday, 9 January. Narendra Modi Stadium, the world's biggest cricket stadium.
+s4 ટિકિટ નવસો નવ્વાણું રૂપિયાથી શરૂ, ને ફક્ત થમ્પએન પર. / Tickets start at ₹999, and they're sold only on thumpN.
+s5 ને મુંબઈના શોમાં પંદર જણનું એક ટેબલ? અગિયાર લાખ એંસી હજાર રૂપિયા! / And at the Mumbai show, one table for fifteen? ₹11.8 lakh!
+s6 નવ શહેર, પહેલું અમદાવાદ. તમે કોની સાથે જશો? એને ટેગ કરો. / Nine cities, Ahmedabad first. Who are you going with? Tag them.
+Checks: 9 Jan 2027 is a Saturday (1 Jan 2027 = Friday). 11,80,000 ÷ 15 = 78,667. Tour dates: Rolling Stone India list (9 cities). Retirement 27 Jan 2026 (Business Today + Tribune/PTI). Venue: Rolling Stone India + Shazam listing. ₹999 Ahmedabad start: Business Today 22 Oct (Tribune: ₹999 cheapest tour ticket). Capacity 132,000: Wikipedia + ICC/Yahoo.

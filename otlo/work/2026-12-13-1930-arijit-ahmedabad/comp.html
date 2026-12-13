@@ -34,7 +34,7 @@
 .ar-layer{position:absolute;opacity:0}
 .ar-layer img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
 /* B: count + nine stubs */
-.ar-stub{position:absolute;left:1500px;width:560px;height:84px;background:var(--paper);color:#14121A;border-radius:10px;opacity:0;box-shadow:0 10px 20px rgba(0,0,0,.5);
+.ar-stub{position:absolute;left:1176px;width:560px;height:84px;background:var(--paper);color:#14121A;border-radius:10px;opacity:0;box-shadow:0 10px 20px rgba(0,0,0,.5);
   -webkit-mask:radial-gradient(circle 14px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat;
   mask:radial-gradient(circle 14px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
 .ar-stub .c{position:absolute;left:34px;top:12px;font:800 48px/1.3 'Anek Gujarati'}
@@ -63,6 +63,7 @@ svg.ar-ring{position:absolute;overflow:visible;opacity:0}
 .ar-tot{position:absolute;font:800 150px/1.15 'Baloo Bhai 2';color:var(--rani);opacity:0;white-space:nowrap;text-shadow:0 10px 30px rgba(0,0,0,.7)}
 /* F: the ask */
 .ar-pol{position:absolute;width:640px;height:500px;background:var(--paper);padding:14px 14px 0;opacity:0;box-shadow:0 26px 46px rgba(0,0,0,.6)}
+.ar-pol .w{width:100%;height:420px;overflow:hidden;position:relative}
 .ar-pol img{display:block;width:100%;height:420px;object-fit:cover}
 .ar-pol .c{font:600 30px/2.1 'Fira Sans';letter-spacing:4px;color:#5A5560;text-align:center}
 .ar-at{position:absolute;width:150px;height:150px;border-radius:50%;background:var(--rani);color:#14121A;font:800 110px/150px 'Fira Sans';text-align:center;opacity:0;box-shadow:0 14px 28px rgba(0,0,0,.55)}
@@ -72,15 +73,15 @@ svg.ar-ring{position:absolute;overflow:visible;opacity:0}
 <!--WORLD-->
 <div id="world"><div class="wall"></div>
  <!-- ===== A · Arijit in the spotlight (frame = world here) ===== -->
- <div class="ar-photo" id="aBg" style="left:0;top:0;width:1080px;height:1920px"><img src="img/arijit.jpg" style="object-position:50% 20%;filter:blur(22px) brightness(.32) saturate(.8);transform:scale(1.12)"></div>
+ <div class="ar-photo" id="aBg" style="left:0;top:0;width:1080px;height:1920px"><img src="img/crowd.jpg" style="object-position:50% 40%;filter:blur(5px) brightness(.42) saturate(.9);transform:scale(1.1)"></div>
  <div class="ar-beam" id="bm1" style="left:-120px;top:-120px"></div>
  <div class="ar-beam v" id="bm2" style="left:680px;top:-120px"></div>
- <div class="ar-layer" id="aPh" style="left:90px;top:250px;width:900px;height:1150px"><img src="img/arijit.jpg" style="object-position:50% 25%;filter:brightness(.92) contrast(1.05)"></div>
+ <div class="ar-layer" id="aPh" style="left:80px;top:250px;width:1000px;height:1504px"><img src="img/arijitc_cut.png" style="object-fit:contain;object-position:50% 100%;filter:brightness(.95) contrast(1.05) drop-shadow(0 0 40px rgba(232,69,126,.45))"></div>
  <div class="ar-shade" id="aSh" style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.6),rgba(14,13,18,0) 20%,rgba(14,13,18,0) 42%,rgba(14,13,18,.85) 62%,rgba(14,13,18,.95))"></div>
  <div class="ar-hl" id="hA" style="left:96px;top:960px;font-size:124px"><span class="ln">અરિજીત સિંહ</span></div>
  <div class="ar-chip" id="cA" style="left:96px;top:1140px">ફિલ્મોમાં ગાવાનું <b>બંધ</b></div>
  <div class="ar-lab" id="lA" style="left:100px;top:1262px">Announced 27 Jan 2026</div>
- <div class="ar-big" id="bA" style="left:90px;top:1080px;font-size:190px">સ્ટેજ નહીં!</div>
+ <div class="ar-big" id="bA" style="left:90px;top:1150px;font-size:180px">સ્ટેજ નહીં!</div>
  <!-- ===== B · twenty years + the nine-city strip (centre 1620,960) ===== -->
  <div class="ar-photo" id="bPh" style="left:1080px;top:0;width:1080px;height:1920px"><img src="img/crowd.jpg" style="object-position:50% 50%;filter:blur(8px) brightness(.3) saturate(.8);transform:scale(1.08)"></div>
  <div class="ar-big" id="bN" style="left:1176px;top:250px;font-size:210px"><span id="bNn">૦</span></div>
@@ -95,7 +96,7 @@ svg.ar-ring{position:absolute;overflow:visible;opacity:0}
  <div class="ar-stub" id="k7" style="top:1104px"><div class="c">પુણે</div><div class="t">૧૦ એપ્રિલ</div></div>
  <div class="ar-stub" id="k8" style="top:1198px"><div class="c">ઇન્દોર</div><div class="t">૧ મે</div></div>
  <div class="ar-stub" id="k9" style="top:1292px"><div class="c">હૈદરાબાદ</div><div class="t">૧૫ મે</div></div>
- <div class="ar-stampbox" id="stB" style="left:1176px;top:560px">પહેલો શો</div>
+ <div class="ar-stampbox" id="stB" style="left:1780px;top:548px">પહેલો શો</div>
  <!-- ===== C · the stadium (centre 540,2880) ===== -->
  <div class="ar-photo" id="cPh" style="left:0;top:1920px;width:1080px;height:1920px"><img src="img/stadium.jpg" style="object-position:50% 50%;filter:brightness(.62) saturate(.95) contrast(1.05)"></div>
  <div class="ar-shade" id="cSh" style="left:0;top:1920px;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.55),rgba(14,13,18,.1) 24%,rgba(14,13,18,.1) 40%,rgba(14,13,18,.85) 60%,rgba(14,13,18,.95))"></div>
@@ -116,12 +117,12 @@ svg.ar-ring{position:absolute;overflow:visible;opacity:0}
  <!-- ===== E · a table for fifteen in Mumbai (centre 540,4800) ===== -->
  <div class="ar-hl" id="hE" style="left:96px;top:4110px;font-size:110px"><span class="ln">મુંબઈનો શો</span></div>
  <div class="ar-lab" id="lE" style="left:100px;top:4262px">mahalaxmi racecourse · 20 feb 2027</div>
- <svg class="ar-ring" id="ring" style="left:240px;top:4340px" width="600" height="600" viewBox="0 0 600 600"></svg>
- <div class="ar-chip" id="cE" style="left:96px;top:4960px">૧ ટેબલ · <b>૧૫ જણ</b></div>
- <div class="ar-tot" id="tE" style="left:96px;top:5070px">₹<span id="tEn">0</span></div>
- <div class="ar-lab" id="lE2" style="left:100px;top:5262px">reported · hospitality package</div>
+ <svg class="ar-ring" id="ring" style="left:300px;top:4330px" width="480" height="480" viewBox="0 0 600 600"></svg>
+ <div class="ar-chip" id="cE" style="left:96px;top:4830px">૧ ટેબલ · <b>૧૫ જણ</b></div>
+ <div class="ar-tot" id="tE" style="left:96px;top:4930px">₹<span id="tEn">0</span></div>
+ <div class="ar-lab" id="lE2" style="left:100px;top:5160px">reported · hospitality package</div>
  <!-- ===== F · the ask (centre 1620,4800) ===== -->
- <div class="ar-pol" id="pol" style="left:1176px;top:4100px"><img src="img/stadium2.jpg"><div class="c">AHMEDABAD · 9 JAN 2027</div></div>
+ <div class="ar-pol" id="pol" style="left:1176px;top:4100px"><div class="w"><img src="img/stadium.jpg" style="object-position:62% 42%;transform:scale(1.9);transform-origin:62% 42%"></div><div class="c">AHMEDABAD · 9 JAN 2027</div></div>
  <div class="ar-hl" id="hF" style="left:1176px;top:4700px;font-size:112px"><span class="ln">કોની સાથે <em>જશો?</em></span></div>
  <div class="ar-at" id="at" style="left:1860px;top:4560px">@</div>
  <div class="ar-chip" id="cF" style="left:1176px;top:4880px">એને <b>ટેગ કરો</b></div>
@@ -131,8 +132,8 @@ svg.ar-ring{position:absolute;overflow:visible;opacity:0}
 <!--/WORLD-->
 <!--HUD-->
 <div class="kick"><span class="tag">અરિજીત લાઇવ</span>Ahmedabad · 9 Jan 2027</div>
-<div class="ar-lab" id="crA" style="left:96px;top:1340px;letter-spacing:2px;text-transform:none">CREDIT_A</div>
-<div class="ar-lab" id="crC" style="left:96px;top:1340px;letter-spacing:2px;text-transform:none">CREDIT_C</div>
+<div class="ar-lab" id="crA" style="left:96px;top:1340px;letter-spacing:2px;text-transform:none">Photo: Tarunsamanta / Wikimedia Commons, CC BY-SA 4.0</div>
+<div class="ar-lab" id="crC" style="left:96px;top:1340px;letter-spacing:2px;text-transform:none">Photo: Brihaspati / Wikimedia Commons, CC BY-SA 4.0</div>
 <!--/HUD-->
 <!--BUILD-->
 const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
@@ -148,7 +149,7 @@ const at = (id, f) => L[id].s + f * D(id);
 // ---------- s1 · frame 0: Arijit under moving stage beams; the claim is on screen ----------
 cut(0, 540, 900, 1.08);
 tl.set(['#aBg', '#aPh', '#aSh', '#hA', '#cA', '#bm1', '#bm2'], {opacity: 1}, 0);
-tl.fromTo('#aPh img', {scale: 1.0}, {scale: 1.05, duration: 6, ease: 'none'}, 0);
+tl.fromTo('#aPh', {x: 0}, {x: -30, duration: 6, ease: 'none'}, 0); tl.fromTo('#aBg img', {x: 0}, {x: 30, duration: 6, ease: 'none'}, 0);
 tl.fromTo('#bm1', {rotation: -22}, {rotation: 8, duration: 6, ease: 'sine.inOut'}, 0);
 tl.fromTo('#bm2', {rotation: 20}, {rotation: -10, duration: 6, ease: 'sine.inOut'}, 0);
 look(.1, 540, 960, 1.0, 2.6, 'sine.inOut');
@@ -164,9 +165,9 @@ tl.to(['#hA', '#bA'], {opacity: 0, y: -30, duration: .35, ease: I}, s2 - .5);
 travel(s2 - .45, 1620, 960, 1, 1.0);
 tl.fromTo('#bPh', {opacity: 0}, {opacity: 1, duration: .6}, s2 - .4);
 tl.to(['#aBg', '#aPh', '#aSh', '#bm1', '#bm2'], {opacity: 0, duration: .4}, s2 + .5);
-tl.set('#bN', {opacity: 1}, s2 + .5); count('#bNn', s2 + .5, 20, 1.0); sfx('grain', s2 + .5);
-tl.fromTo('#hB', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: E}, s2 + .8);
-tl.fromTo('#lB', {opacity: 0}, {opacity: 1, duration: .4}, s2 + 1.1);
+tl.set('#bN', {opacity: 1}, s2 + .1); count('#bNn', s2 + .1, 20, 1.0); sfx('grain', s2 + .1);
+tl.fromTo('#hB', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .45, ease: E}, s2 + .4);
+tl.fromTo('#lB', {opacity: 0}, {opacity: 1, duration: .4}, s2 + .7);
 const tourAt = at('s2', .38);
 tl.fromTo(['#k9', '#k8', '#k7', '#k6', '#k5', '#k4', '#k3', '#k2'], {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: .35, stagger: .07, ease: E}, tourAt); sfx('paper', tourAt);
 const firstAt = at('s2', .7);
@@ -185,7 +186,7 @@ words('#hC', stAt + .5, .1);
 tl.fromTo('#crC', {opacity: 0}, {opacity: .9, duration: .4}, stAt + .6);
 const bigAt = at('s3', .62);
 tl.fromTo('#cC', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, ease: E}, bigAt); sfx('pop', bigAt + .05);
-tl.fromTo('#lC', {opacity: 0}, {opacity: 1, duration: .3}, bigAt + .45);
+tl.to('#crC', {opacity: 0, duration: .25}, bigAt + .1); tl.fromTo('#lC', {opacity: 0}, {opacity: 1, duration: .3}, bigAt + .45);
 count('#seatN', bigAt + .45, 132000, 1.2); sfx('grain', bigAt + .45);
 // ---------- s4 · the ticket: from ₹999, only on thumpN ----------
 tl.to(['#hC', '#cC', '#lC', '#crC', '#cal'], {opacity: 0, y: -20, duration: .35, ease: I}, s4 - .55);
@@ -199,7 +200,7 @@ stamp('#stD', at('s4', .62), -5);
 tl.to(['#tk', '#stD'], {opacity: 0, y: -30, duration: .35, ease: I}, s5 - .55);
 travel(s5 - .5, 540, 4800, 1, 1.1);
 tl.to('#dPh', {opacity: 0, duration: .4}, s5 + .2);
-words('#hE', s5 + .2, .1);
+words('#hE', s5 - .05, .1);
 tl.fromTo('#lE', {opacity: 0}, {opacity: 1, duration: .4}, s5 + .6);
 tl.fromTo('#ring', {opacity: 0, scale: .85}, {opacity: 1, scale: 1, duration: .5, ease: E, transformOrigin: '50% 50%'}, at('s5', .22));
 tl.fromTo('#ring .seat', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .25, stagger: .05, ease: 'back.out(2)'}, at('s5', .26)); sfx('pop', at('s5', .3));
@@ -211,8 +212,8 @@ tl.fromTo('#lE2', {opacity: 0}, {opacity: 1, duration: .4}, lakhAt + 1.2);
 // ---------- s6 · nine cities, Ahmedabad first; who are you going with? tag them ----------
 tl.to(['#hE', '#lE', '#ring', '#cE', '#tE', '#lE2'], {opacity: 0, y: -30, duration: .35, ease: I}, s6 - .55);
 travel(s6 - .5, 1620, 4800, 1, 1.1); leak(s6 - .25, .28, 1.0);
-tl.fromTo('#pol', {opacity: 0, y: 100, rotation: 3}, {opacity: 1, y: 0, rotation: -1.5, duration: .55, ease: E}, s6 + .2); sfx('paper', s6 + .25);
-tl.fromTo('#pol img', {scale: 1}, {scale: 1.04, duration: 5, ease: 'none'}, s6);
+tl.fromTo('#pol', {opacity: 0, y: 100, rotation: 3}, {opacity: 1, y: 0, rotation: -1.5, duration: .55, ease: E}, s6 - .15); sfx('paper', s6 - .1);
+tl.fromTo('#pol img', {scale: 1.9}, {scale: 2.0, duration: 5, ease: 'none'}, s6);
 const askAt = at('s6', .42);
 words('#hF', askAt, .1);
 tl.fromTo('#at', {opacity: 0, scale: 0, rotation: -30}, {opacity: 1, scale: 1, rotation: 0, duration: .45, ease: 'back.out(2)'}, askAt + .4); sfx('pop', askAt + .45);

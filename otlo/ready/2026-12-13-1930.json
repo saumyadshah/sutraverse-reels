@@ -1,0 +1,54 @@
+{
+ "dir": "otlo/work/2026-12-13-1930-arijit-ahmedabad",
+ "time": "2026-12-13T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-13-1930-arijit-ahmedabad/caption.txt",
+ "row": 76,
+ "title": "Arijit quit films, not the stage: his 20-year India tour opens in Ahmedabad, 9 Jan (STUDIO v6)",
+ "series": "Amdavad ma Aa Weekend · backup (RUNBOOK rule 9) from Idea bank row 88",
+ "plan": "otlo/plans/2026-12-07.md #14 (Amba critics) failed its condition: no named review (outlet + critic) found at 14:20 (searched TOI, Gujarati Mid-day, Chitralekha, DeshGujarat, Gujarati press; DeshGujarat 11 Dec is a feature, not a review). Fallback 'Amba opening weekend' failed: Sacnilk still 'No day figures yet' (updated 12 Dec 00:06). Reserve B invalid (Sonu Nigam show was Dec 2025); Reserve A already used 12 Dec. Built Idea bank row 88 (Arijit tour, Ahmedabad) as the backup.",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [],
+ "concept": "Night-stage world: Arijit (Commons cut-out) under moving stage beams with the claim; count to 20 years and a strip of nine ticket stubs, Ahmedabad stamped first; close-up on a 9 January calendar that settles on the aerial stadium (count to 1,32,000 seats); a paper ticket '₹999થી' stamped 'only on thumpN'; re-hook: a round table with 15 seats counting to ₹11,80,000 in Mumbai; tag ask with two characters.",
+ "why_send": "A big name with a home-city first: people tag the friend they'd go with; useful date, venue and price in one place.",
+ "hooks": {
+  "picked": "અરિજીત સિંહે ફિલ્મો માટે ગાવાનું છોડી દીધું. પણ સ્ટેજ નહીં!",
+  "others": [
+   "અરિજીતનો ૨૦ વર્ષનો ટૂર, ને પહેલો શો અમદાવાદમાં.",
+   "નવ જાન્યુઆરી, મોટેરા: અરિજીત લાઇવ. ટિકિટ કેટલાની?"
+  ]
+ },
+ "quality_bar": {
+  "topic_test": "5/6: pillar (Amdavad/Gujarat this week: events) ✓, peg (27 days out, tour opener, holiday planning) weak-moderate, named (Arijit Singh, Narendra Modi Stadium) ✓, number (9 Jan, 20 years, ₹999, ₹11.8 lakh) ✓, real visual (Commons photo of Arijit + aerial stadium) ✓, action (tag a friend) ✓",
+  "frame0": "Arijit's real photo (cut-out, parallax over a concert crowd) with moving stage beams; 'અરિજીત સિંહ' + 'ફિલ્મોમાં ગાવાનું બંધ' on screen at t=0",
+  "studio": "v6 (HyperFrames shell, one world 2160x5760, camera rig, accretion), rani accent night stage (differs from Gir daylight/haldi and Rann teal), Sadaltager single take",
+  "art_direction": "night stage: rani/violet beams, paper tickets and stubs; not the cream toran look",
+  "no_static_over_2s": "photos drift/parallax; each zone adds an element every 0.5-1.5 s",
+  "transitions": "camera travel across one world, close-up-to-home settle on the calendar, light leaks, scale/stamp reveals",
+  "sound_design": "24 cues: chime, whoosh on travels, paper, pop, stamp, grain on count-ups, sting; music bed ducked under voice",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; subtitles are burned in, same as previous Reels)",
+  "chars_per_sec": [
+   13.9,
+   12.8,
+   13.0,
+   13.8,
+   11.0,
+   11.8
+  ],
+  "duration_s": 33.0,
+  "lufs": -14.2,
+  "cover_check": [],
+  "frame_review": "full export reviewed every 0.5 s; fixed: stadium polaroid overflowing its frame, empty half-second before '20 years', photo credit overlapping the seat counter",
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2176,
+  "hashtags": 5,
+  "not_perfect": [
+   "The Arijit photo is a candid street shot (mask under the chin) — the only Commons photo with a confirmed licence; the Wikipedia infobox photo's licence could not be verified from here.",
+   "Concert crowd background is a different concert (blurred, credited as illustrative in the caption).",
+   "Final polaroid's top-left corner sits just under the kicker for ~4 s.",
+   "No collaborator/tag: no verified Arijit or thumpN handle in handles.md."
+  ]
+ },
+ "review": "Strong frame 0 (famous face + surprise), clear local payoff by 5 s, re-hook at 20 s (₹11.8 lakh table), ends on an easy tag action. Weakest point is the peg (concert is 27 days away, tickets on sale since October); acceptable as a backup since the planned Amba topic had no sources."
+}

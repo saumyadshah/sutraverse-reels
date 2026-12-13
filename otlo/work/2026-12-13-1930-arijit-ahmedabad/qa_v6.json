@@ -1,0 +1,133 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 33.04,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.25,
+   "gu": "અરિજીત સિંહે ફિલ્મો માટે ગાવાનું છોડી દીધું. પણ સ્ટેજ નહીં!",
+   "en": [
+    "Arijit Singh has quit singing for films.",
+    "But not the stage!"
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 4.25,
+   "e": 9.57,
+   "gu": "સંગીતનાં વીસ વર્ષનો ઇન્ડિયા ટૂર આવે છે, ને પહેલો શો આપણા અમદાવાદમાં.",
+   "en": [
+    "His 20-years-in-music India tour is coming,",
+    "and the first show is in Ahmedabad."
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 9.57,
+   "e": 16.05,
+   "gu": "નવ જાન્યુઆરી, શનિવાર. નરેન્દ્ર મોદી સ્ટેડિયમ, દુનિયાનું સૌથી મોટું ક્રિકેટ સ્ટેડિયમ.",
+   "en": [
+    "Saturday, 9 January. Narendra Modi Stadium,",
+    "the world's biggest cricket stadium."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 16.05,
+   "e": 19.82,
+   "gu": "ટિકિટ નવસો નવ્વાણું રૂપિયાથી શરૂ, ને ફક્ત થમ્પએન પર.",
+   "en": [
+    "Tickets start at ₹999,",
+    "and they're sold only on thumpN."
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 19.82,
+   "e": 25.71,
+   "gu": "ને મુંબઈના શોમાં પંદર જણનું એક ટેબલ? અગિયાર લાખ એંસી હજાર રૂપિયા!",
+   "en": [
+    "And at the Mumbai show, one table for fifteen?",
+    "₹11.8 lakh!"
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 25.71,
+   "e": 30.44,
+   "gu": "નવ શહેર, પહેલું અમદાવાદ. તમે કોની સાથે જશો? એને ટેગ કરો.",
+   "en": [
+    "Nine cities, Ahmedabad first.",
+    "Who are you going with? Tag them."
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  13.9,
+  12.8,
+  13.0,
+  13.8,
+  11.0,
+  11.8
+ ]
+}
