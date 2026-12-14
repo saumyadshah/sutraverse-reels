@@ -79,7 +79,7 @@ svg.fw-rule path{fill:none;stroke:var(--paper);stroke-width:5;opacity:0}
 .fw-fl{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;opacity:0}
 .fw-fl svg{overflow:visible}
 /* B: theme cards */
-.fw-card{position:absolute;width:450px;height:290px;background:var(--paper);border-radius:22px;opacity:0;box-shadow:0 22px 44px rgba(0,0,0,.6);overflow:hidden}
+.fw-card{position:absolute;z-index:5;width:450px;height:290px;background:var(--paper);border-radius:22px;opacity:0;box-shadow:0 22px 44px rgba(0,0,0,.6);overflow:hidden}
 .fw-card svg{position:absolute;left:150px;top:18px;width:150px;height:150px}
 .fw-card b{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:800 58px/1.3 'Anek Gujarati';color:#14121A}
 /* C: ticket */
@@ -140,9 +140,7 @@ svg.fw-rule path{fill:none;stroke:var(--paper);stroke-width:5;opacity:0}
  <div class="fw-hl" id="hB" style="left:84px;top:2220px"><span class="ln"><em id="n60">૬૦</em> સ્કલ્પચર</span></div>
  <div class="fw-lab" id="lB" style="left:92px;top:2412px">About 60 · Flower Show 2027</div>
  <!-- 60 flowers injected (f1..f60), 10 × 6 grid -->
- <div class="fw-card" id="t1" style="left:70px;top:2480px;transform:rotate(-2deg)"><svg width="200" height="200" viewBox="0 0 200 200">
-   <circle cx="104" cy="30" r="20" fill="#14121A"/><path d="M98 54 L84 120 L70 186 M90 92 L120 128 L132 186 M94 70 L64 104 M100 70 L136 92" stroke="#14121A" stroke-width="14" stroke-linecap="round" fill="none"/>
-   <path d="M150 20 L138 190" stroke="#C7362B" stroke-width="8" stroke-linecap="round"/></svg><b>દાંડી કૂચ</b></div>
+ <div class="fw-card" id="t1" style="left:70px;top:2480px;transform:rotate(-2deg)"><img src="img/dandi.jpg" style="position:absolute;left:12px;top:12px;width:426px;height:190px;object-fit:cover;object-position:40% 35%;border-radius:12px;filter:sepia(.25)"><b>દાંડી કૂચ</b></div>
  <div class="fw-card" id="t2" style="left:560px;top:2480px;transform:rotate(2deg)"><svg width="200" height="200" viewBox="0 0 200 200">
    <path d="M20 190 V70 L100 22 L180 70 V190 Z" fill="none" stroke="#14121A" stroke-width="10" stroke-linejoin="round"/>
    <path d="M68 190 V122 Q100 82 132 122 V190" fill="#C7362B"/><path d="M34 70 H166 M44 96 H156" stroke="#14121A" stroke-width="7"/>
@@ -153,7 +151,7 @@ svg.fw-rule path{fill:none;stroke:var(--paper);stroke-width:5;opacity:0}
    <path d="M24 44 q10 -10 20 0 q10 -10 20 0 M150 40 q8 -8 16 0 q8 -8 16 0" stroke="#14121A" stroke-width="5" fill="none"/></svg><b>ચબૂતરો</b></div>
  <div class="fw-card" id="t4" style="left:560px;top:2800px;transform:rotate(-1.5deg)"><svg width="200" height="200" viewBox="0 0 200 200" id="bandh">
    <rect x="10" y="10" width="180" height="180" rx="14" fill="#C7362B"/></svg><b>બાંધણી</b></div>
- <div class="fw-lab" id="lB2" style="left:92px;top:3130px;font-size:30px;letter-spacing:3px">Themes announced · illustration</div>
+ <div class="fw-lab" id="lB2" style="left:92px;top:3130px;font-size:30px;letter-spacing:3px">Themes announced · 3 drawn</div>
  <!-- ===== C · the entry ticket: ₹20 more ===== -->
  <div class="fw-hl" id="hC" style="left:1164px;top:2230px;font-size:136px"><span class="ln">ટિકિટ <em>₹૨૦</em> મોંઘી</span></div>
  <div class="fw-tix" id="tix" style="left:1170px;top:2470px;transform:rotate(-1.5deg)"><div class="top">FLOWER SHOW 2027 · ENTRY</div><div class="dl"></div>
@@ -179,6 +177,7 @@ svg.fw-rule path{fill:none;stroke:var(--paper);stroke-width:5;opacity:0}
  <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="3.72" data-track-index="20"><div class="g">આ વખતે ફ્લાવર શોમાં ત્રીસ મીટરની વ્હેલ!</div><div class="e"><span>This year&#x27;s Flower Show has a 30-metre whale!</span></div></div><div class="sub clip" id="sub1" data-start="3.72" data-duration="1.307" data-track-index="21"><div class="g">ને એને વર્લ્ડ રેકોર્ડ</div><div class="e"><span>And it&#x27;s being lined up</span></div></div><div class="sub clip" id="sub2" data-start="5.027" data-duration="1.493" data-track-index="20"><div class="g">માટે મોકલવાની તૈયારી છે.</div><div class="e"><span>for a world record.</span></div></div><div class="sub clip" id="sub3" data-start="6.52" data-duration="2.504" data-track-index="21"><div class="g">સાથે લગભગ સાઠ સ્કલ્પચર:</div><div class="e"><span>Plus about 60 sculptures:</span></div></div><div class="sub clip" id="sub4" data-start="9.024" data-duration="3.376" data-track-index="20"><div class="g">દાંડી કૂચ, પોળ, ચબૂતરો, બાંધણી.</div><div class="e"><span>the Dandi March, pols, a chabutro, bandhani.</span></div></div><div class="sub clip" id="sub5" data-start="12.4" data-duration="2.292" data-track-index="21"><div class="g">પણ ટિકિટ વીસ રૂપિયા મોંઘી:</div><div class="e"><span>But tickets cost ₹20 more:</span></div></div><div class="sub clip" id="sub6" data-start="14.692" data-duration="2.908" data-track-index="20"><div class="g">સોમથી શુક્ર સો, શનિ-રવિ એકસો વીસ.</div><div class="e"><span>₹100 Mon–Fri, ₹120 Sat–Sun.</span></div></div><div class="sub clip" id="sub7" data-start="17.6" data-duration="2.57" data-track-index="21"><div class="g">એકથી અઢાર જાન્યુઆરી, રિવરફ્રન્ટ પર.</div><div class="e"><span>1–18 January at the Riverfront.</span></div></div><div class="sub clip" id="sub8" data-start="20.17" data-duration="1.91" data-track-index="20"><div class="g">ને અટલ બ્રિજ એ જ ટિકિટમાં.</div><div class="e"><span>Atal Bridge comes with the same ticket.</span></div></div><div class="sub clip" id="sub9" data-start="22.08" data-duration="2.56" data-track-index="21"><div class="g">જેની સાથે જશો, એને ટેગ કરો!</div><div class="e"><span>Tag the one you&#x27;re going with!</span></div></div></div>
 <div class="kick"><span class="tag">અમદાવાદ</span>OTLO Trend · Flower Show</div>
 <div class="fw-credit" id="crA" style="left:96px;top:1340px">Photo: Nizil Shah · Wikimedia Commons</div>
+<div class="fw-credit" id="crB" style="left:96px;top:1340px">Photo: Salt March, 1930 · public domain</div>
 <div class="fw-credit" id="crD" style="left:96px;top:1340px">Photo: Pravega · Wikimedia Commons</div>
 </div>
  <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
@@ -287,6 +286,7 @@ const TH = [.40, .58, .71, .84];
 ['#t1', '#t2', '#t3', '#t4'].forEach((c, i) => { const t = s3 + TH[i] * D('s3') - .1;
   tl.fromTo(c, {opacity: 0, y: -160, scale: .5}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: E}, t); sfx('pop', t + .1); });
 tl.to('.fw-fl', {opacity: .35, duration: .5}, s3 + TH[0] * D('s3') - .1);
+tl.fromTo('#crB', {opacity: 0}, {opacity: 1, duration: .3}, s3 + TH[0] * D('s3') + .3); tl.to('#crB', {opacity: 0, duration: .3}, s4 - .7);
 tl.fromTo('#lB2', {opacity: 0}, {opacity: 1, duration: .4}, s3 + TH[1] * D('s3'));
 // ---------- s4 · re-hook: whip right to the entry ticket, the prices flip ----------
 leave(['#hB', '#lB', '#lB2'], s4 - .7, {y: 0});

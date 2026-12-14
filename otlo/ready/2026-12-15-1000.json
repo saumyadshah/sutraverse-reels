@@ -23,14 +23,21 @@
   "lufs": -14.2,
   "true_peak_dbtp": -1.4,
   "duration_s": 27.24,
-  "chars_per_sec": [10.5, 16.4, 9.4, 11.5, 13.8, 10.5],
+  "chars_per_sec": [
+   10.5,
+   16.4,
+   9.4,
+   11.5,
+   13.8,
+   10.5
+  ],
   "chars_per_sec_note": "s2 is 16.4 (fast but clean, cut at a real pause); s3 is 9.4 because of the list commas. Cuts match the take's pauses (silencedetect).",
   "cutcheck": "clean (272 moments)",
-  "frame_review": "every 0.5 s, 3 rounds; fixed: split subtitle, stamp held < 0.8 s, label that reappeared off-frame, headlines entering during camera travel",
+  "frame_review": "every 0.5 s, 3 rounds; fixed: split subtitle, stamp held < 0.8 s, label that reappeared off-frame, headlines entering during camera travel; 4th round: Dandi March photo card added, flower bed was drawing over the cards (z-index fixed)",
   "cover_check": [],
   "proofread": true,
   "previews_checked": true,
-  "caption_chars": 2168
+  "caption_chars": 2258
  },
- "review": "Weakest moments: (1) the four theme cards are OTLO illustrations, not photos (Commons had no licensed Dandi March/pol/chabutro/bandhani match in two tries); labelled 'illustration' on screen and in credits. (2) The Atal Bridge photo is a dark night shot and small on screen; kept because it is the only licensed photo and the chip carries the point. (3) The whale is a drawing (the 2027 sculpture is not built yet), so frame 0 leads with the real 2025 tiger and labels it '2025 show'. Also: lower half of the 60-sculpture zone is a little empty under the cards."
+ "review": "Weakest moments: (1) only the Dandi March card is a real photo (1930 Salt March, public domain); pol, chabutro and bandhani are OTLO drawings (no licensed Commons match; the 'pol' result was a temple carving, rejected); labelled '3 drawn' on screen and in credits. (2) The Atal Bridge photo is a dark night shot and small on screen; kept because it is the only licensed photo and the chip carries the point. (3) The whale is a drawing (the 2027 sculpture is not built yet), so frame 0 leads with the real 2025 tiger and labels it '2025 show'. Also: lower half of the 60-sculpture zone is a little empty under the cards."
 }
