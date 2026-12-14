@@ -1,22 +1,16 @@
-fs1 ok File:Ahmedabad International Flower Show 2025.jpg CC BY-SA 4.0
 fs1 exists
-fs2 COMMONS: no freely licensed match
-fs2 ok File:Sabarmati Riverfront Flower Park Ahmedabad.jpg CC BY-SA 4.0
-atal COMMONS: no freely licensed match
-atal ok File:Sabarmati riverfront and Atal Pedestrian Bridge 11.jpg CC0
-dandi COMMONS: no freely licensed match
-pol COMMONS: no freely licensed match
+fs1 exists
+fs2 exists
+fs2 exists
+atal exists
+atal exists
+river exists
+dandi ok File:Marche sel.jpg Public domain
+dandi exists
+pol ok File:Scuplture of Yakshini at Chaumukhjini Pol, Ahmedabad, Gujarat.jpg CC BY-SA 4.0
+pol exists
 chabutro COMMONS: no freely licensed match
 chabutro COMMONS: no freely licensed match
 bandhani COMMONS: no freely licensed match
-river ok File:Sabarmati Riverfront in evening.jpg CC BY-SA 4.0
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 26.7 s, cuts [4.05, 7.08, 13.35, 18.83, 23.75]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+bandhani COMMONS: no freely licensed match
 ASSETS OK
