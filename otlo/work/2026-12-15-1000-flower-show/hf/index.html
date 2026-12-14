@@ -1,0 +1,334 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+:root{--accent:#FF5C8A;--rose:#FF5C8A;--gold:#FFB020;--leaf:#6CC48A;--paper:#F6ECDA}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.fw-wall{position:absolute;inset:-1200px;background:
+  radial-gradient(38% 13% at 25% 16%,rgba(255,92,138,.10),transparent 70%),radial-gradient(38% 13% at 30% 50%,rgba(108,196,138,.09),transparent 70%),
+  radial-gradient(38% 13% at 75% 50%,rgba(255,176,32,.09),transparent 70%),radial-gradient(38% 15% at 70% 84%,rgba(255,92,138,.10),transparent 70%),
+  radial-gradient(38% 15% at 25% 84%,rgba(255,176,32,.08),transparent 70%)}
+.fw-photo{position:absolute;overflow:hidden;opacity:0}
+.fw-photo img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.fw-shade{position:absolute;opacity:0;pointer-events:none}
+.fw-hl{position:absolute;font:800 150px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.fw-hl em{font-style:normal;color:var(--rose)}
+.fw-hl .ln{display:block;line-height:1.22}
+.fw-hl .wd{line-height:1.05}
+.fw-hl .sm{font-size:92px;color:var(--gold)}
+.fw-lab{position:absolute;font:600 32px 'Fira Sans';letter-spacing:4px;text-transform:uppercase;color:#E6DECF;opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.fw-credit{position:absolute;font:600 30px 'Fira Sans';color:rgba(214,206,190,.92);opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+/* A: whale, ruler, person, stamp */
+svg.fw-whale{position:absolute;overflow:visible}
+svg.fw-whale .o{fill:none;stroke:var(--gold);stroke-width:7;stroke-linejoin:round;stroke-linecap:round;opacity:0}
+svg.fw-whale .f{fill:rgba(255,92,138,.30);stroke:none;opacity:0}
+svg.fw-whale .g{fill:none;stroke:rgba(246,236,218,.55);stroke-width:4;stroke-linecap:round;opacity:0}
+svg.fw-whale .e{fill:var(--paper);opacity:0}
+svg.fw-whale .p{fill:var(--paper);opacity:0}
+svg.fw-rule{position:absolute;overflow:visible}
+svg.fw-rule path{fill:none;stroke:var(--paper);stroke-width:5;opacity:0}
+.fw-num{position:absolute;font:800 140px/1.15 'Baloo Bhai 2';color:var(--gold);opacity:0;white-space:nowrap}
+.fw-numl{position:absolute;font:800 60px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+.fw-man{position:absolute;font:600 34px 'Fira Sans';color:var(--paper);opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.fw-seal{position:absolute;padding:12px 30px 4px;border:7px solid var(--rose);border-radius:14px;color:var(--rose);font:800 66px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;background:rgba(14,13,18,.72)}
+.fw-seal small{display:block;font:600 30px/1.3 'Fira Sans';letter-spacing:4px;color:var(--paper);padding-bottom:8px}
+/* petals (A→B) and the bed of 60 */
+.fw-petal{position:absolute;width:34px;height:22px;border-radius:50% 50% 50% 0;opacity:0}
+.fw-fl{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;opacity:0}
+.fw-fl svg{overflow:visible}
+/* B: theme cards */
+.fw-card{position:absolute;width:450px;height:290px;background:var(--paper);border-radius:22px;opacity:0;box-shadow:0 22px 44px rgba(0,0,0,.6);overflow:hidden}
+.fw-card svg{position:absolute;left:150px;top:18px;width:150px;height:150px}
+.fw-card b{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:800 58px/1.3 'Anek Gujarati';color:#14121A}
+/* C: ticket */
+.fw-tix{position:absolute;width:900px;height:760px;background:var(--paper);border-radius:28px;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.65)}
+.fw-tix:before,.fw-tix:after{content:'';position:absolute;top:150px;width:64px;height:64px;border-radius:50%;background:#0E0D12}
+.fw-tix:before{left:-32px}.fw-tix:after{right:-32px}
+.fw-tix .top{position:absolute;left:0;right:0;top:0;height:130px;border-radius:28px 28px 0 0;background:var(--rose);font:700 36px/130px 'Fira Sans';letter-spacing:6px;color:#14121A;text-align:center}
+.fw-tix .dl{position:absolute;left:60px;right:60px;top:182px;border-top:5px dashed rgba(20,18,26,.3)}
+.fw-row{position:absolute;left:60px;right:60px;height:220px}
+.fw-row .d{position:absolute;left:0;top:10px;font:800 64px/1.3 'Anek Gujarati';color:#14121A;white-space:nowrap}
+.fw-row .old{position:absolute;left:0;top:112px;font:800 76px/1.2 'Anek Gujarati';color:#8A8090;white-space:nowrap}
+.fw-row .x{position:absolute;left:-8px;top:160px;height:8px;width:230px;background:var(--rose);transform-origin:0 50%;border-radius:4px;opacity:0}
+.fw-row .ar{position:absolute;left:270px;top:112px;font:800 76px/1.2 'Anek Gujarati';color:#8A8090;opacity:0}
+.fw-row .new{position:absolute;left:380px;top:88px;font:800 120px/1.15 'Anek Gujarati';color:#14121A;white-space:nowrap;opacity:0}
+.fw-row .new em{font-style:normal;color:var(--rose)}
+/* D: calendar + bridge */
+.fw-pol{position:absolute;background:var(--paper);padding:14px;opacity:0;box-shadow:0 26px 46px rgba(0,0,0,.6)}
+.fw-pol .w{position:relative;width:100%;height:100%;overflow:hidden}
+.fw-pol img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.fw-cal{position:absolute;width:380px;height:330px;background:var(--paper);border-radius:20px;overflow:hidden;opacity:0;box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.fw-cal .m{height:96px;background:var(--gold);color:#14121A;text-align:center;font:800 54px/100px 'Anek Gujarati'}
+.fw-cal .d{text-align:center;font:800 100px/1.3 'Anek Gujarati';color:#14121A;padding-top:16px}
+.fw-cal .y{position:absolute;left:0;right:0;bottom:16px;text-align:center;font:600 32px 'Fira Sans';letter-spacing:5px;color:#6A6470}
+.fw-chip{position:absolute;height:124px;padding:0 44px;border-radius:62px;background:var(--leaf);opacity:0;box-shadow:0 14px 26px rgba(0,0,0,.5);
+  font:800 58px/128px 'Anek Gujarati';color:#14121A;white-space:nowrap}
+/* E: two tickets */
+.fw-mini{position:absolute;width:520px;height:300px;background:var(--paper);border-radius:22px;opacity:0;box-shadow:0 24px 50px rgba(0,0,0,.6)}
+.fw-mini .top{position:absolute;left:0;right:0;top:0;height:86px;border-radius:22px 22px 0 0;font:700 30px/86px 'Fira Sans';letter-spacing:5px;color:#14121A;text-align:center}
+.fw-mini .n{position:absolute;left:0;right:0;top:110px;text-align:center;font:800 110px/1.2 'Anek Gujarati';color:#14121A}
+
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="27.24" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world"><div class="fw-wall"></div>
+ <!-- ===== A · the 2025 tiger, the claim, the whale ===== -->
+ <div class="fw-photo" id="aBg" style="left:-60px;top:-60px;width:1200px;height:2040px"><img src="img/fs1.jpg" style="object-position:58% 50%;filter:brightness(.78) saturate(1.1)"></div>
+ <div class="fw-shade" id="aSh" style="left:-60px;top:-60px;width:1200px;height:2040px;background:linear-gradient(180deg,rgba(14,13,18,.86),rgba(14,13,18,.35) 30%,rgba(14,13,18,0) 44%,rgba(14,13,18,.35) 66%,rgba(14,13,18,.95) 78%)"></div>
+ <div class="fw-photo" id="aCut" style="left:-60px;top:-60px;width:1200px;height:2040px"><img src="img/fs1_cut.png" style="object-position:58% 50%;filter:brightness(.82) saturate(1.1)"></div>
+ <div class="fw-hl" id="hA" style="left:84px;top:330px"><span class="ln sm">ફ્લાવર શો ૨૦૨૭</span><span class="ln"><em>૩૦ મીટર</em>ની વ્હેલ!</span></div>
+ <div class="fw-lab" id="lA" style="left:92px;top:640px;font-size:30px;letter-spacing:3px">2025 show: the flower tiger</div>
+ <svg class="fw-whale" id="whale" style="left:90px;top:760px" width="900" height="360" viewBox="0 0 900 360">
+  <path class="f" d="M150 196 C230 112 430 72 640 86 C790 96 880 140 880 196 C880 248 800 278 640 278 C460 278 270 250 150 214 Z"/>
+  <path class="o" id="wBody" d="M150 205 C230 112 430 72 640 86 C790 96 880 140 880 196 C880 248 800 278 640 278 C460 278 270 250 150 214 Z"/>
+  <path class="o" id="wTail" d="M152 208 C120 190 96 160 64 118 C58 150 46 176 22 196 C52 206 78 228 96 270 C112 240 130 222 152 212"/>
+  <path class="o" id="wFin" d="M580 270 C560 312 520 336 480 340 C506 316 522 296 528 274"/>
+  <path class="g" id="wG1" d="M880 214 C830 226 770 228 720 220 M860 236 C810 248 750 250 700 242 M830 256 C780 266 730 268 680 262"/>
+  <circle class="e" id="wEye" cx="792" cy="168" r="11"/>
+  <path class="o" id="wSpout" d="M700 70 C690 40 676 24 656 14 M700 70 C706 38 720 22 744 12"/>
+ </svg>
+ <svg class="fw-rule" id="rule" style="left:112px;top:1150px" width="860" height="40"><path d="M0 20 L860 20 M0 0 L0 40 M860 0 L860 40 M215 10 L215 30 M430 10 L430 30 M645 10 L645 30"/></svg>
+ <div class="fw-num" id="n30" style="left:300px;top:1186px">0</div>
+ <div class="fw-numl" id="n30l" style="left:520px;top:1240px">મીટર</div>
+ <svg class="fw-whale" id="man" style="left:1000px;top:1100px" width="30" height="56" viewBox="0 0 30 56"><circle class="p" cx="15" cy="7" r="7"/><path class="p" d="M7 16 H23 L21 34 H18 L17 56 H13 L12 34 H9 Z"/></svg>
+ <div class="fw-man" id="lMan" style="left:842px;top:1092px">માણસ →</div>
+ <div class="fw-seal" id="sRec" style="left:380px;top:860px;transform:rotate(-7deg)"><small>RECORD ATTEMPT</small>વર્લ્ડ રેકોર્ડ?</div>
+ <!-- ===== B · the garden bed: 60 flower dots, four bloom into themes ===== -->
+ <div class="fw-hl" id="hB" style="left:84px;top:2220px"><span class="ln"><em id="n60">૬૦</em> સ્કલ્પચર</span></div>
+ <div class="fw-lab" id="lB" style="left:92px;top:2412px">About 60 · Flower Show 2027</div>
+ <!-- 60 flowers injected (f1..f60), 10 × 6 grid -->
+ <div class="fw-card" id="t1" style="left:70px;top:2480px;transform:rotate(-2deg)"><svg width="200" height="200" viewBox="0 0 200 200">
+   <circle cx="104" cy="30" r="20" fill="#14121A"/><path d="M98 54 L84 120 L70 186 M90 92 L120 128 L132 186 M94 70 L64 104 M100 70 L136 92" stroke="#14121A" stroke-width="14" stroke-linecap="round" fill="none"/>
+   <path d="M150 20 L138 190" stroke="#C7362B" stroke-width="8" stroke-linecap="round"/></svg><b>દાંડી કૂચ</b></div>
+ <div class="fw-card" id="t2" style="left:560px;top:2480px;transform:rotate(2deg)"><svg width="200" height="200" viewBox="0 0 200 200">
+   <path d="M20 190 V70 L100 22 L180 70 V190 Z" fill="none" stroke="#14121A" stroke-width="10" stroke-linejoin="round"/>
+   <path d="M68 190 V122 Q100 82 132 122 V190" fill="#C7362B"/><path d="M34 70 H166 M44 96 H156" stroke="#14121A" stroke-width="7"/>
+   <path d="M40 100 V112 M60 100 V112 M140 100 V112 M160 100 V112" stroke="#14121A" stroke-width="6"/></svg><b>પોળ</b></div>
+ <div class="fw-card" id="t3" style="left:70px;top:2800px;transform:rotate(1.5deg)"><svg width="200" height="200" viewBox="0 0 200 200">
+   <path d="M88 190 V96 H112 V190 M70 190 H130" stroke="#14121A" stroke-width="10" fill="none" stroke-linejoin="round"/>
+   <path d="M50 96 H150 L136 70 H64 Z" fill="#C7362B"/><path d="M60 70 Q100 18 140 70" fill="none" stroke="#14121A" stroke-width="9"/><circle cx="100" cy="22" r="8" fill="#14121A"/>
+   <path d="M24 44 q10 -10 20 0 q10 -10 20 0 M150 40 q8 -8 16 0 q8 -8 16 0" stroke="#14121A" stroke-width="5" fill="none"/></svg><b>ચબૂતરો</b></div>
+ <div class="fw-card" id="t4" style="left:560px;top:2800px;transform:rotate(-1.5deg)"><svg width="200" height="200" viewBox="0 0 200 200" id="bandh">
+   <rect x="10" y="10" width="180" height="180" rx="14" fill="#C7362B"/></svg><b>બાંધણી</b></div>
+ <div class="fw-lab" id="lB2" style="left:92px;top:3130px;font-size:30px;letter-spacing:3px">Themes announced · illustration</div>
+ <!-- ===== C · the entry ticket: ₹20 more ===== -->
+ <div class="fw-hl" id="hC" style="left:1164px;top:2230px;font-size:136px"><span class="ln">ટિકિટ <em>₹૨૦</em> મોંઘી</span></div>
+ <div class="fw-tix" id="tix" style="left:1170px;top:2470px;transform:rotate(-1.5deg)"><div class="top">FLOWER SHOW 2027 · ENTRY</div><div class="dl"></div>
+  <div class="fw-row" id="r1" style="top:220px"><div class="d">સોમ–શુક્ર</div><div class="old">₹૮૦</div><div class="x"></div><div class="ar">→</div><div class="new"><em>₹૧૦૦</em></div></div>
+  <div class="fw-row" id="r2" style="top:470px"><div class="d">શનિ–રવિ</div><div class="old">₹૧૦૦</div><div class="x" style="width:290px"></div><div class="ar" style="left:320px">→</div><div class="new" style="left:430px"><em>₹૧૨૦</em></div></div>
+ </div>
+ <div class="fw-seal" id="s20" style="left:1250px;top:3165px;transform:rotate(-8deg);font-size:84px">+₹૨૦</div>
+ <div class="fw-lab" id="lC" style="left:1180px;top:2405px;font-size:30px;letter-spacing:3px">2026: ₹80 / ₹100 · 12+ years</div>
+ <!-- ===== D · the Riverfront: dates + Atal Bridge on the same ticket ===== -->
+ <div class="fw-hl" id="hD" style="left:1164px;top:4160px;font-size:120px"><span class="ln">રિવરફ્રન્ટ પર</span></div>
+ <div class="fw-cal" id="cal" style="left:1170px;top:4370px;transform:rotate(-3deg)"><div class="m">જાન્યુઆરી</div><div class="d">૧–૧૮</div><div class="y">2027</div></div>
+ <div class="fw-pol" id="pAt" style="left:1640px;top:4380px;width:460px;height:620px;transform:rotate(3deg)"><div class="w"><img src="img/atal.jpg" style="object-position:62% 40%"></div></div>
+ <div class="fw-chip" id="chA" style="left:1150px;top:4760px">+ અટલ બ્રિજ</div>
+ <div class="fw-lab" id="lD" style="left:1180px;top:5090px;font-size:30px;letter-spacing:3px">Atal Bridge entry · same ticket</div>
+ <!-- ===== E · tag the one you're going with ===== -->
+ <div class="fw-hl" id="hE" style="left:84px;top:4160px;font-size:126px"><span class="ln">કોની સાથે</span><span class="ln"><em>જશો?</em></span></div>
+ <div class="fw-mini" id="m1" style="left:90px;top:4520px;transform:rotate(-6deg)"><div class="top" style="background:var(--rose)">FLOWER SHOW</div><div class="n">તમે</div></div>
+ <div class="fw-mini" id="m2" style="left:480px;top:4660px;transform:rotate(5deg)"><div class="top" style="background:var(--gold)">FLOWER SHOW</div><div class="n">@ ?</div></div>
+ <div class="fw-seal" id="sE" style="left:330px;top:5020px;transform:rotate(-6deg)">ટેગ કરો</div>
+</div>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="3.72" data-track-index="20"><div class="g">આ વખતે ફ્લાવર શોમાં ત્રીસ મીટરની વ્હેલ!</div><div class="e"><span>This year&#x27;s Flower Show has a 30-metre whale!</span></div></div><div class="sub clip" id="sub1" data-start="3.72" data-duration="1.307" data-track-index="21"><div class="g">ને એને વર્લ્ડ રેકોર્ડ</div><div class="e"><span>And it&#x27;s being lined up</span></div></div><div class="sub clip" id="sub2" data-start="5.027" data-duration="1.493" data-track-index="20"><div class="g">માટે મોકલવાની તૈયારી છે.</div><div class="e"><span>for a world record.</span></div></div><div class="sub clip" id="sub3" data-start="6.52" data-duration="2.504" data-track-index="21"><div class="g">સાથે લગભગ સાઠ સ્કલ્પચર:</div><div class="e"><span>Plus about 60 sculptures:</span></div></div><div class="sub clip" id="sub4" data-start="9.024" data-duration="3.376" data-track-index="20"><div class="g">દાંડી કૂચ, પોળ, ચબૂતરો, બાંધણી.</div><div class="e"><span>the Dandi March, pols, a chabutro, bandhani.</span></div></div><div class="sub clip" id="sub5" data-start="12.4" data-duration="2.292" data-track-index="21"><div class="g">પણ ટિકિટ વીસ રૂપિયા મોંઘી:</div><div class="e"><span>But tickets cost ₹20 more:</span></div></div><div class="sub clip" id="sub6" data-start="14.692" data-duration="2.908" data-track-index="20"><div class="g">સોમથી શુક્ર સો, શનિ-રવિ એકસો વીસ.</div><div class="e"><span>₹100 Mon–Fri, ₹120 Sat–Sun.</span></div></div><div class="sub clip" id="sub7" data-start="17.6" data-duration="2.57" data-track-index="21"><div class="g">એકથી અઢાર જાન્યુઆરી, રિવરફ્રન્ટ પર.</div><div class="e"><span>1–18 January at the Riverfront.</span></div></div><div class="sub clip" id="sub8" data-start="20.17" data-duration="1.91" data-track-index="20"><div class="g">ને અટલ બ્રિજ એ જ ટિકિટમાં.</div><div class="e"><span>Atal Bridge comes with the same ticket.</span></div></div><div class="sub clip" id="sub9" data-start="22.08" data-duration="2.56" data-track-index="21"><div class="g">જેની સાથે જશો, એને ટેગ કરો!</div><div class="e"><span>Tag the one you&#x27;re going with!</span></div></div></div>
+<div class="kick"><span class="tag">અમદાવાદ</span>OTLO Trend · Flower Show</div>
+<div class="fw-credit" id="crA" style="left:96px;top:1340px">Photo: Nizil Shah · Wikimedia Commons</div>
+<div class="fw-credit" id="crD" style="left:96px;top:1340px">Photo: Pravega · Wikimedia Commons</div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- the film
+
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+const NS = 'http://www.w3.org/2000/svg';
+// ---------- build-time geometry ----------
+const FC = ['#FF5C8A', '#FFB020', '#F6ECDA', '#C7362B', '#6CC48A', '#E8A317'];
+const flower = c => `<svg width="56" height="56" viewBox="-28 -28 56 56">${[0, 72, 144, 216, 288].map(a => `<ellipse rx="9" ry="15" cx="0" cy="-12" fill="${c}" transform="rotate(${a})"/>`).join('')}<circle r="7" fill="#14121A"/><circle r="4" fill="${c === '#FFB020' ? '#C7362B' : '#FFB020'}"/></svg>`;
+(() => { const w = document.getElementById('world');
+  for (let r = 0; r < 6; r++) for (let c = 0; c < 10; c++) { const i = r * 10 + c, f = document.createElement('div'); f.className = 'fw-fl'; f.id = 'f' + (i + 1);
+    f.style.left = (125 + c * 92 + (r % 2) * 20) + 'px'; f.style.top = (2500 + r * 52) + 'px'; f.innerHTML = flower(FC[(i * 7) % 6]); w.appendChild(f); }
+  // falling petals between A and B
+  for (let i = 0; i < 14; i++) { const p = document.createElement('div'); p.className = 'fw-petal'; p.id = 'pt' + i;
+    p.style.left = (80 + (i * 137) % 900) + 'px'; p.style.top = (1500 + (i * 61) % 300) + 'px'; p.style.background = FC[i % 5]; w.appendChild(p); }
+  // bandhani dots
+  const b = document.getElementById('bandh');
+  for (let y = 0; y < 6; y++) for (let x = 0; x < 6; x++) { const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', 32 + x * 27); c.setAttribute('cy', 32 + y * 27);
+    c.setAttribute('r', (x + y) % 3 === 0 ? 7 : 5); c.setAttribute('fill', (x + y) % 2 ? '#FFB020' : '#F6ECDA'); b.appendChild(c); } })();
+
+// ---------- s1 · frame 0: the real flower tiger is already walking, the claim is already there ----------
+tl.set(['#aBg', '#aSh', '#aCut'], {opacity: 1}, 0);
+tl.fromTo('#aBg', {scale: 1.0, x: 0}, {scale: 1.06, x: -20, duration: s2, ease: 'none'}, 0);
+tl.fromTo('#aCut', {scale: 1.0, x: 0}, {scale: 1.12, x: -70, duration: s2, ease: 'none'}, 0);   // depth: the tiger moves faster than the garden
+tl.set('#hA', {opacity: 1}, 0);
+tl.fromTo('#hA .ln', {y: 14, opacity: .85}, {y: 0, opacity: 1, duration: .6, stagger: .08, ease: E}, 0);
+kicker(.5);
+tl.fromTo('#lA', {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: .5, ease: E}, .8);
+tl.fromTo('#crA', {opacity: 0}, {opacity: 1, duration: .4}, 1.0);
+look(.1, 540, 960, 1.04, 1.4, 'sine.inOut');
+look(1.6, 540, 1000, 1.0, 1.2, 'sine.inOut');
+// "30-metre whale": the tiger steps back into the dark, the whale draws itself across the middle band with a ruler
+const wAt = s1 + .48 * D('s1');
+tl.to('#aCut', {opacity: 0, duration: .5, ease: I}, wAt - .3);
+tl.to('#aBg img', {filter: 'brightness(.32) saturate(.8)', duration: .6}, wAt - .3);
+tl.to('#lA', {opacity: 0, duration: .3}, wAt - .3);
+['#wBody', '#wTail', '#wFin'].forEach((p, i) => draw(p, wAt + i * .15, 1.0, 'power2.inOut'));
+draw('#wSpout', wAt + .9, .5); sfx('whoosh', wAt);
+tl.fromTo('#whale .f', {opacity: 0}, {opacity: 1, duration: .6}, wAt + .8);
+tl.fromTo('#wG1', {opacity: 0}, {opacity: 1, duration: .5}, wAt + 1.0);
+tl.fromTo('#wEye', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: E}, wAt + 1.0);
+tl.to('#whale', {y: -10, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: 3}, wAt + 1.1);
+tl.set('#rule path', {opacity: 1}, wAt + .3); draw('#rule path', wAt + .3, .9, 'power2.inOut');
+enter(['#n30', '#n30l'], wAt + .5, {y: 24}); count('#n30', wAt + .5, 30, 1.0); sfx('grain', wAt + .5);
+tl.to('#crA', {opacity: 0, duration: .3}, wAt + .2);
+// ---------- s2 · a tiny person for scale, then the record stamp ----------
+tl.fromTo('#man .p', {opacity: 0}, {opacity: 1, duration: .4}, s2 + .1);
+tl.fromTo('#lMan', {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: .4, ease: E}, s2 + .25); sfx('pop', s2 + .2);
+look(s2 + .1, 540, 975, 1.03, 1.4, 'sine.inOut');
+stamp('#sRec', s2 + .45 * D('s2'), -7);
+// ---------- s3 · petals fall down the garden path to a bed of 60; four bloom into the themes ----------
+leave(['#hA', '#sRec', '#n30', '#n30l', '#lMan'], s3 - .75, {y: 0});
+tl.to(['#whale', '#man', '#rule'], {opacity: 0, duration: .4}, s3 - .7);
+tl.to(['#aBg', '#aSh'], {opacity: 0, duration: .5}, s3 - .3);
+for (let i = 0; i < 14; i++) { const t = s3 - .55 + (i % 7) * .05;
+  tl.fromTo('#pt' + i, {opacity: 0, y: -500, rotation: i * 40}, {opacity: .95, y: 300 + (i % 4) * 90, rotation: i * 40 + 220, duration: 1.3, ease: 'sine.in'}, t);
+  tl.to('#pt' + i, {opacity: 0, duration: .3}, t + 1.2); }
+travel(s3 - .5, 540, 2880, 1, 1.1); sfx('paper', s3 - .2);
+tl.set('#hB', {opacity: 1}, s3 + .1); tl.fromTo('#hB .ln', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, ease: E}, s3 + .1);
+tl.fromTo('#n60', {innerText: 0}, {innerText: 60, duration: 1.0, ease: 'power2.out', snap: {innerText: 1},
+  modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v))}}, s3 + .15);
+tl.fromTo('#lB', {opacity: 0}, {opacity: 1, duration: .4}, s3 + .6);
+for (let i = 1; i <= 60; i++) { const t = s3 + .1 + ((i - 1) % 10) * .045 + Math.floor((i - 1) / 10) * .07;
+  tl.fromTo('#f' + i, {opacity: 0, scale: 0, rotation: -60}, {opacity: 1, scale: 1, rotation: 0, duration: .4, ease: 'back.out(2)'}, t); }
+sfx('grain', s3 + .15);
+const TH = [.40, .58, .71, .84];
+['#t1', '#t2', '#t3', '#t4'].forEach((c, i) => { const t = s3 + TH[i] * D('s3') - .1;
+  tl.fromTo(c, {opacity: 0, y: -160, scale: .5}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: E}, t); sfx('pop', t + .1); });
+tl.to('.fw-fl', {opacity: .35, duration: .5}, s3 + TH[0] * D('s3') - .1);
+tl.fromTo('#lB2', {opacity: 0}, {opacity: 1, duration: .4}, s3 + TH[1] * D('s3'));
+// ---------- s4 · re-hook: whip right to the entry ticket, the prices flip ----------
+leave(['#hB', '#lB', '#lB2'], s4 - .7, {y: 0});
+tl.to(['.fw-fl', '.fw-card'], {opacity: 0, duration: .35}, s4 - .7);
+travel(s4 - .3, 1620, 2880, 1, .8); leak(s4 - .3, .35, 1.0);
+words('#hC', s4 + .35, .1);
+tl.fromTo('#tix', {opacity: 0, y: 140, rotation: -8}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: E}, s4 + .5); sfx('paper', s4 + .55);
+const pA = s4 + .47 * D('s4'), pB = s4 + .74 * D('s4');
+[['#r1', pA], ['#r2', pB]].forEach(([r, t]) => {
+  tl.fromTo(r + ' .x', {opacity: 1, scaleX: 0}, {scaleX: 1, duration: .3, ease: 'power3.out'}, t);
+  tl.fromTo(r + ' .ar', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .3, ease: E}, t + .15);
+  tl.fromTo(r + ' .new', {opacity: 0, y: 30, scale: .8}, {opacity: 1, y: 0, scale: 1, duration: .45, ease: E}, t + .25); sfx('pop', t + .3); });
+stamp('#s20', s4 + 1.15, -8);
+tl.fromTo('#lC', {opacity: 0}, {opacity: 1, duration: .4}, s4 + .9);
+// ---------- s5 · down to the Riverfront: January 1–18, Atal Bridge joins the ticket ----------
+leave(['#hC', '#lC', '#s20'], s5 - .5, {y: 0}); tl.to('#tix', {opacity: 0, y: 200, duration: .45, ease: I}, s5 - .5);
+travel(s5 - .3, 1620, 4800, 1, .95);
+words('#hD', s5 + .45, .1);
+tl.fromTo('#cal', {opacity: 0, y: 100, rotation: -12}, {opacity: 1, y: 0, rotation: -3, duration: .55, ease: E}, s5 + .7); sfx('paper', s5 + .75);
+tl.fromTo('#pAt', {opacity: 0, x: 120, rotation: 12}, {opacity: 1, x: 0, rotation: 3, duration: .6, ease: E}, s5 + .85); sfx('paper', s5 + .9);
+tl.fromTo('#pAt img', {scale: 1.16}, {scale: 1.0, duration: 4.0, ease: 'sine.out'}, s5 + .85);
+tl.fromTo('#crD', {opacity: 0}, {opacity: 1, duration: .4}, s5 + 1.1); tl.to('#crD', {opacity: 0, duration: .3}, s5 + .52 * D('s5'));
+const abAt = s5 + .58 * D('s5');
+tl.fromTo('#chA', {opacity: 0, y: 60, scale: .85}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.6)'}, abAt); sfx('chime', abAt + .05);
+tl.fromTo('#lD', {opacity: 0}, {opacity: 1, duration: .4}, abAt + .4);
+look(abAt - .2, 1620, 4840, 1.0, 1.0, 'sine.inOut');
+// ---------- s6 · two tickets: tag the one you're going with ----------
+leave(['#hD', '#lD', '#chA', '#cal'], s6 - .55, {y: 0}); tl.to('#pAt', {opacity: 0, duration: .4}, s6 - .55);
+travel(s6 - .2, 540, 4800, 1, .8);
+words('#hE', s6 + .45, .1);
+tl.fromTo('#m1', {opacity: 0, x: -120, rotation: -16}, {opacity: 1, x: 0, rotation: -6, duration: .55, ease: E}, s6 + .6); sfx('paper', s6 + .65);
+tl.fromTo('#m2', {opacity: 0, x: 120, rotation: 15}, {opacity: 1, x: 0, rotation: 5, duration: .55, ease: E}, s6 + .8); sfx('paper', s6 + .85);
+stamp('#sE', s6 + 1.4, -6);
+tl.to(['#hE', '#m1', '#m2', '#sE'], {opacity: 0, duration: .3}, window.END_AT - .05);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>

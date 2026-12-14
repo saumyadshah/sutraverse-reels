@@ -1,0 +1,128 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 27.24,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 3.72,
+   "gu": "આ વખતે ફ્લાવર શોમાં ત્રીસ મીટરની વ્હેલ!",
+   "en": [
+    "This year's Flower Show has a 30-metre whale!"
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 3.72,
+   "e": 6.52,
+   "gu": "ને એને વર્લ્ડ રેકોર્ડ માટે મોકલવાની તૈયારી છે.",
+   "en": [
+    "And it's being lined up",
+    "for a world record."
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 6.52,
+   "e": 12.4,
+   "gu": "સાથે લગભગ સાઠ સ્કલ્પચર: દાંડી કૂચ, પોળ, ચબૂતરો, બાંધણી.",
+   "en": [
+    "Plus about 60 sculptures:",
+    "the Dandi March, pols, a chabutro, bandhani."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 12.4,
+   "e": 17.6,
+   "gu": "પણ ટિકિટ વીસ રૂપિયા મોંઘી: સોમથી શુક્ર સો, શનિ-રવિ એકસો વીસ.",
+   "en": [
+    "But tickets cost ₹20 more:",
+    "₹100 Mon–Fri, ₹120 Sat–Sun."
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 17.6,
+   "e": 22.08,
+   "gu": "એકથી અઢાર જાન્યુઆરી, રિવરફ્રન્ટ પર. ને અટલ બ્રિજ એ જ ટિકિટમાં.",
+   "en": [
+    "1–18 January at the Riverfront.",
+    "Atal Bridge comes with the same ticket."
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 22.08,
+   "e": 24.64,
+   "gu": "જેની સાથે જશો, એને ટેગ કરો!",
+   "en": [
+    "Tag the one you're going with!"
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.5,
+  16.4,
+  9.4,
+  11.5,
+  13.8,
+  10.5
+ ]
+}
