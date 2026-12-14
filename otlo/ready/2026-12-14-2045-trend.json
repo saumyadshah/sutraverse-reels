@@ -7,7 +7,10 @@
  "series": "OTLO Trend (Gujarat / travel news)",
  "needs_approval": true,
  "approval_note": "Topic approved by Saumya in chat 14 Dec ~16:15 IST ('Approve P1214P-1 use the best hook as per you'): hook A used. Posting waits for her 'Post it' (trend Reel rule).",
- "hooks": {"picked": "A: ૨૮૭ ફ્લાઇટ રદ (number)", "other": "B: આજે અમદાવાદથી ઉડવાના હતા? (you/place)"},
+ "hooks": {
+  "picked": "A: ૨૮૭ ફ્લાઇટ રદ (number)",
+  "other": "B: આજે અમદાવાદથી ઉડવાના હતા? (you/place)"
+ },
  "concept": "Departures-hall world: ૨૮૭ sits between the sky and a real IndiGo jet (cut-out depth) with a red 'ફ્લાઇટ રદ' stamp at t=0.25; a cloud cracks and booking/check-in kiosks flip to બંધ; 51 dots count to 51,000+; Ahmedabad's departures board flips Delhi/Mumbai/Ayodhya/Varanasi to રદ over a real SVPI photo, '૨૨'; two December calendars (2025, 2026) both stamped; ministry note (6 am, refunds); 1 stuck / 2 spared boarding passes + share line.",
  "facts_verified_14_dec": [
   "287 cancelled of 2,253, 51,264 affected, 31,134 rebooked, 3,497 refunds, systems back ~6 am, refunds 'as quickly as possible': Ministry update via Upstox 15:51 + NationPress 15:36 + ANI/DD News headlines",
@@ -25,7 +28,14 @@
   "sound_design": "25 cues: whoosh travels, stamps, pops on board flips, chimes on ministry ticks, sting",
   "hyperframes_check_errors": 0,
   "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; burned in)",
-  "chars_per_sec": [13.7, 12.0, 11.6, 14.9, 13.3, 13.3],
+  "chars_per_sec": [
+   13.7,
+   12.0,
+   11.6,
+   14.9,
+   13.3,
+   13.3
+  ],
   "duration_s": 36.26,
   "lufs": -14.2,
   "cover_check": [],
@@ -42,5 +52,6 @@
    "No IndiGo/Microsoft logos used (names only); no tags."
   ]
  },
- "review": "Strong hook: real plane, big Gujarati number and a red stamp inside the first half second, with a depth layer. The middle zones are clean but simple (cloud + kiosks is the weakest visual). The Ahmedabad board is the most shareable frame. Facts are attributed to the ministry; no refund advice beyond the ministry's own 'check flight status'."
+ "review": "Strong hook: real plane, big Gujarati number and a red stamp inside the first half second, with a depth layer. The middle zones are clean but simple (cloud + kiosks is the weakest visual). The Ahmedabad board is the most shareable frame. Facts are attributed to the ministry; no refund advice beyond the ministry's own 'check flight status'.",
+ "approved": "Saumya in chat, 14 Dec 2026 20:08 IST: 'Post it now' (posted ahead of the 20:30 window at her request)"
 }
