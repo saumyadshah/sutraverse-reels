@@ -7,6 +7,8 @@
  "series": "OTLO Trend (city) · plan 2026-12-14 Reserve A",
  "plan": "otlo/plans/2026-12-14.md #1 (Chamunda underpass) failed its condition: no second source by the Sun 13 21:15 PREP (only DeshGujarat 12 Dec; Gujarat Samachar/Akila/GSTV report a different closure, Makarba underpass 21-A). Swap rule applied: Reserve A.",
  "needs_approval": true,
+ "posted_manually": "Saumya confirmed on 14 Dec 2026 that she posted it by hand; permalink not yet recorded. Do not publish again.",
+ "hold": "already posted by hand",
  "approved": "Saumya, 14 Dec 2026: replied 'Post it' in the catch-up session",
  "approval_note": "This run did not self-approve; Saumya's 'Post it' (or 'Approve') in an Otlo chat adds `approved`.",
  "tags": [
