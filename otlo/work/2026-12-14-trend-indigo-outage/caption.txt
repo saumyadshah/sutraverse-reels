@@ -1,0 +1,40 @@
+✈️ એક માઇક્રોસોફ્ટ ખામી, ને ઇન્ડિગોની ૨૮૭ ફ્લાઇટ રદ: અમદાવાદમાં ૨૨
+A cloud outage far away grounded flights in Gujarat.
+On Monday, 14 December, IndiGo cancelled 287 of 2,253 flights (about 12%) after a global Microsoft Azure outage hit its booking and check-in systems. More than 51,000 passengers were affected. 🛫
+
+☁️ What Went Wrong
+Microsoft says an Azure Storage problem began around 17:30 UTC on 13 December (about 11 pm IST, Sunday). IndiGo's systems were back around 6 am, per the Civil Aviation Ministry.
+
+🛬 Gujarat's Share
+22 flights were cancelled at Ahmedabad alone, incl. Delhi, Mumbai, Ayodhya and Varanasi. Rajkot–Mumbai and Vadodara–Delhi flights were on the list too.
+
+🔁 Déjà Vu
+A year ago, in early December 2025, IndiGo cancelled thousands of flights when new pilot duty-time rules left it short of crew.
+
+📌 What the Ministry Says
+31,134 passengers were rebooked and 3,497 chose refunds. The ministry says refunds will be processed "as quickly as possible" and asks flyers to check their flight status before leaving for the airport.
+
+✨ One glitch. 287 flights. Same month, again.
+
+💬 Your Turn!
+Stuck or spared? Comment 1 (stuck) or 2 (spared), and send this to whoever flies IndiGo this week.
+Tell us in the comments! 👇
+━━━━━━━━━━━━━━
+📚 Sources & References:
+* Ministry of Civil Aviation update, via Upstox News, 14 Dec 2026
+* ANI, 14 Dec 2026 (ministry statement)
+* NationPress, 14 Dec 2026 (287 flights, 51,000+ passengers)
+* DeshGujarat, 14 Dec 2026 (Gujarat cancellation list)
+* Gujarat Samachar English, 14 Dec 2026 (22 at Ahmedabad)
+* Wikipedia: 2025 IndiGo scheduling crisis; AIR News, 5 Dec 2025
+
+🖼️ Image & Design Credits:
+* IndiGo A320neo VT-IJB: Timothy A. Gonsalves, CC BY-SA 4.0, Wikimedia Commons
+* SVPI Airport, Ahmedabad: Rupturestriker, CC BY 4.0, Wikimedia Commons
+* Brand names used solely for identification.
+🎨 Original research, creative direction, design & score: OTLO
+Not sponsored.
+━━━━━━━━━━━━━━
+[IndiGo flights cancelled, IndiGo cancellation today, Microsoft Azure outage, IndiGo Azure outage, Ahmedabad airport flights cancelled, IndiGo refund, ઇન્ડિગો ફ્લાઇટ રદ, અમદાવાદ એરપોર્ટ]
+
+#IndiGo #AhmedabadAirport #અમદાવાદ #Gujarat #Otlo

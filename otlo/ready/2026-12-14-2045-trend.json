@@ -1,0 +1,46 @@
+{
+ "dir": "otlo/work/2026-12-14-trend-indigo-outage",
+ "time": "2026-12-14T20:45+05:30",
+ "caption_file": "otlo/work/2026-12-14-trend-indigo-outage/caption.txt",
+ "proposal_id": "P1214P-1",
+ "title": "One Microsoft glitch, 287 IndiGo flights cancelled; 22 at Ahmedabad (STUDIO v6)",
+ "series": "OTLO Trend (Gujarat / travel news)",
+ "needs_approval": true,
+ "approval_note": "Topic approved by Saumya in chat 14 Dec ~16:15 IST ('Approve P1214P-1 use the best hook as per you'): hook A used. Posting waits for her 'Post it' (trend Reel rule).",
+ "hooks": {"picked": "A: ૨૮૭ ફ્લાઇટ રદ (number)", "other": "B: આજે અમદાવાદથી ઉડવાના હતા? (you/place)"},
+ "concept": "Departures-hall world: ૨૮૭ sits between the sky and a real IndiGo jet (cut-out depth) with a red 'ફ્લાઇટ રદ' stamp at t=0.25; a cloud cracks and booking/check-in kiosks flip to બંધ; 51 dots count to 51,000+; Ahmedabad's departures board flips Delhi/Mumbai/Ayodhya/Varanasi to રદ over a real SVPI photo, '૨૨'; two December calendars (2025, 2026) both stamped; ministry note (6 am, refunds); 1 stuck / 2 spared boarding passes + share line.",
+ "facts_verified_14_dec": [
+  "287 cancelled of 2,253, 51,264 affected, 31,134 rebooked, 3,497 refunds, systems back ~6 am, refunds 'as quickly as possible': Ministry update via Upstox 15:51 + NationPress 15:36 + ANI/DD News headlines",
+  "Azure Storage issue from ~17:30 UTC 13 Dec: Microsoft via Upstox + thecyberexpress/ANI headlines",
+  "22 cancelled at Ahmedabad: DeshGujarat 07:50 (table) + Gujarat Samachar English 14 Dec",
+  "Routes Delhi 6E 2288, Mumbai 6E 803, Ayodhya 6E 6691, Varanasi 6E 6805: DeshGujarat list (IndiGo cancellation list); Ahmedabad route confirmed also by NationPress",
+  "Dec 2025 IndiGo crisis (thousands cancelled, crew duty-time rules): Wikipedia + AIR News 5 Dec 2025"
+ ],
+ "quality_bar": {
+  "topic_test": "6/6: pillar 2, peg today, named (IndiGo, Microsoft, Ahmedabad), number (287, 22, 51,000), real visuals (Commons jet + SVPI), action (comment 1/2 + share)",
+  "frame0": "real IndiGo jet already moving with parallax, ૨૮૭ on screen at t=0, 'ફ્લાઇટ રદ' stamp lands at 0.25 s",
+  "studio": "v6 HyperFrames shell, one world 2160x5760, 6 zones on a camera path, presenter Sadaltager single take",
+  "art_direction": "departures hall: board amber + cancel red on ink; differs from the bullet-station blueprint",
+  "depth_shot": "plane cut-out (rembg) in front of ૨૮૭",
+  "sound_design": "25 cues: whoosh travels, stamps, pops on board flips, chimes on ministry ticks, sting",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; burned in)",
+  "chars_per_sec": [13.7, 12.0, 11.6, 14.9, 13.3, 13.3],
+  "duration_s": 36.26,
+  "lufs": -14.2,
+  "cover_check": [],
+  "caption_chars": 2178,
+  "hashtags": 5,
+  "frame_review": "2 builds reviewed at 2 fps: fixed Varanasi row never flipping (wrong as a fact), blank gaps before the Ahmedabad board and December zone, ministry note sitting in the top third (moved to the middle band, larger type)",
+  "proofread": true,
+  "previews_checked": true,
+  "not_perfect": [
+   "36.3 s, above the 25–35 s target (voice take 33.7 s + 2.6 s ident).",
+   "Line s4 reads at 14.9 chars/s, slightly over the 11–14 band.",
+   "About 0.7 s of travel between zones with no text at the s3→s4 turn.",
+   "cutcheck.py only runs on the old reel.html pipeline (needs window.render); the v6 hyperframes check (text clipped/overflow) passed with 0 errors instead.",
+   "No IndiGo/Microsoft logos used (names only); no tags."
+  ]
+ },
+ "review": "Strong hook: real plane, big Gujarati number and a red stamp inside the first half second, with a depth layer. The middle zones are clean but simple (cloud + kiosks is the weakest visual). The Ahmedabad board is the most shareable frame. Facts are attributed to the ministry; no refund advice beyond the ministry's own 'check flight status'."
+}
