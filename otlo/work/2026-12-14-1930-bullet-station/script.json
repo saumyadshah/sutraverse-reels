@@ -17,25 +17,25 @@
  "lines": [
   {
    "id": "s1",
-   "gu": "અમદાવાદનું બુલેટ ટ્રેન સ્ટેશન: આગળ સેંકડો પતંગ, ને છતમાં સીદી સૈયદની જાળી!",
+   "gu": "અમદાવાદનું બુલેટ ટ્રેન સ્ટેશન: આગળ સેંકડો પતંગ, છતમાં સીદી સૈયદની જાળી!",
    "en": [
     "Ahmedabad's bullet-train station: hundreds of kites in front,",
-    "and Sidi Saiyyed's jaali in the roof!"
+    "Sidi Saiyyed's jaali in the roof!"
    ]
   },
   {
    "id": "s2",
-   "gu": "કાલુપુર સ્ટેશનના પ્લેટફોર્મ દસ, અગિયાર ને બારની ઉપર, તેત્રીસ મીટર ઊંચે.",
+   "gu": "કાલુપુરના પ્લેટફોર્મ દસ, અગિયાર, બારની ઉપર, તેત્રીસ મીટર ઊંચે.",
    "en": [
-    "Above platforms 10, 11 and 12 of Kalupur station,",
+    "Above Kalupur's platforms 10, 11 and 12,",
     "33 metres up."
    ]
   },
   {
    "id": "s3",
-   "gu": "અંદરની છતમાં પણ પતંગની ભાત. ને નીચે જ મેટ્રો, રેલવે ને બસ.",
+   "gu": "અંદર છતમાં પણ પતંગ. ને નીચે જ મેટ્રો, રેલવે, બસ.",
    "en": [
-    "Kite patterns on the ceiling inside too.",
+    "Kites on the ceiling inside too.",
     "And the metro, railway and buses right below."
    ]
   },
@@ -49,35 +49,23 @@
   },
   {
    "id": "s5",
-   "gu": "આવતા મે મહિનાથી સુરત-બીલીમોરાના પચાસ કિલોમીટર પર ટ્રાયલ. ઓગસ્ટમાં સેવા શરૂ કરવાનું લક્ષ્ય.",
+   "gu": "આવતા મેથી સુરત-બીલીમોરાના પચાસ કિલોમીટર પર ટ્રાયલ. ઓગસ્ટમાં સેવાનું લક્ષ્ય.",
    "en": [
     "Trials on the 50 km Surat–Bilimora stretch from next May.",
-    "The target: services from August."
+    "Services targeted for August."
    ]
   },
   {
    "id": "s6",
-   "gu": "પહેલી સવારી કોની સાથે કરશો? એને આ મોકલો!",
+   "gu": "પહેલી સવારી કોની સાથે? એને આ મોકલો!",
    "en": [
-    "Who will you take your first ride with?",
+    "Who's your first ride with?",
     "Send them this!"
    ],
-   "tail": 2.6
+   "tail": 2.4
   }
  ],
  "images": [
-  {
-   "id": "station",
-   "source": "og",
-   "url": "https://deshgujarat.com/2026/12/09/ahmedabad-bullet-train-station-takes-shape-drone-video-shows-progress/",
-   "credit": "Photo: NHSRCL via DeshGujarat"
-  },
-  {
-   "id": "station2",
-   "source": "og",
-   "url": "https://swarajyamag.com/infrastructure/ahmedabads-bullet-train-station-nears-completion-showcases-blend-of-modernity-and-tradition",
-   "credit": "Photo: NHSRCL via Swarajya"
-  },
   {
    "id": "jali",
    "source": "commons",
@@ -88,18 +76,6 @@
    "id": "jali",
    "source": "commons",
    "query": "Sidi Saiyyed ni Jali Ahmedabad",
-   "min_width": 900
-  },
-  {
-   "id": "kites",
-   "source": "commons",
-   "query": "Uttarayan kites Ahmedabad",
-   "min_width": 1200
-  },
-  {
-   "id": "kites",
-   "source": "commons",
-   "query": "kite festival Gujarat kites sky",
    "min_width": 900
   },
   {
@@ -115,36 +91,6 @@
    "min_width": 900
   },
   {
-   "id": "metro",
-   "source": "commons",
-   "query": "Ahmedabad Metro train",
-   "min_width": 1000
-  },
-  {
-   "id": "viaduct",
-   "source": "commons",
-   "query": "Mumbai Ahmedabad high speed rail viaduct",
-   "min_width": 1000
-  },
-  {
-   "id": "viaduct",
-   "source": "commons",
-   "query": "MAHSR bullet train viaduct Gujarat",
-   "min_width": 900
-  },
-  {
-   "id": "surat",
-   "source": "commons",
-   "query": "Surat city skyline",
-   "min_width": 1000
-  },
-  {
-   "id": "surat",
-   "source": "commons",
-   "query": "Surat Tapi river bridge",
-   "min_width": 900
-  },
-  {
    "id": "st3",
    "source": "og",
    "url": "https://swarajyamag.com/amp/story/infrastructure/where-heritage-meets-velocity-inside-ahmedabads-upcoming-bullet-train-station",
@@ -157,52 +103,10 @@
    "credit": "Image: NHSRCL via NBM&CW"
   },
   {
-   "id": "st5",
-   "source": "og",
-   "url": "https://swarajyamag.com/infrastructure/indias-first-bullet-train-stations-in-making-a-blend-of-gujarats-local-art-history-and-modern-infrastructure",
-   "credit": "Image: NHSRCL via Swarajya"
-  },
-  {
-   "id": "st6",
-   "source": "og",
-   "url": "https://www.rprealtyplus.com/news-views/ahmedabad-a-16-floor-building-is-about-to-redefine-what-a-railway-station-means-123001.html",
-   "credit": "Image via RP Realty Plus"
-  },
-  {
-   "id": "kite2",
-   "source": "commons",
-   "query": "kites flying sky Uttarayan Gujarat",
-   "min_width": 1000
-  },
-  {
-   "id": "kite2",
-   "source": "commons",
-   "query": "kite flying festival India sky colourful kites",
-   "min_width": 1000
-  },
-  {
-   "id": "kite3",
-   "source": "commons",
-   "query": "Indian kites patang",
-   "min_width": 800
-  },
-  {
    "id": "surat2",
    "source": "commons",
    "query": "Surat railway station",
    "min_width": 900
-  },
-  {
-   "id": "via2",
-   "source": "commons",
-   "query": "bullet train Gujarat construction",
-   "min_width": 900
-  },
-  {
-   "id": "via2",
-   "source": "commons",
-   "query": "Mumbai–Ahmedabad high-speed rail corridor",
-   "min_width": 800
   }
  ]
 }
