@@ -1,0 +1,63 @@
+{
+ "dir": "otlo/work/2026-12-14-1930-bullet-station",
+ "time": "2026-12-14T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-14-1930-bullet-station/caption.txt",
+ "row": 79,
+ "title": "Ahmedabad's bullet-train station: kites on the facade, Sidi Saiyyed's jaali in the roof; but Surat runs first (STUDIO v6)",
+ "series": "OTLO Trend (Gujarat) · plan 2026-12-14 Reserve B (bullet train), refreshed with the 9 Dec station first look",
+ "plan": "otlo/plans/2026-12-14.md #2 (Amba opening weekend) failed its condition: Sacnilk 'No day figures yet' (Amba day-3 page updated 14 Dec 00:06 IST), Bollywood Hungama no data; no second outlet. Swap rule: Reserve B. Reserve B's plan text said 'up to 350 km/h'; today's sources say the trial train (B-28) is designed for up to 280 km/h, so the speed claim was dropped, and the angle was led by the fresher 9 Dec peg (NHSRCL's first look of the Ahmedabad station).",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "approval_note": "Plan reserve (not a TREND-run proposal), so it posts automatically under the 11 Dec rule; Saumya can stop it by replying 'Hold 19:30'.",
+ "tags": [],
+ "concept": "Architect's-blueprint world: the real station construction aerial moves under the claim (frame 0); six drawn paper kites fly in and an arched Sidi Saiyyed jaali drops in; Kalupur photo card, platforms 10-11-12 pop in and the station box rises with a ruler counting to 33.7 m; the real kite-panel ceiling photo, metro/rail/bus chips; re-hook: Gujarat map, corridor draws south, Ahmedabad struck through, Surat lights up with its station sign; camera rides to Surat–Bilimora, 50 km count, May/August 2027 calendar cards; a 'first ride' ticket with a 'મોકલો' stamp.",
+ "why_send": "Local pride (Uttarayan kites + Sidi Saiyyed jaali on India's first bullet-train station) plus a surprise (Surat goes first): people send it to the friend they'd ride with.",
+ "hooks": {
+  "picked": "અમદાવાદનું બુલેટ ટ્રેન સ્ટેશન: આગળ સેંકડો પતંગ, છતમાં સીદી સૈયદની જાળી!",
+  "others": [
+   "બુલેટ ટ્રેન અમદાવાદથી નહીં, સુરતથી પહેલી દોડશે!",
+   "કાલુપુરના પ્લેટફોર્મ ૧૦–૧૨ની ઉપર ૩૩ મીટર ઊંચું સ્ટેશન: પહેલી ઝલક."
+  ]
+ },
+ "facts_verified_14_dec": [
+  "Kite facade, Sidi Saiyyed jaali roof canopy, kite ceiling, 38,000 sq m, above platforms 10/11/12: Business Today 9 Dec + DeshGujarat 9 Dec + NHSRCL media brief",
+  "33.7 m height: NHSRCL media brief + Business Today",
+  "Links to Western Railway, Kalupur metro, buses: NHSRCL + DeshGujarat + Business Today",
+  "Trials from May 2027 on the 50 km Surat–Bilimora section: Republic 23 Nov + Outlook Traveller 25 Nov + Statesman 8 Dec",
+  "Services targeted August 2027 (south Gujarat first): Statesman 8 Dec (15 Aug, Surat–Bilimora) + Outlook Traveller (Surat–Vapi, Aug 2027) + Business Today photo caption",
+  "508 km, 12 stations: Outlook Traveller + Statesman"
+ ],
+ "quality_bar": {
+  "topic_test": "5/6: pillar (Gujarat today) ✓, peg (first look 9 Dec; trials in 5 months) moderate ✓, named (Kalupur, Sidi Saiyyed, Surat, Bilimora) ✓, number (33.7 m, 50 km, May/Aug 2027) ✓, real visual (NHSRCL aerial + ceiling photos, Commons jaali/Kalupur/Surat) ✓, action (send to your first-ride partner) ✓",
+  "frame0": "Real aerial of the station under construction already pushing in, 'બુલેટ સ્ટેશન પર / પતંગ ને જાળી' on screen at t=0",
+  "studio": "v6 (HyperFrames shell, one world 2160x5760, camera rig, accretion), presenter Sadaltager single take",
+  "art_direction": "architect's blueprint sheet: blueprint grid, drawn kites, section drawing, corridor map; kite orange + blueprint blue; not the cream toran look",
+  "no_static_over_2s": "photos push in, kites sway, an element every 0.5–1.5 s; two short (~0.5 s) travel gaps at 6 s and 25 s",
+  "transitions": "camera travel across one world with whoosh, light leaks, push-through to the map, zoom-ride along the corridor, stamp",
+  "sound_design": "whoosh on travels, paper on cards, pops on platforms/chips/dots, chime on jaali and Surat, grain on count-ups, stamp, sting; music bed ducked under voice",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 warning: no embedded subtitle track; subtitles are burned in, same as previous Reels)",
+  "chars_per_sec": [
+   12.1,
+   12.3,
+   11.1,
+   12.4,
+   13.2,
+   12.1
+  ],
+  "duration_s": 30.29,
+  "lufs": -14.2,
+  "cover_check": [],
+  "frame_review": "exported frames reviewed (0.5–1 s steps) over three builds; fixed: Reel 35 s -> 30.3 s (script tightened, voice re-recorded), kites covering the label, headline under the kicker, empty 1 s gaps at 11 s and 15 s, 'બસ' chip never appearing, '50 km' label running off-frame, calendar cards overlapping, Surat photo covering Vadodara, map labels in the subtitle band",
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2161,
+  "hashtags": 5,
+  "not_perfect": [
+   "The station aerial (NHSRCL via NBM&CW) is 800x600, so frame 0 is slightly soft at full screen (darkened, moving).",
+   "Station photos are NHSRCL press images taken from news pages (credited 'via'), not Commons-licensed.",
+   "No tags or collaborator: no verified NHSRCL / Railway Ministry handle in handles.md, and vidIQ credits (3) can't verify one.",
+   "Plan's 350 km/h line dropped (sources say B-28 trial train up to 280 km/h)."
+  ]
+ },
+ "review": "Frame 0 is a real moving image of the actual station with a two-word local-pride claim; the jaali reveal lands by 4 s; re-hook at ~15 s (Surat, not Ahmedabad) is a genuine surprise; payoff + one share action at the end. Weakest: peg is 5 days old and frame 0 resolution."
+}

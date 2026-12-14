@@ -1,0 +1,358 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+:root{--accent:#FF7A3D;--kite:#FF7A3D;--bp:#7FB2FF;--paper:#F4EAD7}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.bx-wall{position:absolute;inset:-1200px;background:
+  radial-gradient(40% 14% at 70% 14%,rgba(127,178,255,.10),transparent 70%),radial-gradient(40% 14% at 30% 50%,rgba(255,122,61,.08),transparent 70%),
+  radial-gradient(40% 14% at 75% 52%,rgba(127,178,255,.10),transparent 70%),radial-gradient(40% 16% at 30% 84%,rgba(255,122,61,.10),transparent 70%),
+  repeating-linear-gradient(0deg,rgba(127,178,255,.05) 0 2px,transparent 2px 90px),repeating-linear-gradient(90deg,rgba(127,178,255,.05) 0 2px,transparent 2px 90px)}
+.bx-photo{position:absolute;overflow:hidden;opacity:0}
+.bx-photo img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.bx-shade{position:absolute;opacity:0;pointer-events:none}
+.bx-hl{position:absolute;font:800 150px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.bx-hl em{font-style:normal;color:var(--kite)}
+.bx-hl .ln{display:block;line-height:1.22}
+.bx-hl .wd{line-height:1.05}
+.bx-hl .sm{font-size:96px}
+.bx-lab{position:absolute;font:600 32px 'Fira Sans';letter-spacing:5px;text-transform:uppercase;color:#E6DECF;opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.bx-credit{position:absolute;font:600 30px 'Fira Sans';color:rgba(214,206,190,.92);opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+/* drawn kites */
+.bx-kite{position:absolute;width:150px;height:300px;opacity:0;transform-origin:50% 30%}
+.bx-kite svg{overflow:visible}
+/* arched jaali */
+.bx-arch{position:absolute;width:500px;height:560px;opacity:0;border-radius:250px 250px 18px 18px;overflow:hidden;
+  box-shadow:0 0 0 12px var(--paper),0 30px 60px rgba(0,0,0,.7)}
+.bx-arch img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+/* B: Kalupur */
+.bx-pol{position:absolute;background:var(--paper);padding:14px;opacity:0;box-shadow:0 26px 46px rgba(0,0,0,.6)}
+.bx-pol .w{position:relative;width:100%;height:100%;overflow:hidden}
+.bx-pol img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.bx-slab{position:absolute;height:60px;width:250px;border:4px solid var(--bp);border-radius:8px;background:rgba(127,178,255,.10);opacity:0;
+  font:800 40px/54px 'Baloo Bhai 2';color:var(--bp);text-align:center}
+.bx-box{position:absolute;opacity:0;border:6px solid var(--kite);border-radius:14px;background:rgba(255,122,61,.14);transform-origin:50% 100%}
+.bx-box b{position:absolute;left:0;right:0;top:34px;text-align:center;font:800 54px/1.3 'Anek Gujarati';color:var(--paper)}
+svg.bx-rule{position:absolute;overflow:visible}
+svg.bx-rule path{fill:none;stroke:var(--paper);stroke-width:5;opacity:0}
+.bx-num{position:absolute;font:800 150px/1.15 'Baloo Bhai 2';color:var(--kite);opacity:0;white-space:nowrap}
+.bx-numl{position:absolute;font:800 62px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+/* C: kite ceiling + chips */
+svg.bx-ceil{position:absolute;overflow:visible}
+svg.bx-ceil path{fill:none;stroke:var(--kite);stroke-width:5;stroke-linejoin:round;opacity:0}
+svg.bx-ceil path.b{stroke:var(--bp);stroke-width:3}
+.bx-chip{position:absolute;height:120px;width:300px;border-radius:60px;background:var(--paper);opacity:0;box-shadow:0 14px 26px rgba(0,0,0,.5);
+  font:800 58px/124px 'Anek Gujarati';color:#14121A;text-align:center}
+.bx-chip i{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--kite);margin-right:16px;vertical-align:4px}
+/* D: map */
+svg.bx-map{position:absolute;left:0;top:0;overflow:visible}
+svg.bx-map .nb{fill:rgba(244,234,215,.03);stroke:rgba(244,234,215,.14);stroke-width:2}
+svg.bx-map .st{fill:rgba(127,178,255,.08);stroke:rgba(127,178,255,.75);stroke-width:4;opacity:0}
+svg.bx-map .ln{fill:none;stroke:var(--paper);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+svg.bx-map .tail{fill:none;stroke:var(--paper);stroke-width:7;stroke-dasharray:4 16;stroke-linecap:round;opacity:0}
+svg.bx-map .hot{fill:none;stroke:var(--kite);stroke-width:22;stroke-linecap:round;opacity:0}
+.bx-dot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#14121A;border:7px solid var(--paper);opacity:0;box-sizing:border-box}
+.bx-dot.k{border-color:var(--kite)}
+.bx-pl{position:absolute;font:800 52px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.bx-pl.k{color:var(--kite)}
+.bx-x{position:absolute;height:8px;width:230px;background:var(--kite);opacity:0;transform-origin:0 50%;border-radius:4px}
+.bx-cal{position:absolute;width:300px;height:250px;background:var(--paper);border-radius:18px;overflow:hidden;opacity:0;box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.bx-cal .m{height:84px;background:var(--kite);color:#14121A;text-align:center;font:800 50px/88px 'Anek Gujarati'}
+.bx-cal .d{text-align:center;font:800 64px/1.35 'Anek Gujarati';color:#14121A;padding-top:12px}
+.bx-cal .y{position:absolute;left:0;right:0;bottom:16px;text-align:center;font:600 32px 'Fira Sans';letter-spacing:5px;color:#6A6470}
+/* E: ticket */
+.bx-tix{position:absolute;width:860px;height:470px;background:var(--paper);border-radius:26px;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.65)}
+.bx-tix:before,.bx-tix:after{content:'';position:absolute;top:205px;width:60px;height:60px;border-radius:50%;background:#0E0D12}
+.bx-tix:before{left:-30px}.bx-tix:after{right:-30px}
+.bx-tix .top{position:absolute;left:0;right:0;top:0;height:110px;border-radius:26px 26px 0 0;background:var(--kite);font:700 34px/110px 'Fira Sans';letter-spacing:6px;color:#14121A;text-align:center}
+.bx-tix .rt{position:absolute;left:60px;top:150px;font:800 92px/1.25 'Anek Gujarati';color:#14121A;white-space:nowrap}
+.bx-tix .rt em{font-style:normal;color:var(--kite)}
+.bx-tix .dl{position:absolute;left:60px;right:60px;top:300px;border-top:5px dashed rgba(20,18,26,.3)}
+.bx-tix .ft{position:absolute;left:60px;top:330px;font:800 58px/1.3 'Anek Gujarati';color:#14121A;white-space:nowrap}
+.bx-seal{position:absolute;padding:12px 30px 4px;border:7px solid var(--kite);border-radius:14px;color:var(--kite);font:800 64px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;background:rgba(14,13,18,.6)}
+
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30.29" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world"><div class="bx-wall"></div>
+ <!-- ===== A · the station photo, the claim, kites + jaali ===== -->
+ <div class="bx-photo" id="aBg" style="left:-60px;top:-60px;width:1200px;height:2040px"><img src="img/st4.jpg" style="object-position:58% 50%;filter:brightness(.7) saturate(1.05)"></div>
+ <div class="bx-shade" id="aSh" style="left:-60px;top:-60px;width:1200px;height:2040px;background:linear-gradient(180deg,rgba(14,13,18,.80),rgba(14,13,18,.25) 30%,rgba(14,13,18,.10) 46%,rgba(14,13,18,.80) 72%,rgba(14,13,18,.95))"></div>
+ <div class="bx-hl" id="hA" style="left:84px;top:370px"><span class="ln sm">બુલેટ સ્ટેશન પર</span><span class="ln"><em>પતંગ</em> ને <em>જાળી</em></span></div>
+ <div class="bx-lab" id="lA" style="left:92px;top:700px">Ahmedabad HSR station · first look</div>
+ <div class="bx-arch" id="arch" style="left:520px;top:840px"><img src="img/jali.jpg"></div>
+ <div class="bx-lab" id="lJ" style="left:92px;top:1330px;font-size:30px;letter-spacing:3px">Sidi Saiyyed ni Jali</div>
+ <!-- kites are injected by the build script (ids k1..k6) -->
+ <!-- ===== B · Kalupur: photo card, three platforms, the station rising 33.7 m ===== -->
+ <div class="bx-pol" id="pK" style="left:1150px;top:250px;width:600px;height:440px;transform:rotate(-3deg)"><div class="w"><img src="img/kalupur.jpg" style="object-position:50% 40%"></div></div>
+ <div class="bx-lab" id="lK" style="left:1160px;top:716px;font-size:30px;letter-spacing:3px">Kalupur · Ahmedabad Jn</div>
+ <div class="bx-box" id="box" style="left:1180px;top:860px;width:800px;height:300px"><b>બુલેટ ટ્રેન સ્ટેશન</b></div>
+ <div class="bx-slab" id="sl1" style="left:1180px;top:1200px">૧૦</div>
+ <div class="bx-slab" id="sl2" style="left:1455px;top:1200px">૧૧</div>
+ <div class="bx-slab" id="sl3" style="left:1730px;top:1200px">૧૨</div>
+ <div class="bx-lab" id="lP" style="left:1180px;top:1290px;font-size:30px;letter-spacing:3px">Platforms 10 · 11 · 12</div>
+ <svg class="bx-rule" id="rule" style="left:2020px;top:860px" width="60" height="400"><path d="M30 0 L30 400 M8 0 L52 0 M8 400 L52 400"/></svg>
+ <div class="bx-num" id="n33" style="left:1780px;top:560px;font-size:110px">0</div>
+ <div class="bx-numl" id="n33l" style="left:1800px;top:700px;font-size:52px">મીટર</div>
+ <!-- ===== C · the concourse: a ceiling of kites; metro, rail, bus below ===== -->
+ <div class="bx-hl" id="hC" style="left:84px;top:2230px;font-size:130px"><span class="ln">અંદર પણ <em>પતંગ</em></span></div>
+ <div class="bx-pol" id="pC" style="left:70px;top:2420px;width:940px;height:440px;transform:rotate(-1.5deg)"><div class="w"><img src="img/st3.jpg" style="object-position:50% 30%"></div></div>
+ <div class="bx-lab" id="lC" style="left:92px;top:2905px;font-size:30px;letter-spacing:3px">Concourse ceiling · kite panels</div>
+ <div class="bx-chip" id="c1" style="left:70px;top:2990px"><i></i>મેટ્રો</div>
+ <div class="bx-chip" id="c2" style="left:390px;top:2990px"><i></i>રેલવે</div>
+ <div class="bx-chip" id="c3" style="left:710px;top:2990px"><i></i>બસ</div>
+ <div class="bx-lab" id="lC2" style="left:92px;top:3145px;font-size:30px;letter-spacing:3px">Kalupur metro · Western Railway · buses</div>
+ <!-- ===== D · Gujarat: the corridor, Surat first, Surat–Bilimora 50 km ===== -->
+ <svg class="bx-map" id="map" width="2160" height="5760"></svg>
+ <div class="bx-hl" id="hD" style="left:1176px;top:2265px;font-size:116px"><span class="ln">પહેલી ટ્રેન: <em>સુરત</em></span></div>
+ <div class="bx-x" id="xA"></div>
+ <div class="bx-pol" id="pSu" style="left:0;top:0;width:300px;height:300px;transform:rotate(4deg)"><div class="w"><img src="img/surat2.jpg" style="object-position:45% 40%"></div></div>
+ <div class="bx-num" id="n50" style="left:0;top:0;font-size:130px">0</div>
+ <div class="bx-numl" id="n50l" style="left:0;top:0;font-size:56px">કિમી</div>
+ <div class="bx-cal" id="cM" style="left:0;top:0;transform:rotate(-3deg)"><div class="m">ટ્રાયલ</div><div class="d">મે</div><div class="y">2027</div></div>
+ <div class="bx-cal" id="cA" style="left:0;top:0;transform:rotate(3deg)"><div class="m">લક્ષ્ય</div><div class="d">ઓગસ્ટ</div><div class="y">2027</div></div>
+ <div class="bx-lab" id="lD" style="left:1186px;top:2430px;font-size:30px;letter-spacing:3px">Schematic · 508 km, 12 stations</div>
+ <!-- ===== E · the ticket to share ===== -->
+ <div class="bx-hl" id="hE" style="left:90px;top:4000px;font-size:120px"><span class="ln">પહેલી <em>સવારી</em></span><span class="ln">કોની સાથે?</span></div>
+ <div class="bx-tix" id="tix" style="left:110px;top:4420px;transform:rotate(-2deg)"><div class="top">HIGH-SPEED RAIL · 2027</div>
+   <div class="rt">અમદાવાદ <em>⇄</em> સુરત</div><div class="dl"></div><div class="ft">૧ + ૧ સવારી</div></div>
+ <div class="bx-seal" id="sE" style="left:600px;top:4880px;transform:rotate(-6deg)">મોકલો</div>
+</div>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="2.52" data-track-index="20"><div class="g">અમદાવાદનું બુલેટ ટ્રેન સ્ટેશન:</div><div class="e"><span>Ahmedabad&#x27;s bullet-train station: hundreds of kites in front,</span></div></div><div class="sub clip" id="sub1" data-start="2.52" data-duration="3.36" data-track-index="21"><div class="g">આગળ સેંકડો પતંગ, છતમાં સીદી સૈયદની જાળી!</div><div class="e"><span>Sidi Saiyyed&#x27;s jaali in the roof!</span></div></div><div class="sub clip" id="sub2" data-start="5.88" data-duration="1.987" data-track-index="20"><div class="g">કાલુપુરના પ્લેટફોર્મ દસ,</div><div class="e"><span>Above Kalupur&#x27;s platforms 10, 11 and 12,</span></div></div><div class="sub clip" id="sub3" data-start="7.867" data-duration="3.063" data-track-index="21"><div class="g">અગિયાર, બારની ઉપર, તેત્રીસ મીટર ઊંચે.</div><div class="e"><span>33 metres up.</span></div></div><div class="sub clip" id="sub4" data-start="10.93" data-duration="1.754" data-track-index="20"><div class="g">અંદર છતમાં પણ પતંગ.</div><div class="e"><span>Kites on the ceiling inside too.</span></div></div><div class="sub clip" id="sub5" data-start="12.684" data-duration="2.586" data-track-index="21"><div class="g">ને નીચે જ મેટ્રો, રેલવે, બસ.</div><div class="e"><span>And the metro, railway and buses right below.</span></div></div><div class="sub clip" id="sub6" data-start="15.27" data-duration="2.968" data-track-index="20"><div class="g">પણ પહેલી બુલેટ ટ્રેન અમદાવાદથી નહીં,</div><div class="e"><span>But the first bullet train won&#x27;t run from Ahmedabad.</span></div></div><div class="sub clip" id="sub7" data-start="18.238" data-duration="1.072" data-track-index="21"><div class="g">સુરતથી દોડશે!</div><div class="e"><span>It runs from Surat!</span></div></div><div class="sub clip" id="sub8" data-start="19.31" data-duration="3.838" data-track-index="20"><div class="g">આવતા મેથી સુરત-બીલીમોરાના પચાસ કિલોમીટર પર ટ્રાયલ.</div><div class="e"><span>Trials on the 50 km Surat–Bilimora stretch from next May.</span></div></div><div class="sub clip" id="sub9" data-start="23.148" data-duration="1.842" data-track-index="21"><div class="g">ઓગસ્ટમાં સેવાનું લક્ષ્ય.</div><div class="e"><span>Services targeted for August.</span></div></div><div class="sub clip" id="sub10" data-start="24.99" data-duration="1.876" data-track-index="20"><div class="g">પહેલી સવારી કોની સાથે?</div><div class="e"><span>Who&#x27;s your first ride with?</span></div></div><div class="sub clip" id="sub11" data-start="26.866" data-duration="1.024" data-track-index="21"><div class="g">એને આ મોકલો!</div><div class="e"><span>Send them this!</span></div></div></div>
+<div class="kick"><span class="tag">ગુજરાત</span>OTLO Trend · Gujarat</div>
+<div class="bx-credit" id="crA" style="left:96px;top:1340px">Photo: NHSRCL (via NBM&amp;CW)</div>
+<div class="bx-credit" id="crB" style="left:96px;top:1340px">Photo: Wikimedia Commons · credits in caption</div>
+<div class="bx-credit" id="crC" style="left:96px;top:1340px">Photo: NHSRCL (via Swarajya)</div>
+<div class="bx-credit" id="crD" style="left:96px;top:1340px">Photo: Wikimedia Commons</div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- the film
+
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+const NS = 'http://www.w3.org/2000/svg';
+const GU = (v, f = 0) => new Intl.NumberFormat('gu-IN-u-nu-gujr', {minimumFractionDigits: f, maximumFractionDigits: f}).format(v);
+// ---------- build-time geometry ----------
+// six drawn kites (A): diamond, spars, tail with bows
+const KC = ['#FF7A3D', '#E8A317', '#C2185B', '#7FB2FF', '#2BB3A6', '#F4EAD7'];
+const KP = [[110, 900, -14], [330, 850, 8], [560, 900, -6], [770, 840, 12], [950, 920, -10], [210, 1120, 6]];
+(() => { const w = document.getElementById('world'); KP.forEach((p, i) => { const k = document.createElement('div'); k.className = 'bx-kite'; k.id = 'k' + (i + 1);
+  k.style.left = (p[0] - 75) + 'px'; k.style.top = (p[1] - 90) + 'px';
+  const c = KC[i], c2 = i === 5 ? '#FF7A3D' : '#F4EAD7';
+  k.innerHTML = `<svg width="150" height="300" viewBox="0 0 150 300"><path d="M75 0 L150 75 L75 180 L0 75 Z" fill="${c}" stroke="#14121A" stroke-width="3"/>
+   <path d="M75 0 L75 180 M0 75 Q75 40 150 75" stroke="#14121A" stroke-width="3" fill="none" opacity=".55"/>
+   <path d="M75 180 q-18 30 0 55 q18 28 0 60" stroke="${c2}" stroke-width="4" fill="none"/>
+   <path d="M62 222 l13 8 l13 -8 l-13 -6z M62 262 l13 8 l13 -8 l-13 -6z" fill="${c2}"/></svg>`;
+  w.appendChild(k); }); })();
+// Gujarat map + corridor (D)
+const G = window.OTLO_GEO, guj = G.features.find(f => f.properties.name === 'Gujarat');
+const proj = d3.geoMercator().fitExtent([[1180, 2500], [2040, 3330]], guj), gp = d3.geoPath(proj);
+const ST = {sab: [72.585, 23.078], ahd: [72.600, 23.026], anand: [72.951, 22.556], vad: [73.181, 22.307], bha: [72.990, 21.705],
+  sur: [72.831, 21.170], bil: [72.962, 20.768], vapi: [72.905, 20.371]};
+const P = k => proj(ST[k]);
+(() => { const svg = document.getElementById('map'); const add = (d, c, id) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('class', c); if (id) p.id = id; svg.appendChild(p); return p; };
+  G.features.filter(f => f.properties.kind === 'state' && f !== guj).forEach(f => add(gp(f), 'nb'));
+  add(gp(guj), 'st', 'gujS');
+  const route = ['sab', 'ahd', 'anand', 'vad', 'bha', 'sur', 'bil', 'vapi'].map(P);
+  add('M' + route.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L'), 'ln', 'route');
+  const v = P('vapi'); add(`M${v[0].toFixed(1)} ${v[1].toFixed(1)} L${(v[0] - 10).toFixed(1)} ${(v[1] + 170).toFixed(1)}`, 'tail', 'tail');
+  const s = P('sur'), b = P('bil'); add(`M${s[0].toFixed(1)} ${s[1].toFixed(1)} L${b[0].toFixed(1)} ${b[1].toFixed(1)}`, 'hot', 'hot'); })();
+(() => { const w = document.getElementById('world');
+  const dot = (k, id, cls) => { const p = P(k), d = document.createElement('div'); d.className = 'bx-dot ' + (cls || ''); d.id = id; d.style.left = p[0] + 'px'; d.style.top = p[1] + 'px'; w.appendChild(d); };
+  ['sab', 'anand', 'vad', 'bha', 'vapi'].forEach(k => dot(k, 'd_' + k)); dot('ahd', 'd_ahd'); dot('sur', 'd_sur', 'k'); dot('bil', 'd_bil', 'k');
+  const lab = (k, id, txt, dx, dy, cls) => { const p = P(k), d = document.createElement('div'); d.className = 'bx-pl ' + (cls || ''); d.id = id; d.textContent = txt;
+    d.style.left = (p[0] + dx) + 'px'; d.style.top = (p[1] + dy) + 'px'; w.appendChild(d); };
+  lab('ahd', 'pA', 'અમદાવાદ', 36, -40); lab('sur', 'pS', 'સુરત', -190, -48, 'k'); lab('bil', 'pB', 'બીલીમોરા', 34, -30, 'k');
+  lab('vapi', 'pV', 'વાપી', 34, -36); lab('vad', 'pVd', 'વડોદરા', 34, -40);
+  const vp = P('vapi'); const m = document.createElement('div'); m.className = 'bx-pl'; m.id = 'pM'; m.textContent = '→ મુંબઈ'; m.style.left = (vp[0] - 110) + 'px'; m.style.top = (vp[1] + 180) + 'px'; m.style.fontSize = '44px'; w.appendChild(m);
+  const a = P('ahd'), x = document.getElementById('xA'); x.style.left = (a[0] + 30) + 'px'; x.style.top = (a[1] - 6) + 'px';
+  const s = P('sur'), b = P('bil'), mx = (s[0] + b[0]) / 2, my = (s[1] + b[1]) / 2;
+  const n = document.getElementById('n50'); n.style.left = (mx + 70) + 'px'; n.style.top = (my - 230) + 'px';
+  const nl = document.getElementById('n50l'); nl.style.left = (mx + 250) + 'px'; nl.style.top = (my - 170) + 'px';
+  const cM = document.getElementById('cM'); cM.style.left = (mx - 300) + 'px'; cM.style.top = (my + 130) + 'px';
+  const su = document.getElementById('pSu'); su.style.left = (s[0] - 520) + 'px'; su.style.top = (s[1] - 440) + 'px';
+  const cA = document.getElementById('cA'); cA.style.left = (mx + 60) + 'px'; cA.style.top = (my + 150) + 'px'; })();
+window.HOT = (() => { const s = P('sur'), b = P('bil'); return [(s[0] + b[0]) / 2, (s[1] + b[1]) / 2]; })();
+
+// ---------- s1 · frame 0: the station under construction is already moving, the claim is already there ----------
+tl.set(['#aBg', '#aSh'], {opacity: 1}, 0);
+tl.fromTo('#aBg', {scale: 1.0, x: 0}, {scale: 1.10, x: -50, duration: s2 + .6, ease: 'none'}, 0);
+tl.set('#hA', {opacity: 1}, 0);
+tl.fromTo('#hA .ln', {y: 14, opacity: .85}, {y: 0, opacity: 1, duration: .6, stagger: .08, ease: E}, 0);
+kicker(.5);
+tl.fromTo('#lA', {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: .5, ease: E}, .9);
+tl.fromTo('#crA', {opacity: 0}, {opacity: 1, duration: .4}, 1.2); tl.to('#crA', {opacity: 0, duration: .3}, s1 + .55 * D('s1'));
+look(.1, 540, 960, 1.05, 1.4, 'sine.inOut');
+look(s1 + .45 * D('s1'), 540, 1000, 1.0, 1.2, 'sine.inOut');
+// "hundreds of kites": six drawn kites fly in from the right and sway
+const kAt = s1 + .30 * D('s1');
+['#k1', '#k2', '#k3', '#k4', '#k5', '#k6'].forEach((k, i) => { const t = kAt + i * .13;
+  tl.fromTo(k, {opacity: 0, x: 420, y: 160, rotation: KP[i][2] + 30}, {opacity: 1, x: 0, y: 0, rotation: KP[i][2], duration: .8, ease: 'power3.out'}, t);
+  tl.to(k, {rotation: KP[i][2] + (i % 2 ? 7 : -7), y: (i % 2 ? -14 : 12), duration: .9, ease: 'sine.inOut', yoyo: true, repeat: 5}, t + .8);
+  if (i % 2 === 0) sfx('paper', t + .1); });
+// "Sidi Saiyyed's jaali": the arch drops in, the kites lift out of its way
+const jAt = s1 + .66 * D('s1');
+tl.to(['#k3', '#k4', '#k5'], {opacity: .0, x: 260, y: -120, duration: .45, ease: I}, jAt - .25);
+tl.fromTo('#arch', {opacity: 0, y: 120, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .7, ease: E}, jAt); sfx('chime', jAt + .1);
+tl.fromTo('#arch img', {scale: 1.18}, {scale: 1.0, duration: 3.2, ease: 'sine.out'}, jAt);
+tl.fromTo('#lJ', {opacity: 0}, {opacity: 1, duration: .4}, jAt + .5);
+// ---------- s2 · Kalupur: the photo, three platforms, the station rising 33.7 m above them ----------
+leave(['#hA', '#lA', '#lJ'], s2 - .45); tl.to(['.bx-kite', '#arch'], {opacity: 0, duration: .35}, s2 - .4);
+travel(s2 - .3, 1620, 960, 1, 1.0);
+tl.to(['#aBg', '#aSh'], {opacity: 0, duration: .6}, s2 + .3);
+tl.fromTo('#pK', {opacity: 0, y: -110, rotation: -12}, {opacity: 1, y: 0, rotation: -3, duration: .6, ease: E}, s2 + .35); sfx('paper', s2 + .4);
+tl.fromTo('#pK img', {scale: 1.14}, {scale: 1.0, duration: 4.5, ease: 'sine.out'}, s2 + .35);
+tl.fromTo('#lK', {opacity: 0}, {opacity: 1, duration: .4}, s2 + .8);
+tl.fromTo('#crB', {opacity: 0}, {opacity: 1, duration: .4}, s2 + .9); tl.to('#crB', {opacity: 0, duration: .3}, s2 + .45 * D('s2'));
+const plAt = s2 + .18 * D('s2');
+['#sl1', '#sl2', '#sl3'].forEach((s, i) => { tl.fromTo(s, {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .4, ease: E}, plAt + i * .18); sfx('pop', plAt + i * .18 + .1); });
+tl.fromTo('#lP', {opacity: 0}, {opacity: 1, duration: .4}, plAt + .6);
+const upAt = s2 + .48 * D('s2');
+tl.fromTo('#box', {opacity: 0, scaleY: .05}, {opacity: 1, scaleY: 1, duration: .8, ease: 'power3.out'}, upAt); sfx('whoosh', upAt);
+tl.set('#rule path', {opacity: 1}, upAt + .2); draw('#rule path', upAt + .2, .7);
+enter(['#n33', '#n33l'], upAt + .3, {y: 24});
+tl.fromTo('#n33', {innerText: 0}, {innerText: 33.7, duration: 1.0, ease: 'power2.out', modifiers: {innerText: v => GU(Math.round(v * 10) / 10, 1)}}, upAt + .3);
+sfx('grain', upAt + .3); sfx('stamp', upAt + 1.3);
+look(upAt, 1620, 930, 1.0, 1.0, 'sine.inOut');
+// ---------- s3 · the concourse: a real kite-panel ceiling drops in; metro, rail, bus stack below ----------
+leave(['#pK', '#lK', '#box', '#sl1', '#sl2', '#sl3', '#lP', '#n33', '#n33l', '#rule path'], s3 - .55);
+travel(s3 - .5, 540, 2700, 1.06, .9); leak(s3 - .3, .3, 1.0);
+words('#hC', s3 - .2, .1);
+tl.fromTo('#pC', {opacity: 0, y: -100, rotation: -6}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: E}, s3 - .05); sfx('paper', s3);
+tl.fromTo('#pC img', {scale: 1.16}, {scale: 1.0, duration: 4.6, ease: 'sine.out'}, s3 + .2);
+tl.fromTo('#crC', {opacity: 0}, {opacity: 1, duration: .4}, s3 + .6); tl.to('#crC', {opacity: 0, duration: .3}, s3 + .5 * D('s3'));
+tl.fromTo('#lC', {opacity: 0}, {opacity: 1, duration: .4}, s3 + 1.0);
+const chAt = s3 + .36 * D('s3');
+look(chAt - .2, 540, 2880, 1.0, 1.0, 'sine.inOut');
+['#c1', '#c2', '#c3'].forEach((c, i) => { tl.fromTo(c, {opacity: 0, y: 70, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .45, ease: E}, chAt + i * .22); sfx('pop', chAt + i * .22 + .1); });
+tl.fromTo('#lC2', {opacity: 0}, {opacity: 1, duration: .4}, chAt + .7);
+// ---------- s4 · re-hook: the corridor draws south; Ahmedabad is crossed out, Surat lights up ----------
+leave(['#hC', '#lC', '#lC2', '#c1', '#c2', '#c3'], s4 - .5); tl.to('#pC', {opacity: 0, duration: .4}, s4 - .5);
+travel(s4 - .35, 1620, 2880, 1, .9);
+tl.fromTo('.bx-map .nb', {opacity: 0}, {opacity: 1, duration: .5}, s4 - .3);
+tl.set('#gujS', {opacity: 1}, s4 - .3); draw('#gujS', s4 - .3, 1.0, 'power1.inOut');
+tl.fromTo(['#d_sab', '#d_ahd'], {opacity: 0, scale: .4}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, s4 + .1);
+tl.fromTo('#pA', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .4, ease: E}, s4 + .2);
+draw('#route', s4 + .3, 1.3, 'power1.inOut');
+['#d_anand', '#d_vad', '#d_bha', '#d_sur', '#d_bil', '#d_vapi'].forEach((d, i) => tl.fromTo(d, {opacity: 0, scale: .4}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)'}, s4 + .5 + i * .17));
+tl.fromTo(['#pVd', '#pV'], {opacity: 0}, {opacity: 1, duration: .4}, s4 + 1.4);
+const noAt = s4 + .38 * D('s4');
+tl.fromTo('#xA', {opacity: 1, scaleX: 0}, {scaleX: 1, duration: .35, ease: 'power3.out'}, noAt); sfx('stamp', noAt + .3);
+tl.to(['#pA', '#d_ahd'], {opacity: .35, duration: .3}, noAt + .3);
+const suAt = s4 + .62 * D('s4');
+words('#hD', suAt - .1, .1);
+tl.fromTo('#pS', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)'}, suAt); sfx('chime', suAt + .05);
+tl.to('#d_sur', {scale: 1.6, duration: .3, yoyo: true, repeat: 3, ease: 'sine.inOut'}, suAt);
+tl.fromTo('#pSu', {opacity: 0, x: 80, rotation: 14}, {opacity: 1, x: 0, rotation: 4, duration: .55, ease: E}, suAt + .15); sfx('paper', suAt + .2);
+tl.fromTo('#pSu img', {scale: 1.15}, {scale: 1.0, duration: 3, ease: 'sine.out'}, suAt + .15);
+tl.fromTo('#crD', {opacity: 0}, {opacity: 1, duration: .4}, suAt + .4); tl.to('#crD', {opacity: 0, duration: .3}, s5 - .2);
+tl.to('#pSu', {opacity: 0, duration: .35}, s5 - .15);
+// ---------- s5 · ride down to the Surat–Bilimora stretch: 50 km, trials in May, target August ----------
+tl.to(['#hD', '#lD', '#pVd', '#pV', '#xA', '#pA'], {opacity: 0, duration: .35}, s5 - .15);
+look(s5 - .2, HOT[0] + 80, HOT[1] + 120, 1.35, 1.2, 'power2.inOut'); sfx('whoosh', s5);
+tl.set('#hot', {opacity: 1}, s5 + .4); draw('#hot', s5 + .4, .8, 'power2.inOut');
+tl.fromTo('#pB', {opacity: 0, x: -16}, {opacity: 1, x: 0, duration: .4, ease: E}, s5 + .7);
+enter(['#n50', '#n50l'], s5 + .25 * D('s5'), {y: 24}); count('#n50', s5 + .25 * D('s5'), 50, .9); sfx('grain', s5 + .25 * D('s5'));
+tl.fromTo('#cM', {opacity: 0, y: 80, rotation: -12}, {opacity: 1, y: 0, rotation: -3, duration: .55, ease: E}, s5 + .45 * D('s5')); sfx('paper', s5 + .45 * D('s5') + .05);
+tl.fromTo('#cA', {opacity: 0, y: 80, rotation: 12}, {opacity: 1, y: 0, rotation: 3, duration: .55, ease: E}, s5 + .72 * D('s5')); sfx('paper', s5 + .72 * D('s5') + .05);
+tl.fromTo('#lD', {opacity: 0}, {opacity: 1, duration: .4}, s4 + 1.6);
+// ---------- s6 · the ticket to share ----------
+tl.to(['#n50', '#n50l', '#cM', '#cA', '#pB', '#pS'], {opacity: 0, duration: .35}, s6 - .55);
+travel(s6 - .45, 540, 4560, 1, 1.0); leak(s6 - .3, .3, 1.0);
+words('#hE', s6 + .05, .09);
+tl.fromTo('#tix', {opacity: 0, y: 120, rotation: -9}, {opacity: 1, y: 0, rotation: -2, duration: .6, ease: E}, s6 + .35); sfx('paper', s6 + .4);
+stamp('#sE', s6 + .62 * D('s6'), -6);
+tl.to(['#hE', '#tix', '#sE'], {opacity: 0, duration: .3}, window.END_AT - .05);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>

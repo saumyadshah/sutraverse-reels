@@ -1,0 +1,135 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 30.29,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.88,
+   "gu": "અમદાવાદનું બુલેટ ટ્રેન સ્ટેશન: આગળ સેંકડો પતંગ, છતમાં સીદી સૈયદની જાળી!",
+   "en": [
+    "Ahmedabad's bullet-train station: hundreds of kites in front,",
+    "Sidi Saiyyed's jaali in the roof!"
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 5.88,
+   "e": 10.93,
+   "gu": "કાલુપુરના પ્લેટફોર્મ દસ, અગિયાર, બારની ઉપર, તેત્રીસ મીટર ઊંચે.",
+   "en": [
+    "Above Kalupur's platforms 10, 11 and 12,",
+    "33 metres up."
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 10.93,
+   "e": 15.27,
+   "gu": "અંદર છતમાં પણ પતંગ. ને નીચે જ મેટ્રો, રેલવે, બસ.",
+   "en": [
+    "Kites on the ceiling inside too.",
+    "And the metro, railway and buses right below."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 15.27,
+   "e": 19.31,
+   "gu": "પણ પહેલી બુલેટ ટ્રેન અમદાવાદથી નહીં, સુરતથી દોડશે!",
+   "en": [
+    "But the first bullet train won't run from Ahmedabad.",
+    "It runs from Surat!"
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 19.31,
+   "e": 24.99,
+   "gu": "આવતા મેથી સુરત-બીલીમોરાના પચાસ કિલોમીટર પર ટ્રાયલ. ઓગસ્ટમાં સેવાનું લક્ષ્ય.",
+   "en": [
+    "Trials on the 50 km Surat–Bilimora stretch from next May.",
+    "Services targeted for August."
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 24.99,
+   "e": 27.89,
+   "gu": "પહેલી સવારી કોની સાથે? એને આ મોકલો!",
+   "en": [
+    "Who's your first ride with?",
+    "Send them this!"
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.1,
+  12.3,
+  11.1,
+  12.4,
+  13.2,
+  12.1
+ ]
+}
