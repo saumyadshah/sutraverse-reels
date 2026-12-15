@@ -1,0 +1,65 @@
+{
+ "voice": "Puck",
+ "takes": "per_line",
+ "persona": false,
+ "line_models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "lines": [
+  {
+   "id": "g1",
+   "voice": "Puck",
+   "note": "A man in a street crowd gasps in shock, short:",
+   "gu": "ઓહોહો!",
+   "en": [
+    ""
+   ]
+  },
+  {
+   "id": "g2",
+   "voice": "Kore",
+   "note": "A woman in a street crowd gasps in amazement, short:",
+   "gu": "હાય હાય!",
+   "en": [
+    ""
+   ]
+  },
+  {
+   "id": "g3",
+   "voice": "Orus",
+   "note": "A man in a crowd, impressed, short:",
+   "gu": "બાપ રે!",
+   "en": [
+    ""
+   ]
+  },
+  {
+   "id": "g4",
+   "voice": "Leda",
+   "note": "A young woman in a crowd bursts out laughing, short:",
+   "gu": "હા હા હા હા!",
+   "en": [
+    ""
+   ]
+  },
+  {
+   "id": "g5",
+   "voice": "Umbriel",
+   "note": "A man in a crowd laughs loudly, short:",
+   "gu": "હા હા હા!",
+   "en": [
+    ""
+   ]
+  },
+  {
+   "id": "g6",
+   "voice": "Zephyr",
+   "note": "A woman in a crowd says 'oooh' teasingly, short:",
+   "gu": "ઓઓઓ!",
+   "en": [
+    ""
+   ]
+  }
+ ]
+}

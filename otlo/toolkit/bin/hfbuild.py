@@ -28,7 +28,8 @@ def dur(p):
 t = 0.0; lines = []
 for ln in S['lines']:
     p = d / 'vo' / f"{ln['id']}.wav"
-    n = dur(p); lines.append({'id': ln['id'], 's': round(t, 3), 'e': round(t + n, 3), 'gu': ln['gu'], 'en': ln['en']}); t += n
+    t += float(ln.get('pre', 0))   # comedy timing (15 Dec 2026): a held beat of silence before this line
+    n = dur(p); lines.append({'id': ln['id'], 's': round(t, 3), 'e': round(t + n, 3), 'gu': ln['gu'], 'en': ln['en'], 'who': ln.get('who', '')}); t += n
 VO_END = t; TAIL = S['lines'][-1].get('tail', 2.4); DUR = round(VO_END + TAIL, 2)
 END_AT = round(VO_END + .2, 2)
 

@@ -1,0 +1,156 @@
+{
+ "voice": "Sadaltager",
+ "takes": "per_line",
+ "persona": false,
+ "studio": true,
+ "subs": "bilingual",
+ "line_models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-comedy",
+  "gain_db": -2
+ },
+ "max_duration": 42,
+ "lines": [
+  {
+   "id": "s1",
+   "who": "kaka",
+   "voice": "Fenrir",
+   "note": "An excited old Gujarati auctioneer at a street auction in an Ahmedabad pol, loud, showy and fast, enjoying the drama. Say this line:",
+   "gu": "બોલી શરૂ! અમદાવાદની પોળનો ઓટલો, સાંજની ચા સાથે!",
+   "en": [
+    "Auction open! An Ahmedabad pol's otlo, evening chai included!"
+   ]
+  },
+  {
+   "id": "s2",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "A deep, slow, supremely confident Hindi-speaking big boss on a speakerphone, unbothered and grand. Say this line:",
+   "pre": 0.35,
+   "fx": "phone",
+   "gu": "દસ અરબ.",
+   "en": [
+    "Ten arab. (₹1,000 crore)"
+   ]
+  },
+  {
+   "id": "s3",
+   "who": "kaka",
+   "voice": "Fenrir",
+   "note": "An excited old Gujarati auctioneer at a street auction in an Ahmedabad pol, loud, showy and fast, enjoying the drama. Say this line:",
+   "gu": "દસ અબજ! સીધા શેરુભાઈ તરફથી!",
+   "en": [
+    "Ten arab! Straight from Sheru Bhai!"
+   ]
+  },
+  {
+   "id": "s4",
+   "who": "ba",
+   "voice": "Gacrux",
+   "note": "A sharp, unimpressed Gujarati grandmother bargaining at a vegetable cart, totally deadpan and dry, not impressed by money at all. Say this line:",
+   "pre": 0.9,
+   "gu": "દસ અબજ? ઠીક છે. પણ કોથમીર-મરચાં ફ્રી.",
+   "en": [
+    "Ten arab? Fine. But coriander and chillies, free."
+   ]
+  },
+  {
+   "id": "s5",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "The same big boss on a speakerphone, thrown for a second, confused, then shrugs and agrees. Say this line:",
+   "pre": 0.45,
+   "fx": "phone",
+   "gu": "ધનિયા...? ઠીક હૈ.",
+   "en": [
+    "Coriander...? Okay."
+   ]
+  },
+  {
+   "id": "s6",
+   "who": "ba",
+   "voice": "Gacrux",
+   "note": "A sharp, unimpressed Gujarati grandmother bargaining at a vegetable cart, totally deadpan and dry, not impressed by money at all. Say this line:",
+   "pre": 0.2,
+   "gu": "ને દર રવિવારે ઢોકળાં તમારે લાવવાનાં.",
+   "en": [
+    "And every Sunday, you bring the dhokla."
+   ]
+  },
+  {
+   "id": "s7",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "A deep, slow, supremely confident Hindi-speaking big boss on a speakerphone, unbothered and grand. Say this line:",
+   "pre": 0.2,
+   "fx": "phone",
+   "gu": "ડન.",
+   "en": [
+    "Done."
+   ]
+  },
+  {
+   "id": "s8",
+   "who": "ba",
+   "voice": "Gacrux",
+   "note": "A sharp, unimpressed Gujarati grandmother bargaining at a vegetable cart, totally deadpan and dry, not impressed by money at all. Say this line:",
+   "pre": 0.2,
+   "gu": "ને ઓટલે બેસવું હોય, તો ચંપલ બહાર.",
+   "en": [
+    "And to sit on the otlo, slippers outside."
+   ]
+  },
+  {
+   "id": "s9",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "The same big boss, suddenly small and obedient like a scolded child, soft and meek. Say this line:",
+   "pre": 0.9,
+   "fx": "phone",
+   "gu": "જી, બા.",
+   "en": [
+    "...Yes, Ba."
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "kaka",
+   "voice": "Fenrir",
+   "note": "An excited old Gujarati auctioneer at a street auction in an Ahmedabad pol, loud, showy and fast, enjoying the drama. Say this line: Build up, then shout the last word:",
+   "pre": 0.3,
+   "gu": "એક વાર… બે વાર… વેચાયો!",
+   "en": [
+    "Going once… twice… sold!"
+   ]
+  },
+  {
+   "id": "s11",
+   "who": "ba",
+   "voice": "Gacrux",
+   "note": "A sharp Gujarati grandmother, calm, dry and quietly triumphant, correcting everyone. Say this line:",
+   "pre": 0.6,
+   "gu": "વેચ્યો નથી. ભાડે આપ્યો છે. સાંજે સાતથી નવ.",
+   "en": [
+    "Not sold. Rented. 7 to 9 pm."
+   ]
+  },
+  {
+   "id": "s12",
+   "who": "host",
+   "voice": "Sadaltager",
+   "note": "A warm professional Gujarati presenter wrapping up a funny story for friends, with a smile in the voice. Say this line:",
+   "pre": 0.7,
+   "gu": "શેરુભાઈ બધે જીતે... ગુજરાતી બા સામે નહીં. તમારા ઘરની બાને ટેગ કરો!",
+   "en": [
+    "Sheru Bhai wins everywhere… not against a Gujarati Ba.",
+    "Tag your Ba!"
+   ],
+   "tail": 2.4
+  }
+ ],
+ "note": "TRIAL (15 Dec 2026, Saumya): Sheru Bhai trend. Small cast allowed for this trial only. Sheru Bhai is never drawn (someone else's character): heard on a speakerphone only."
+}
