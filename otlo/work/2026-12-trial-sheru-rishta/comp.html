@@ -196,6 +196,7 @@ const fTalk = (a, b) => { mouth('#fMouth', a, b, 16);
 const blink = (sel, o, at) => tl.to(sel, {scaleY: .1, svgOrigin: o, duration: .06, yoyo: true, repeat: 1}, at);
 const row = (id, at) => { tl.fromTo(id, {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .3, ease: E}, at);
   tl.fromTo(id + ' b', {opacity: 0, scale: 2.2}, {opacity: 1, scale: 1, duration: .25, ease: 'back.out(3)'}, at + .3); sfx('pop', at + .3); };
+const snap = (at, x, y, z, d = .3) => look(at, x, y, z, d, 'expo.out');
 // idle life
 for (let t = 1.1; t < 50; t += 2.9) blink('#mEyes', '200 170', t);
 for (let t = 1.9; t < 50; t += 3.4) blink('#fEyes', '190 174', t);
@@ -213,13 +214,15 @@ tl.fromTo('#flash', {opacity: .9}, {opacity: 0, duration: .8}, 0); sfx('whoosh',
 kicker(.05);
 tl.fromTo('#hT', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .35, ease: 'back.out(2)'}, .15); sfx('pop', .2);
 sTalk(s('s1') + .1, e('s1'));
-look(1.4, 740, 820, 1.12, Math.max(1, D('s1') - 1.6), 'sine.inOut');
+look(1.4, 740, 820, 1.12, Math.max(.8, .5 * D('s1') - 1.4), 'sine.inOut');
+snap(s('s1') + .55 * D('s1'), 760, 760, 1.32); sfx('gold', s('s1') + .55 * D('s1'));
+tl.fromTo('#flash', {opacity: 0}, {opacity: .8, duration: .12, yoyo: true, repeat: 1}, s('s1') + .55 * D('s1'));
 tl.to('#hT', {opacity: 0, y: -16, duration: .3, ease: I}, e('s1') - .3);
 // reveal the family (wide), the girl peeks
 look(e('s1') - .35, 540, 960, 1.0, .55, 'power3.inOut');
 tl.to('#girl', {opacity: 1, x: 60, duration: .5, ease: E}, e('s1') - .1); tl.to('#girl', {x: 30, duration: .4, ease: I}, e('s1') + 1.2);
 // ============ s2 · Masi: "Aavo aavo… shu karo cho?" ; Sheru namaste ============
-pose('#pNamaste', s('s2') - .2);
+pose('#pNamaste', s('s2') + .3, false);   // switch while we are on Masi
 cut(s('s2') + .25, 220, 900, 1.75); sfx('whoosh', s('s2') + .22);
 tl.to('#mSpecs', {y: 8, duration: .3}, s('s2') + .3);
 mTalk(s('s2') + .3, e('s2'));
@@ -301,8 +304,8 @@ tl.to('#fua', {x: -620, opacity: 0, duration: .8, ease: 'power2.in'}, e('s13') +
 tl.to(['#boy', '#girl'], {x: '-=300', opacity: 0, duration: .6, ease: 'power2.in'}, e('s13') + 1.05);
 tl.to('#ca', {opacity: 0, duration: .2}, e('s13') + 1.0);
 // ============ s14 · alone: the jhula swings empty; facepalm, then "Munim… Canada ka visa kitne ka hai?" ============
-pose('#pPalm', e('s13') + 1.1);
-look(e('s13') + 1.05, 540, 960, 1.0, .5, 'power3.inOut'); sfx('whoosh', e('s13') + 1.05);
+pose('#pPalm', e('s13') + 1.05);
+look(e('s13') + 1.05, 540, 960, 1.0, .35, 'power3.out'); sfx('whoosh', e('s13') + 1.05);
 tl.to('#jhula', {rotation: 4, svgOrigin: '300 -500', duration: .7, yoyo: true, repeat: 3, ease: 'sine.inOut'}, e('s13') + 1.2);
 pose('#pPhone', s('s14') - .15);
 look(s('s14') - .1, 790, 960, 1.45, D('s14') + .3, 'sine.inOut');

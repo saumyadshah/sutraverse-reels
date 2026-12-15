@@ -1,0 +1,29 @@
+{
+ "dir": "otlo/work/2026-12-trial-sheru-rishta",
+ "time": "TBD (Saumya picks)",
+ "caption_file": "otlo/work/2026-12-trial-sheru-rishta/caption.txt",
+ "title": "TRIAL v2: Sheru Bhai's rishta meeting (Gujarati masi's interview)",
+ "series": "OTLO Comedy (trial)",
+ "needs_approval": true,
+ "trial_reel": {
+  "graduationStrategy": "MANUAL"
+ },
+ "rights": "Sheru character images supplied by Saumya, who states she has permission to use them without credit (15 Dec 2026).",
+ "note": "Posts only after Saumya says 'Post it'. Publish as an Instagram Trial Reel (trialParams MANUAL) in an allowed window.",
+ "quality_bar": {
+  "studio": "v6b + v7 checks; trial: 4-voice cast, collage (supplied character images 3x upscaled + OTLO-drawn family/set)",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 46.67,
+  "sfx_to_voice_peak": 0.7,
+  "flash_frames_repaired": [],
+  "frame_review": "every 0.5 s; fixed: title over his head, text over the scorecard, dimming over subtitles, lost facepalm beat, scale jump in the reveal",
+  "cover": "shocked pose + 'શેરુભાઈનું માગું' + 'Jain cho ne?' + REJECTED, burned into frame 1, cover_check []",
+  "hashtags": 5,
+  "not_perfect": [
+   "voices checked by length/waveform only, not by ear in the session",
+   "46.7 s, above the 30-44 s range",
+   "his mouth does not lip-sync (still images); he moves on each line instead"
+  ]
+ }
+}

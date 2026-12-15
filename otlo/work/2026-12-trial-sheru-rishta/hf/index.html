@@ -1,0 +1,486 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+svg.set{position:absolute;left:-1100px;top:-500px;overflow:visible}
+.cast{position:absolute;overflow:visible}
+#sheru{position:absolute;left:500px;top:0;width:520px;height:1300px}
+#sheru img{position:absolute;bottom:0;left:50%;opacity:0;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.hud-h{position:absolute;left:0;width:1080px;text-align:center;top:292px;font:800 84px/1.28 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 24px rgba(0,0,0,.8)}
+.hud-h em{font-style:normal;color:var(--haldi)}
+.card{position:absolute;left:40px;top:262px;width:400px;padding:18px 22px 12px;border-radius:12px;background:#FBF4E4;color:#2A1A10;opacity:0;transform:rotate(-2.5deg);
+  box-shadow:0 18px 34px rgba(0,0,0,.55);border-top:22px solid #8A5A3C}
+.card h4{margin:0 0 4px;font:800 34px/1.3 'Anek Gujarati';color:#2A1A10}
+.card .r{display:flex;align-items:center;justify-content:space-between;height:56px;border-bottom:2px dashed rgba(42,26,16,.18);font:700 32px/1.25 'Anek Gujarati';opacity:0}
+.card .r b{font:800 38px/1 'Baloo Bhai 2';opacity:0}
+.card .ok{color:#2E7D4F}.card .no{color:var(--kumkum)}.card .wt{color:#B87A0E}
+.rej{position:absolute;left:150px;top:610px;padding:8px 26px 0;border:8px solid var(--kumkum);border-radius:14px;color:var(--kumkum);font:800 64px/1.25 'Anek Gujarati';background:rgba(251,244,228,.9);opacity:0;white-space:nowrap}
+.rej small{display:block;font:700 20px 'Fira Sans';letter-spacing:6px;text-align:center}
+.big{position:absolute;font:800 150px/1.2 'Baloo Bhai 2';color:var(--haldi);opacity:0;white-space:nowrap;text-shadow:0 8px 30px rgba(0,0,0,.7)}
+.q{position:absolute;font:800 90px/1 'Baloo Bhai 2';color:var(--ivory);opacity:0;text-shadow:0 6px 20px rgba(0,0,0,.7)}
+.chip{position:absolute;padding:12px 28px 8px;border-radius:50px;background:var(--ivory);color:var(--ink);font:800 46px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.chip.k{background:var(--kumkum);color:var(--ivory)}
+.dim{position:absolute;inset:0;background:radial-gradient(60% 45% at 50% 48%,transparent,rgba(5,4,8,.78));opacity:0;pointer-events:none}
+.flash{position:absolute;inset:0;background:radial-gradient(50% 40% at 60% 45%,rgba(247,215,116,.5),transparent 70%);opacity:0;pointer-events:none}
+.endl{position:absolute;left:0;width:1080px;text-align:center;top:320px;font:800 76px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 24px rgba(0,0,0,.85)}
+.endl em{font-style:normal;color:var(--haldi)}
+.tagc{position:absolute;left:0;width:1080px;text-align:center;top:560px;opacity:0}
+.tagc span{display:inline-block;padding:16px 40px 10px;border-radius:60px;background:var(--haldi);color:var(--ink);font:800 50px/1.2 'Anek Gujarati';white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+
+/* v7 PROOF PAGE (15 Dec 2026, from the Square Explainer kit): a real public page, captured clean, with haldi marker sweeps landing on the
+   exact words the voice says. Clean window (.proof) or torn ivory clipping (.proof.torn) with washi tape; site + date chip under it. */
+.proof{position:absolute;opacity:0}
+.proof .win{position:relative;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 0 0 2px rgba(244,234,215,.22),0 30px 70px rgba(0,0,0,.6)}
+.proof .bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#24212B}
+.proof .bar i{width:13px;height:13px;border-radius:50%;background:#5A5463}
+.proof .bar u{flex:1;margin-left:18px;height:28px;border-radius:8px;background:#34303C;color:#CFC7B8;font:600 19px/28px 'Fira Sans';text-decoration:none;text-align:center;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.proof .vp{position:relative;overflow:hidden}
+.proof .pg{position:absolute;left:0;top:0;transform-origin:0 0}
+.proof .pg img{display:block;position:absolute;left:0;top:0}
+.proof .mk{position:absolute;border-radius:5px;background:rgba(232,163,23,.62);mix-blend-mode:multiply;transform-origin:left center;transform:scaleX(0)}
+.proof .ul{position:absolute;height:7px;border-radius:4px;background:#C7362B;transform-origin:left center;transform:scaleX(0)}
+.proof svg.loop{position:absolute;left:0;top:0;overflow:visible}
+.proof svg.loop path{fill:none;stroke:#C7362B;stroke-width:7;stroke-linecap:round}
+.proof .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%)}
+.proof.torn .win{border-radius:0;background:#F4EAD7;padding:16px;box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.proof.torn .bar{display:none}
+.proof .tp{position:absolute;width:160px;height:44px;background:rgba(232,215,170,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:3}
+.proof .src{margin-top:16px;display:inline-flex;gap:12px;align-items:center;padding:8px 20px 6px;border-radius:30px;background:rgba(14,13,18,.72);
+  font:600 22px 'Fira Sans';letter-spacing:2px;color:#D9D1C1;white-space:nowrap}
+.proof .src b{color:var(--haldi);font-weight:600}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="46.67" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world">
+ <svg class="set" width="3000" height="2920" viewBox="-1100 -500 3000 2920">
+  <defs>
+   <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173A33"/><stop offset="1" stop-color="#24524A"/></linearGradient>
+   <linearGradient id="flr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A3A2C"/><stop offset="1" stop-color="#2A1C18"/></linearGradient>
+   <radialGradient id="lamp"><stop offset="0" stop-color="rgba(255,206,120,.42)"/><stop offset="1" stop-color="rgba(255,206,120,0)"/></radialGradient>
+   <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8F969E"/><stop offset=".3" stop-color="#EEF2F5"/><stop offset=".6" stop-color="#A9B0B8"/><stop offset="1" stop-color="#7C838B"/></linearGradient>
+   <pattern id="tile" width="120" height="60" patternUnits="userSpaceOnUse"><rect width="120" height="60" fill="none" stroke="rgba(244,234,215,.06)" stroke-width="3"/></pattern>
+  </defs>
+  <!-- living room wall + floor -->
+  <rect x="-1100" y="-500" width="3000" height="1720" fill="url(#wall)"/>
+  <g stroke="rgba(244,234,215,.05)" stroke-width="2"><path d="M-1100 200 H1900 M-1100 420 H1900"/></g>
+  <rect x="-1100" y="1180" width="3000" height="1240" fill="url(#flr)"/><rect x="-1100" y="1180" width="3000" height="1240" fill="url(#tile)"/>
+  <rect x="-1100" y="1170" width="3000" height="16" fill="#3A2A22"/>
+  <!-- Dadaji's framed photo with a garland -->
+  <g id="dadaji"><rect x="590" y="330" width="210" height="250" rx="6" fill="#8A5A3C"/><rect x="606" y="346" width="178" height="218" fill="#E9DCC2"/>
+   <circle cx="695" cy="430" r="50" fill="#B98A68"/><path d="M640 400 Q695 340 750 400" fill="#F4EAD7"/><path d="M660 470 Q695 455 730 470" stroke="#E9E4DA" stroke-width="10" fill="none"/>
+   <rect x="640" y="485" width="110" height="80" fill="#F4EAD7"/><circle cx="676" cy="430" r="6" fill="#2A1A10"/><circle cx="714" cy="430" r="6" fill="#2A1A10"/>
+   <g fill="#E8A317"><circle cx="600" cy="350" r="12"/><circle cx="604" cy="380" r="12"/><circle cx="612" cy="410" r="12"/><circle cx="626" cy="438" r="12"/><circle cx="790" cy="350" r="12"/><circle cx="786" cy="380" r="12"/><circle cx="778" cy="410" r="12"/><circle cx="764" cy="438" r="12"/><circle cx="645" cy="462" r="12"/><circle cx="745" cy="462" r="12"/><circle cx="670" cy="480" r="12"/><circle cx="720" cy="480" r="12"/><circle cx="695" cy="488" r="12"/></g></g>
+  <!-- curtain doorway (the girl peeks from here) -->
+  <g id="doorway"><rect x="-180" y="360" width="250" height="820" fill="#0E0C10"/><path d="M-200 340 H90 V370 H-200Z" fill="#8A5A3C"/>
+   <path d="M-180 370 Q-150 700 -170 1180 L-60 1180 Q-90 760 -40 370Z" fill="#C7362B"/><path d="M70 370 Q40 700 60 1180 L0 1180 Q20 760 -10 370Z" fill="#A82B22"/>
+   <g fill="#E8A317"><circle cx="-160" cy="378" r="9"/><circle cx="-120" cy="384" r="9"/><circle cx="-80" cy="388" r="9"/><circle cx="-40" cy="388" r="9"/><circle cx="0" cy="384" r="9"/><circle cx="40" cy="378" r="9"/></g></g>
+  <circle cx="300" cy="380" r="420" fill="url(#lamp)"/>
+  <!-- the jhula (swing) -->
+  <g id="jhula"><path d="M40 -500 V1040 M560 -500 V1040" stroke="#B8912E" stroke-width="10"/>
+   <g fill="#E8A317"><circle cx="40" cy="300" r="12"/><circle cx="40" cy="600" r="12"/><circle cx="560" cy="300" r="12"/><circle cx="560" cy="600" r="12"/></g>
+   <rect x="10" y="1040" width="580" height="36" rx="10" fill="#8A5A3C"/><rect x="24" y="1076" width="552" height="22" rx="8" fill="#6B3E2E"/>
+   <path d="M30 1040 Q300 1000 570 1040" stroke="#F4EAD7" stroke-width="14" fill="none" opacity=".25"/></g>
+  <!-- ENTRANCE (left part of the world): main door, toran, shoe rack -->
+  <g id="entrance"><rect x="-900" y="260" width="460" height="920" fill="#6B3E2E"/><rect x="-870" y="300" width="400" height="880" fill="#2C5C86"/>
+   <path d="M-870 300 h200 v880 h-200z" fill="#2A5580"/><circle cx="-690" cy="760" r="12" fill="#E8A317"/><circle cx="-650" cy="760" r="12" fill="#E8A317"/>
+   <path d="M-900 270 Q-670 330 -440 270" stroke="#2E7D4F" stroke-width="14" fill="none"/>
+   <g fill="#E8A317"><path d="M-860 285 l14 40 l14 -40z"/><path d="M-800 298 l14 40 l14 -40z"/><path d="M-740 306 l14 40 l14 -40z"/><path d="M-680 308 l14 40 l14 -40z"/><path d="M-620 306 l14 40 l14 -40z"/><path d="M-560 298 l14 40 l14 -40z"/><path d="M-500 285 l14 40 l14 -40z"/></g>
+   <rect x="-420" y="1040" width="200" height="140" fill="#8A5A3C"/><g fill="#4A2A16"><ellipse cx="-380" cy="1032" rx="30" ry="9"/><ellipse cx="-310" cy="1032" rx="30" ry="9"/><ellipse cx="-250" cy="1032" rx="22" ry="8"/></g></g>
+ </svg>
+
+ <!-- the girl, peeking from the curtain -->
+ <svg class="cast" id="girl" style="left:-150px;top:560px" width="230" height="620" viewBox="0 0 230 620">
+  <path d="M40 620 Q40 330 115 300 Q190 330 190 620Z" fill="#E8A317"/><path d="M150 310 Q120 450 60 620 L40 620 Q100 450 128 304Z" fill="#C7362B"/>
+  <path d="M50 150 Q50 60 115 56 Q180 60 180 150 L188 330 L42 330Z" fill="#1E1714"/>
+  <circle cx="115" cy="150" r="62" fill="#C1845A"/><path d="M58 130 Q70 80 115 84 Q160 80 172 130 Q150 100 115 104 Q80 100 58 130Z" fill="#1E1714"/>
+  <circle cx="115" cy="112" r="5" fill="#C7362B"/><g id="gEyes" fill="#1A1414"><ellipse cx="94" cy="150" rx="6" ry="8"/><ellipse cx="136" cy="150" rx="6" ry="8"/></g>
+  <path id="gMouth" d="M102 186 Q115 196 128 186" stroke="#5A1E1A" stroke-width="5" fill="none" stroke-linecap="round"/>
+ </svg>
+
+ <!-- MASI (custom figure, on the jhula) -->
+ <svg class="cast" id="masi" style="left:10px;top:660px" width="360" height="414" viewBox="0 0 400 460">
+  <g id="mBody"><path d="M40 460 Q50 300 120 270 Q200 248 280 270 Q350 300 360 460Z" fill="#2F5D50"/>
+   <path d="M120 268 Q160 360 290 460 L330 460 Q190 350 146 262Z" fill="#E8A317"/></g>
+  <g id="mHead"><rect x="176" y="226" width="48" height="50" fill="#B98058"/>
+   <circle cx="200" cy="76" r="34" fill="#2A2224"/>
+   <circle cx="200" cy="168" r="90" fill="#C99068"/>
+   <path d="M112 150 Q116 80 200 76 Q284 80 288 150 Q250 104 200 108 Q150 104 112 150Z" fill="#2A2224"/>
+   <path d="M150 104 Q200 92 250 104" stroke="#8C847A" stroke-width="6" fill="none" opacity=".7"/>
+   <circle cx="148" cy="206" r="16" fill="#D9776A" opacity=".35"/><circle cx="252" cy="206" r="16" fill="#D9776A" opacity=".35"/>
+   <g id="mBrowL"><path d="M140 136 Q160 126 182 136" stroke="#2A2224" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+   <g id="mBrowR"><path d="M218 136 Q240 126 260 136" stroke="#2A2224" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+   <g id="mEyes" fill="#1A1414"><ellipse cx="164" cy="170" rx="8" ry="10"/><ellipse cx="236" cy="170" rx="8" ry="10"/></g>
+   <g id="mLids" fill="#C99068" opacity=".9"><path d="M148 170 a16 14 0 0 1 32 0z"/><path d="M220 170 a16 14 0 0 1 32 0z"/></g>
+   <g id="mSpecs" fill="none" stroke="#7A2418" stroke-width="6"><path d="M140 160 h48 v26 q-24 10 -48 0z M212 160 h48 v26 q-24 10 -48 0z M188 166 h24"/></g>
+   <circle cx="200" cy="122" r="7" fill="#C7362B"/>
+   <path d="M200 182 Q194 200 202 204" stroke="rgba(0,0,0,.22)" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <path id="mFlat" d="M182 224 L218 224" stroke="#5A1E1A" stroke-width="6" stroke-linecap="round"/>
+   <ellipse id="mMouth" cx="200" cy="225" rx="15" ry="2" fill="#5A1E1A" opacity="0"/>
+   <ellipse id="mGasp" cx="200" cy="228" rx="16" ry="22" fill="#5A1E1A" opacity="0"/></g>
+  <g id="mPlate"><ellipse cx="250" cy="360" rx="88" ry="22" fill="url(#steel)"/><g fill="#F2D49A"><circle cx="222" cy="348" r="15"/><circle cx="252" cy="342" r="15"/><circle cx="282" cy="348" r="15"/><circle cx="238" cy="330" r="15"/><circle cx="268" cy="330" r="15"/></g>
+   <path d="M300 300 Q340 340 310 372" stroke="#2F5D50" stroke-width="40" fill="none" stroke-linecap="round"/><circle cx="300" cy="372" r="18" fill="#C99068"/></g>
+ </svg>
+
+ <!-- FUA (custom figure, standing by the jhula) -->
+ <svg class="cast" id="fua" style="left:310px;top:620px" width="290" height="427" viewBox="0 0 380 560">
+  <path d="M60 560 L80 330 Q190 290 300 330 L320 560Z" fill="#F4EAD7"/><path d="M95 560 L110 340 Q190 312 270 340 L285 560Z" fill="#7A2418"/>
+  <g fill="#E8A317"><circle cx="190" cy="400" r="6"/><circle cx="190" cy="440" r="6"/><circle cx="190" cy="480" r="6"/></g>
+  <g id="fArm"><path d="M296 352 Q350 400 330 470" stroke="#F4EAD7" stroke-width="44" fill="none" stroke-linecap="round"/><circle cx="330" cy="480" r="24" fill="#C68A5E"/></g>
+  <g id="fHead"><rect x="168" y="250" width="44" height="60" fill="#B97A50"/>
+   <ellipse cx="190" cy="180" rx="84" ry="98" fill="#C68A5E"/><circle cx="106" cy="190" r="16" fill="#C68A5E"/><circle cx="274" cy="190" r="16" fill="#C68A5E"/>
+   <path d="M108 170 Q104 110 130 100 L128 160Z M272 170 Q276 110 250 100 L252 160Z" fill="#9A948A"/>
+   <ellipse cx="160" cy="112" rx="26" ry="10" fill="#fff" opacity=".22"/>
+   <g id="fBrows" fill="none" stroke="#3A2E2A" stroke-width="10" stroke-linecap="round"><path d="M128 146 Q152 134 172 144"/><path d="M208 144 Q228 134 252 146"/></g>
+   <g id="fEyes" fill="#1A1414"><ellipse cx="152" cy="174" rx="9" ry="11"/><ellipse cx="228" cy="174" rx="9" ry="11"/></g>
+   <path d="M190 188 Q182 212 192 220" stroke="rgba(0,0,0,.25)" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <path d="M140 236 Q190 220 240 236 Q190 248 140 236Z" fill="#4A403C"/>
+   <ellipse id="fMouth" cx="190" cy="256" rx="22" ry="4" fill="#5A1E1A"/></g>
+ </svg>
+
+ <!-- SHERU BHAI (Saumya's character images, one per beat) -->
+ <div id="sheru">
+  <img id="pStand" src="img/stand.png" style="height:1000px">
+  <img id="pNamaste" src="img/namaste.png" style="height:560px">
+  <img id="pLaptop" src="img/laptop.png" style="height:560px">
+  <img id="pSmug" src="img/smug.png" style="height:540px">
+  <img id="pThink" src="img/think.png" style="height:560px">
+  <img id="pPhone" src="img/phone.png" style="height:540px">
+  <img id="pShush" src="img/shush.png" style="height:560px">
+  <img id="pShock" src="img/headshock.png" style="height:560px">
+  <img id="pPalm" src="img/facepalm.png" style="height:560px">
+ </div>
+ <svg class="cast" id="sweat" style="left:900px;top:760px" width="60" height="90" viewBox="0 0 60 90"><path d="M30 4 Q54 50 30 82 Q6 50 30 4Z" fill="#8FD3F4" stroke="#fff" stroke-width="3"/></svg>
+
+ <!-- low table in front (hides the bottom edge of the cut-outs) -->
+ <svg class="cast" id="table" style="left:470px;top:1180px" width="640" height="300" viewBox="0 0 640 300">
+  <rect x="0" y="40" width="640" height="40" rx="10" fill="#8A5A3C"/><rect x="20" y="80" width="600" height="160" fill="#6B3E2E"/>
+  <path d="M40 100 h560 M40 140 h560" stroke="rgba(244,234,215,.08)" stroke-width="4"/>
+  <rect x="90" y="-10" width="150" height="54" rx="8" fill="#C7362B"/><path d="M90 6 h150" stroke="#E8A317" stroke-width="8"/>
+  <path d="M400 -14 L440 -14 L436 42 L404 42Z" fill="url(#steel)"/><path d="M460 -6 L494 -6 L491 42 L463 42Z" fill="url(#steel)"/>
+ </svg>
+
+ <!-- CANADA BOY (enters at the front door) -->
+ <svg class="cast" id="boy" style="left:-760px;top:600px" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M50 600 L60 300 Q150 260 240 300 L250 600Z" fill="#C7362B"/><path d="M110 300 Q150 340 190 300" stroke="#A82B22" stroke-width="16" fill="none"/>
+  <path d="M150 360 l10 22 l22 -6 l-8 20 l18 12 l-24 4 l2 24 l-20 -14 l-20 14 l2 -24 l-24 -4 l18 -12 l-8 -20 l22 6z" fill="#F4EAD7"/>
+  <text x="150" y="470" text-anchor="middle" font-family="Fira Sans" font-weight="800" font-size="30" fill="#F4EAD7">TORONTO</text>
+  <rect x="210" y="380" width="80" height="104" rx="6" fill="#3E7CB1" transform="rotate(8 250 430)"/><text x="252" y="440" text-anchor="middle" font-family="Fira Sans" font-weight="800" font-size="26" fill="#fff" transform="rotate(8 250 430)">PR</text>
+  <rect x="134" y="230" width="32" height="50" fill="#B9794E"/><circle cx="150" cy="170" r="66" fill="#B9794E"/>
+  <path d="M86 156 Q86 96 150 94 Q214 96 214 156 Q190 120 150 124 Q110 120 86 156Z" fill="#1E1714"/>
+  <g fill="#1A1414"><ellipse cx="128" cy="172" rx="6" ry="8"/><ellipse cx="172" cy="172" rx="6" ry="8"/></g>
+  <path d="M126 202 Q150 220 174 202" stroke="#5A1E1A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g fill="none" stroke="#141014" stroke-width="5"><circle cx="128" cy="172" r="18"/><circle cx="172" cy="172" r="18"/><path d="M146 170 h8"/></g>
+ </svg>
+</div>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="2.759" data-track-index="20"><div class="g">દુનિયા કી હર બોલી જીતી હૈ…</div><div class="e"><span>I&#x27;ve won every auction in the world…</span></div></div><div class="sub clip" id="sub1" data-start="2.759" data-duration="3.078" data-track-index="21"><div class="g">આજ રિશ્તા પક્કા કરને આયા હૂં.</div><div class="e"><span>today I&#x27;m here to fix my rishta.</span></div></div><div class="sub clip" id="sub2" data-start="6.087" data-duration="2.214" data-track-index="20"><div class="g">આવો આવો… શું કરો છો?</div><div class="e"><span>Come, come… what do you do?</span></div></div><div class="sub clip" id="sub3" data-start="8.401" data-duration="1.406" data-track-index="21"><div class="g">બિઝનેસ.</div><div class="e"><span>Business.</span></div></div><div class="sub clip" id="sub4" data-start="9.907" data-duration="2.245" data-track-index="20"><div class="g">કયો બિઝનેસ? શેર બજાર?</div><div class="e"><span>Which business? Share market?</span></div></div><div class="sub clip" id="sub5" data-start="12.252" data-duration="2.137" data-track-index="21"><div class="g">પૂરા બાઝાર હી મેરા હૈ.</div><div class="e"><span>The whole market is mine.</span></div></div><div class="sub clip" id="sub6" data-start="14.689" data-duration="2.512" data-track-index="20"><div class="g">સારું… પણ પી.એફ. કપાય છે?</div><div class="e"><span>Fine… but does your PF get deducted?</span></div></div><div class="sub clip" id="sub7" data-start="17.552" data-duration="0.995" data-track-index="21"><div class="g">પી.એફ.?</div><div class="e"><span>…PF?</span></div></div><div class="sub clip" id="sub8" data-start="18.697" data-duration="1.103" data-track-index="20"><div class="g">કુંડળી લાવ્યા?</div><div class="e"><span>Did you bring your kundli?</span></div></div><div class="sub clip" id="sub9" data-start="19.9" data-duration="1.711" data-track-index="21"><div class="g">મુનીમ! કુંડલી ભેજો, અભી!</div><div class="e"><span>Munim! Send the kundli, now!</span></div></div><div class="sub clip" id="sub10" data-start="22.011" data-duration="1.219" data-track-index="20"><div class="g">જૈન છો ને?</div><div class="e"><span>You&#x27;re Jain, right?</span></div></div><div class="sub clip" id="sub11" data-start="23.23" data-duration="3.047" data-track-index="21"><div class="g">કાંદા-લસણ તો નથી ખાતા ને?</div><div class="e"><span>You don&#x27;t eat onion and garlic, do you?</span></div></div><div class="sub clip" id="sub12" data-start="27.377" data-duration="2.783" data-track-index="20"><div class="g">મૈં… શેર હૂં.</div><div class="e"><span>I… am a lion.</span></div></div><div class="sub clip" id="sub13" data-start="30.31" data-duration="0.685" data-track-index="21"><div class="g">હાય હાય!</div><div class="e"><span>Haay haay!</span></div></div><div class="sub clip" id="sub14" data-start="31.595" data-duration="2.265" data-track-index="20"><div class="g">કેનેડાવાળો છોકરો આવ્યો!</div><div class="e"><span>The Canada boy is here!</span></div></div><div class="sub clip" id="sub15" data-start="35.86" data-duration="2.996" data-track-index="21"><div class="g">મુનીમ… કેનેડા કા વીઝા કિતને કા હૈ?</div><div class="e"><span>Munim… how much is a Canada visa?</span></div></div><div class="sub clip" id="sub16" data-start="39.456" data-duration="4.615" data-track-index="20"><div class="g">દુનિયા જીતી… પણ ગુજરાતી માસીનો ઇન્ટરવ્યૂ નહીં!</div><div class="e"><span>Won the world… but not a Gujarati masi&#x27;s interview!</span></div></div></div>
+<div class="kick"><span class="tag">માગું</span>OTLO COMEDY</div>
+<div class="hud-h" id="hT">શેરુભાઈ <em>છોકરી જોવા</em> આવ્યા 💍</div>
+<div class="flash" id="flash"></div>
+<div class="card" id="card"><h4>📋 માસીનો ઇન્ટરવ્યૂ</h4>
+ <div class="r" id="r1">બિઝનેસ<b class="ok">✓</b></div>
+ <div class="r" id="r2">PF<b class="no">✗</b></div>
+ <div class="r" id="r3">કુંડળી<b class="wt">⏳</b></div>
+ <div class="r" id="r4">જૈન?<b class="no">✗✗</b></div>
+</div>
+<div class="rej" id="rej">નામંજૂર!<small>REJECTED</small></div>
+<div class="big" id="pf" style="left:620px;top:300px">PF?</div>
+<div class="q" id="q1" style="left:520px;top:640px">?</div><div class="q" id="q2" style="left:900px;top:420px">?</div><div class="q" id="q3" style="left:860px;top:780px">?</div>
+<div class="chip k" id="jain" style="left:470px;top:560px">કાંદા-લસણ? 🧅🧄</div>
+<div class="chip" id="ca" style="left:420px;top:340px">🇨🇦 કેનેડા PR</div>
+<div class="endl" id="end1">દુનિયા <em>જીતી</em>…<br>માસીનો ઇન્ટરવ્યૂ નહીં!</div>
+<div class="tagc" id="end2"><span>📋 તમારી ઇન્ટરવ્યૂ-માસીને ટેગ કરો</span></div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- v7 PROOF PAGE helper (15 Dec 2026). Markup in WORLD: <div class="proof [torn]" id="pf1" style="left:..;top:.."></div>
+// proof('#pf1', at, {page:'sacnilk', crop:[x,y,w,h] (still px), w:900 (on-screen width), site:'sacnilk.com', date:'15 DEC 2026',
+//   marks:[{p:'exact phrase', at:secs, style:'marker'|'underline'|'loop', rect:[x,y,w,h] (optional override, still px)}], zoom:true|false, tilt:-1.6,
+//   out: secs (optional fade-out time)}). Page stills + phrase boxes come from img/page_<name>.png/.json (capture_pages.py) via window.PAGES.
+const proof = (sel, at, o) => {
+  const box = document.querySelector(sel), P = (window.PAGES || {})[o.page];
+  if (!P) throw new Error('proof: no captured page ' + o.page);
+  const [cx, cy, cw, ch] = o.crop || [0, 0, P.size[0], Math.min(P.size[1], 1200)], W = o.w || 900, k = W / cw, H = ch * k;
+  const torn = box.classList.contains('torn');
+  box.innerHTML = `<div class="win"><div class="bar"><i></i><i></i><i></i><u>🔒 ${o.site || ''}</u></div><div class="vp" style="width:${W}px;height:${H}px">
+    <div class="pg"><img src="img/page_${o.page}.png" style="width:${P.size[0] * k}px;height:${P.size[1] * k}px;left:${-cx * k}px;top:${-cy * k}px"></div></div>
+    <div class="sweep"></div></div><div class="src">${o.site || ''}${o.date ? ' · <b>' + o.date + '</b>' : ''}</div>`;
+  const pg = box.querySelector('.pg');
+  if (torn) {
+    let r = 11, pts = []; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= 30; i++) pts.push(`${i / 30 * 100}% ${rnd() * 1.6}%`); for (let i = 0; i <= 30; i++) pts.push(`${100 - rnd() * 1}% ${i / 30 * 100}%`);
+    for (let i = 30; i >= 0; i--) pts.push(`${i / 30 * 100}% ${100 - rnd() * 1.8}%`); for (let i = 30; i >= 0; i--) pts.push(`${rnd() * 1}% ${i / 30 * 100}%`);
+    box.querySelector('.win').style.clipPath = `polygon(${pts.join(',')})`;
+    box.insertAdjacentHTML('afterbegin', `<div class="tp" style="left:40px;top:-18px;transform:rotate(-6deg)"></div><div class="tp" style="right:40px;top:-14px;transform:rotate(5deg)"></div>`);
+  }
+  const ms = (o.marks || []).map((m, i) => {
+    const rc = m.rect || P.rects[m.p]; if (!rc) throw new Error('proof: phrase not captured: ' + m.p);
+    const x = (rc[0] - cx) * k, y = (rc[1] - cy) * k, w = rc[2] * k, h = rc[3] * k, st = m.style || 'marker';
+    let el;
+    if (st === 'underline') { el = document.createElement('div'); el.className = 'ul'; Object.assign(el.style, {left: x + 'px', top: y + h + 2 + 'px', width: w + 'px'}); }
+    else if (st === 'loop') {
+      const rx = w / 2 + 24, ry = h / 2 + 20, c1 = x + w / 2, c2 = y + h / 2;
+      el = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); el.setAttribute('class', 'loop'); el.setAttribute('width', W); el.setAttribute('height', H);
+      el.innerHTML = `<path id="${box.id}_lp${i}" d="M ${c1 - rx * .2} ${c2 - ry} C ${c1 + rx * 1.1} ${c2 - ry * 1.15}, ${c1 + rx * 1.05} ${c2 + ry * 1.1}, ${c1} ${c2 + ry} S ${c1 - rx * 1.12} ${c2 + ry * .2}, ${c1 - rx * .95} ${c2 - ry * .35} S ${c1 + rx * .1} ${c2 - ry * 1.3}, ${c1 + rx * .45} ${c2 - ry * .98}"/>`;
+    } else { el = document.createElement('div'); el.className = 'mk'; Object.assign(el.style, {left: x - 4 + 'px', top: y - 2 + 'px', width: w + 8 + 'px', height: h + 4 + 'px'}); }
+    pg.appendChild(el); return {el, st, x, y, w, h, at: m.at, i};
+  });
+  // entrance: rise + settle (clipping lands with a small tilt); light sweep across the window
+  tl.fromTo(box, {opacity: 0, y: 70, rotation: torn ? (o.tilt ?? -1.6) + 3 : 0, scale: .96}, {opacity: 1, y: 0, rotation: torn ? (o.tilt ?? -1.6) : 0, scale: 1, duration: .55, ease: E}, at);
+  tl.fromTo(box.querySelector('.sweep'), {x: '-120%'}, {x: '120%', duration: .8, ease: 'power2.inOut'}, at + .25);
+  sfx(torn ? 'paper' : 'whoosh', at);
+  // marks land on their words (0-0.1 s before)
+  ms.forEach(m => {
+    if (m.st === 'loop') { const path = '#' + box.id + '_lp' + m.i; tl.fromTo(path, {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.out'}, m.at - .05); }
+    else tl.to(m.el, {scaleX: 1, duration: m.st === 'underline' ? .35 : .4, ease: 'expo.out'}, m.at - .05);
+    sfx('marker', m.at - .05);
+  });
+  // optional camera inside the page: one eased move per group of marks (within .7 s), capped 1.4x, never past the crop edge
+  if (o.zoom && ms.length) {
+    const groups = []; ms.slice().sort((a, b) => a.at - b.at).forEach(m => {
+      const g = groups[groups.length - 1];
+      if (g && m.at - g.last < .7) Object.assign(g, {x0: Math.min(g.x0, m.x), y0: Math.min(g.y0, m.y), x1: Math.max(g.x1, m.x + m.w), y1: Math.max(g.y1, m.y + m.h), last: m.at});
+      else groups.push({at: m.at, last: m.at, x0: m.x, y0: m.y, x1: m.x + m.w, y1: m.y + m.h}); });
+    groups.forEach(g => {
+      const z = Math.max(1.12, Math.min(1.4, (W * .78) / Math.max(1, g.x1 - g.x0)));
+      const fx = Math.min(Math.max((g.x0 + g.x1) / 2, W / (2 * z)), W - W / (2 * z)), fy = Math.min(Math.max((g.y0 + g.y1) / 2, H / (2 * z)), H - H / (2 * z));
+      tl.to(pg, {x: W / 2 - fx * z, y: H / 2 - fy * z, scale: z, duration: 1.1, ease: 'power3.inOut'}, g.at - .3);
+    });
+  } else tl.fromTo(pg, {scale: 1}, {scale: 1.035, duration: 4, ease: 'none', transformOrigin: '50% 30%'}, at);
+  if (o.out !== undefined) tl.to(box, {opacity: 0, y: -30, duration: .35, ease: I}, o.out);
+};
+// ---- the film
+
+const s = id => L[id].s, e = id => L[id].e, D = id => L[id].e - L[id].s;
+// ---------- helpers (all seek-safe tweens) ----------
+const POSES = ['#pStand', '#pNamaste', '#pLaptop', '#pSmug', '#pThink', '#pPhone', '#pShush', '#pShock', '#pPalm'];
+gsap.set(POSES, {xPercent: -50});
+let cur = null;
+const pose = (id, at, pop = true) => {
+  POSES.forEach(p => { if (p !== id) tl.set(p, {opacity: 0}, at); });
+  tl.set(id, {opacity: 1}, at);
+  if (pop) tl.fromTo(id, {scale: 1.05, y: 6}, {scale: 1, y: 0, duration: .22, ease: 'back.out(2)', transformOrigin: '50% 100%'}, at);
+  cur = id; };
+const sTalk = (a, b) => { const n = Math.max(1, Math.round((b - a) / .24));
+  tl.to('#sheru', {y: -6, duration: .12, yoyo: true, repeat: n * 2 - 1, ease: 'sine.inOut'}, a); };
+const mouth = (sel, a, b, ry) => { const n = Math.max(1, Math.round((b - a) / .12));
+  tl.fromTo(sel, {attr: {ry: 2}}, {attr: {ry}, duration: .06, ease: 'none', yoyo: true, repeat: n * 2 - 1}, a); };
+const mTalk = (a, b) => { tl.set('#mFlat', {opacity: 0}, a); tl.set('#mMouth', {opacity: 1}, a); mouth('#mMouth', a, b, 11);
+  tl.set('#mMouth', {opacity: 0}, b); tl.set('#mFlat', {opacity: 1}, b);
+  tl.to('#mHead', {rotation: 2, svgOrigin: '200 260', duration: .25, yoyo: true, repeat: Math.max(1, Math.round((b - a) / .25)) - 1, ease: 'sine.inOut'}, a); };
+const fTalk = (a, b) => { mouth('#fMouth', a, b, 16);
+  tl.to('#fHead', {rotation: -3, svgOrigin: '190 300', duration: .2, yoyo: true, repeat: Math.max(1, Math.round((b - a) / .2)) - 1, ease: 'sine.inOut'}, a); };
+const blink = (sel, o, at) => tl.to(sel, {scaleY: .1, svgOrigin: o, duration: .06, yoyo: true, repeat: 1}, at);
+const row = (id, at) => { tl.fromTo(id, {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .3, ease: E}, at);
+  tl.fromTo(id + ' b', {opacity: 0, scale: 2.2}, {opacity: 1, scale: 1, duration: .25, ease: 'back.out(3)'}, at + .3); sfx('pop', at + .3); };
+const snap = (at, x, y, z, d = .3) => look(at, x, y, z, d, 'expo.out');
+// idle life
+for (let t = 1.1; t < 50; t += 2.9) blink('#mEyes', '200 170', t);
+for (let t = 1.9; t < 50; t += 3.4) blink('#fEyes', '190 174', t);
+for (let t = 2.4; t < 50; t += 3.1) blink('#gEyes', '115 150', t);
+tl.to('#jhula', {rotation: 1.2, svgOrigin: '300 -500', duration: 1.6, yoyo: true, repeat: 30, ease: 'sine.inOut'}, 0);
+tl.to('#masi', {x: 12, duration: 1.6, yoyo: true, repeat: 30, ease: 'sine.inOut'}, 0);
+tl.to('#sheru', {scale: 1.008, transformOrigin: '50% 100%', duration: 1.4, yoyo: true, repeat: 34, ease: 'sine.inOut'}, 0);
+gsap.set('#girl', {x: 0, opacity: 0}); gsap.set('#boy', {opacity: 0}); gsap.set('#sweat', {opacity: 0});
+
+// ============ s1 · HOOK: the boss walks in (slow-mo swagger), title ============
+pose('#pStand', 0, false);
+cut(0, 760, 780, 1.22);
+tl.fromTo('#sheru', {x: 260}, {x: 0, duration: 2.2, ease: 'power2.out'}, 0);
+tl.fromTo('#flash', {opacity: .9}, {opacity: 0, duration: .8}, 0); sfx('whoosh', 0); sfx('gold', .1);
+kicker(.05);
+tl.fromTo('#hT', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .35, ease: 'back.out(2)'}, .15); sfx('pop', .2);
+sTalk(s('s1') + .1, e('s1'));
+look(1.4, 740, 820, 1.12, Math.max(.8, .5 * D('s1') - 1.4), 'sine.inOut');
+snap(s('s1') + .55 * D('s1'), 760, 760, 1.32); sfx('gold', s('s1') + .55 * D('s1'));
+tl.fromTo('#flash', {opacity: 0}, {opacity: .8, duration: .12, yoyo: true, repeat: 1}, s('s1') + .55 * D('s1'));
+tl.to('#hT', {opacity: 0, y: -16, duration: .3, ease: I}, e('s1') - .3);
+// reveal the family (wide), the girl peeks
+look(e('s1') - .35, 540, 960, 1.0, .55, 'power3.inOut');
+tl.to('#girl', {opacity: 1, x: 60, duration: .5, ease: E}, e('s1') - .1); tl.to('#girl', {x: 30, duration: .4, ease: I}, e('s1') + 1.2);
+// ============ s2 · Masi: "Aavo aavo… shu karo cho?" ; Sheru namaste ============
+pose('#pNamaste', s('s2') + .3, false);   // switch while we are on Masi
+cut(s('s2') + .25, 220, 900, 1.75); sfx('whoosh', s('s2') + .22);
+tl.to('#mSpecs', {y: 8, duration: .3}, s('s2') + .3);
+mTalk(s('s2') + .3, e('s2'));
+// ============ s3 · "Business." (laptop) ============
+pose('#pLaptop', s('s3') - .1);
+cut(s('s3') - .1, 780, 1000, 1.55); sfx('whoosh', s('s3') - .12);
+tl.fromTo('#card', {opacity: 0, y: -50, rotation: -10}, {opacity: 1, y: 0, rotation: -2.5, duration: .45, ease: 'back.out(1.6)'}, s('s3') + .05); sfx('paper', s('s3') + .05);
+sTalk(s('s3'), e('s3'));
+// ============ s4 · Masi: which business? share market? ============
+cut(s('s4') - .05, 220, 900, 1.75);
+mTalk(s('s4'), e('s4'));
+tl.to('#mBrowR', {y: -10, duration: .2, ease: 'back.out(2)'}, s('s4') + .1);
+// ============ s5 · "Poora bazaar hi mera hai." (smug) ============
+pose('#pSmug', s('s5') - .1);
+cut(s('s5') - .1, 780, 980, 1.5);
+sTalk(s('s5'), e('s5')); sfx('gold', s('s5') + .2);
+tl.fromTo('#flash', {opacity: 0}, {opacity: .7, duration: .15, yoyo: true, repeat: 1}, s('s5') + .2);
+row('#r1', e('s5') - .1);
+// ============ s6 · Masi, unimpressed: "…pan PF kapay chhe?" ============
+cut(s('s6') - .2, 220, 900, 1.85);
+tl.to('#mBrowR', {y: 0, duration: .2}, s('s6') - .2);
+mTalk(s('s6'), e('s6'));
+// ============ s7 · "…PF?" (think) + floating question marks ============
+pose('#pThink', s('s7') - .3);
+cut(s('s7') - .3, 790, 960, 1.6); sfx('boing', s('s7') - .25);
+tl.fromTo('#pf', {opacity: 0, scale: 1.8}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2.5)'}, s('s7')); sfx('stamp', s('s7') + .02);
+['#q1', '#q2', '#q3'].forEach((q, i) => { tl.fromTo(q, {opacity: 0, y: 30, rotation: -20}, {opacity: 1, y: 0, rotation: 10, duration: .35, ease: 'back.out(3)'}, s('s7') + .15 + i * .12);
+  tl.to(q, {y: -14, duration: .4, yoyo: true, repeat: 3, ease: 'sine.inOut'}, s('s7') + .5 + i * .12); });
+row('#r2', e('s7') + .05);
+tl.to(['#pf', '#q1', '#q2', '#q3'], {opacity: 0, duration: .2}, s('s8') - .2);
+// ============ s8 · Fua: "Kundli lavya?" ============
+cut(s('s8') - .15, 460, 860, 1.8); sfx('whoosh', s('s8') - .18);
+fTalk(s('s8'), e('s8'));
+tl.to('#fArm', {rotation: -70, svgOrigin: '296 352', duration: .25, ease: 'back.out(2)'}, s('s8')); tl.to('#fArm', {rotation: 0, duration: .3}, e('s8') + .1);
+// ============ s9 · "Munim! Kundli bhejo, abhi!" (phone) ============
+pose('#pPhone', s('s9') - .1);
+cut(s('s9') - .1, 790, 960, 1.6);
+sTalk(s('s9'), e('s9'));
+row('#r3', e('s9') - .1);
+// ============ s10 · Masi, the big question: "Jain cho ne? Kanda-lasan…?" (slow push, room dims) ============
+pose('#pStand', s('s10') - .2);
+cut(s('s10') - .2, 220, 900, 1.7);
+look(s('s10') - .15, 220, 880, 2.15, D('s10') + .2, 'sine.in');
+tl.to('#world', {filter: 'brightness(0.62) saturate(0.85)', duration: .8}, s('s10'));
+tl.to('#mLids', {opacity: 0, duration: .15}, s('s10')); tl.to(['#mBrowL', '#mBrowR'], {y: -6, duration: .2}, s('s10'));
+mTalk(s('s10'), e('s10'));
+tl.fromTo('#jain', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)'}, s('s10') + .55 * D('s10')); sfx('pop', s('s10') + .55 * D('s10'));
+tl.to('#jain', {opacity: 0, duration: .2}, e('s10') + .1);
+// ============ s11 · the silence… "Main… sher hoon." (shush, sweat) ============
+pose('#pShush', e('s10') + .15);
+cut(e('s10') + .15, 790, 940, 1.55); sfx('whoosh', e('s10') + .12);
+look(e('s10') + .2, 800, 900, 1.95, (s('s11') - e('s10')) + D('s11'), 'sine.in');
+tl.fromTo('#sweat', {opacity: 0, y: 0}, {opacity: 1, y: 60, duration: 1.2, ease: 'power1.in'}, e('s10') + .35);
+sTalk(s('s11'), e('s11'));
+// ============ s12 · "Haay haay!" — the plate drops, the family gasps, REJECTED ============
+pose('#pShock', e('s11') + .05);
+tl.to('#world', {filter: 'brightness(1) saturate(1)', duration: .15}, e('s11') + .05);
+cut(e('s11') + .05, 540, 960, 1.0); sfx('sting', e('s11') + .05);
+tl.set('#sweat', {opacity: 0}, e('s11') + .05);
+tl.set('#mFlat', {opacity: 0}, s('s12')); tl.set('#mGasp', {opacity: 1}, s('s12'));
+tl.to('#mPlate', {y: 330, rotation: 40, svgOrigin: '250 360', duration: .5, ease: 'power2.in'}, s('s12') + .05); sfx('stamp', s('s12') + .55);
+tl.to('#mPlate', {y: 300, duration: .12, yoyo: true, repeat: 1, ease: 'power1.out'}, s('s12') + .55);
+sfx('file:crowd/g1.wav@0.8', s('s12') + .1); sfx('file:crowd/g2.wav@0.7', s('s12') + .18);
+tl.to('#girl', {x: -40, duration: .3, ease: I}, s('s12') + .2);
+row('#r4', e('s12'));
+tl.fromTo('#rej', {opacity: 0, scale: 1.8, rotation: -16}, {opacity: 1, scale: 1, rotation: -8, duration: .28, ease: 'back.out(2)'}, e('s12') + .45); sfx('stamp', e('s12') + .45);
+// ============ s13 · Fua: "Canada valo chhokro aavyo!" — doorbell, whip-pan to the door ============
+sfx('chime', s('s13') - .55); sfx('chime', s('s13') - .3);
+cut(s('s13') - .1, 460, 860, 1.6);
+tl.set('#mGasp', {opacity: 0}, s('s13')); tl.set('#mFlat', {opacity: 1}, s('s13'));
+fTalk(s('s13'), e('s13'));
+tl.to(['#card', '#rej'], {opacity: 0, x: -60, duration: .3, ease: I}, e('s13') - .4);
+look(e('s13') - .2, -560, 880, 1.1, .45, 'power3.inOut'); sfx('whoosh', e('s13') - .2);
+tl.fromTo('#boy', {opacity: 0, x: -80}, {opacity: 1, x: 0, duration: .5, ease: E}, e('s13') + .05);
+tl.fromTo('#ca', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, e('s13') + .25); sfx('gold', e('s13') + .25);
+tl.to('#girl', {x: -520, duration: .9, ease: 'power2.inOut'}, e('s13') + .2);
+tl.to('#masi', {x: -560, opacity: 0, duration: .8, ease: 'power2.in'}, e('s13') + .1);
+tl.to('#fua', {x: -620, opacity: 0, duration: .8, ease: 'power2.in'}, e('s13') + .2);
+tl.to(['#boy', '#girl'], {x: '-=300', opacity: 0, duration: .6, ease: 'power2.in'}, e('s13') + 1.05);
+tl.to('#ca', {opacity: 0, duration: .2}, e('s13') + 1.0);
+// ============ s14 · alone: the jhula swings empty; facepalm, then "Munim… Canada ka visa kitne ka hai?" ============
+pose('#pPalm', e('s13') + 1.05);
+look(e('s13') + 1.05, 540, 960, 1.0, .35, 'power3.out'); sfx('whoosh', e('s13') + 1.05);
+tl.to('#jhula', {rotation: 4, svgOrigin: '300 -500', duration: .7, yoyo: true, repeat: 3, ease: 'sine.inOut'}, e('s13') + 1.2);
+pose('#pPhone', s('s14') - .15);
+look(s('s14') - .1, 790, 960, 1.45, D('s14') + .3, 'sine.inOut');
+sTalk(s('s14'), e('s14'));
+// ============ s15 · host tag ============
+cut(s('s15') - .3, 540, 960, 1.0);
+tl.fromTo('#end1', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .5, ease: E}, s('s15'));
+tl.fromTo('#end2', {opacity: 0, y: 30, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .45, ease: 'back.out(1.8)'}, s('s15') + .6 * D('s15')); sfx('pop', s('s15') + .6 * D('s15'));
+tl.to(['#end1', '#end2'], {opacity: 0, duration: .3}, window.END_AT - .05);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
