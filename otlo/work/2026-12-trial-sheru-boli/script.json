@@ -30,7 +30,7 @@
    "who": "sheru",
    "voice": "Algenib",
    "note": "A deep, slow, supremely confident Hindi-speaking big boss on a speakerphone, unbothered and grand. Say this line:",
-   "pre": 0.35,
+   "pre": 0.15,
    "fx": "phone",
    "gu": "દસ અરબ.",
    "en": [
@@ -52,7 +52,7 @@
    "who": "ba",
    "voice": "Gacrux",
    "note": "A sharp, unimpressed Gujarati grandmother bargaining at a vegetable cart, totally deadpan and dry, not impressed by money at all. Say this line:",
-   "pre": 0.9,
+   "pre": 0.45,
    "gu": "દસ અબજ? ઠીક છે. પણ કોથમીર-મરચાં ફ્રી.",
    "en": [
     "Ten arab? Fine. But coriander and chillies, free."
@@ -63,7 +63,7 @@
    "who": "sheru",
    "voice": "Algenib",
    "note": "The same big boss on a speakerphone, thrown for a second, confused, then shrugs and agrees. Say this line:",
-   "pre": 0.45,
+   "pre": 0.2,
    "fx": "phone",
    "gu": "ધનિયા...? ઠીક હૈ.",
    "en": [
@@ -75,7 +75,7 @@
    "who": "ba",
    "voice": "Gacrux",
    "note": "A sharp, unimpressed Gujarati grandmother bargaining at a vegetable cart, totally deadpan and dry, not impressed by money at all. Say this line:",
-   "pre": 0.2,
+   "pre": 0.05,
    "gu": "ને દર રવિવારે ઢોકળાં તમારે લાવવાનાં.",
    "en": [
     "And every Sunday, you bring the dhokla."
@@ -86,7 +86,7 @@
    "who": "sheru",
    "voice": "Algenib",
    "note": "A deep, slow, supremely confident Hindi-speaking big boss on a speakerphone, unbothered and grand. Say this line:",
-   "pre": 0.2,
+   "pre": 0.05,
    "fx": "phone",
    "gu": "ડન.",
    "en": [
@@ -98,7 +98,7 @@
    "who": "ba",
    "voice": "Gacrux",
    "note": "A sharp, unimpressed Gujarati grandmother bargaining at a vegetable cart, totally deadpan and dry, not impressed by money at all. Say this line:",
-   "pre": 0.2,
+   "pre": 0.05,
    "gu": "ને ઓટલે બેસવું હોય, તો ચંપલ બહાર.",
    "en": [
     "And to sit on the otlo, slippers outside."
@@ -109,7 +109,7 @@
    "who": "sheru",
    "voice": "Algenib",
    "note": "The same big boss, suddenly small and obedient like a scolded child, soft and meek. Say this line:",
-   "pre": 0.9,
+   "pre": 0.5,
    "fx": "phone",
    "gu": "જી, બા.",
    "en": [
@@ -121,7 +121,7 @@
    "who": "kaka",
    "voice": "Fenrir",
    "note": "An excited old Gujarati auctioneer at a street auction in an Ahmedabad pol, loud, showy and fast, enjoying the drama. Say this line: Build up, then shout the last word:",
-   "pre": 0.3,
+   "pre": 0.1,
    "gu": "એક વાર… બે વાર… વેચાયો!",
    "en": [
     "Going once… twice… sold!"
@@ -132,7 +132,7 @@
    "who": "ba",
    "voice": "Gacrux",
    "note": "A sharp Gujarati grandmother, calm, dry and quietly triumphant, correcting everyone. Say this line:",
-   "pre": 0.6,
+   "pre": 0.3,
    "gu": "વેચ્યો નથી. ભાડે આપ્યો છે. સાંજે સાતથી નવ.",
    "en": [
     "Not sold. Rented. 7 to 9 pm."
@@ -143,7 +143,7 @@
    "who": "host",
    "voice": "Sadaltager",
    "note": "A warm professional Gujarati presenter wrapping up a funny story for friends, with a smile in the voice. Say this line:",
-   "pre": 0.7,
+   "pre": 1.15,
    "gu": "શેરુભાઈ બધે જીતે... ગુજરાતી બા સામે નહીં. તમારા ઘરની બાને ટેગ કરો!",
    "en": [
     "Sheru Bhai wins everywhere… not against a Gujarati Ba.",

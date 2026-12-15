@@ -1,0 +1,27 @@
+{
+ "dir": "otlo/work/2026-12-trial-sheru-boli",
+ "time": "TBD (Saumya picks)",
+ "caption_file": "otlo/work/2026-12-trial-sheru-boli/caption.txt",
+ "title": "TRIAL: Ba's boli - the Sheru Bhai auction comes to an Ahmedabad pol (comedy, original cast)",
+ "series": "OTLO Comedy (trial)",
+ "needs_approval": true,
+ "trial_reel": {
+  "graduationStrategy": "MANUAL"
+ },
+ "note": "Trend Reel: posts only after Saumya says 'Post it'. Publish as an Instagram Trial Reel (vidiq_instagram_publish_reel trialParams MANUAL) in an allowed window. Sheru Bhai is never drawn (third-party character).",
+ "quality_bar": {
+  "studio": "v6b + v7 checks; trial exceptions: 4-voice cast (Fenrir, Gacrux, Algenib on phone, Sadaltager tag), 43.7 s",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 43.7,
+  "sfx_to_voice_peak": 0.7,
+  "flash_frames_repaired": [],
+  "frame_review": "every 0.5 s over two renders; fixed: lot card over title, Ba CU under the chit, stamps over faces, bid card lingering, s12 cut order",
+  "cover": "Ba close-up + 'શેરુભાઈ vs બા', burned into frame 1, cover_check []",
+  "hashtags": 5,
+  "not_perfect": [
+   "voices checked by length and waveform only, not by ear in the session",
+   "43.7 s, at the top of the 30-44 s range"
+  ]
+ }
+}
