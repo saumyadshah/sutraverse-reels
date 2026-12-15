@@ -4,21 +4,38 @@ PAGE pmc ok {} scroll_to phrase not found: 25 to 42%; phrase not in view: 25 to 
 PAGE doaj ok {} scroll_to phrase not found: Living with Lions; phrase not in view: 25 to 42%
 m1 COMMONS: no freely licensed match
 m2 COMMONS: no freely licensed match
-m3 exists
-m4 exists
-b1 exists
-b2 exists
+m3 ok File:Maldhari grazing buffaloes AJTJ.jpg CC BY-SA 4.0
+m4 ok File:Maldhari with cattle, Kutch, Gujarat.jpg CC BY-SA 4.0
+b1 ok File:Jafarabadi buffalo in village.jpg CC BY-SA 4.0
+b2 ok File:Brasilien 1992 25 (4607012976).jpg CC BY-SA 2.0
 b3 COMMONS: no freely licensed match
-b4 exists
+b4 ok File:A man herds buffaloes.jpg CC BY-SA 4.0
 b5 COMMONS: no freely licensed match
 n1 COMMONS: no freely licensed match
 g1 COMMONS: no freely licensed match
 g2 COMMONS: no freely licensed match
-g3 exists
+g3 ok File:Cow, breed Gir in Balacan, Mexico.jpg CC BY-SA 4.0
 l1 COMMONS: no freely licensed match
-l2 ok File:A majestic pair of Asiatic lions resting on a large rock in the sun, surrounded by natural forest..jpg CC BY-SA 4.0
-l3 exists
+l2 COMMONS: no freely licensed match
+l3 ok File:Sasan Gir, Asiatic lioness (9721061956).jpg CC BY 2.0
 t1 COMMONS: no freely licensed match
-t2 exists
-d1 exists
+t2 ok File:Rani ki vav - Patan - Gujarat - Wall Decorations.jpg CC BY-SA 4.0
+d1 ok File:Diya Lamp.jpg CC BY-SA 4.0
+take 0 gemini-3.1-flash-tts-preview 429
+take 0 gemini-2.5-flash-preview-tts 429
+take 1 gemini-3.1-flash-tts-preview 429
+take 1 gemini-2.5-flash-preview-tts 429
+take 2 gemini-3.1-flash-tts-preview 429
+take 2 gemini-2.5-flash-preview-tts 429
+take 3 gemini-3.1-flash-tts-preview 429
+take 3 gemini-2.5-flash-preview-tts 200
+SINGLE TAKE OK gemini-2.5-flash-preview-tts 33.2 s, cuts [5.36, 10.71, 16.55, 22.06, 25.04, 29.21]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
 ASSETS OK

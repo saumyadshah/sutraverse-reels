@@ -1,0 +1,57 @@
+{
+ "dir": "otlo/work/2026-12-16-1000-maldhari-lions",
+ "time": "2026-12-16T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-16-1000-maldhari-lions/caption.txt",
+ "title": "The forest's tax: why Gir's Maldharis live with lions (STUDIO v6 + v7)",
+ "series": "Ae Kem?",
+ "plan": "otlo/plans/2026-12-14.md #5 (APPROVED 13 Dec)",
+ "row": 67,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "change_from_plan": "Line 3 ('no attack on people in twenty years') DROPPED: true only for the six-ness study area (PLOS ONE 2013) and misleading after a woman was killed near Una on 5 Dec 2026. Replaced with one sober line that fatal lion attacks rose this year. New hook: 'the forest's tax' (Rajabha Gadhvi quote in 30 Stades; Open Magazine calls it 'a sort of rent').",
+ "tags": [
+  "@vijaygiribava",
+  "@neemtree_entertainment"
+ ],
+ "recheck_before_post": "If a new fatal lion attack is reported overnight (16 Dec morning), hold and ask Saumya.",
+ "facts_verified_15_dec": [
+  "Livestock 25-42% of lions' food, only 16% of it hunted, rest scavenged; six nesses, 2005-07: PLOS ONE 2013 abstract (captured page). A 2014 correction exists; its text could not be opened, the live abstract still states 25 to 42%",
+  "'We pay our taxes through letting lions hunt our cattle': Rajabha Gadhvi, 30 Stades 5 Jun 2020; 'rent': Open Magazine 2011",
+  "Up to Rs 50,000 per milch cow/buffalo: DeshGujarat 7 Jan 2022 and 12 Mar 2026",
+  "Free fodder, reverence, 58%/76% cost offset: PLOS ONE 2013; Frontiers 2019",
+  "Fatal attacks up in 2026: Gujarat Samachar English 6 Dec (11 in 11 months vs 4 in 25 months); Vibes of India June 2026 (headline: five deaths in a month; page not opened)",
+  "More than half of lions outside Gir: Gujarat Samachar 6 Dec; May 2025 census reports (10 Dec Reel)",
+  "Amba, 11 Dec 2026, Maldhari woman and lion Vanraj: Sulekha, Sacnilk"
+ ],
+ "quality_bar": {
+  "studio": "v6 + v7 proof page (PLOS ONE, two torn clippings)",
+  "topic_test": "6/6",
+  "frame0": "cover on frame 1, then lion cut-out rising in front of a real Maldhari herd + 'સિંહ ભેંસ મારી જાય, તો?'",
+  "art_direction": "forest ledger: paper receipts on forest green and dry grass",
+  "treatment": "receipt, stamp, clippings, range meter, numbered photo cards, compensation slip, poster, split strips",
+  "no_static_over_2s": true,
+  "sound_design": "otlo-culture bed ducked, paper, stamp, tick, marker, chime, sting; none on the fatal-attacks line",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 optional: no muxed subtitle track; subtitles are burned in)",
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 32.05,
+  "chars_per_sec": [
+   13.0,
+   12.7,
+   10.9,
+   12.5,
+   14.4,
+   13.3,
+   12.1
+  ],
+  "sfx_to_voice_peak": 0.6,
+  "flash_frames_repaired": [],
+  "cutcheck": "clean (320 moments)",
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2000,
+  "hashtags": 5
+ },
+ "review": "Weakest moments: (1) the voice was not listened to (no audio playback in the run): pace and pauses were measured only; the take came from the fallback Gemini model because the first was rate-limited. (2) The cow is a Gir-breed cow photographed in Mexico and the diya is a generic one; the cow is labelled as breed, both credited. (3) Fine print on the first clipping is small; the marked title and 25 to 42% carry it. Fixed: empty 3rd-scene opening (lion added), hard photo edges in the 22 s camera move, flat backgrounds."
+}

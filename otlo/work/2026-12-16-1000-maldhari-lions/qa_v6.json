@@ -1,0 +1,151 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 32.05,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.601,
+   "gu": "સિંહ ભેંસ મારી જાય, તો ગીરના માલધારી કહે: આ તો જંગલનો ટેક્સ!",
+   "en": [
+    "When a lion kills a buffalo,",
+    "Gir's Maldharis say: that's the forest's tax!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.601,
+   "e": 9.418,
+   "gu": "એક અભ્યાસ મુજબ, સિંહના ખોરાકમાં પચીસથી બેતાલીસ ટકા પાલતુ પશુ.",
+   "en": [
+    "In one study,",
+    "25 to 42% of the lions' food was livestock."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 9.418,
+   "e": 14.361,
+   "gu": "તોય સિંહ સાથે કેમ રહે? એક, આસ્થા. બે, જંગલનું મફત ઘાસ.",
+   "en": [
+    "So why live with lions?",
+    "One, faith. Two, free forest grass."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 14.361,
+   "e": 19.544,
+   "gu": "ને ત્રણ, સરકારી વળતર: દૂધાળી ગાય કે ભેંસના પચાસ હજાર રૂપિયા સુધી.",
+   "en": [
+    "Three, government compensation:",
+    "up to ₹50,000 for a milch cow or buffalo."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 19.544,
+   "e": 22.181,
+   "gu": "'અંબા' ફિલ્મ પણ આ જ સંબંધની વાર્તા છે.",
+   "en": [
+    "The film Amba tells the story of this very bond."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 22.181,
+   "e": 25.927,
+   "gu": "પણ આ વર્ષે, માણસો પર સિંહના જીવલેણ હુમલા વધ્યા છે.",
+   "en": [
+    "But this year, fatal lion attacks on people have risen."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 25.927,
+   "e": 29.654,
+   "gu": "આ સંબંધ ટકશે? ગીરવાળા મિત્રને મોકલો, ને પૂછો.",
+   "en": [
+    "Will this bond last?",
+    "Send this to a friend from Gir, and ask."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "gsap_tween_tail",
+  "escaped_container",
+  "panel_out_of_canvas",
+  "panel_out_of_canvas",
+  "panel_out_of_canvas",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  13.0,
+  12.7,
+  10.9,
+  12.5,
+  14.4,
+  13.3,
+  12.1
+ ],
+ "sfx_to_voice_peak": 0.6,
+ "flash_frames_repaired": []
+}
