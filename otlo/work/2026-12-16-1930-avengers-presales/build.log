@@ -1,0 +1,17 @@
+PAGE sacnilk200 ok {'Crosses Rs 200 Crore Gross': [1110, 240, 358, 38]} phrase not in view: Rs 206 crore gross in advance bookings
+PAGE sacnilklive ok {} phrase not in view: tickets booked
+PAGE release ok {'Thursday, December 17, 2026': [280, 526, 494, 48], 'December 18': [574, 586, 220, 48]} 
+PAGE laalo ok {'first Gujarati film to cross the Rs 100 crore mark': [1116, 519, 486, 44]} 
+PAGE laalo_dg ok {'100 crore': [380, 520, 453, 158]} 
+PAGE dhabkaaro ok {'₹7.65 Cr': [1594, 471, 108, 40], 'India Net': [98, 471, 112, 38]} 
+PAGE amba ok {'Amba': [695, 400, 278, 158]} 
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 33.6 s, cuts [6.35, 11.84, 16.94, 23.34, 28.3]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
