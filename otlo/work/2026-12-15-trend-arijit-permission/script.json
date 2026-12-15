@@ -1,0 +1,81 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting fact to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key date and the words about permission. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-city"
+ },
+ "max_duration": 38,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "અરિજીતના શોની ટિકિટ વેચાઈ, પણ મંજૂરી નથી!",
+   "en": [
+    "Tickets for Arijit's show were sold,",
+    "but there's no permission!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અમે પણ કહ્યું હતું, શો નવ જાન્યુઆરીએ અમદાવાદમાં છે. હવે એ નક્કી નથી.",
+   "en": [
+    "We told you too: 9 January, Ahmedabad.",
+    "Now that's not certain."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "અહેવાલો મુજબ, પોલીસે આયોજકોને બીજી તારીખ વિચારવા કહ્યું છે.",
+   "en": [
+    "Police have reportedly asked the organisers",
+    "to consider another date."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "કારણ? નવથી તેર જાન્યુઆરી વાઇબ્રન્ટ ગુજરાત, ને પોલીસની જરૂર ત્યાં છે.",
+   "en": [
+    "Why? Vibrant Gujarat runs 9 to 13 January,",
+    "and police are needed there."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "તો શો રદ? એવી કોઈ જાહેરાત નથી. નવી તારીખ કે આયોજકોનું નિવેદન પણ હજી નથી.",
+   "en": [
+    "So is it cancelled? No such announcement.",
+    "No new date or organiser statement yet either."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "જેણે ટિકિટ લીધી છે, એને આ મોકલો.",
+   "en": [
+    "Send this to whoever bought a ticket."
+   ],
+   "tail": 2.6
+  }
+ ],
+ "images": [
+  {
+   "id": "mahatma",
+   "source": "commons",
+   "query": "Mahatma Mandir Gandhinagar",
+   "min_width": 1000
+  },
+  {
+   "id": "police",
+   "source": "commons",
+   "query": "Gujarat Police",
+   "min_width": 800
+  }
+ ]
+}
