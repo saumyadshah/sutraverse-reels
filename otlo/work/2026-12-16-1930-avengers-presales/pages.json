@@ -1,0 +1,16 @@
+{"pages": [
+ {"name": "sacnilk200", "url": "https://www.sacnilk.com/news/avengers-doomsday-opening-weekend-advance-booking-crosses-rs-200-crore-gross-in-india-with-three-days-to-go",
+  "phrases": ["Rs 206 crore gross in advance bookings", "Crosses Rs 200 Crore Gross"], "scroll_to": "Avengers: Doomsday Opening Weekend Advance Booking", "offset": 120},
+ {"name": "sacnilklive", "url": "https://www.sacnilk.com/livetracker/Avengers_Doomsday_2026_Advance-Booking-Live",
+  "phrases": ["tickets booked"], "scroll_to": "Overall advance (live)", "offset": 160},
+ {"name": "release", "url": "https://www.sacnilk.com/news/avengers-doomsday-india-release-date-preponed-to-december-17-one-day-before-the-us",
+  "phrases": ["Thursday, December 17, 2026", "December 18"], "scroll_to": "Marvel Studios has officially confirmed", "offset": 200},
+ {"name": "laalo", "url": "https://theprint.in/feature/saiyaara-dhurandhar-laalo-2025-biggest-hit/2833717",
+  "phrases": ["first Gujarati film to cross the Rs 100 crore mark"], "scroll_to": "first Gujarati film to cross the Rs 100 crore mark", "offset": 260},
+ {"name": "laalo_dg", "url": "https://deshgujarat.com/2025/11/30/historic-milestone-laalo-krishna-sada-sahaayate-becomes-first-gujarati-film-to-cross-%E2%82%B9100-crore",
+  "phrases": ["100 crore"], "scroll_to": "100 crore", "offset": 260},
+ {"name": "dhabkaaro", "url": "https://www.sacnilk.com/tag/Dhabkaaro_2026",
+  "phrases": ["₹7.65 Cr", "India Net"], "scroll_to": "Quick Stats", "offset": 160},
+ {"name": "amba", "url": "https://deshgujarat.com/2026/12/11/gujarati-film-amba-hits-theatres-showcases-bond-between-gir-lions-and-maldharis/",
+  "phrases": ["Amba"], "scroll_to": "Amba", "offset": 200}
+]}
