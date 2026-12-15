@@ -107,8 +107,18 @@ def rd(p):
     return np.frombuffer(r.stdout, np.float32).copy()
 N = int(DUR * SR); t = np.arange(N) / SR
 vo = np.zeros(N, np.float32)
+_SL = {ln['id']: ln for ln in S['lines']}
+def _phone(x):   # speakerphone colour (15 Dec 2026, Sheru trial): 350-3400 Hz band, light saturation
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
+    g = 1 / np.sqrt(1 + (350 / np.maximum(f, 1)) ** 8) / np.sqrt(1 + (f / 3400) ** 8); y = np.fft.irfft(X * g, len(x)).astype(np.float32)
+    return np.tanh(y * 3) / 3 * 1.4
+_cast = S.get('takes') == 'per_line' and len({ln.get('voice') for ln in S['lines']}) > 1
 for l in lines:
-    x = rd(d / 'vo' / f"{l['id']}.wav"); i = int(l['s'] * SR); n = min(len(x), N - i); vo[i:i + n] += x[:n]
+    x = rd(d / 'vo' / f"{l['id']}.wav")
+    if _cast:   # several voices recorded separately: match each line's loudness (speech RMS) before the shared chain
+        sp = np.abs(x) > .02; r = np.sqrt(np.mean(x[sp] ** 2)) if sp.any() else 1; x = x * (.12 / max(r, 1e-4))
+    if _SL[l['id']].get('fx') == 'phone': x = _phone(x)
+    i = int(l['s'] * SR); n = min(len(x), N - i); vo[i:i + n] += x[:n]
 tmp = d / '_vo_raw.wav'; tmp2 = d / '_vo_chain.wav'
 import wave as _w
 def wr(p, x, ch=1):
@@ -138,6 +148,9 @@ ev = asyncio.run(cues()); rng = np.random.default_rng(7); fx = np.zeros(N, np.fl
 def add(at, y):
     i = int(at * SR); n = min(len(y), N - i)
     if 0 <= i < N: fx[i:i + n] += y[:n]
+for kind, at in [e for e in ev if str(e[0]).startswith('file:')]:   # recorded cues (e.g. crowd reactions): file:<path in reel dir>[@gain]
+    nm, _, gn = kind[5:].partition('@'); y = rd(d / nm) * float(gn or 1); add(at, y)
+ev = [e for e in ev if not str(e[0]).startswith('file:')]
 for kind, at in ev:
     if kind == 'whoosh':
         n = int(.55 * SR); x = np.arange(n) / SR; nz = np.convolve(rng.standard_normal(n), np.ones(18) / 18, 'same')
@@ -156,6 +169,21 @@ for kind, at in ev:
     elif kind == 'grain':      # dry grains pouring: dense soft clicks
         n = int(1.1 * SR); x = np.arange(n) / SR; cl = (rng.random(n) > .985) * rng.standard_normal(n)
         add(at, .5 * np.convolve(cl, np.ones(3) / 3, 'same') * np.sin(np.pi * np.clip(x / 1.1, 0, 1)))
+    elif kind == 'buzz':       # phone vibrating in a steel glass (comedy, 15 Dec 2026)
+        n = int(.5 * SR); x = np.arange(n) / SR; gate = (np.sin(2 * np.pi * 9 * x) > 0).astype(np.float32)
+        add(at, .16 * (np.sign(np.sin(2 * np.pi * 172 * x)) * .5 + np.sin(2 * np.pi * 1890 * x) * .5) * gate * np.clip(1 - x / .5, 0, 1))
+    elif kind == 'scratch':    # record scratch
+        n = int(.38 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(4) / 4, 'same')
+        f = 900 + 1400 * np.sin(2 * np.pi * 5.5 * x); ph = 2 * np.pi * np.cumsum(f) / SR
+        add(at, .2 * (np.sin(ph) * .5 + nz * .5) * np.minimum(1, x / .01) * np.clip(1 - x / .38, 0, 1))
+    elif kind == 'boing':      # comedic spring
+        n = int(.45 * SR); x = np.arange(n) / SR; f = 220 + 160 * np.sin(2 * np.pi * 7 * x) * np.exp(-x * 4)
+        add(at, .22 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 5))
+    elif kind == 'gold':       # sparkle shimmer
+        n = int(.7 * SR); x = np.arange(n) / SR; y = np.zeros(n)
+        for k_, fr in enumerate([2093, 2637, 3136, 3951, 4186]):
+            st = int(k_ * .06 * SR); y[st:] += np.sin(2 * np.pi * fr * x[:n - st]) * np.exp(-x[:n - st] * 7)
+        add(at, .05 * y)
     elif kind == 'marker':     # felt marker sweeping over a phrase (v7 proof pages)
         n = int(.42 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(14) / 14, 'same')
         add(at, .10 * nz * (.6 + .4 * np.sin(2 * np.pi * 38 * x) ** 2) * np.minimum(1, x / .01) * np.clip(1 - x / .42, 0, 1) ** 1.2)
