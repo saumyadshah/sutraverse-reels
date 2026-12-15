@@ -1,0 +1,46 @@
+{
+ "dir": "otlo/work/2026-12-15-trend-arijit-permission",
+ "time": "2026-12-15T20:45+05:30",
+ "caption_file": "otlo/work/2026-12-15-trend-arijit-permission/caption.txt",
+ "proposal_id": "P1215P-1",
+ "title": "Arijit's 9 Jan Ahmedabad show: tickets sold, police permission missing (STUDIO v6)",
+ "series": "OTLO Trend (Amdavad / events)",
+ "needs_approval": true,
+ "approval_note": "Topic approved by Saumya in chat 15 Dec ('Approve P1215P-1'), hook A. Posting waits for her 'Post it'. Good until 16 Dec 18:30 IST: re-search for an organiser statement, new date or police clearance immediately before posting; if anything changed, do not post.",
+ "hooks": {
+  "picked": "A: ticket sold, no permission (conflict)",
+  "other": "B: will the show happen? (question)"
+ },
+ "facts_verified_15_dec": [
+  "Police not clearing 9 Jan, asked organisers to reschedule; summit and trade show 9-13 Jan: DeshGujarat, Gujarat Samachar English, GSTV, Gujarat First (14 Dec)",
+  "Tickets 4,999 to 6.25 lakh, still on sale 14 Dec: same outlets",
+  "No organiser statement or new date found 15 Dec ~16:25 IST; thumpN page still lists 9 Jan"
+ ],
+ "quality_bar": {
+  "topic_test": "6/6",
+  "frame0": "Arijit cut-out with parallax, claim on screen at t=0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "chars_per_sec": [
+   11.3,
+   12.6,
+   14.0,
+   12.5,
+   12.1,
+   11.3
+  ],
+  "duration_s": 30.04,
+  "lufs": -14.2,
+  "cover_check": [],
+  "caption_chars": 1995,
+  "hashtags": 5,
+  "proofread": true,
+  "previews_checked": true,
+  "not_perfect": [
+   "Voice checked by timing and pause cuts only, not by ear",
+   "Arijit photo is the same candid (mask under chin) as 13 Dec",
+   "No tags: no verified handles"
+  ]
+ },
+ "review": "Clear conflict in frame 0, and the on-screen correction of our own Reel is the distinctive beat. The status board is plain but is the frame people can screenshot."
+}

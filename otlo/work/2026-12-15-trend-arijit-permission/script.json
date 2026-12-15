@@ -27,7 +27,8 @@
    "id": "s2",
    "gu": "અમે પણ કહ્યું હતું, શો નવ જાન્યુઆરીએ અમદાવાદમાં છે. હવે એ નક્કી નથી.",
    "en": [
-    "We told you too: 9 January, Ahmedabad.",
+    "We told you too:",
+    "the show is on 9 January in Ahmedabad.",
     "Now that's not certain."
    ]
   },
@@ -35,15 +36,16 @@
    "id": "s3",
    "gu": "અહેવાલો મુજબ, પોલીસે આયોજકોને બીજી તારીખ વિચારવા કહ્યું છે.",
    "en": [
-    "Police have reportedly asked the organisers",
-    "to consider another date."
+    "According to reports,",
+    "police asked the organisers to consider another date."
    ]
   },
   {
    "id": "s4",
    "gu": "કારણ? નવથી તેર જાન્યુઆરી વાઇબ્રન્ટ ગુજરાત, ને પોલીસની જરૂર ત્યાં છે.",
    "en": [
-    "Why? Vibrant Gujarat runs 9 to 13 January,",
+    "Why?",
+    "Vibrant Gujarat runs 9 to 13 January,",
     "and police are needed there."
    ]
   },
@@ -51,7 +53,8 @@
    "id": "s5",
    "gu": "તો શો રદ? એવી કોઈ જાહેરાત નથી. નવી તારીખ કે આયોજકોનું નિવેદન પણ હજી નથી.",
    "en": [
-    "So is it cancelled? No such announcement.",
+    "So is it cancelled?",
+    "No such announcement.",
     "No new date or organiser statement yet either."
    ]
   },
@@ -62,20 +65,6 @@
     "Send this to whoever bought a ticket."
    ],
    "tail": 2.6
-  }
- ],
- "images": [
-  {
-   "id": "mahatma",
-   "source": "commons",
-   "query": "Mahatma Mandir Gandhinagar",
-   "min_width": 1000
-  },
-  {
-   "id": "police",
-   "source": "commons",
-   "query": "Gujarat Police",
-   "min_width": 800
   }
  ]
 }

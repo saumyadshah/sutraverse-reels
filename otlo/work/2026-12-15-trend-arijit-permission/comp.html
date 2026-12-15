@@ -1,0 +1,136 @@
+<!-- OTLO STUDIO v6 · P1215P-1 "Arijit's 9 Jan show: tickets sold, no permission" · series: OTLO Trend (news)
+ Style: box-office desk: paper tickets, a wall calendar and a status board on ink; haldi accent, kumkum stamps.
+ Concept: the hook claim over Arijit; our own 13 Dec Reel gets corrected on screen; the date turns into a question mark;
+ the January calendar shows the clash; a status board separates known from unknown; send-it ask.
+ Path: A hook (540,960) > B our Reel (1620,960) > C date (540,2880) > D calendar (1620,2880) > E board (540,4800) > F ask (1620,4800) -->
+<!--STYLE-->
+:root{--accent:#E8A317;--red:#F0604A;--rd:#A82A1F;--paper:#F4EAD7}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 14% at 30% 14%,rgba(232,163,23,.12),transparent 70%),radial-gradient(40% 14% at 72% 50%,rgba(232,163,23,.11),transparent 70%),radial-gradient(45% 14% at 40% 80%,rgba(199,54,43,.13),transparent 70%)}
+.ap-ph{position:absolute;overflow:hidden;opacity:0}.ap-ph img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.ap-sh{position:absolute;opacity:0}
+.ap-hl{position:absolute;font:800 120px/1.22 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.8)}
+.ap-hl em{font-style:normal;color:var(--accent)}.ap-hl .ln{display:block}
+.ap-big{position:absolute;font:800 176px/1.2 'Baloo Bhai 2';color:var(--red);opacity:0;white-space:nowrap;text-shadow:0 10px 34px rgba(0,0,0,.8)}
+.ap-lab{position:absolute;font:600 30px/1.3 'Fira Sans';letter-spacing:4px;text-transform:uppercase;color:#D9D1C1;opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.ap-chip{position:absolute;padding:10px 32px 4px;border-radius:50px;background:var(--paper);color:#14121A;font:800 56px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.55)}
+.ap-chip b{font-weight:800;color:var(--rd)}
+.ap-st{position:absolute;padding:12px 30px 4px;border:8px solid var(--rd);border-radius:14px;color:var(--rd);font:800 72px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;background:rgba(244,234,215,.94)}
+.ap-tk{position:absolute;background:var(--paper);color:#14121A;border-radius:18px;opacity:0;box-shadow:0 24px 46px rgba(0,0,0,.6);overflow:hidden}
+.ap-tk .a{position:absolute;left:36px;top:20px;font:600 30px/1.3 'Fira Sans';letter-spacing:4px;color:#5A5560;white-space:nowrap}
+.ap-tk .b{position:absolute;left:36px;top:62px;font:800 64px/1.3 'Baloo Bhai 2';white-space:nowrap}
+.ap-tk .c{position:absolute;right:0;top:0;bottom:0;width:96px;border-left:6px dashed rgba(20,18,26,.35);background:var(--accent)}
+.ap-card{position:absolute;background:var(--paper);padding:16px;border-radius:14px;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.65)}
+.ap-card img{display:block;width:100%;border-radius:6px}
+.ap-cal{position:absolute;background:var(--paper);border-radius:24px;overflow:hidden;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.65);color:#14121A}
+.ap-cal .m{background:var(--accent);text-align:center;font:800 76px/130px 'Anek Gujarati';height:124px}
+.ap-n{position:absolute;left:0;right:0;text-align:center;font:800 400px/1.15 'Baloo Bhai 2'}
+#g .d{position:absolute;width:112px;height:90px;text-align:center;font:800 58px/98px 'Baloo Bhai 2';color:#14121A;border-radius:16px}
+#g .w{position:absolute;width:112px;text-align:center;font:800 38px/50px 'Anek Gujarati';color:#5A5560}
+#g .f{position:absolute;height:90px;border-radius:18px;background:var(--accent);opacity:0}
+.ap-row{position:absolute;left:90px;width:860px;height:220px;border-radius:22px;background:var(--paper);color:#14121A;opacity:0;box-shadow:0 18px 36px rgba(0,0,0,.55)}
+.ap-row .q{position:absolute;left:40px;top:22px;font:800 52px/1.3 'Anek Gujarati';color:#5A5560;white-space:nowrap}
+.ap-row .v{position:absolute;left:40px;top:96px;font:800 78px/1.3 'Anek Gujarati';color:var(--rd);white-space:nowrap}
+.ap-row .k{position:absolute;right:38px;top:46px;width:128px;height:128px;border-radius:50%;background:#14121A;color:var(--accent);font:800 92px/138px 'Baloo Bhai 2';text-align:center}
+.charw{position:absolute;opacity:0}.charw .st-char{position:absolute;left:0;top:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <div class="ap-ph" id="aBg" style="left:0;top:0;width:1080px;height:1920px"><img src="img/crowd.jpg" style="object-position:50% 40%;filter:blur(5px) brightness(.42) sepia(.35)"></div>
+ <div class="ap-ph" id="aP" style="left:80px;top:250px;width:1000px;height:1504px;overflow:visible"><img src="img/arijitc_cut.png" style="object-fit:contain;object-position:50% 100%;filter:contrast(1.04) drop-shadow(0 0 40px rgba(232,163,23,.4))"></div>
+ <div class="ap-sh" id="aS" style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.6),rgba(14,13,18,0) 20%,rgba(14,13,18,0) 40%,rgba(14,13,18,.88) 58%,rgba(14,13,18,.96))"></div>
+ <div class="ap-hl" id="hA" style="left:92px;top:848px;font-size:140px">ટિકિટ વેચાઈ,</div>
+ <div class="ap-big" id="bA" style="left:88px;top:996px">મંજૂરી નથી!</div>
+ <div class="ap-tk" id="tA" style="left:92px;top:1212px;width:800px;height:156px"><div class="a">REPORTED · TICKETS LISTED AT</div><div class="b">₹૪,૯૯૯ થી ₹૬.૨૫ લાખ</div><div class="c"></div></div>
+
+ <div class="ap-lab" id="lB" style="left:1330px;top:285px">Our own reel · 13 Dec</div>
+ <div class="ap-card" id="cB" style="left:1330px;top:344px;width:580px"><img src="img/ourreel.jpg"><svg style="position:absolute;left:40px;top:662px;width:290px;height:108px;overflow:visible" viewBox="0 0 300 110"><path id="mkp" d="M30 62 C20 10 270 0 284 48 C296 104 60 118 24 74 C10 44 90 8 190 8" fill="none" stroke="#F0604A" stroke-width="11" stroke-linecap="round" opacity="0"/></svg></div>
+ <div class="ap-st" id="sB" style="left:1262px;top:1180px;font-size:120px">હવે નક્કી નથી</div>
+
+ <div class="ap-ph" id="cP" style="left:0;top:1920px;width:1080px;height:1920px"><img src="img/stadium.jpg" style="filter:brightness(.5) saturate(.85)"></div>
+ <div class="ap-sh" id="cS" style="left:0;top:1920px;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.6),rgba(14,13,18,.15) 30%,rgba(14,13,18,.8) 66%,rgba(14,13,18,.95))"></div>
+ <div class="ap-cal" id="cal" style="left:270px;top:2290px;width:540px;height:590px"><div class="m">જાન્યુઆરી</div><div class="ap-n" id="n9" style="top:136px">૯</div><div class="ap-n" id="nq" style="top:136px;color:#A82A1F;opacity:0">?</div></div>
+ <div class="ap-hl" id="hC" style="left:92px;top:2930px;font-size:132px"><span class="ln">બીજી તારીખ <em>વિચારો</em></span></div>
+ <div class="ap-chip" id="chC" style="left:92px;top:3110px">પોલીસ → <b>આયોજકો</b></div>
+ <div class="ap-lab" id="lC" style="left:96px;top:3226px">As reported, 14 Dec 2026</div>
+
+ <div class="ap-cal" id="g" style="left:1170px;top:2240px;width:880px;height:816px"><div class="m">જાન્યુઆરી ૨૦૨૭</div></div>
+ <div class="ap-hl" id="hD" style="left:1170px;top:3076px;font-size:112px"><span class="ln"><em>વાઇબ્રન્ટ</em> ગુજરાત</span></div>
+ <div class="ap-chip" id="chD" style="left:1170px;top:3232px"><b>પોલીસની</b> જરૂર ત્યાં</div>
+ <div class="ap-st" id="sD" style="left:1206px;top:2446px;font-size:46px;border-width:6px;padding:8px 22px 2px">અરિજીતનો શો: ૯</div>
+
+ <div class="ap-hl" id="hE" style="left:90px;top:4140px;font-size:132px"><span class="ln">શો <em>રદ?</em></span></div>
+ <div class="ap-lab" id="lE" style="left:96px;top:4300px">What we know · as of 15 Dec 2026</div>
+ <div class="ap-row" id="r1" style="top:4380px"><div class="q">રદ થયાની જાહેરાત</div><div class="v">હજી નથી</div><div class="k">૧</div></div>
+ <div class="ap-row" id="r2" style="top:4630px"><div class="q">નવી તારીખ</div><div class="v">હજી નથી</div><div class="k">૨</div></div>
+ <div class="ap-row" id="r3" style="top:4880px"><div class="q">આયોજકોનું નિવેદન</div><div class="v">હજી નથી</div><div class="k">૩</div></div>
+
+ <div class="ap-tk" id="tF" style="left:1176px;top:4180px;width:800px;height:156px"><div class="a">ARIJIT SINGH · AHMEDABAD</div><div class="b">૯ જાન્યુઆરી?</div><div class="c"></div></div>
+ <div class="ap-hl" id="hF" style="left:1176px;top:4390px;font-size:132px"><span class="ln">ટિકિટ લીધી છે?</span><span class="ln"><em>એને મોકલો</em></span></div>
+ <div class="ap-card" id="bx" style="left:1176px;top:4760px;width:800px;height:500px"></div>
+ <div class="charw" id="w1" style="left:1270px;top:4786px;width:202px;height:448px"><div class="st-char" data-look="yuvati" data-at="0" style="width:202px;height:448px"></div></div>
+ <div class="charw" id="w2" style="left:1660px;top:4786px;width:202px;height:448px"><div class="st-char" data-look="yuvak" data-at="0" data-flip="1" style="width:202px;height:448px"></div></div>
+ <svg id="pl" style="position:absolute;left:1480px;top:4850px;width:130px;height:110px;opacity:0" viewBox="0 0 130 110"><path d="M4 52 L126 4 L92 104 L60 70 L104 24 L42 62 Z" fill="#A82A1F"/></svg>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">ઓટલો ટ્રેન્ડ</span>Arijit · Ahmedabad</div>
+<div class="ap-lab" id="crC" style="left:96px;top:290px;letter-spacing:1px;text-transform:none">Photo: Brihaspati / Wikimedia Commons, CC BY-SA 4.0</div>
+<div class="ap-lab" id="crA" style="left:96px;top:290px;letter-spacing:1px;text-transform:none">Photo: Tarunsamanta / Wikimedia Commons, CC BY-SA 4.0</div>
+<!--/HUD-->
+<!--BUILD-->
+const s1=L.s1.s,s2=L.s2.s,s3=L.s3.s,s4=L.s4.s,s5=L.s5.s,s6=L.s6.s;
+const at=(id,f)=>L[id].s+f*(L[id].e-L[id].s);
+const pop=(sel,t,o={})=>{tl.fromTo(sel,{opacity:0,y:o.y??50,rotation:o.r0??0},{opacity:1,y:0,rotation:o.r??0,duration:.5,ease:E},t);sfx(o.k||'pop',t+.05);};
+const out=(a,t)=>tl.to(a,{opacity:0,y:-24,duration:.3,ease:I},t);
+// January 2027 starts on a Friday
+(()=>{const g=document.getElementById('g');const X=c=>36+c*116,Y=r=>212+r*98;
+ const f=(id,c,n,r)=>g.insertAdjacentHTML('beforeend',`<div class="f" id="${id}" style="left:${X(c)}px;top:${Y(r)}px;width:${n*116-4}px"></div>`);
+ f('f1',6,1,1);f('f2',0,4,2);
+ ['ર','સો','મં','બુ','ગુ','શુ','શ'].forEach((w,i)=>g.insertAdjacentHTML('beforeend',`<div class="w" style="left:${X(i)}px;top:144px">${w}</div>`));
+ const gu=n=>String(n).replace(/\d/g,x=>'૦૧૨૩૪૫૬૭૮૯'[x]);
+ for(let d=1;d<=31;d++){const k=d+4;g.insertAdjacentHTML('beforeend',`<div class="d" style="left:${X(k%7)}px;top:${Y(Math.floor(k/7))}px">${gu(d)}</div>`);}
+ g.insertAdjacentHTML('beforeend',`<div id="rg" style="position:absolute;left:${X(6)-8}px;top:${Y(1)-8}px;width:128px;height:106px;border:9px solid #A82A1F;border-radius:50%;opacity:0"></div>`);
+})();
+// s1
+gsap.set(['#aBg','#aP','#aS','#hA','#bA'],{opacity:1});
+cut(0,540,900,1.08);tl.set(['#aBg','#aP','#aS','#hA','#bA'],{opacity:1},0);
+tl.fromTo('#aP',{x:0},{x:-30,duration:6,ease:'none'},0);tl.fromTo('#aBg img',{x:0,scale:1.12},{x:30,scale:1.12,duration:6,ease:'none'},0);
+look(.1,540,960,1,2.4,'sine.inOut');kicker(.35);sfx('chime',.05);
+tl.fromTo('#crA',{opacity:0},{opacity:.9,duration:.3},.7);
+pop('#tA',1.0,{y:90,r0:4,r:-1.5,k:'paper'});
+tl.fromTo('#bA',{scale:1},{scale:1.07,duration:.22,yoyo:true,repeat:1,ease:'sine.inOut',transformOrigin:'0% 50%'},at('s1',.66));sfx('stamp',at('s1',.66));
+// s2
+out(['#hA','#bA','#tA','#crA'],s2-.5);travel(s2-.45,1620,960,1,1);
+tl.to(['#aBg','#aP','#aS'],{opacity:0,duration:.4},s2+.45);
+tl.fromTo('#cB',{opacity:0,y:120,rotation:5},{opacity:1,y:0,rotation:-2,duration:.6,ease:E},s2-.15);sfx('paper',s2);
+tl.fromTo('#lB',{opacity:0},{opacity:1,duration:.4},s2+.5);
+tl.set('#mkp',{opacity:1},at('s2',.34));tl.fromTo('#mkp',{drawSVG:'0%'},{drawSVG:'100%',duration:.8,ease:'power2.out'},at('s2',.34));sfx('grain',at('s2',.34));
+stamp('#sB',at('s2',.76),-5);
+// s3
+out(['#cB','#lB','#sB'],s3-.5);travel(s3-.45,540,2540,1.25,1);
+tl.fromTo(['#cP','#cS'],{opacity:0},{opacity:1,duration:.5},s3-.4);tl.fromTo('#cP img',{scale:1},{scale:1.04,duration:6,ease:'none'},s3-.4);
+pop('#cal',s3-.1,{y:70,r0:4,r:-2,k:'paper'});look(s3+1.0,540,2880,1,1,'power2.inOut');
+tl.fromTo('#crC',{opacity:0},{opacity:.9,duration:.3},s3+1.7);
+pop('#chC',at('s3',.34));tl.fromTo('#lC',{opacity:0},{opacity:1,duration:.3},at('s3',.46));
+const q=at('s3',.56);tl.to('#n9',{opacity:0,y:-60,duration:.25,ease:I},q);tl.fromTo('#nq',{opacity:0,y:60},{opacity:1,y:0,duration:.4,ease:E},q+.24);sfx('pop',q+.25);
+words('#hC',q,.1);
+// s4
+out(['#cal','#hC','#chC','#lC','#crC'],s4-.5);travel(s4-.45,1620,2880,1,1);leak(s4-.25,.25,1);
+tl.to(['#cP','#cS'],{opacity:0,duration:.4},s4+.4);
+pop('#g',s4-.1,{y:80,k:'paper'});stamp('#sD',s4+.55,-2);tl.fromTo('#rg',{opacity:0,scale:1.4},{opacity:1,scale:1,duration:.3,ease:E},s4+.6);
+const v=at('s4',.2);tl.fromTo(['#f1','#f2'],{opacity:0,scaleX:0,transformOrigin:'0% 50%'},{opacity:1,scaleX:1,duration:.45,stagger:.25,ease:E},v);sfx('pop',v);sfx('pop',v+.3);
+words('#hD',at('s4',.44),.12);pop('#chD',at('s4',.72));
+// s5
+out(['#g','#sD','#hD','#chD'],s5-.5);travel(s5-.45,540,4800,1,1.1);
+words('#hE',s5-.3,.1);tl.fromTo('#lE',{opacity:0},{opacity:1,duration:.3},s5+.2);
+pop('#r1',at('s5',.2),{k:'paper'});pop('#r2',at('s5',.47),{k:'paper'});pop('#r3',at('s5',.66),{k:'paper'});
+// s6
+out(['#hE','#lE','#r1','#r2','#r3'],s6-.5);travel(s6-.45,1620,4800,1,1.1);leak(s6-.25,.25,1);
+pop('#tF',s6-.1,{y:80,r0:4,r:-1.5,k:'paper'});words('#hF',s6+.25,.12);
+pop('#bx',s6,{k:'paper'});tl.fromTo(['#w1','#w2'],{opacity:0,y:40},{opacity:1,y:0,duration:.5,stagger:.1,ease:E},s6+.1);
+const z=at('s6',.6);tl.fromTo('#pl',{opacity:0,x:0,y:0},{opacity:1,x:40,y:-25,duration:.8,ease:'power2.inOut'},z);sfx('whoosh',z+.2);
+document.querySelector('#w1 .st-char').dataset.gesture=`point@${(z-.2).toFixed(2)}`;
+document.querySelector('#w2 .st-char').dataset.gesture=`wave@${(z+.5).toFixed(2)}`;
+tl.to(['#tF','#hF','#bx','#w1','#w2','#pl'],{opacity:0,duration:.3},window.END_AT-.05);
+<!--/BUILD-->

@@ -1,0 +1,229 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+:root{--accent:#E8A317;--red:#F0604A;--rd:#A82A1F;--paper:#F4EAD7}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 14% at 30% 14%,rgba(232,163,23,.12),transparent 70%),radial-gradient(40% 14% at 72% 50%,rgba(232,163,23,.11),transparent 70%),radial-gradient(45% 14% at 40% 80%,rgba(199,54,43,.13),transparent 70%)}
+.ap-ph{position:absolute;overflow:hidden;opacity:0}.ap-ph img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.ap-sh{position:absolute;opacity:0}
+.ap-hl{position:absolute;font:800 120px/1.22 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.8)}
+.ap-hl em{font-style:normal;color:var(--accent)}.ap-hl .ln{display:block}
+.ap-big{position:absolute;font:800 176px/1.2 'Baloo Bhai 2';color:var(--red);opacity:0;white-space:nowrap;text-shadow:0 10px 34px rgba(0,0,0,.8)}
+.ap-lab{position:absolute;font:600 30px/1.3 'Fira Sans';letter-spacing:4px;text-transform:uppercase;color:#D9D1C1;opacity:0;white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.ap-chip{position:absolute;padding:10px 32px 4px;border-radius:50px;background:var(--paper);color:#14121A;font:800 56px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.55)}
+.ap-chip b{font-weight:800;color:var(--rd)}
+.ap-st{position:absolute;padding:12px 30px 4px;border:8px solid var(--rd);border-radius:14px;color:var(--rd);font:800 72px/1.3 'Anek Gujarati';opacity:0;white-space:nowrap;background:rgba(244,234,215,.94)}
+.ap-tk{position:absolute;background:var(--paper);color:#14121A;border-radius:18px;opacity:0;box-shadow:0 24px 46px rgba(0,0,0,.6);overflow:hidden}
+.ap-tk .a{position:absolute;left:36px;top:20px;font:600 30px/1.3 'Fira Sans';letter-spacing:4px;color:#5A5560;white-space:nowrap}
+.ap-tk .b{position:absolute;left:36px;top:62px;font:800 64px/1.3 'Baloo Bhai 2';white-space:nowrap}
+.ap-tk .c{position:absolute;right:0;top:0;bottom:0;width:96px;border-left:6px dashed rgba(20,18,26,.35);background:var(--accent)}
+.ap-card{position:absolute;background:var(--paper);padding:16px;border-radius:14px;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.65)}
+.ap-card img{display:block;width:100%;border-radius:6px}
+.ap-cal{position:absolute;background:var(--paper);border-radius:24px;overflow:hidden;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.65);color:#14121A}
+.ap-cal .m{background:var(--accent);text-align:center;font:800 76px/130px 'Anek Gujarati';height:124px}
+.ap-n{position:absolute;left:0;right:0;text-align:center;font:800 400px/1.15 'Baloo Bhai 2'}
+#g .d{position:absolute;width:112px;height:90px;text-align:center;font:800 58px/98px 'Baloo Bhai 2';color:#14121A;border-radius:16px}
+#g .w{position:absolute;width:112px;text-align:center;font:800 38px/50px 'Anek Gujarati';color:#5A5560}
+#g .f{position:absolute;height:90px;border-radius:18px;background:var(--accent);opacity:0}
+.ap-row{position:absolute;left:90px;width:860px;height:220px;border-radius:22px;background:var(--paper);color:#14121A;opacity:0;box-shadow:0 18px 36px rgba(0,0,0,.55)}
+.ap-row .q{position:absolute;left:40px;top:22px;font:800 52px/1.3 'Anek Gujarati';color:#5A5560;white-space:nowrap}
+.ap-row .v{position:absolute;left:40px;top:96px;font:800 78px/1.3 'Anek Gujarati';color:var(--rd);white-space:nowrap}
+.ap-row .k{position:absolute;right:38px;top:46px;width:128px;height:128px;border-radius:50%;background:#14121A;color:var(--accent);font:800 92px/138px 'Baloo Bhai 2';text-align:center}
+.charw{position:absolute;opacity:0}.charw .st-char{position:absolute;left:0;top:0}
+
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30.04" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world"><div class="wall"></div>
+ <div class="ap-ph" id="aBg" style="left:0;top:0;width:1080px;height:1920px"><img src="img/crowd.jpg" style="object-position:50% 40%;filter:blur(5px) brightness(.42) sepia(.35)"></div>
+ <div class="ap-ph" id="aP" style="left:80px;top:250px;width:1000px;height:1504px;overflow:visible"><img src="img/arijitc_cut.png" style="object-fit:contain;object-position:50% 100%;filter:contrast(1.04) drop-shadow(0 0 40px rgba(232,163,23,.4))"></div>
+ <div class="ap-sh" id="aS" style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.6),rgba(14,13,18,0) 20%,rgba(14,13,18,0) 40%,rgba(14,13,18,.88) 58%,rgba(14,13,18,.96))"></div>
+ <div class="ap-hl" id="hA" style="left:92px;top:848px;font-size:140px">ટિકિટ વેચાઈ,</div>
+ <div class="ap-big" id="bA" style="left:88px;top:996px">મંજૂરી નથી!</div>
+ <div class="ap-tk" id="tA" style="left:92px;top:1212px;width:800px;height:156px"><div class="a">REPORTED · TICKETS LISTED AT</div><div class="b">₹૪,૯૯૯ થી ₹૬.૨૫ લાખ</div><div class="c"></div></div>
+
+ <div class="ap-lab" id="lB" style="left:1330px;top:285px">Our own reel · 13 Dec</div>
+ <div class="ap-card" id="cB" style="left:1330px;top:344px;width:580px"><img src="img/ourreel.jpg"><svg style="position:absolute;left:40px;top:662px;width:290px;height:108px;overflow:visible" viewBox="0 0 300 110"><path id="mkp" d="M30 62 C20 10 270 0 284 48 C296 104 60 118 24 74 C10 44 90 8 190 8" fill="none" stroke="#F0604A" stroke-width="11" stroke-linecap="round" opacity="0"/></svg></div>
+ <div class="ap-st" id="sB" style="left:1262px;top:1180px;font-size:120px">હવે નક્કી નથી</div>
+
+ <div class="ap-ph" id="cP" style="left:0;top:1920px;width:1080px;height:1920px"><img src="img/stadium.jpg" style="filter:brightness(.5) saturate(.85)"></div>
+ <div class="ap-sh" id="cS" style="left:0;top:1920px;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(14,13,18,.6),rgba(14,13,18,.15) 30%,rgba(14,13,18,.8) 66%,rgba(14,13,18,.95))"></div>
+ <div class="ap-cal" id="cal" style="left:270px;top:2290px;width:540px;height:590px"><div class="m">જાન્યુઆરી</div><div class="ap-n" id="n9" style="top:136px">૯</div><div class="ap-n" id="nq" style="top:136px;color:#A82A1F;opacity:0">?</div></div>
+ <div class="ap-hl" id="hC" style="left:92px;top:2930px;font-size:132px"><span class="ln">બીજી તારીખ <em>વિચારો</em></span></div>
+ <div class="ap-chip" id="chC" style="left:92px;top:3110px">પોલીસ → <b>આયોજકો</b></div>
+ <div class="ap-lab" id="lC" style="left:96px;top:3226px">As reported, 14 Dec 2026</div>
+
+ <div class="ap-cal" id="g" style="left:1170px;top:2240px;width:880px;height:816px"><div class="m">જાન્યુઆરી ૨૦૨૭</div></div>
+ <div class="ap-hl" id="hD" style="left:1170px;top:3076px;font-size:112px"><span class="ln"><em>વાઇબ્રન્ટ</em> ગુજરાત</span></div>
+ <div class="ap-chip" id="chD" style="left:1170px;top:3232px"><b>પોલીસની</b> જરૂર ત્યાં</div>
+ <div class="ap-st" id="sD" style="left:1206px;top:2446px;font-size:46px;border-width:6px;padding:8px 22px 2px">અરિજીતનો શો: ૯</div>
+
+ <div class="ap-hl" id="hE" style="left:90px;top:4140px;font-size:132px"><span class="ln">શો <em>રદ?</em></span></div>
+ <div class="ap-lab" id="lE" style="left:96px;top:4300px">What we know · as of 15 Dec 2026</div>
+ <div class="ap-row" id="r1" style="top:4380px"><div class="q">રદ થયાની જાહેરાત</div><div class="v">હજી નથી</div><div class="k">૧</div></div>
+ <div class="ap-row" id="r2" style="top:4630px"><div class="q">નવી તારીખ</div><div class="v">હજી નથી</div><div class="k">૨</div></div>
+ <div class="ap-row" id="r3" style="top:4880px"><div class="q">આયોજકોનું નિવેદન</div><div class="v">હજી નથી</div><div class="k">૩</div></div>
+
+ <div class="ap-tk" id="tF" style="left:1176px;top:4180px;width:800px;height:156px"><div class="a">ARIJIT SINGH · AHMEDABAD</div><div class="b">૯ જાન્યુઆરી?</div><div class="c"></div></div>
+ <div class="ap-hl" id="hF" style="left:1176px;top:4390px;font-size:132px"><span class="ln">ટિકિટ લીધી છે?</span><span class="ln"><em>એને મોકલો</em></span></div>
+ <div class="ap-card" id="bx" style="left:1176px;top:4760px;width:800px;height:500px"></div>
+ <div class="charw" id="w1" style="left:1270px;top:4786px;width:202px;height:448px"><div class="st-char" data-look="yuvati" data-at="0" style="width:202px;height:448px"></div></div>
+ <div class="charw" id="w2" style="left:1660px;top:4786px;width:202px;height:448px"><div class="st-char" data-look="yuvak" data-at="0" data-flip="1" style="width:202px;height:448px"></div></div>
+ <svg id="pl" style="position:absolute;left:1480px;top:4850px;width:130px;height:110px;opacity:0" viewBox="0 0 130 110"><path d="M4 52 L126 4 L92 104 L60 70 L104 24 L42 62 Z" fill="#A82A1F"/></svg>
+</div>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="2.353" data-track-index="20"><div class="g">અરિજીતના શોની ટિકિટ વેચાઈ,</div><div class="e"><span>Tickets for Arijit&#x27;s show were sold,</span></div></div><div class="sub clip" id="sub1" data-start="2.353" data-duration="1.267" data-track-index="21"><div class="g">પણ મંજૂરી નથી!</div><div class="e"><span>but there&#x27;s no permission!</span></div></div><div class="sub clip" id="sub2" data-start="3.62" data-duration="1.549" data-track-index="20"><div class="g">અમે પણ કહ્યું હતું,</div><div class="e"><span>We told you too:</span></div></div><div class="sub clip" id="sub3" data-start="5.169" data-duration="2.527" data-track-index="21"><div class="g">શો નવ જાન્યુઆરીએ અમદાવાદમાં છે.</div><div class="e"><span>the show is on 9 January in Ahmedabad.</span></div></div><div class="sub clip" id="sub4" data-start="7.696" data-duration="1.304" data-track-index="20"><div class="g">હવે એ નક્કી નથી.</div><div class="e"><span>Now that&#x27;s not certain.</span></div></div><div class="sub clip" id="sub5" data-start="9.0" data-duration="0.946" data-track-index="21"><div class="g">અહેવાલો મુજબ,</div><div class="e"><span>According to reports,</span></div></div><div class="sub clip" id="sub6" data-start="9.946" data-duration="3.274" data-track-index="20"><div class="g">પોલીસે આયોજકોને બીજી તારીખ વિચારવા કહ્યું છે.</div><div class="e"><span>police asked the organisers to consider another date.</span></div></div><div class="sub clip" id="sub7" data-start="13.22" data-duration="0.414" data-track-index="21"><div class="g">કારણ?</div><div class="e"><span>Why?</span></div></div><div class="sub clip" id="sub8" data-start="13.634" data-duration="2.978" data-track-index="20"><div class="g">નવથી તેર જાન્યુઆરી વાઇબ્રન્ટ ગુજરાત,</div><div class="e"><span>Vibrant Gujarat runs 9 to 13 January,</span></div></div><div class="sub clip" id="sub9" data-start="16.612" data-duration="2.068" data-track-index="21"><div class="g">ને પોલીસની જરૂર ત્યાં છે.</div><div class="e"><span>and police are needed there.</span></div></div><div class="sub clip" id="sub10" data-start="18.68" data-duration="0.764" data-track-index="20"><div class="g">તો શો રદ?</div><div class="e"><span>So is it cancelled?</span></div></div><div class="sub clip" id="sub11" data-start="19.444" data-duration="1.697" data-track-index="21"><div class="g">એવી કોઈ જાહેરાત નથી.</div><div class="e"><span>No such announcement.</span></div></div><div class="sub clip" id="sub12" data-start="21.141" data-duration="3.479" data-track-index="20"><div class="g">નવી તારીખ કે આયોજકોનું નિવેદન પણ હજી નથી.</div><div class="e"><span>No new date or organiser statement yet either.</span></div></div><div class="sub clip" id="sub13" data-start="24.62" data-duration="2.82" data-track-index="21"><div class="g">જેણે ટિકિટ લીધી છે, એને આ મોકલો.</div><div class="e"><span>Send this to whoever bought a ticket.</span></div></div></div>
+<div class="kick"><span class="tag">ઓટલો ટ્રેન્ડ</span>Arijit · Ahmedabad</div>
+<div class="ap-lab" id="crC" style="left:96px;top:290px;letter-spacing:1px;text-transform:none">Photo: Brihaspati / Wikimedia Commons, CC BY-SA 4.0</div>
+<div class="ap-lab" id="crA" style="left:96px;top:290px;letter-spacing:1px;text-transform:none">Photo: Tarunsamanta / Wikimedia Commons, CC BY-SA 4.0</div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- the film
+
+const s1=L.s1.s,s2=L.s2.s,s3=L.s3.s,s4=L.s4.s,s5=L.s5.s,s6=L.s6.s;
+const at=(id,f)=>L[id].s+f*(L[id].e-L[id].s);
+const pop=(sel,t,o={})=>{tl.fromTo(sel,{opacity:0,y:o.y??50,rotation:o.r0??0},{opacity:1,y:0,rotation:o.r??0,duration:.5,ease:E},t);sfx(o.k||'pop',t+.05);};
+const out=(a,t)=>tl.to(a,{opacity:0,y:-24,duration:.3,ease:I},t);
+// January 2027 starts on a Friday
+(()=>{const g=document.getElementById('g');const X=c=>36+c*116,Y=r=>212+r*98;
+ const f=(id,c,n,r)=>g.insertAdjacentHTML('beforeend',`<div class="f" id="${id}" style="left:${X(c)}px;top:${Y(r)}px;width:${n*116-4}px"></div>`);
+ f('f1',6,1,1);f('f2',0,4,2);
+ ['ર','સો','મં','બુ','ગુ','શુ','શ'].forEach((w,i)=>g.insertAdjacentHTML('beforeend',`<div class="w" style="left:${X(i)}px;top:144px">${w}</div>`));
+ const gu=n=>String(n).replace(/\d/g,x=>'૦૧૨૩૪૫૬૭૮૯'[x]);
+ for(let d=1;d<=31;d++){const k=d+4;g.insertAdjacentHTML('beforeend',`<div class="d" style="left:${X(k%7)}px;top:${Y(Math.floor(k/7))}px">${gu(d)}</div>`);}
+ g.insertAdjacentHTML('beforeend',`<div id="rg" style="position:absolute;left:${X(6)-8}px;top:${Y(1)-8}px;width:128px;height:106px;border:9px solid #A82A1F;border-radius:50%;opacity:0"></div>`);
+})();
+// s1
+gsap.set(['#aBg','#aP','#aS','#hA','#bA'],{opacity:1});
+cut(0,540,900,1.08);tl.set(['#aBg','#aP','#aS','#hA','#bA'],{opacity:1},0);
+tl.fromTo('#aP',{x:0},{x:-30,duration:6,ease:'none'},0);tl.fromTo('#aBg img',{x:0,scale:1.12},{x:30,scale:1.12,duration:6,ease:'none'},0);
+look(.1,540,960,1,2.4,'sine.inOut');kicker(.35);sfx('chime',.05);
+tl.fromTo('#crA',{opacity:0},{opacity:.9,duration:.3},.7);
+pop('#tA',1.0,{y:90,r0:4,r:-1.5,k:'paper'});
+tl.fromTo('#bA',{scale:1},{scale:1.07,duration:.22,yoyo:true,repeat:1,ease:'sine.inOut',transformOrigin:'0% 50%'},at('s1',.66));sfx('stamp',at('s1',.66));
+// s2
+out(['#hA','#bA','#tA','#crA'],s2-.5);travel(s2-.45,1620,960,1,1);
+tl.to(['#aBg','#aP','#aS'],{opacity:0,duration:.4},s2+.45);
+tl.fromTo('#cB',{opacity:0,y:120,rotation:5},{opacity:1,y:0,rotation:-2,duration:.6,ease:E},s2-.15);sfx('paper',s2);
+tl.fromTo('#lB',{opacity:0},{opacity:1,duration:.4},s2+.5);
+tl.set('#mkp',{opacity:1},at('s2',.34));tl.fromTo('#mkp',{drawSVG:'0%'},{drawSVG:'100%',duration:.8,ease:'power2.out'},at('s2',.34));sfx('grain',at('s2',.34));
+stamp('#sB',at('s2',.76),-5);
+// s3
+out(['#cB','#lB','#sB'],s3-.5);travel(s3-.45,540,2540,1.25,1);
+tl.fromTo(['#cP','#cS'],{opacity:0},{opacity:1,duration:.5},s3-.4);tl.fromTo('#cP img',{scale:1},{scale:1.04,duration:6,ease:'none'},s3-.4);
+pop('#cal',s3-.1,{y:70,r0:4,r:-2,k:'paper'});look(s3+1.0,540,2880,1,1,'power2.inOut');
+tl.fromTo('#crC',{opacity:0},{opacity:.9,duration:.3},s3+1.7);
+pop('#chC',at('s3',.34));tl.fromTo('#lC',{opacity:0},{opacity:1,duration:.3},at('s3',.46));
+const q=at('s3',.56);tl.to('#n9',{opacity:0,y:-60,duration:.25,ease:I},q);tl.fromTo('#nq',{opacity:0,y:60},{opacity:1,y:0,duration:.4,ease:E},q+.24);sfx('pop',q+.25);
+words('#hC',q,.1);
+// s4
+out(['#cal','#hC','#chC','#lC','#crC'],s4-.5);travel(s4-.45,1620,2880,1,1);leak(s4-.25,.25,1);
+tl.to(['#cP','#cS'],{opacity:0,duration:.4},s4+.4);
+pop('#g',s4-.1,{y:80,k:'paper'});stamp('#sD',s4+.55,-2);tl.fromTo('#rg',{opacity:0,scale:1.4},{opacity:1,scale:1,duration:.3,ease:E},s4+.6);
+const v=at('s4',.2);tl.fromTo(['#f1','#f2'],{opacity:0,scaleX:0,transformOrigin:'0% 50%'},{opacity:1,scaleX:1,duration:.45,stagger:.25,ease:E},v);sfx('pop',v);sfx('pop',v+.3);
+words('#hD',at('s4',.44),.12);pop('#chD',at('s4',.72));
+// s5
+out(['#g','#sD','#hD','#chD'],s5-.5);travel(s5-.45,540,4800,1,1.1);
+words('#hE',s5-.3,.1);tl.fromTo('#lE',{opacity:0},{opacity:1,duration:.3},s5+.2);
+pop('#r1',at('s5',.2),{k:'paper'});pop('#r2',at('s5',.47),{k:'paper'});pop('#r3',at('s5',.66),{k:'paper'});
+// s6
+out(['#hE','#lE','#r1','#r2','#r3'],s6-.5);travel(s6-.45,1620,4800,1,1.1);leak(s6-.25,.25,1);
+pop('#tF',s6-.1,{y:80,r0:4,r:-1.5,k:'paper'});words('#hF',s6+.25,.12);
+pop('#bx',s6,{k:'paper'});tl.fromTo(['#w1','#w2'],{opacity:0,y:40},{opacity:1,y:0,duration:.5,stagger:.1,ease:E},s6+.1);
+const z=at('s6',.6);tl.fromTo('#pl',{opacity:0,x:0,y:0},{opacity:1,x:40,y:-25,duration:.8,ease:'power2.inOut'},z);sfx('whoosh',z+.2);
+document.querySelector('#w1 .st-char').dataset.gesture=`point@${(z-.2).toFixed(2)}`;
+document.querySelector('#w2 .st-char').dataset.gesture=`wave@${(z+.5).toFixed(2)}`;
+tl.to(['#tF','#hF','#bx','#w1','#w2','#pl'],{opacity:0,duration:.3},window.END_AT-.05);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>
