@@ -1,0 +1,16 @@
+{
+ "name": "pmc",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3547023",
+ "captured_at": "2026-12-15T16:12:59+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {},
+ "blocked": false,
+ "notes": [
+  "scroll_to phrase not found: 25 to 42%",
+  "phrase not in view: 25 to 42%"
+ ],
+ "title": "Checking your browser – reCAPTCHA"
+}

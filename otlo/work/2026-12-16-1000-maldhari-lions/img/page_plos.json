@@ -1,0 +1,26 @@
+{
+ "name": "plos",
+ "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049457",
+ "captured_at": "2026-12-15T16:12:47+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "25 to 42%": [
+   1351,
+   1870,
+   117,
+   30
+  ],
+  "Living with Lions": [
+   0,
+   688,
+   418,
+   72
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "Living with Lions: The Economics of Coexistence in the Gir Forests, India | PLOS One"
+}
