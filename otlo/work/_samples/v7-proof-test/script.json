@@ -1,0 +1,32 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting fact to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key numbers and place names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-culture"},
+ "max_duration": 40,
+ "lines": [
+  {"id": "s1", "gu": "અમદાવાદમાં સ્વેટર, તો નલિયામાં ધાબળો. કેમ?",
+   "en": ["Sweater in Ahmedabad, blanket in Naliya. Why?"]},
+  {"id": "s2", "gu": "શુક્રવારે સવારે નલિયા ચૌદ પોઇન્ટ સાત ડિગ્રી, આખા ગુજરાતમાં સૌથી ઠંડું. અમદાવાદ સત્તર પોઇન્ટ ત્રણ.",
+   "en": ["On Friday morning Naliya hit 14.7°C,", "Gujarat's coldest. Ahmedabad: 17.3°C."]},
+  {"id": "s3", "gu": "કચ્છની હવા સૂકી છે, ને રાતે આકાશ એકદમ ચોખ્ખું.",
+   "en": ["Kutch air is dry, and the night sky is clear."]},
+  {"id": "s4", "gu": "એટલે દિવસની ગરમી રાતે સીધી આકાશમાં ઊડી જાય. ઉપરથી ઉત્તરના ઠંડા પવન.",
+   "en": ["So the day's heat escapes straight into the sky at night.", "Add cold northerly winds."]},
+  {"id": "s5", "gu": "ગયા જાન્યુઆરીમાં તો નલિયામાં ત્રણ પોઇન્ટ આઠ ડિગ્રી નોંધાયું હતું.",
+   "en": ["Last January, Naliya dropped to 3.8°C."]},
+  {"id": "s6", "gu": "ને હવામાન ખાતું કહે છે, બે દિવસ પછી પારો હજી બે-ત્રણ ડિગ્રી ગગડશે. તમારા શહેરમાં કેટલું? ડિગ્રી લખો.",
+   "en": ["IMD says nights will cool by another 2–3°C after two days.", "How cold is your city? Comment the degrees."], "tail": 2.6}
+ ],
+ "images": [
+  {"id": "naliya", "source": "commons", "query": "Naliya Kutch", "min_width": 1000},
+  {"id": "rann", "source": "commons", "query": "Rann of Kutch white desert", "min_width": 1200},
+  {"id": "night", "source": "commons", "query": "Rann of Kutch night sky stars", "min_width": 1000},
+  {"id": "kutch", "source": "commons", "query": "Kutch village bhunga winter", "min_width": 1000}
+ ]
+}

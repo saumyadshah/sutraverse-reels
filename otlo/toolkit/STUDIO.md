@@ -1,6 +1,43 @@
-# OTLO STUDIO v6 (11 Dec 2026): ONE WORLD, ONE CAMERA, VOICE-CLOCKED. Mandatory for every new Reel; v5 voice rules still apply.
+# OTLO STUDIO v6 + v7 (v6 11 Dec, v7 proof pages + pace 15 Dec 2026): ONE WORLD, ONE CAMERA, VOICE-CLOCKED. Mandatory for every new Reel; v5 voice rules still apply.
 Built after Saumya's 11 Dec brief (audit of 10 tools, professional motion design, one explainer identity).
 **Approved standard (Saumya, 11 Dec 2026 12:54, "Perfect and approved"): `otlo/work/_samples/v6b-sattvik/`** (comp.html + reel.mp4 + qa_v6.json). Match it. Build: `python3 otlo/toolkit/bin/hfbuild.py <dir>`.
+
+## v7 PROOF PAGES + PACE (15 Dec 2026, Saumya: "integrate this kit in Otlo"). Adds to v6; nothing in v6 changes.
+Source: the Square Explainer (fast cut) kit Saumya sent (Remotion + Claude Code). Talking-head parts (face track, punch-ins, HDR) do not
+apply to a faceless page and were left out; its glitch cuts and Anton X-ray words clash with OTLO's warm brand and Gujarati font rule.
+What came in (rebuilt for HyperFrames, no kit code copied):
+### v7.1 Proof pages (real source on screen, marked on the spoken word)
+- `pages.json` in the work dir: `{"pages":[{"name","url","phrases":[≤2 exact phrases],"scroll_to"?,"hide"?:[css]}]}`. The GitHub job
+  (queue line `<dir> assets` or `<dir> pages`) runs `otlo/toolkit/img/capture_pages.py`: 900×1000 viewport at 2× → `img/page_<name>.png`
+  (1800×2000) + `img/page_<name>.json` (title, url, captured_at, phrase boxes in still px, `blocked`). Cookie/consent bars, sticky
+  pop-ups and ads are hidden; timers and animations frozen. The session cannot reach news sites, so capture always runs in the job.
+- **Look at every still before using it**: right page (read its title), the phrase really says what the voice says, no banner, no
+  "verify you are human". A `blocked: true` page is never used (the build skips it). Never bypass a paywall, login or bot check.
+- In comp.html: `<div class="proof" id="pf1" style="left:90px;top:..."></div>` (or `class="proof torn"` = ivory torn clipping with
+  washi tape), then in BUILD `proof('#pf1', at, {page, crop:[x,y,w,h], w:900, site:'deshgujarat.com', date:'14 DEC 2026',
+  marks:[{p:'phrase', at, style:'marker'|'underline'|'loop'}], zoom:true, tilt:-1.6, out})`. Marks land 0–0.1 s before the word
+  (`L.sN.s + offset`), **max 2 per page**. Haldi marker by default; kumkum underline/loop for the second mark.
+- Alternate the treatment: clean window, then torn clipping; `zoom:true` on every other page only (the camera eases onto the marked
+  words, capped 1.4×). A zoomed page carries no extra label over it.
+- Where it fits: news/trend Reels, box office, city/government announcements, weather, any number the voice says that comes from a
+  page. **One proof page per Reel minimum for news, box-office and city-trend Reels; 0–1 for Ae Kem?/culture** (Commons photos and the
+  drawn world stay the main visuals there). Credit: the site + date chip under the page is automatic; list the URL in the caption.
+- Which pages: the official page first (government, IMD, AMC, the film's own page), then a reputable outlet. Free, public pages only.
+  Sacnilk and similar data pages are fine. Never a social-media screenshot of a private person.
+### v7.2 Pace (from the kit, adapted to a voiced faceless Reel)
+- Something new lands every ~1.5 s (a mark, a card, a count, a camera move). **Every visual stays at least 0.75 s** (shorter cannot be
+  read on a phone). **No single page or card holds the screen more than ~2.5 s** without a mark, zoom or change on it (lists up to ~4.5 s).
+- Runs of names said in one breath = **one list block** that adds each item as it is said (not a cut per name), and **every list in a
+  Reel gets a different design** (chips, numbered cards, ticked checklist, timeline, counter).
+- A big number gets a count-up held ~2 s so its unit can be read.
+### v7.3 Two new automatic checks in hfbuild (qa_v6.json)
+- `sfx_to_voice_peak` ≤ 0.70: sound effects are never louder than the voice (50 ms peaks); the build pulls the SFX bus down if needed.
+- `flash_frames_repaired`: a single frame much darker/brighter than both neighbours (neighbours alike) is a render glitch; the build
+  replaces it with the frame before and lists it. Deliberate one-frame effects go in script.json `"flash_ok": [seconds]`.
+- New sound cues for `sfx()`: `marker` (felt marker, used by proof marks automatically) and `tick` (counters).
+### v7.4 Tested
+- `otlo/work/_samples/v7-proof-test/` (15 Dec): window + marker + underline + zoom, torn clipping + loop; capture tested on a local page
+  with a fixed cookie bar (bar hidden, phrase boxes exact); flash repair tested on a clip with one black frame (found, replaced).
 
 ## v6.1 Pipeline (each tool has one job)
 | Stage | Tool | Job |

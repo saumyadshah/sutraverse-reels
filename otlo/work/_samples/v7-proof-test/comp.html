@@ -1,0 +1,17 @@
+<!-- v7 proof-page test -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="proof" id="pf1" style="left:90px;top:420px"></div><div class="proof torn" id="pf2" style="left:90px;top:420px"></div></div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">TEST</span>PROOF PAGE</div>
+<!--/HUD-->
+<!--BUILD-->
+cut(0, 540, 960, 1);
+proof('#pf1', .3, {page: 't', crop: [0, 1500, 1800, 700], w: 900, site: 'example.com', date: '15 DEC 2026', zoom: true,
+  marks: [{p: '₹124 crore', at: 2.0}, {p: 'pre-sales worldwide', at: 2.4, style: 'underline'}], out: 9.5});
+proof('#pf2', 10, {page: 't', crop: [0, 1500, 1800, 700], w: 900, site: 'example.com', date: '15 DEC 2026', tilt: -1.6,
+  marks: [{p: '₹124 crore', at: 11.5, style: 'loop'}], out: 20});
+<!--/BUILD-->

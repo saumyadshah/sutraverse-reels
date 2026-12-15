@@ -41,6 +41,9 @@ for weeks starting before 7 Dec 2026 count as approved. Details: otlo/STRATEGY.m
 > HyperFrames shell, built with `python3 otlo/toolkit/bin/hfbuild.py <dir>`, reviewed every 0.5 s. The approved standard
 > is `otlo/work/_samples/v6b-sattvik/` (Saumya: "Perfect and approved"). Steps 4B (reel.html) and `build.py render` are
 > legacy: use them only to re-render an old Reel. Script (4A), research, captions, cover (`build.py thumb`) and publishing are unchanged.
+> **15 Dec 2026: STUDIO v7 adds proof pages + pace** (`otlo/toolkit/STUDIO.md` §v7): news, box-office and city-trend Reels show at
+> least one real source page captured by the job (`pages.json` → `img/page_*.png/.json`) with the spoken words marked; every visual
+> ≥ 0.75 s, no page/card > 2.5 s unchanged, every list a different design. hfbuild now also checks SFX ≤ voice and repairs flash frames.
 Read `otlo/STRATEGY.md` first (positioning, series, retention recipe, production standard, targets). In short:
 - Topic passes 5 of the 6 questions in STRATEGY.md §10, otherwise replace it with a reserve or a better-pegged topic.
 - Frame 0 is a real image already moving + the claim in ≤ 5 big words; no title card before the hook. 20–32 s.

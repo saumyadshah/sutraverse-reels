@@ -44,6 +44,27 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
 #end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
 #end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
 {{STYLE}}
+/* v7 PROOF PAGE (15 Dec 2026, from the Square Explainer kit): a real public page, captured clean, with haldi marker sweeps landing on the
+   exact words the voice says. Clean window (.proof) or torn ivory clipping (.proof.torn) with washi tape; site + date chip under it. */
+.proof{position:absolute;opacity:0}
+.proof .win{position:relative;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 0 0 2px rgba(244,234,215,.22),0 30px 70px rgba(0,0,0,.6)}
+.proof .bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#24212B}
+.proof .bar i{width:13px;height:13px;border-radius:50%;background:#5A5463}
+.proof .bar u{flex:1;margin-left:18px;height:28px;border-radius:8px;background:#34303C;color:#CFC7B8;font:600 19px/28px 'Fira Sans';text-decoration:none;text-align:center;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.proof .vp{position:relative;overflow:hidden}
+.proof .pg{position:absolute;left:0;top:0;transform-origin:0 0}
+.proof .pg img{display:block;position:absolute;left:0;top:0}
+.proof .mk{position:absolute;border-radius:5px;background:rgba(232,163,23,.62);mix-blend-mode:multiply;transform-origin:left center;transform:scaleX(0)}
+.proof .ul{position:absolute;height:7px;border-radius:4px;background:#C7362B;transform-origin:left center;transform:scaleX(0)}
+.proof svg.loop{position:absolute;left:0;top:0;overflow:visible}
+.proof svg.loop path{fill:none;stroke:#C7362B;stroke-width:7;stroke-linecap:round}
+.proof .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%)}
+.proof.torn .win{border-radius:0;background:#F4EAD7;padding:16px;box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.proof.torn .bar{display:none}
+.proof .tp{position:absolute;width:160px;height:44px;background:rgba(232,215,170,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:3}
+.proof .src{margin-top:16px;display:inline-flex;gap:12px;align-items:center;padding:8px 20px 6px;border-radius:30px;background:rgba(14,13,18,.72);
+  font:600 22px 'Fira Sans';letter-spacing:2px;color:#D9D1C1;white-space:nowrap}
+.proof .src b{color:var(--haldi);font-weight:600}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="1080" data-height="1920">
  <div id="bg"></div>
@@ -88,6 +109,62 @@ for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x
 document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
   tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
   tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- v7 PROOF PAGE helper (15 Dec 2026). Markup in WORLD: <div class="proof [torn]" id="pf1" style="left:..;top:.."></div>
+// proof('#pf1', at, {page:'sacnilk', crop:[x,y,w,h] (still px), w:900 (on-screen width), site:'sacnilk.com', date:'15 DEC 2026',
+//   marks:[{p:'exact phrase', at:secs, style:'marker'|'underline'|'loop', rect:[x,y,w,h] (optional override, still px)}], zoom:true|false, tilt:-1.6,
+//   out: secs (optional fade-out time)}). Page stills + phrase boxes come from img/page_<name>.png/.json (capture_pages.py) via window.PAGES.
+const proof = (sel, at, o) => {
+  const box = document.querySelector(sel), P = (window.PAGES || {})[o.page];
+  if (!P) throw new Error('proof: no captured page ' + o.page);
+  const [cx, cy, cw, ch] = o.crop || [0, 0, P.size[0], Math.min(P.size[1], 1200)], W = o.w || 900, k = W / cw, H = ch * k;
+  const torn = box.classList.contains('torn');
+  box.innerHTML = `<div class="win"><div class="bar"><i></i><i></i><i></i><u>🔒 ${o.site || ''}</u></div><div class="vp" style="width:${W}px;height:${H}px">
+    <div class="pg"><img src="img/page_${o.page}.png" style="width:${P.size[0] * k}px;height:${P.size[1] * k}px;left:${-cx * k}px;top:${-cy * k}px"></div></div>
+    <div class="sweep"></div></div><div class="src">${o.site || ''}${o.date ? ' · <b>' + o.date + '</b>' : ''}</div>`;
+  const pg = box.querySelector('.pg');
+  if (torn) {
+    let r = 11, pts = []; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= 30; i++) pts.push(`${i / 30 * 100}% ${rnd() * 1.6}%`); for (let i = 0; i <= 30; i++) pts.push(`${100 - rnd() * 1}% ${i / 30 * 100}%`);
+    for (let i = 30; i >= 0; i--) pts.push(`${i / 30 * 100}% ${100 - rnd() * 1.8}%`); for (let i = 30; i >= 0; i--) pts.push(`${rnd() * 1}% ${i / 30 * 100}%`);
+    box.querySelector('.win').style.clipPath = `polygon(${pts.join(',')})`;
+    box.insertAdjacentHTML('afterbegin', `<div class="tp" style="left:40px;top:-18px;transform:rotate(-6deg)"></div><div class="tp" style="right:40px;top:-14px;transform:rotate(5deg)"></div>`);
+  }
+  const ms = (o.marks || []).map((m, i) => {
+    const rc = m.rect || P.rects[m.p]; if (!rc) throw new Error('proof: phrase not captured: ' + m.p);
+    const x = (rc[0] - cx) * k, y = (rc[1] - cy) * k, w = rc[2] * k, h = rc[3] * k, st = m.style || 'marker';
+    let el;
+    if (st === 'underline') { el = document.createElement('div'); el.className = 'ul'; Object.assign(el.style, {left: x + 'px', top: y + h + 2 + 'px', width: w + 'px'}); }
+    else if (st === 'loop') {
+      const rx = w / 2 + 24, ry = h / 2 + 20, c1 = x + w / 2, c2 = y + h / 2;
+      el = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); el.setAttribute('class', 'loop'); el.setAttribute('width', W); el.setAttribute('height', H);
+      el.innerHTML = `<path id="${box.id}_lp${i}" d="M ${c1 - rx * .2} ${c2 - ry} C ${c1 + rx * 1.1} ${c2 - ry * 1.15}, ${c1 + rx * 1.05} ${c2 + ry * 1.1}, ${c1} ${c2 + ry} S ${c1 - rx * 1.12} ${c2 + ry * .2}, ${c1 - rx * .95} ${c2 - ry * .35} S ${c1 + rx * .1} ${c2 - ry * 1.3}, ${c1 + rx * .45} ${c2 - ry * .98}"/>`;
+    } else { el = document.createElement('div'); el.className = 'mk'; Object.assign(el.style, {left: x - 4 + 'px', top: y - 2 + 'px', width: w + 8 + 'px', height: h + 4 + 'px'}); }
+    pg.appendChild(el); return {el, st, x, y, w, h, at: m.at, i};
+  });
+  // entrance: rise + settle (clipping lands with a small tilt); light sweep across the window
+  tl.fromTo(box, {opacity: 0, y: 70, rotation: torn ? (o.tilt ?? -1.6) + 3 : 0, scale: .96}, {opacity: 1, y: 0, rotation: torn ? (o.tilt ?? -1.6) : 0, scale: 1, duration: .55, ease: E}, at);
+  tl.fromTo(box.querySelector('.sweep'), {x: '-120%'}, {x: '120%', duration: .8, ease: 'power2.inOut'}, at + .25);
+  sfx(torn ? 'paper' : 'whoosh', at);
+  // marks land on their words (0-0.1 s before)
+  ms.forEach(m => {
+    if (m.st === 'loop') { const path = '#' + box.id + '_lp' + m.i; tl.fromTo(path, {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.out'}, m.at - .05); }
+    else tl.to(m.el, {scaleX: 1, duration: m.st === 'underline' ? .35 : .4, ease: 'expo.out'}, m.at - .05);
+    sfx('marker', m.at - .05);
+  });
+  // optional camera inside the page: one eased move per group of marks (within .7 s), capped 1.4x, never past the crop edge
+  if (o.zoom && ms.length) {
+    const groups = []; ms.slice().sort((a, b) => a.at - b.at).forEach(m => {
+      const g = groups[groups.length - 1];
+      if (g && m.at - g.last < .7) Object.assign(g, {x0: Math.min(g.x0, m.x), y0: Math.min(g.y0, m.y), x1: Math.max(g.x1, m.x + m.w), y1: Math.max(g.y1, m.y + m.h), last: m.at});
+      else groups.push({at: m.at, last: m.at, x0: m.x, y0: m.y, x1: m.x + m.w, y1: m.y + m.h}); });
+    groups.forEach(g => {
+      const z = Math.max(1.12, Math.min(1.4, (W * .78) / Math.max(1, g.x1 - g.x0)));
+      const fx = Math.min(Math.max((g.x0 + g.x1) / 2, W / (2 * z)), W - W / (2 * z)), fy = Math.min(Math.max((g.y0 + g.y1) / 2, H / (2 * z)), H - H / (2 * z));
+      tl.to(pg, {x: W / 2 - fx * z, y: H / 2 - fy * z, scale: z, duration: 1.1, ease: 'power3.inOut'}, g.at - .3);
+    });
+  } else tl.fromTo(pg, {scale: 1}, {scale: 1.035, duration: 4, ease: 'none', transformOrigin: '50% 30%'}, at);
+  if (o.out !== undefined) tl.to(box, {opacity: 0, y: -30, duration: .35, ease: I}, o.out);
+};
 // ---- the film
 {{BUILD}}
 (window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)

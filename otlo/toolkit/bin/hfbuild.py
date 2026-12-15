@@ -54,7 +54,10 @@ subs_html = ''.join(f'<div class="sub clip" id="sub{i}" data-start="{x["s"]}" da
                     f'<div class="g">{_h.escape(x["g"])}</div><div class="e"><span>{_h.escape(x["e2"])}</span></div></div>' for i, x in enumerate(subs))
 (hf / 'timings.js').write_text('window.LINES=' + json.dumps(lines, ensure_ascii=False) + ';\nwindow.SUBS=' +
     json.dumps([{'s': x['s'], 'e': x['e'], 'g': x['g'], 'e': x['e2']} for x in subs], ensure_ascii=False) +
-    f';\nwindow.DUR={DUR};window.END_AT={END_AT};\n', encoding='utf-8')
+    f';\nwindow.DUR={DUR};window.END_AT={END_AT};\n' +
+    # v7 proof pages: captured page metadata (size + phrase boxes) from img/page_*.json; a blocked page is never loaded
+    'window.PAGES=' + json.dumps({pj.stem[5:]: json.load(open(pj)) for pj in sorted((d / 'img').glob('page_*.json'))
+                                  if not json.load(open(pj)).get('blocked')} if (d / 'img').exists() else {}, ensure_ascii=False) + ';\n', encoding='utf-8')
 
 # 2. compose index.html from the shell + comp.html
 comp = (d / 'comp.html').read_text(encoding='utf-8')
@@ -152,12 +155,27 @@ for kind, at in ev:
     elif kind == 'grain':      # dry grains pouring: dense soft clicks
         n = int(1.1 * SR); x = np.arange(n) / SR; cl = (rng.random(n) > .985) * rng.standard_normal(n)
         add(at, .5 * np.convolve(cl, np.ones(3) / 3, 'same') * np.sin(np.pi * np.clip(x / 1.1, 0, 1)))
+    elif kind == 'marker':     # felt marker sweeping over a phrase (v7 proof pages)
+        n = int(.42 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(14) / 14, 'same')
+        add(at, .10 * nz * (.6 + .4 * np.sin(2 * np.pi * 38 * x) ** 2) * np.minimum(1, x / .01) * np.clip(1 - x / .42, 0, 1) ** 1.2)
+    elif kind == 'tick':       # tiny counter tick
+        n = int(.014 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(8) / 8, 'same')
+        add(at, .16 * nz * np.exp(-x * 400))
     elif kind == 'sting':      # OTLO sonic logo (same recipe as build.py): santoor S-G-P-S' + low dhum
         for k_, (f_, dt) in enumerate([(293.66, 0), (369.99, .11), (440.0, .22), (587.33, .36)]):
             n = int(1.8 * SR); x = np.arange(n) / SR
             add(at + dt, .22 * sum(np.sin(2 * np.pi * f_ * h * x) * (.55 ** h) for h in (1, 2, 3)) * np.exp(-x * (3.2 - k_ * .4)) * np.minimum(x / .003, 1))
         n = int(.9 * SR); x = np.arange(n) / SR; add(at, .45 * np.sin(2 * np.pi * (95 - 40 * x) * x) * np.exp(-x * 5))
-out = v * .9 + music + fx * .8; out /= np.abs(out).max() * 1.05
+# v7 check (from the Square Explainer kit): sound effects never louder than the voice. Compare 50 ms peaks; pull the SFX bus down if needed.
+def _pk(x, w=2400):
+    n = len(x) // w * w
+    return np.abs(x[:n]).reshape(-1, w).max(1) if n else np.zeros(1)
+vpk = float(np.max(_pk(v * .9))); fpk = float(np.max(_pk(fx * .8))) if np.any(fx) else 0.0
+fx_gain = 1.0
+if fpk > .7 * vpk:
+    fx_gain = .7 * vpk / fpk; print(f'SFX bus pulled down {20 * np.log10(fx_gain):.1f} dB (SFX peak {fpk:.2f} > 70% of voice peak {vpk:.2f})')
+SFX_PEAK_RATIO = round(fpk * fx_gain / max(vpk, 1e-9), 2)
+out = v * .9 + music + fx * .8 * fx_gain; out /= np.abs(out).max() * 1.05
 st = np.stack([out, np.roll(out, 90)], 1).reshape(-1)
 wr(d / 'mix.wav', st, 2)
 for p in (tmp, tmp2): p.unlink(missing_ok=True)
@@ -171,6 +189,30 @@ run(['python3', str(FF / 'loudness.py'), str(d / 'reel_raw.mp4'), '-I', '-14', '
 run(['ffmpeg', '-v', 'error', '-y', '-i', str(d / 'reel.mp4'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p',
      '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'copy', '-movflags', '+faststart', str(d / 'reel_c.mp4')])
 (d / 'reel_c.mp4').replace(d / 'reel.mp4')
+# v7 check (from the Square Explainer kit): single flash/dropped frames. One frame much darker or brighter than BOTH neighbours while
+# the neighbours agree is a render glitch, not design (light leaks and cuts change over several frames or stay changed). Replace it
+# with the frame before. Intended single-frame effects: list their seconds in script.json "flash_ok": [t, ...].
+_lf = d / '_luma.txt'
+subprocess.run(['ffmpeg', '-v', 'error', '-i', str(d / 'reel.mp4'), '-vf', f'scale=108:192,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file={_lf}',
+                '-f', 'null', '-'], check=True)
+import re as _re
+_y = [float(x) for x in _re.findall(r'YAVG=([\d.]+)', _lf.read_text())]; _lf.unlink(missing_ok=True)
+_fps = 30
+_ok = [float(x) for x in S.get('flash_ok', [])]
+def _odd(i):
+    a_, b_, c_ = _y[i - 1], _y[i], _y[i + 1]
+    return abs(a_ - c_) < 2.5 and abs(b_ - (a_ + c_) / 2) > max(6.0, .18 * (a_ + c_) / 2)
+FLASH = [i for i in range(1, len(_y) - 1) if _odd(i) and not any(abs(i / _fps - t_) < .1 for t_ in _ok)]
+if FLASH:
+    print('flash frames repaired:', [round(i / _fps, 3) for i in FLASH])
+    n_ = len(FLASH)
+    fc = f'[0:v]split={n_ + 1}[s0]' + ''.join(f'[r{k_}]' for k_ in range(n_)) + ';'
+    for k_, i in enumerate(FLASH):
+        fc += f'[s{k_}][r{k_}]freezeframes=first={i}:last={i}:replace={i - 1}[s{k_ + 1}];'
+    run(['ffmpeg', '-v', 'error', '-y', '-i', str(d / 'reel.mp4'), '-filter_complex', fc.rstrip(';'), '-map', f'[s{n_}]', '-map', '0:a', '-c:v', 'libx264',
+         '-preset', 'medium', '-crf', '20', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+         '-colorspace', 'bt709', '-c:a', 'copy', '-movflags', '+faststart', str(d / 'reel_f.mp4')])
+    (d / 'reel_f.mp4').replace(d / 'reel.mp4')
 c = subprocess.run(['python3', str(FF / 'check.py'), str(d / 'reel.mp4'), '--platform', 'reels'], capture_output=True, text=True)
 print(c.stdout[-1400:])
 stills = next((a.split('=', 1)[1] for a in args if a.startswith('--stills=')), None)
@@ -182,7 +224,8 @@ subprocess.run(look, capture_output=True, text=True)
 qa = {'engine': 'hyperframes 0.10.33 + ffmpeg-skill', 'duration': DUR, 'lines': lines, 'check_errors': len(errs),
       'check_warnings': [w.get('code') for w in warns], 'platform_check': 'FAIL' not in c.stdout.split('checks,')[-1] if 'checks,' in c.stdout else None,
       'platform_report': c.stdout.strip().splitlines()[-1] if c.stdout.strip() else '',
-      'chars_per_sec': [round(len(l['gu']) / max(.1, l['e'] - l['s']), 1) for l in lines]}
+      'chars_per_sec': [round(len(l['gu']) / max(.1, l['e'] - l['s']), 1) for l in lines],
+      'sfx_to_voice_peak': SFX_PEAK_RATIO, 'flash_frames_repaired': [round(i / _fps, 3) for i in FLASH]}
 json.dump(qa, open(d / 'qa_v6.json', 'w'), ensure_ascii=False, indent=1)
 for p in ('video.mp4', 'reel_raw.mp4', 'vo_all.wav', 'mix.wav', 'vo_list.txt'): (d / p).unlink(missing_ok=True)
-print(json.dumps({k: qa[k] for k in ('duration', 'check_errors', 'check_warnings', 'platform_report', 'chars_per_sec')}, ensure_ascii=False))
+print(json.dumps({k: qa[k] for k in ('duration', 'check_errors', 'check_warnings', 'platform_report', 'chars_per_sec', 'sfx_to_voice_peak', 'flash_frames_repaired')}, ensure_ascii=False))
