@@ -1,0 +1,120 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 36.04,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 6.35,
+   "gu": "'એવેન્જર્સ'ની ટિકિટ રિલીઝ પહેલાં જ બસો કરોડ રૂપિયાથી વધુની વેચાઈ ગઈ!",
+   "en": [
+    "Avengers: Doomsday sold over ₹200 crore of tickets before release."
+   ]
+  },
+  {
+   "id": "s2",
+   "s": 6.35,
+   "e": 11.84,
+   "gu": "ભારતમાં કાલે, સત્તર ડિસેમ્બરે. અમેરિકા કરતાં એક દિવસ વહેલી.",
+   "en": [
+    "In India tomorrow, 17 December. A day before America."
+   ]
+  },
+  {
+   "id": "s3",
+   "s": 11.84,
+   "e": 16.94,
+   "gu": "સરખાવો: 'લાલો', ગુજરાતીની સૌથી મોટી હિટ, આખી દોડમાં સો કરોડથી વધુ.",
+   "en": [
+    "Compare: Laalo, Gujarati cinema's biggest hit,",
+    "made just over ₹100 crore in its whole run."
+   ]
+  },
+  {
+   "id": "s4",
+   "s": 16.94,
+   "e": 23.34,
+   "gu": "ને ૨૦૨૬ની નંબર વન ગુજરાતી ફિલ્મ? 'ધબકારો', સાત પોઇન્ટ છ પાંચ કરોડ.",
+   "en": [
+    "And 2026's Gujarati No. 1? Dhabkaaro, ₹7.65 crore."
+   ]
+  },
+  {
+   "id": "s5",
+   "s": 23.34,
+   "e": 28.3,
+   "gu": "આ શુક્રવારે 'અંબા' બીજા અઠવાડિયામાં, એ જ થિયેટરમાં.",
+   "en": [
+    "This Friday, Amba enters week two, in the same cinemas."
+   ]
+  },
+  {
+   "id": "s6",
+   "s": 28.3,
+   "e": 33.64,
+   "gu": "તમારો વીકએન્ડ? એક, એવેન્જર્સ. બે, અંબા. ત્રણ, બંને. કોમેન્ટ કરો!",
+   "en": [
+    "Your weekend? 1 Avengers, 2 Amba, 3 both. Comment!"
+   ]
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "container_overflow",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.7,
+  10.7,
+  12.9,
+  10.3,
+  10.3,
+  12.0
+ ],
+ "sfx_to_voice_peak": 0.58,
+ "flash_frames_repaired": []
+}

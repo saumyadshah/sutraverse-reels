@@ -1,0 +1,131 @@
+<!-- OTLO STUDIO v7 PILOT · "Friday ni Film (eve)": Avengers sold ₹200 crore+ before release; the Gujarati yardstick
+ Concept: a box-office desk where every number arrives WITH its real source page, marked on the spoken word (v7 proof pages).
+ Cinema art direction: dark, kumkum/haldi accents. Path: A presales (540,960) → B release dates (1620,960) ↓ C Laalo (1620,2880)
+ ← D Dhabkaaro + yardstick bars (540,2880) ↓ E Amba week 2 (540,4800) → F the 1/2/3 ask (1620,4800).
+ Proof pages (img/page_*.png, captured 15 Dec 2026 by the GitHub job): sacnilklive, sacnilk200, release, laalo_dg, dhabkaaro, amba. -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(30% 16% at 25% 17%,rgba(199,54,43,.16),transparent 70%),
+  radial-gradient(30% 16% at 75% 17%,rgba(232,163,23,.10),transparent 70%),radial-gradient(30% 16% at 75% 50%,rgba(232,163,23,.10),transparent 70%),
+  radial-gradient(30% 16% at 25% 50%,rgba(199,54,43,.12),transparent 70%),radial-gradient(30% 16% at 25% 83%,rgba(232,163,23,.10),transparent 70%),
+  radial-gradient(30% 16% at 75% 83%,rgba(199,54,43,.14),transparent 70%)}
+.hl{position:absolute;font:800 92px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;letter-spacing:-.5px}
+.hl em{font-style:normal;color:var(--haldi)}.hl i{font-style:normal;color:var(--kumkum)}
+.hl .ln{display:block;line-height:1.24}.hl .wd{line-height:1.05}
+.big{position:absolute;font:800 150px/1.15 'Baloo Bhai 2';color:var(--haldi);white-space:nowrap;opacity:0;text-shadow:0 8px 30px rgba(0,0,0,.6)}
+.big small{font-size:.5em;color:var(--ivory)}
+.lab{position:absolute;font:600 26px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:#D3C9B6;opacity:0;white-space:nowrap}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;padding:14px 30px 8px;border-radius:60px;font:800 46px/1.2 'Anek Gujarati';white-space:nowrap;opacity:0;box-shadow:0 12px 24px rgba(0,0,0,.5)}
+.chip small{font:600 24px 'Fira Sans';letter-spacing:3px}
+.chip.h{background:var(--haldi);color:var(--ink)}.chip.m{background:#2A2631;color:var(--ivory);border:2px solid rgba(244,234,215,.25)}
+.bars{position:absolute;width:900px}
+.bar{position:relative;height:112px;margin-bottom:26px;opacity:0}
+.bar .nm{font:800 40px/1.2 'Anek Gujarati';color:var(--ivory);white-space:nowrap}
+.bar .nm small{font:600 22px 'Fira Sans';letter-spacing:3px;color:#BDB4A4;margin-left:10px}
+.bar .tr{position:relative;height:46px;margin-top:6px;border-radius:10px;background:rgba(244,234,215,.08)}
+.bar .fl{position:absolute;left:0;top:0;bottom:0;border-radius:10px;transform-origin:left center;transform:scaleX(0)}
+.bar .vl{position:absolute;top:2px;font:800 38px/1.2 'Baloo Bhai 2';color:var(--ivory);white-space:nowrap;opacity:0}
+.stampw{position:absolute;padding:12px 30px 4px;border:7px solid var(--kumkum);border-radius:16px;color:var(--kumkum);font:800 58px/1.25 'Anek Gujarati';background:rgba(14,13,18,.7);opacity:0;white-space:nowrap}
+.stampw small{display:block;font:600 22px 'Fira Sans';letter-spacing:5px;text-align:center}
+.btn{position:absolute;left:150px;width:780px;height:150px;display:flex;align-items:center;gap:34px;padding:0 40px;border-radius:30px;background:#211E28;border:3px solid rgba(244,234,215,.18);opacity:0}
+.btn b{width:96px;height:96px;border-radius:50%;background:var(--haldi);color:var(--ink);font:800 60px/96px 'Baloo Bhai 2';text-align:center;flex:none}
+.btn span{font:800 62px/1.2 'Anek Gujarati';color:var(--ivory);white-space:nowrap}
+.btn.k b{background:var(--kumkum);color:var(--ivory)}
+.ask{position:absolute;left:0;width:1080px;text-align:center;font:800 54px/1.2 'Anek Gujarati';color:var(--haldi);opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <!-- ===== A · ₹200 crore+ before release (540,960) ===== -->
+ <div class="hl" id="hA" style="left:96px;top:290px"><span class="ln">રિલીઝ <em>પહેલાં</em> જ</span></div>
+ <div class="big" id="nA" style="left:90px;top:400px">₹<span id="nAv">0</span> <small>કરોડ+</small></div>
+ <div class="proof" id="pfA" style="left:50px;top:630px"></div>
+ <div class="proof torn" id="pfA2" style="left:120px;top:1010px"></div>
+ <!-- ===== B · India first (1620,960) ===== -->
+ <div class="hl" id="hB" style="left:1176px;top:290px"><span class="ln">ભારતમાં <em>પહેલી</em></span></div>
+ <div class="proof" id="pfB" style="left:1130px;top:450px"></div>
+ <div class="chip h" id="cB1" style="left:1180px;top:1090px">🇮🇳 ભારત · ૧૭ ડિસે <small>THU</small></div>
+ <div class="chip m" id="cB2" style="left:1180px;top:1210px">🇺🇸 અમેરિકા · ૧૮ ડિસે <small>FRI</small></div>
+ <!-- ===== C · Laalo (1620,2880) ===== -->
+ <div class="hl" id="hC" style="left:1176px;top:2210px"><span class="ln">ગુજરાતીનો <em>રેકોર્ડ</em></span></div>
+ <div class="proof torn" id="pfC" style="left:1140px;top:2380px"></div>
+ <!-- ===== D · the yardstick (540,2880) ===== -->
+ <div class="hl" id="hD" style="left:96px;top:2210px"><span class="ln">૨૦૨૬નો <em>નંબર ૧</em></span></div>
+ <div class="proof" id="pfD" style="left:50px;top:2370px"></div>
+ <div class="bars" id="bars" style="left:90px;top:2800px">
+  <div class="bar" id="b1"><div class="nm">એવેન્જર્સ <small>PRE-SALES, GROSS</small></div><div class="tr"><div class="fl" style="width:100%;background:var(--kumkum)"></div><div class="vl" style="left:20px">₹૨૦૦ કરોડ+</div></div></div>
+  <div class="bar" id="b2"><div class="nm">લાલો <small>WHOLE RUN, INDIA</small></div><div class="tr"><div class="fl" style="width:52%;background:var(--haldi)"></div><div class="vl" style="left:500px">₹૧૦૦ કરોડ+</div></div></div>
+  <div class="bar" id="b3"><div class="nm">ધબકારો <small>2026 NO.1, NET</small></div><div class="tr"><div class="fl" style="width:4%;background:var(--ivory)"></div><div class="vl" style="left:60px">₹૭.૬૫ કરોડ</div></div></div>
+ </div>
+ <!-- ===== E · Amba week 2 (540,4800) ===== -->
+ <div class="hl" id="hE" style="left:96px;top:4130px"><span class="ln">આ શુક્રવારે</span></div>
+ <div class="proof torn" id="pfE" style="left:60px;top:4300px"></div>
+ <div class="stampw" id="sE" style="left:470px;top:4880px;transform:rotate(-5deg)">બીજું અઠવાડિયું<small>WEEK 2 · SAME CINEMAS</small></div>
+ <!-- ===== F · the ask (1620,4800) ===== -->
+ <div class="hl" id="hF" style="left:1176px;top:4130px"><span class="ln">તમારો <em>વીકએન્ડ?</em></span></div>
+ <div class="btn k" id="o1" style="left:1230px;top:4380px"><b>૧</b><span>એવેન્જર્સ</span></div>
+ <div class="btn" id="o2" style="left:1230px;top:4570px"><b>૨</b><span>અંબા</span></div>
+ <div class="btn" id="o3" style="left:1230px;top:4760px"><b>૩</b><span>બંને</span></div>
+ <div class="ask" id="aF" style="left:1080px;top:4990px">💬 કોમેન્ટમાં ૧, ૨ કે ૩</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">ફ્રાઇડે ની ફિલ્મ</span>BOX OFFICE</div>
+<!--/HUD-->
+<!--BUILD-->
+const s1 = L.s1.s, s2 = L.s2.s, s3 = L.s3.s, s4 = L.s4.s, s5 = L.s5.s, s6 = L.s6.s;
+const D = id => L[id].e - L[id].s;
+// ---------- s1 · ₹200 crore+ before release (frame 0: the live tracker page already pushing in, number counting) ----------
+cut(0, 540, 960, 1.0);
+kicker(.05);
+words('#hA', .1, .08);
+tl.set('#nA', {opacity: 1}, 0); count('#nAv', 0, 200, 1.6); sfx('tick', .2); sfx('tick', .5); sfx('tick', .8); sfx('pop', 1.6);
+proof('#pfA', 0, {page: 'sacnilklive', crop: [40, 360, 1720, 300], w: 980, site: 'sacnilk.com · live tracker', date: '15 DEC 2026, 5 PM',
+  marks: [{p: '₹232.54', rect: [230, 408, 492, 56], at: s1 + .35 * D('s1')}]});
+const twoAt = s1 + .55 * D('s1');
+proof('#pfA2', twoAt, {page: 'sacnilk200', crop: [60, 320, 1700, 190], w: 840, site: 'sacnilk.com', date: '14 DEC 2026', tilt: -2.2,
+  marks: [{p: 'Rs 200 Crore Gross', rect: [94, 424, 476, 54], at: twoAt + .45}]});
+// ---------- s2 · India tomorrow, a day before the US ----------
+leave(['#hA', '#nA', '#pfA', '#pfA2'], s2 - .8, {d: .3});
+travel(s2 - .7, 1620, 960, 1, 1.0);
+words('#hB', s2 - .15, .08);
+proof('#pfB', s2 - .1, {page: 'release', crop: [260, 380, 1280, 560], w: 980, site: 'sacnilk.com', date: '28 OCT 2026', zoom: true,
+  marks: [{p: 'Thursday, December 17, 2026', at: s2 + .30 * D('s2')}, {p: 'December 18', style: 'underline', at: s2 + .68 * D('s2')}]});
+tl.fromTo('#cB1', {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: .45, ease: E}, s2 + .32 * D('s2')); sfx('pop', s2 + .32 * D('s2'));
+tl.fromTo('#cB2', {opacity: 0, x: -40}, {opacity: .8, x: 0, duration: .45, ease: E}, s2 + .70 * D('s2')); sfx('pop', s2 + .70 * D('s2'));
+// ---------- s3 · Laalo, Gujarati cinema's biggest hit: ₹100 crore+ ----------
+leave(['#hB', '#pfB', '#cB1', '#cB2'], s3 - .8, {d: .3});
+travel(s3 - .7, 1620, 2880, 1, 1.0);
+words('#hC', s3 - .15, .08);
+proof('#pfC', s3 - .05, {page: 'laalo_dg', crop: [0, 120, 1600, 600], w: 960, site: 'deshgujarat.com', date: '30 NOV 2025', tilt: 1.4,
+  marks: [{p: '100 crore', rect: [300, 528, 540, 140], at: s3 + .62 * D('s3')}]});
+// ---------- s4 · 2026's Gujarati No. 1: Dhabkaaro ₹7.65 crore; the yardstick bars ----------
+leave(['#hC', '#pfC'], s4 - .8, {d: .3});
+travel(s4 - .7, 540, 2880, 1, 1.0);
+words('#hD', s4 - .15, .08);
+proof('#pfD', s4 - .1, {page: 'dhabkaaro', crop: [60, 340, 1740, 300], w: 980, site: 'sacnilk.com · Dhabkaaro', date: '15 DEC 2026',
+  marks: [{p: 'India Net', at: s4 + .62 * D('s4')}, {p: '₹7.65 Cr', style: 'loop', at: s4 + .72 * D('s4')}]});
+['#b1', '#b2', '#b3'].forEach((b, i) => {
+  const at = s4 + .12 * D('s4') + i * .55;
+  tl.fromTo(b, {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .4, ease: E}, at);
+  tl.to(b + ' .fl', {scaleX: 1, duration: i === 2 ? .5 : .9, ease: 'power3.out'}, at + .1);
+  tl.fromTo(b + ' .vl', {opacity: 0}, {opacity: 1, duration: .3}, at + (i === 2 ? .5 : .8)); sfx('tick', at + .2);
+});
+tl.to('#b3 .fl', {opacity: .4, duration: .25, yoyo: true, repeat: 3, ease: 'sine.inOut'}, s4 + .74 * D('s4'));
+// ---------- s5 · Amba, week two, same cinemas ----------
+leave(['#hD', '#pfD', '#bars'], s5 - .8, {d: .3});
+travel(s5 - .7, 540, 4800, 1, 1.0);
+words('#hE', s5 - .15, .08);
+proof('#pfE', s5 - .1, {page: 'amba', crop: [40, 360, 1500, 560], w: 960, site: 'deshgujarat.com', date: '11 DEC 2026', tilt: -1.6,
+  marks: [{p: 'Amba', style: 'loop', at: s5 + .12 * D('s5')}]});
+stamp('#sE', s5 + .45 * D('s5'), -5);
+// ---------- s6 · your weekend: 1 / 2 / 3 ----------
+leave(['#hE', '#pfE', '#sE'], s6 - .8, {d: .3});
+travel(s6 - .7, 1620, 4800, 1, 1.0);
+words('#hF', s6 - .15, .08);
+[['#o1', .28], ['#o2', .45], ['#o3', .60]].forEach(([b, f]) => {
+  tl.fromTo(b, {opacity: 0, x: 60, scale: .95}, {opacity: 1, x: 0, scale: 1, duration: .4, ease: 'back.out(1.6)'}, s6 + f * D('s6')); sfx('pop', s6 + f * D('s6'));
+});
+tl.fromTo('#aF', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .45, ease: E}, s6 + .78 * D('s6'));
+tl.to('#o3', {scale: 1.04, duration: .4, yoyo: true, repeat: 3, ease: 'sine.inOut'}, s6 + .85 * D('s6'));
+tl.to(['#hF', '#o1', '#o2', '#o3', '#aF'], {opacity: 0, duration: .3}, window.END_AT - .05);
+<!--/BUILD-->

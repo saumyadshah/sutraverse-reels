@@ -1,7 +1,51 @@
 {
  "dir": "otlo/work/2026-12-16-1930-avengers-presales",
  "time": "2026-12-16T19:30+05:30",
- "status": "BUILDING in the chat session (15 Dec, v7 pilot). PREP run: do not build this slot.",
- "hold": "building",
- "caption_file": "otlo/work/2026-12-16-1930-avengers-presales/caption.txt"
+ "caption_file": "otlo/work/2026-12-16-1930-avengers-presales/caption.txt",
+ "title": "Avengers sold ₹200 crore+ before release vs the Gujarati yardstick (Laalo, Dhabkaaro, Amba week 2) (STUDIO v7 pilot: proof pages)",
+ "series": "Friday ni Film (eve)",
+ "plan": "otlo/plans/2026-12-14.md #6 (figure updated: ₹124 cr on 7 Dec -> ₹200 cr+ / ₹232.54 cr live on 15 Dec)",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "approval_note": "Planned package from the approved 14 Dec plan, built in chat as the STUDIO v7 pilot after Saumya's 15 Dec 17:07 request. PREP run 16 Dec 14:15: re-check that the advance figure is still above ₹200 crore and Amba is still in cinemas; do not rebuild.",
+ "tags": [],
+ "facts_verified_15_dec": [
+  "Advance booking ₹232.54 Cr gross, 51.68 lakh tickets, 5 pm 15 Dec: Sacnilk live tracker (captured page)",
+  "Crossed ₹200 cr gross (₹206 cr) 14 Dec: Sacnilk news",
+  "India 17 Dec, US 18 Dec: Sacnilk 28 Oct, Filmibeat, Khaleej Times, Deccan Chronicle",
+  "Laalo first Gujarati film past ₹100 cr: DeshGujarat 30 Nov 2025, ThePrint",
+  "Dhabkaaro ₹7.65 cr India net, 2026 Gujarati No. 1 (Tom & Cherry ₹3.04 cr next found): Sacnilk",
+  "Amba in theatres 11 Dec: DeshGujarat"
+ ],
+ "quality_bar": {
+  "studio": "v6b + v7 proof pages (pilot)",
+  "proof_pages": [
+   "sacnilklive",
+   "sacnilk200",
+   "release",
+   "laalo_dg",
+   "dhabkaaro",
+   "amba"
+  ],
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 36.04,
+  "chars_per_sec": [
+   10.7,
+   10.7,
+   12.9,
+   10.3,
+   10.3,
+   12.0
+  ],
+  "sfx_to_voice_peak": 0.58,
+  "flash_frames_repaired": [],
+  "frame_review": "every 0.5 s over two renders; fixed: pages too small (tighter crops, 980 px), Dhabkaaro zoom slid off the labels (now marker + loop, no zoom)",
+  "cover": "designed cover on frame 1, cover_check []",
+  "caption_chars": 1800,
+  "hashtags": 5,
+  "not_perfect": [
+   "36 s, over the plan's 26-31 s (six lines at 10-13 chars/s)",
+   "Dhabkaaro's Sacnilk box is small on screen; the bars carry the number"
+  ]
+ }
 }
