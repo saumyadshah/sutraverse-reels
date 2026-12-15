@@ -1,0 +1,57 @@
+{
+ "dir": "otlo/work/2026-12-15-1930-uttarayan-14-15",
+ "time": "2026-12-15T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-15-1930-uttarayan-14-15/caption.txt",
+ "row": 66,
+ "title": "Ae Kem?: Uttarayan 2027, 14th or 15th? The Sun arrives at 9:14 pm (STUDIO v6)",
+ "series": "Ae Kem?",
+ "plan": "otlo/plans/2026-12-14.md #4 (APPROVED 13 Dec)",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [
+  "@gujarattourism"
+ ],
+ "why_send": "Every family asks which day; this answers it, gives the holiday dates, and asks for a one-number comment.",
+ "hooks": {
+  "picked": "આ વખતે ઉત્તરાયણ ચૌદમીએ કે પંદરમીએ?",
+  "others": [
+   "૧૪ જાન્યુઆરી, રાતે ૯:૧૪: ત્યારે સૂરજ મકરમાં.",
+   "પુણ્યકાળ ૧૫મીએ, પણ રજા ૧૪મીએ: એ કેમ?"
+  ]
+ },
+ "facts_verified_15_dec": [
+  "9:14 pm IST on 14 Jan: Hindutone + My Gujarati Calendar (Prokerala lists 9:06 pm for Ujjain and, elsewhere on the page, 2:45 am; caption says 'about' and that panchangs vary)",
+  "Sankranti / punya kaal Fri 15 Jan: Prokerala + Hindutone + My Gujarati Calendar; Ahmedabad 7:23 am-6:15 pm: Hindutone (citing Drik Panchang) + My Gujarati Calendar",
+  "Public holiday Thu 14 Jan 2027: Gujarat Vandan + GujaratGR + Voice of Day (5 Nov)",
+  "Vasi Uttarayan Fri 15 Jan, optional holiday: Gujarat Vandan + GujaratGR",
+  "Drik Panchang's own page could not be opened, so it is not listed as a source; the GAD PDF itself was not read"
+ ],
+ "quality_bar": {
+  "studio": "v6 (one kite sky, snake camera path led by a manja string)",
+  "topic_test": "6/6",
+  "frame0": "real Ahmedabad terrace photo with kite flyers, already moving, two date-kites and 'ઉત્તરાયણ ૧૪ કે ૧૫?'",
+  "art_direction": "dusk-to-night kite sky, sun gold + turquoise; not the cream toran look",
+  "no_static_over_2s": "photos push in or an element arrives; only holds are short reading holds",
+  "transitions": "string-led camera travels right, down, left, down, right + light leaks",
+  "sound_design": "31 cues (whoosh, paper, stamp, pop, chime, count, sting), otlo-garba bed ducked under voice",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 optional warning: no separate subtitle track; subtitles burned in)",
+  "cutcheck": "clean (281 moments)",
+  "cover_check": [],
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 28.1,
+  "chars_per_sec": [
+   12.0,
+   11.5,
+   12.7,
+   13.3,
+   10.2,
+   14.7
+  ],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2113,
+  "hashtags": 5
+ },
+ "review": "Weakest moments: (1) the wheel's centre is empty for about a second before the date lands; kept because the Sun's crossing is the action there. (2) The kite photo is an old, slightly dull Commons shot; a drawn kite was added on top. (3) The terrace photo's sky is replaced by a drawn dusk sky, labelled on screen and in the caption. Fixed over two renders: blank frame 0 on seek, Sun covering rashi names, lantern over kite 15, stars sitting on Gujarati letters, text entering during camera moves, photo edge in the last travel. Voice was checked by pauses and chars/s, not by a human ear."
+}
