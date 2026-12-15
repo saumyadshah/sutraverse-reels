@@ -148,6 +148,192 @@
    "source": "commons",
    "query": "Sun photosphere visible light",
    "min_width": 900
+  },
+  {
+   "id": "a1",
+   "source": "commons",
+   "query": "Uttarayan",
+   "min_width": 700
+  },
+  {
+   "id": "a2",
+   "source": "commons",
+   "query": "Uttarayan",
+   "min_width": 700
+  },
+  {
+   "id": "a3",
+   "source": "commons",
+   "query": "Uttarayan",
+   "min_width": 700
+  },
+  {
+   "id": "a4",
+   "source": "commons",
+   "query": "Uttarayan",
+   "min_width": 700
+  },
+  {
+   "id": "a5",
+   "source": "commons",
+   "query": "Uttarayan",
+   "min_width": 700
+  },
+  {
+   "id": "b1",
+   "source": "commons",
+   "query": "International Kite Festival Gujarat",
+   "min_width": 700
+  },
+  {
+   "id": "b2",
+   "source": "commons",
+   "query": "International Kite Festival Gujarat",
+   "min_width": 700
+  },
+  {
+   "id": "b3",
+   "source": "commons",
+   "query": "International Kite Festival Gujarat",
+   "min_width": 700
+  },
+  {
+   "id": "c1",
+   "source": "commons",
+   "query": "Kite festival India",
+   "min_width": 800
+  },
+  {
+   "id": "c2",
+   "source": "commons",
+   "query": "Kite festival India",
+   "min_width": 800
+  },
+  {
+   "id": "c3",
+   "source": "commons",
+   "query": "Kite festival India",
+   "min_width": 800
+  },
+  {
+   "id": "c4",
+   "source": "commons",
+   "query": "Kite festival India",
+   "min_width": 800
+  },
+  {
+   "id": "d1",
+   "source": "commons",
+   "query": "fighter kite",
+   "min_width": 700
+  },
+  {
+   "id": "d2",
+   "source": "commons",
+   "query": "fighter kite",
+   "min_width": 700
+  },
+  {
+   "id": "d3",
+   "source": "commons",
+   "query": "fighter kite",
+   "min_width": 700
+  },
+  {
+   "id": "e1",
+   "source": "commons",
+   "query": "Indian kites",
+   "min_width": 800
+  },
+  {
+   "id": "e2",
+   "source": "commons",
+   "query": "Indian kites",
+   "min_width": 800
+  },
+  {
+   "id": "e3",
+   "source": "commons",
+   "query": "Indian kites",
+   "min_width": 800
+  },
+  {
+   "id": "e4",
+   "source": "commons",
+   "query": "Indian kites",
+   "min_width": 800
+  },
+  {
+   "id": "f1",
+   "source": "commons",
+   "query": "Makar Sankranti kite",
+   "min_width": 700
+  },
+  {
+   "id": "f2",
+   "source": "commons",
+   "query": "Makar Sankranti kite",
+   "min_width": 700
+  },
+  {
+   "id": "f3",
+   "source": "commons",
+   "query": "Makar Sankranti kite",
+   "min_width": 700
+  },
+  {
+   "id": "f4",
+   "source": "commons",
+   "query": "Makar Sankranti kite",
+   "min_width": 700
+  },
+  {
+   "id": "g1",
+   "source": "commons",
+   "query": "manja kite string",
+   "min_width": 600
+  },
+  {
+   "id": "g2",
+   "source": "commons",
+   "query": "manja kite string",
+   "min_width": 600
+  },
+  {
+   "id": "h1",
+   "source": "commons",
+   "query": "Ahmedabad roof",
+   "min_width": 800
+  },
+  {
+   "id": "h2",
+   "source": "commons",
+   "query": "Ahmedabad roof",
+   "min_width": 800
+  },
+  {
+   "id": "i1",
+   "source": "commons",
+   "query": "Ahmedabad skyline",
+   "min_width": 1000
+  },
+  {
+   "id": "i2",
+   "source": "commons",
+   "query": "Ahmedabad skyline",
+   "min_width": 1000
+  },
+  {
+   "id": "j1",
+   "source": "commons",
+   "query": "kite shop India",
+   "min_width": 700
+  },
+  {
+   "id": "j2",
+   "source": "commons",
+   "query": "kite shop India",
+   "min_width": 700
   }
  ]
 }
