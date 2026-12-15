@@ -1,0 +1,186 @@
+{
+ "voice": "Sadaltager",
+ "takes": "per_line",
+ "persona": false,
+ "studio": true,
+ "subs": "bilingual",
+ "line_models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-comedy"
+ },
+ "max_duration": 46,
+ "lines": [
+  {
+   "id": "s1",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "A deep, slow, supremely confident Hindi-speaking big boss with swagger, grand and unbothered. Say this line:",
+   "gu": "દુનિયા કી હર બોલી જીતી હૈ… આજ રિશ્તા પક્કા કરને આયા હૂં.",
+   "en": [
+    "I've won every auction in the world…",
+    "today I'm here to fix my rishta."
+   ]
+  },
+  {
+   "id": "s2",
+   "who": "masi",
+   "voice": "Gacrux",
+   "note": "A sharp, sceptical middle-aged Gujarati aunty interviewing a prospective groom for her niece, sizing him up, dry and unimpressed. Say this line:",
+   "pre": 0.25,
+   "gu": "આવો આવો… શું કરો છો?",
+   "en": [
+    "Come, come… what do you do?"
+   ]
+  },
+  {
+   "id": "s3",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "A deep, slow, supremely confident Hindi-speaking big boss with swagger, grand and unbothered. Say this line:",
+   "pre": 0.1,
+   "gu": "બિઝનેસ.",
+   "en": [
+    "Business."
+   ]
+  },
+  {
+   "id": "s4",
+   "who": "masi",
+   "voice": "Gacrux",
+   "note": "A sharp, sceptical middle-aged Gujarati aunty interviewing a prospective groom for her niece, sizing him up, dry and unimpressed. Say this line:",
+   "pre": 0.1,
+   "gu": "કયો બિઝનેસ? શેર બજાર?",
+   "en": [
+    "Which business? Share market?"
+   ]
+  },
+  {
+   "id": "s5",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "A deep, slow, supremely confident Hindi-speaking big boss with swagger, grand and unbothered. Say this line:",
+   "pre": 0.1,
+   "gu": "પૂરા બાઝાર હી મેરા હૈ.",
+   "en": [
+    "The whole market is mine."
+   ]
+  },
+  {
+   "id": "s6",
+   "who": "masi",
+   "voice": "Gacrux",
+   "note": "A sharp, sceptical middle-aged Gujarati aunty interviewing a prospective groom for her niece, sizing him up, dry and unimpressed. Say this line: Totally unimpressed:",
+   "pre": 0.3,
+   "gu": "સારું… પણ પી.એફ. કપાય છે?",
+   "en": [
+    "Fine… but does your PF get deducted?"
+   ]
+  },
+  {
+   "id": "s7",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "The same big boss, completely confused by the question, slowly. Say this line:",
+   "pre": 0.35,
+   "gu": "પી.એફ.?",
+   "en": [
+    "…PF?"
+   ]
+  },
+  {
+   "id": "s8",
+   "who": "fua",
+   "voice": "Fenrir",
+   "note": "An excited, talkative middle-aged Gujarati uncle at a family rishta meeting. Say this line:",
+   "pre": 0.15,
+   "gu": "કુંડળી લાવ્યા?",
+   "en": [
+    "Did you bring your kundli?"
+   ]
+  },
+  {
+   "id": "s9",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "The same big boss barking an order into his phone to his accountant, fast and commanding. Say this line:",
+   "pre": 0.1,
+   "gu": "મુનીમ! કુંડલી ભેજો, અભી!",
+   "en": [
+    "Munim! Send the kundli, now!"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "masi",
+   "voice": "Gacrux",
+   "note": "The same Gujarati aunty asking the most important question, slow, serious and suspicious. Say this line:",
+   "pre": 0.4,
+   "gu": "જૈન છો ને? કાંદા-લસણ તો નથી ખાતા ને?",
+   "en": [
+    "You're Jain, right?",
+    "You don't eat onion and garlic, do you?"
+   ]
+  },
+  {
+   "id": "s11",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "The same big boss, caught out, nervous, admitting the truth slowly in a small voice. Say this line:",
+   "pre": 1.1,
+   "gu": "મૈં… શેર હૂં.",
+   "en": [
+    "I… am a lion."
+   ]
+  },
+  {
+   "id": "s12",
+   "who": "masi",
+   "voice": "Gacrux",
+   "note": "The same Gujarati aunty, horrified and scandalised, a short loud gasp-cry. Say this line:",
+   "pre": 0.15,
+   "gu": "હાય હાય!",
+   "en": [
+    "Haay haay!"
+   ]
+  },
+  {
+   "id": "s13",
+   "who": "fua",
+   "voice": "Fenrir",
+   "note": "The same Gujarati uncle, suddenly delighted, shouting happy news to the family. Say this line:",
+   "pre": 0.6,
+   "gu": "કેનેડાવાળો છોકરો આવ્યો!",
+   "en": [
+    "The Canada boy is here!"
+   ]
+  },
+  {
+   "id": "s14",
+   "who": "sheru",
+   "voice": "Algenib",
+   "note": "The same big boss, alone, quietly on the phone to his accountant, defeated but scheming. Say this line:",
+   "pre": 1.4,
+   "gu": "મુનીમ… કેનેડા કા વીઝા કિતને કા હૈ?",
+   "en": [
+    "Munim… how much is a Canada visa?"
+   ]
+  },
+  {
+   "id": "s15",
+   "who": "host",
+   "voice": "Sadaltager",
+   "note": "A warm professional Gujarati presenter wrapping up a funny story for friends, with a smile in the voice. Say this line:",
+   "pre": 0.6,
+   "gu": "દુનિયા જીતી… પણ ગુજરાતી માસીનો ઇન્ટરવ્યૂ નહીં!",
+   "en": [
+    "Won the world… but not a Gujarati masi's interview!"
+   ],
+   "tail": 2.6
+  }
+ ],
+ "note": "TRIAL v2 (15 Dec 2026, Saumya): Sheru Bhai rishta. Character images supplied by Saumya, who states she has the rights (no credit wanted). Cast allowed for this trial."
+}
