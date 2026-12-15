@@ -1,0 +1,41 @@
+{
+ "pages": [
+  {
+   "name": "plos",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049457",
+   "phrases": [
+    "25 to 42%",
+    "Living with Lions"
+   ],
+   "scroll_to": "Living with Lions",
+   "offset": 160
+  },
+  {
+   "name": "plosabs",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049457",
+   "phrases": [
+    "25 to 42%"
+   ],
+   "scroll_to": "25 to 42%",
+   "offset": 400
+  },
+  {
+   "name": "pmc",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3547023",
+   "phrases": [
+    "25 to 42%"
+   ],
+   "scroll_to": "25 to 42%",
+   "offset": 400
+  },
+  {
+   "name": "doaj",
+   "url": "https://doaj.org/article/3fa7ea81764a4fc6b7765437689bf52c",
+   "phrases": [
+    "25 to 42%"
+   ],
+   "scroll_to": "Living with Lions",
+   "offset": 160
+  }
+ ]
+}

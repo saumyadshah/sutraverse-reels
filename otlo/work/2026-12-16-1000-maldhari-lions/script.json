@@ -1,0 +1,190 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture"
+ },
+ "max_duration": 34,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "સિંહ ભેંસ મારી જાય, તો ગીરના માલધારી કહે: આ તો જંગલનો ટેક્સ!",
+   "en": [
+    "When a lion kills a buffalo,",
+    "Gir's Maldharis say: that's the forest's tax!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "એક અભ્યાસ મુજબ, સિંહના ખોરાકમાં પચીસથી બેતાલીસ ટકા પાલતુ પશુ.",
+   "en": [
+    "In one study, 25 to 42% of the lions' food",
+    "was livestock."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "તોય સિંહ સાથે કેમ રહે? એક, આસ્થા. બે, જંગલનું મફત ઘાસ.",
+   "en": [
+    "So why live with lions?",
+    "One, faith. Two, free forest grass."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને ત્રણ, સરકારી વળતર: દૂધાળી ગાય કે ભેંસના પચાસ હજાર રૂપિયા સુધી.",
+   "en": [
+    "Three, government compensation:",
+    "up to ₹50,000 for a milch cow or buffalo."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "'અંબા' ફિલ્મ પણ આ જ સંબંધની વાર્તા છે.",
+   "en": [
+    "The film Amba tells the story of this very bond."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પણ આ વર્ષે, માણસો પર સિંહના જીવલેણ હુમલા વધ્યા છે.",
+   "en": [
+    "But this year, fatal lion attacks on people have risen."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "આ સંબંધ ટકશે? ગીરવાળા મિત્રને મોકલો, ને પૂછો.",
+   "en": [
+    "Will this bond last?",
+    "Send this to a friend from Gir, and ask."
+   ],
+   "tail": 2.4
+  }
+ ],
+ "images": [
+  {
+   "id": "m1",
+   "source": "commons",
+   "query": "Maldhari grazing buffaloes",
+   "min_width": 900
+  },
+  {
+   "id": "m2",
+   "source": "commons",
+   "query": "Maldhari Gir",
+   "min_width": 700
+  },
+  {
+   "id": "m3",
+   "source": "commons",
+   "query": "Maldhari",
+   "min_width": 700
+  },
+  {
+   "id": "m4",
+   "source": "commons",
+   "query": "Maldhari Gujarat buffalo",
+   "min_width": 700
+  },
+  {
+   "id": "b1",
+   "source": "commons",
+   "query": "Jafarabadi buffalo",
+   "min_width": 700
+  },
+  {
+   "id": "b2",
+   "source": "commons",
+   "query": "Jaffarabadi buffalo",
+   "min_width": 600
+  },
+  {
+   "id": "b3",
+   "source": "commons",
+   "query": "Gir forest buffalo",
+   "min_width": 700
+  },
+  {
+   "id": "b4",
+   "source": "commons",
+   "query": "buffalo herd Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "b5",
+   "source": "commons",
+   "query": "buffaloes Kutch Banni",
+   "min_width": 900
+  },
+  {
+   "id": "n1",
+   "source": "commons",
+   "query": "ness Gir forest Maldhari hut",
+   "min_width": 700
+  },
+  {
+   "id": "g1",
+   "source": "commons",
+   "query": "Gir forest grassland",
+   "min_width": 900
+  },
+  {
+   "id": "g2",
+   "source": "commons",
+   "query": "Sasan Gir forest",
+   "min_width": 1000
+  },
+  {
+   "id": "g3",
+   "source": "commons",
+   "query": "Gir cow",
+   "min_width": 800
+  },
+  {
+   "id": "l1",
+   "source": "commons",
+   "query": "Asiatic lion Gir roadside",
+   "min_width": 1000
+  },
+  {
+   "id": "l2",
+   "source": "commons",
+   "query": "Asiatic lions Gir pair",
+   "min_width": 1000
+  },
+  {
+   "id": "l3",
+   "source": "commons",
+   "query": "Asiatic lioness Gir",
+   "min_width": 1000
+  },
+  {
+   "id": "t1",
+   "source": "commons",
+   "query": "Kankai temple Gir",
+   "min_width": 700
+  },
+  {
+   "id": "t2",
+   "source": "commons",
+   "query": "Narasimha sculpture Gujarat",
+   "min_width": 700
+  },
+  {
+   "id": "d1",
+   "source": "commons",
+   "query": "diya lamp India",
+   "min_width": 900
+  }
+ ]
+}
