@@ -1,0 +1,53 @@
+{
+ "dir": "otlo/work/2026-12-17-1000-chinese-manja",
+ "time": "2026-12-17T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-17-1000-chinese-manja/caption.txt",
+ "title": "'Chinese manja' is banned, but the problem isn't China",
+ "series": "OTLO Trend (Uttarayan)",
+ "plan": "otlo/plans/2026-12-14.md #7 (APPROVED 13 Dec), condition met",
+ "row": 69,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "why_send": "The person who buys the firki at home may not know that nylon string is the problem, or that glass-coated string is restricted too.",
+ "change_from_plan": "(1) New twist in line 2: reports say much of it is made in India. (2) '10,000+ birds a season' (one outlet) replaced by 5,439 birds injured last Uttarayan (two outlets). (3) 'Cotton thread is fine' sharpened to PLAIN cotton; glass-coated thread is restricted too.",
+ "tags": [],
+ "recheck_before_post": "None essential. If the Becharaji case changes overnight, line 5 stays true (seizure reported by two outlets).",
+ "facts_verified_16_dec": [
+  "Seizure, Pratapgadh (Becharaji, Mehsana): Rs 8,18,400, 3,260 reels, Gujarat Samachar 14 Dec (captured page); over 3,000 reels, over Rs 8 lakh, TV9 Gujarati 13 Dec",
+  "5,439 birds injured by kite strings, 4,937 rescued: Gujarat Samachar English (captured) and Vibes of India, 16 Jan 2026",
+  "Made in India: Jeevoka 2019 (captured), Business Standard 15 Aug 2022, Scroll 2016",
+  "Harder to break than cotton, non-biodegradable: Business Standard 2022; Jeevoka; DeshGujarat 27 Sep 2026",
+  "Plain cotton permissible, glass-coated subject to restrictions: DeshGujarat 27 Sep 2026 (captured). Glass-coated string prohibited: DeshGujarat and LiveLaw, Jan 2025",
+  "NGT ban 11 Jul 2017: Bonbeno guide citing the order"
+ ],
+ "quality_bar": {
+  "studio": "v6 + v7 proof pages (jeevoka x3, Gujarat Samachar English, Gujarat Samachar, DeshGujarat)",
+  "topic_test": "5/6 (visual was the weak point in the plan; real manja-street photo found)",
+  "frame0": "cover on frame 1, then the real manja street already moving + 'ચાઈનીઝ દોરી'",
+  "art_direction": "one taut pink thread on a night-teal bench",
+  "treatment": "photo + stamp, hang-tag, clippings, drawn firki, tug test, soil, flock + count-up, map, rule page",
+  "no_static_over_2s": true,
+  "sound_design": "otlo-explainer bed ducked; whoosh, stamp, marker, tick, grain, chime, sting",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 optional: no muxed subtitle track; subtitles are burned in)",
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 30.86,
+  "chars_per_sec": [
+   14.5,
+   14.1,
+   13.5,
+   13.5,
+   12.9,
+   13.6,
+   13.5
+  ],
+  "sfx_to_voice_peak": 0.63,
+  "flash_frames_repaired": [],
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2112,
+  "hashtags": 5
+ },
+ "review": "Weakest moments: (1) the voice was measured, not listened to (no audio playback in this run). Lines run 12.9-14.5 chars/s, the first two just over the 14 target. (2) The thread spool is ordinary sewing thread, used as an example of plain thread. (3) The travel between scenes leaves about 0.3 s with only the thread on screen. (4) The 'made in India' clipping is a 2019 article; Scroll and Business Standard support it in the caption."
+}
