@@ -1,0 +1,40 @@
+PAGE gs_seize ok {'8.18 લાખની ચાઈનીઝ દોરી': [835, 600, 454, 66]} 
+PAGE tv9 ok {} scroll_to phrase not found: 3 હજારથી વધુ રીલ; phrase not in view: 3 હજારથી વધુ રીલ
+PAGE birds_gs ok {'over 5,400 birds injured': [803, 600, 472, 66], '5,439 birds': [598, 1108, 148, 48]} 
+PAGE birds_voi ok {'Over 5,400 Birds Hurt': [626, 600, 508, 60], '5,439 birds': [430, 1932, 156, 38]} 
+PAGE hc ok {'plain cotton thread is permissible': [876, 599, 460, 66], 'glass-coated kite thread is subject to restrictions': [322, 683, 1030, 66]} 
+PAGE hc_head ok {'Gujarat High Court': [48, 400, 885, 158], 'Chinese Manja': [421, 653, 683, 158]} 
+PAGE scroll ok {} phrase not in view: nothing Chinese about; phrase not in view: made in the local market
+PAGE bs BLOCKED {} blocked words: access denied; scroll_to phrase not found: made in India; phrase not in view: made in India
+PAGE jeevoka ok {'is made in India itself': [132, 599, 1536, 378]} phrase not in view: A Home-Grown Killer
+a3 exists
+m1 COMMONS: no freely licensed match
+m2 COMMONS: no freely licensed match
+m3 COMMONS: no freely licensed match
+m4 COMMONS: no freely licensed match
+m5 COMMONS: no freely licensed match
+m6 COMMONS: no freely licensed match
+p1 COMMONS: no freely licensed match
+p2 ok File:Rock doves in flight.jpg CC BY-SA 4.0
+p3 COMMONS: no freely licensed match
+p4 COMMONS: no freely licensed match
+hc COMMONS: no freely licensed match
+n1 COMMONS: no freely licensed match
+n2 ok File:Lakeside of Mono Lake.jpg CC BY 3.0
+c1 COMMONS: no freely licensed match
+c2 COMMONS: no freely licensed match
+k1 COMMONS: no freely licensed match
+k2 COMMONS: no freely licensed match
+k3 COMMONS: no freely licensed match
+k4 ok File:Kites shops in Jamshedpur (8).jpg CC BY-SA 4.0
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 30.9 s, cuts [3.97, 9.34, 14.59, 19.37, 23.96, 28.03]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK

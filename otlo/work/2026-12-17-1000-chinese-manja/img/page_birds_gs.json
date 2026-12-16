@@ -1,0 +1,26 @@
+{
+ "name": "birds_gs",
+ "url": "https://english.gujaratsamachar.com/news/gujarat/uttarayan-in-gujarat-leaves-over-5-400-birds-injured-91-rescued-87799374714.html",
+ "captured_at": "2026-12-16T16:01:40+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "over 5,400 birds injured": [
+   803,
+   600,
+   472,
+   66
+  ],
+  "5,439 birds": [
+   598,
+   1108,
+   148,
+   48
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "Uttarayan in Gujarat leaves over 5,400 birds injured, 91% rescued | Gujarat Samachar"
+}
