@@ -1,80 +1,36 @@
 {
  "pages": [
   {
-   "name": "gs_seize",
-   "url": "https://www.gujaratsamachar.com/news/mehsana/uttarayan-crackdown-mehsana-lcb-raids-house-bahucharaji-seizes-chinese-strings-11644404292",
-   "phrases": [
-    "8.18 લાખની ચાઈનીઝ દોરી"
-   ],
-   "offset": 300
-  },
-  {
-   "name": "tv9",
-   "url": "https://tv9gujarati.com/gujarat/gujarat-live-news-today-13-december-2026-latest-weather-updates-politics-daily-breaking-new-national-international-and-sports-headlines-in-gujarati-1564231.html",
-   "phrases": [
-    "3 હજારથી વધુ રીલ"
-   ],
-   "offset": 300
-  },
-  {
-   "name": "birds_gs",
-   "url": "https://english.gujaratsamachar.com/news/gujarat/uttarayan-in-gujarat-leaves-over-5-400-birds-injured-91-rescued-87799374714.html",
-   "phrases": [
-    "over 5,400 birds injured",
-    "5,439 birds"
-   ],
-   "offset": 300
-  },
-  {
-   "name": "birds_voi",
-   "url": "https://www.vibesofindia.com/uttarayan-toll-in-gujarat-over-5400-birds-hurt-as-kite-flying-peaks/",
-   "phrases": [
-    "Over 5,400 Birds Hurt",
-    "5,439 birds"
-   ],
-   "offset": 300
-  },
-  {
-   "name": "hc",
-   "url": "https://deshgujarat.com/2026/09/27/gujarat-high-court-sets-october-11-deadline-for-action-against-chinese-manja-tukkal-ahead-of-uttarayan/",
-   "phrases": [
-    "plain cotton thread is permissible",
-    "glass-coated kite thread is subject to restrictions"
-   ],
-   "offset": 300
-  },
-  {
-   "name": "hc_head",
-   "url": "https://deshgujarat.com/2026/09/27/gujarat-high-court-sets-october-11-deadline-for-action-against-chinese-manja-tukkal-ahead-of-uttarayan/",
-   "phrases": [
-    "Gujarat High Court",
-    "Chinese Manja"
-   ],
-   "offset": 300
-  },
-  {
-   "name": "scroll",
+   "name": "scroll2",
    "url": "https://scroll.in/article/814369/explainer-why-the-delhi-government-has-banned-chinese-manja-and-whats-chinese-about-it",
    "phrases": [
-    "nothing Chinese about",
-    "made in the local market"
+    "There is nothing Chinese"
    ],
    "offset": 300
   },
   {
-   "name": "bs",
-   "url": "https://www.business-standard.com/article/current-affairs/as-traders-pursue-profit-chinese-manjha-spares-neither-man-nor-animal-122081500819_1.html",
+   "name": "scroll_head",
+   "url": "https://scroll.in/article/814369/explainer-why-the-delhi-government-has-banned-chinese-manja-and-whats-chinese-about-it",
    "phrases": [
-    "made in India"
+    "Chinese manja",
+    "what's Chinese about it"
    ],
    "offset": 300
   },
   {
-   "name": "jeevoka",
+   "name": "jeevoka2",
    "url": "https://jeevoka.com/chinese-manjha-a-home-grown-killer/s",
    "phrases": [
-    "is made in India itself",
-    "A Home-Grown Killer"
+    "Home-Grown Killer",
+    "made in India itself"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "tv9b",
+   "url": "https://tv9gujarati.com/gujarat/gujarat-live-news-today-13-december-2026-latest-weather-updates-politics-daily-breaking-new-national-international-and-sports-headlines-in-gujarati-1564231.html",
+   "phrases": [
+    "ચાઈનીઝ દોરીની 3 હજારથી વધુ"
    ],
    "offset": 300
   }
