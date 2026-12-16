@@ -47,5 +47,12 @@
    "36 s, over the plan's 26-31 s (six lines at 10-13 chars/s)",
    "Dhabkaaro's Sacnilk box is small on screen; the bars carry the number"
   ]
+ },
+ "hold": "PREP re-check 16 Dec 14:30 IST: scene 4 (voice, subtitles, bars) and the caption say Dhabkaaro (Rs 7.65 cr) is 2026's Gujarati No. 1. Outdated: King of Salangpur reached Rs 8.16 cr net by 15 Dec (Sacnilk day page + 15 Dec year-ender). Not rebuilt (instruction). Remove this hold only when Saumya says so in chat, or after scene 4 and the caption are corrected.",
+ "recheck_16_dec": {
+  "avengers_advance": "still above Rs 200 cr: Rs 250.95 cr gross incl. blocked seats, Rs 225.65 cr without (Business Today citing Sacnilk, 16 Dec)",
+  "amba": "released 11 Dec; Sacnilk lists a Day 6 (16 Dec) advance page, so still running; no collection figures published",
+  "gujarati_no1": "FAILED: King of Salangpur Rs 8.16 cr > Dhabkaaro Rs 7.65 cr",
+  "instagram": "active, can publish"
  }
 }
