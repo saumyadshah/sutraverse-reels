@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "એક નાનકડા કાંકરાએ અમદાવાદના સૌથી જાણીતા તળાવને નામ આપ્યું, એવું કહેવાય છે.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the requirements for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.54,
+   "speech_rate_cps": 80.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 143.0,
+   "pitch_variety_semitones": 4.91
+  },
+  "cer": 0.836
+ },
+ "s2": {
+  "ai": {
+   "transcript": "15મી સદી. સુલતાન કુતુબુદ્દીનને મોટું તળાવ જોઈતું હતું. ને જગ્યા પસંદ કરવા એમણે સંત શાહ આલમને કહ્યું.",
+   "scores": {
+    "presenter_fit": 7,
+    "warmth": 7,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear and articulate native Gujarati delivery, though it leans slightly theatrical and dramatic rather than casual and conversational.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 7.1,
+   "speech_rate_cps": 65.5,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.36,
+   "pitch_median_hz": 125.0,
+   "pitch_variety_semitones": 5.27
+  },
+  "cer": 0.787
+ },
+ "s3": {
+  "ai": {
+   "transcript": "ખોદકામમાંથી પસાર થતાં સંતના પગે એક કાંકરો વાગ્યો ને તળાવનું નામ પડ્યું કાંકરિયા",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear, engaging, and naturally conversational narration that fits the friendly explainer brief very well.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 5.86,
+   "speech_rate_cps": 83.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 117.0,
+   "pitch_variety_semitones": 5.13
+  },
+  "cer": 0.819
+ },
+ "s4": {
+  "ai": {
+   "transcript": "પણ 1451 ના શિલાલેખમાં નામ કંઈક બીજું જ છે. હૌઝ-એ-કુતુબ એટલે કુતુબનું તળાવ.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the requirements for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.86,
+   "speech_rate_cps": 85.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.36,
+   "pitch_median_hz": 168.0,
+   "pitch_variety_semitones": 5.71
+  },
+  "cer": 0.849
+ },
+ "s5": {
+  "ai": {
+   "transcript": "અને એ તળાવ ગોળ પણ નથી. ગણી જુઓ, ૩૪ બાજુ. આ વર્ષે એ ૫૭૫ વર્ષનું થયું.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 7,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear and natural native delivery with good engagement, though leaning slightly dramatic rather than purely conversational.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 6.6,
+   "speech_rate_cps": 77.0,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 142.0,
+   "pitch_variety_semitones": 5.38
+  },
+  "cer": 0.881
+ },
+ "s6": {
+  "ai": {
+   "transcript": "કાંકરિયા જનાર મિત્રને આ વાર્તા મોકલો",
+   "scores": {
+    "presenter_fit": 6,
+    "warmth": 6,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 7
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear native pronunciation, but delivered in a heavy, dramatic promo style rather than a warm, conversational explainer tone.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 2.44,
+   "speech_rate_cps": 194.0,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 122.0,
+   "pitch_variety_semitones": 5.29
+  },
+  "cer": 0.916
+ }
+}
