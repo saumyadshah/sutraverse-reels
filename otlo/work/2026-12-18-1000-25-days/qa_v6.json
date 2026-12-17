@@ -1,11 +1,11 @@
 {
  "engine": "hyperframes 0.10.33 + ffmpeg-skill",
- "duration": 34.73,
+ "duration": 35.34,
  "lines": [
   {
    "id": "s1",
    "s": 0.0,
-   "e": 4.78,
+   "e": 4.74,
    "gu": "કેનેડાથી ભાઈ આવે છે, આરામ કરવા. પણ અમદાવાદ એને આરામ કરવા દેશે?",
    "en": [
     "A brother flies in from Canada, to rest.",
@@ -15,8 +15,8 @@
   },
   {
    "id": "s2",
-   "s": 4.78,
-   "e": 10.5,
+   "s": 4.74,
+   "e": 11.02,
    "gu": "પચીસ ડિસેમ્બરે ઊતરે, ને એ જ દિવસે શોપિંગ ફેસ્ટિવલ શરૂ. છ થીમવાળી સ્ટ્રીટ!",
    "en": [
     "He lands on 25 December,",
@@ -27,8 +27,8 @@
   },
   {
    "id": "s3",
-   "s": 10.5,
-   "e": 15.76,
+   "s": 11.02,
+   "e": 16.58,
    "gu": "ભૂખ લાગી? તો સોલામાં સાત્વિક, ભુલાયેલાં અનાજની વાનગીઓ, ઓગણત્રીસ સુધી.",
    "en": [
     "Hungry? There's Sattvik, in Sola:",
@@ -39,8 +39,8 @@
   },
   {
    "id": "s4",
-   "s": 15.76,
-   "e": 20.605,
+   "s": 16.58,
+   "e": 21.42,
    "gu": "કાંકરિયા કાર્નિવલની તારીખ હજી આવી નથી, પણ ભાઈ તો તૈયાર થઈને બેઠો છે!",
    "en": [
     "Kankaria Carnival's dates aren't out yet,",
@@ -50,8 +50,8 @@
   },
   {
    "id": "s5",
-   "s": 20.605,
-   "e": 25.685,
+   "s": 21.42,
+   "e": 26.56,
    "gu": "પહેલી જાન્યુઆરીથી ફ્લાવર શો, ને ચૌદમીએ ઉત્તરાયણ, આખો દિવસ ધાબે.",
    "en": [
     "From 1 January, the Flower Show.",
@@ -61,12 +61,12 @@
   },
   {
    "id": "s6",
-   "s": 25.685,
-   "e": 32.425,
-   "gu": "અઢાર જાન્યુઆરીએ પાછી ફ્લાઇટ. ને આરામ? એ હવે પ્લેનમાં! આ પ્લાન પરદેશવાળા ભાઈને મોકલો.",
+   "s": 26.56,
+   "e": 33.04,
+   "gu": "અઢાર જાન્યુઆરીએ પાછી ફ્લાઇટ, એટલે આરામ હવે પ્લેનમાં! આ પ્લાન પરદેશવાળા ભાઈને મોકલો.",
    "en": [
-    "On 18 January, he flies back.",
-    "And the rest? Now, on the plane!",
+    "On 18 January, he flies back,",
+    "so the rest happens on the plane!",
     "Send this plan to your brother abroad."
    ],
    "who": ""
@@ -130,20 +130,17 @@
   "outside_safe_zone",
   "outside_safe_zone",
   "outside_safe_zone",
-  "outside_safe_zone",
-  "outside_safe_zone",
-  "outside_safe_zone",
   "outside_safe_zone"
  ],
  "platform_check": true,
  "platform_report": "  13 checks, 0 failed, 1 warnings",
  "chars_per_sec": [
-  13.0,
-  12.8,
   13.1,
-  14.0,
+  11.6,
   12.4,
-  12.5
+  14.0,
+  12.3,
+  12.8
  ],
  "sfx_to_voice_peak": 0.62,
  "music_credit": "",

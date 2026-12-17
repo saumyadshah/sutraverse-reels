@@ -1,33 +1,5 @@
 [
  {
-  "id": "fs1",
-  "title": "File:Ahmedabad International Flower Show 2025.jpg",
-  "author": "Nizil Shah",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Ahmedabad_International_Flower_Show_2025.jpg"
- },
- {
-  "id": "atal",
-  "title": "File:Sabarmati riverfront and Atal Pedestrian Bridge 11.jpg",
-  "author": "Pravega",
-  "licence": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Sabarmati_riverfront_and_Atal_Pedestrian_Bridge_11.jpg"
- },
- {
-  "id": "k3",
-  "title": "File:Rosy starling murmuration over Kankaria Lake, Ahmedabad.jpg",
-  "author": "Vickey Chauhan",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Rosy_starling_murmuration_over_Kankaria_Lake,_Ahmedabad.jpg"
- },
- {
-  "id": "k12",
-  "title": "File:Toy train at Kankaria Lake, Ahmedabad, Gujarat, India.jpg",
-  "author": "Gannu03",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Toy_train_at_Kankaria_Lake,_Ahmedabad,_Gujarat,_India.jpg"
- },
- {
   "id": "k2",
   "title": "File:Kankaria Carnival 2 Ahmedabad.JPG",
   "author": "Mahargh Shah",
@@ -40,34 +12,6 @@
   "author": "Pravega",
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:Manek_Chowk_(Ahmedabad)_01.jpg"
- },
- {
-  "id": "tukkal",
-  "title": "File:A night lit up on Makar Sankranti Uttarayana Festival with Kites and Lights India.jpg",
-  "author": "Bhavishya Goel from Gothenburg, Sweden",
-  "licence": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:A_night_lit_up_on_Makar_Sankranti_Uttarayana_Festival_with_Kites_and_Lights_India.jpg"
- },
- {
-  "id": "undhiyu",
-  "title": "File:Undhiyu.jpg",
-  "author": "Jatan1992",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Undhiyu.jpg"
- },
- {
-  "id": "roof",
-  "title": "File:Historic City of Ahmedabad (52689603924).jpg",
-  "author": "Ninara",
-  "licence": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Historic_City_of_Ahmedabad_(52689603924).jpg"
- },
- {
-  "id": "a4",
-  "title": "File:Kite Festival in India.jpg",
-  "author": "YVSREDDY",
-  "licence": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Kite_Festival_in_India.jpg"
  },
  {
   "id": "kodo",
@@ -89,13 +33,6 @@
   "author": "BhargavVora",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Dhokla_(Gujarati_snack).jpg"
- },
- {
-  "id": "air1",
-  "title": "File:Ahmedabad Airport Terminal 2.jpg",
-  "author": "Hardik jadeja",
-  "licence": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Ahmedabad_Airport_Terminal_2.jpg"
  },
  {
   "id": "air3",
@@ -124,19 +61,5 @@
   "author": "Nizil Shah",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Ahmedabad_International_Flower_Show_2025_35.jpg"
- },
- {
-  "id": "plane",
-  "title": "File:Air Canada Express (Jazz) Embraer E175SU Landing at Laguardia Airport.jpg",
-  "author": "Glenn Beltz",
-  "licence": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_Express_(Jazz)_Embraer_E175SU_Landing_at_Laguardia_Airport.jpg"
- },
- {
-  "id": "teen",
-  "title": "File:Nizami book depot (8).jpg",
-  "author": "Riyas16",
-  "licence": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Nizami_book_depot_(8).jpg"
  }
 ]

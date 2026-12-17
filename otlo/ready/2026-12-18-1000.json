@@ -1,0 +1,51 @@
+{
+ "dir": "otlo/work/2026-12-18-1000-25-days",
+ "time": "2026-12-18T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-18-1000-25-days/caption.txt",
+ "title": "He came to rest: 25 days of Ahmedabad, 5 plans (25 Dec to 18 Jan)",
+ "series": "Amdavad ma Aa Weekend (holiday edition)",
+ "plan": "otlo/plans/2026-12-14.md #9 (APPROVED 13 Dec)",
+ "row": 71,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [
+  "@ahmedabadshoppingfest"
+ ],
+ "location": "Ahmedabad",
+ "change_from_plan": "Same five events and facts, told as a story (storytelling-first rule, 17 Dec): an invented brother flies in from Canada to rest, every plan puts a sticker on his suitcase, he finally rests on the 18 Jan flight. Action changed from save to send; the closing card is the savable list.",
+ "why_send": "Every family has someone flying in for the winter.",
+ "facts_verified_17_dec": [
+  "Shopping Festival 25 Dec-17 Jan, six streets: Gujarat Samachar English + Connect Gujarat",
+  "Sattvik 25-29 Dec, 11 am-9 pm, Sola Bhagwat: sristi.org official page (captured)",
+  "Kankaria Carnival 2026: NOT announced (ahmedabad2go; no AMC news found)",
+  "Flower Show 1-18 Jan, Rs 100/120, Atal Bridge: Gujarat Samachar English; Gujarat First (read by the 14 Dec run)",
+  "14 Jan 2027 holiday: Office Holidays; Vasi Uttarayan 15 Jan: Gujarat Vandan (read by the 14 Dec run)"
+ ],
+ "recheck_before_post": "If AMC announces the Kankaria Carnival dates before 10:00, the 'dates not out yet' line is wrong: hold and tell Saumya.",
+ "quality_bar": {
+  "studio": "v6 + v7 proof pages (Gujarat Samachar, sristi.org)",
+  "topic_test": "6/6",
+  "frame0": "real Ahmedabad airport photo already moving + '25 days, rest?'; voice starts at once",
+  "art_direction": "airport concourse, wayfinding yellow, one baggage belt and one suitcase through the whole film",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 optional: no muxed subtitle track; subtitles burned in)",
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 35.34,
+  "chars_per_sec": [
+   13.1,
+   11.6,
+   12.4,
+   14.0,
+   12.3,
+   12.8
+  ],
+  "sfx_to_voice_peak": 0.62,
+  "cutcheck": "clean (353 moments)",
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2147,
+  "hashtags": 5
+ },
+ "review": "Voice: third take. Take 1 garbled 'adharmi-e', take 2 read the last line too theatrically; take 3 transcribes correctly and scores 8-10 on every line. The splitter put 'ogantris sudhi' in line 4; re-cut at the real pause. Weakest moments: (1) 35.3 s, over the 26-31 s plan target. (2) Kodo, nagli and dhokla are example photos, labelled so. (3) The brother is a simple drawn character. (4) Layout safe-zone warnings come from the shell's subtitles, kicker and credit line."
+}
