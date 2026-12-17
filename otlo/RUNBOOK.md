@@ -19,6 +19,17 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
 > the backup, don't publish a weaker look. Chat Reels and static carousels stay discontinued. Never publish
 > `otlo/work/2026-11-28-1930-*` (the superseded draft).
 
+## STORYTELLING FIRST (Saumya, 17 Dec 2026: applies from the next Reel; overrides fact-list scripts)
+- Every Reel is a story, not a list of facts: a hook in the first 1–2 s that opens a question, a progression that
+  builds curiosity (setup → turn → escalation), a payoff that answers the hook, then one natural CTA.
+- Before building, write the story spine in the work dir as `story.md` (hook question · 3–5 beats · payoff · CTA) and
+  check: would someone retell this to a friend? If the script reads as "fact, fact, fact", rewrite it.
+- Pick the visual form the story needs (cinematic sequence, animated map, timeline, documentary stills, a character
+  scene, Gujarati family life, 3D only when it explains something). No slideshows, no random zooms, no templates.
+- Voice: warm, natural Gujarati (numbers and years spoken in Gujarati words), no horror or robotic delivery.
+- QA on the exported reel.mp4: story, hook timing, transitions, voice and pronunciation, audio balance, typography,
+  subtitles, cropped text, logos, safe framing, cover, encode.
+
 ## OTLO STUDIO v2 (Saumya, 6 Dec 2026: complete quality upgrade; overrides every older look rule, including the brand banner below)
 Every Reel is built on the studio system. Read `otlo/toolkit/STUDIO.md` in full before writing anything.
 - `reel.html`: `<body class="studio" data-series="culture|cinema|city|news">`, load `runtime/studio.css` after otlo.css and
@@ -373,9 +384,12 @@ Not sponsored.                              (when the subject could look promoti
      anything not perfect)
 
 ### 8-PUBLISH. Publish the readied post (PUBLISH runs)
-- First, recovery: for any `otlo/ready/*.json` of the last 2 days with a `container` but no `permalink`, call
-  `vidiq_instagram_publish_reel` with that `containerId` and account until `PUBLISHED` (this continues the same
-  post; it is not a retry), then record it.
+- **17 Dec 2026: vidIQ removed `vidiq_instagram_publish_reel`. Every publish now uses the social-post tools below.**
+- First, recovery: for any `otlo/ready/*.json` of the last 2 days with a `vidiq_post` (or `vidiq_scheduled_post`) but
+  no `permalink`, call `vidiq_social_post_status` with that postId. Completed → write the permalink and record it.
+  Submitted/in progress → check again every ~10 s (max 10 min). Failed → `vidiq_social_post_publish` with that postId,
+  the failed publicationId and the stored revision (a retry of the same post, never a new draft). A legacy
+  `container` field is from the old tool: log it and do not try to continue it.
 - Then this slot: read `otlo/ready/<today>-<HHMM>.json`. Missing → log "NOT READY", set the row `Skipped`, stop.
   Already has a `permalink` → stop.
 - **Approval gate (Saumya, 11 Dec 2026 20:47, replaces the 10 Dec "approve every Reel" rule): only NEWS/TREND
@@ -389,11 +403,15 @@ Not sponsored.                              (when the subject could look promoti
   otlo/logs/<today>.md, push, and end the run's reply with "OTLO ACTION NEEDED: <slot> news Reel is ready but not
   approved. Open the Otlo chat and say 'Post it' (or what to change)." Only a chat session where Saumya approved adds
   `approved` to a news/trend Reel. A ready file with `"hold"` is never published.
-- Wait until the slot time, then `vidiq_video_upload` with the raw URL of `reel.mp4`, then
-  `vidiq_instagram_publish_reel` (account `29167885212872260`, that videoUrl, the caption from `caption_file`).
-  **Write the returned `containerId` into the ready file and push before continuing.** Continue with the
-  containerId every ~10 s until `PUBLISHED`; write `permalink` into the ready file. Stop on errors; never start a
-  second container for the same post. If access expired, log "RECONNECT NEEDED".
+- At the slot time: reuse the ready file's `vidiq_upload` if it has one, else `vidiq_video_upload` with the raw URL of
+  `reel.mp4`. Then `vidiq_social_post_draft_create` (text = the caption from `caption_file`; media = that uploadId as
+  video; destination INSTAGRAM, platformAccountId `29167885212872260`; NO publishAt, so it goes out now).
+  **Write `vidiq_post` (postId) and `vidiq_revision` into the ready file and push before publishing.** Then
+  `vidiq_social_post_publish` (postId, revision), then `vidiq_social_post_status` every ~10 s until completed; write
+  `permalink` into the ready file. A ready file that already has `vidiq_post` is never drafted again (go to recovery).
+  If the account cannot publish, log "RECONNECT NEEDED".
+- Do not rely on vidIQ's own publishAt scheduling for the slot: on 17 Dec it never started a 19:30 post. Publish at
+  the slot time instead (8-VIDIQ-SCHEDULED still applies to posts that were scheduled that way).
 
 ### Voice split check (1 Dec 2026)
 - A QA warning "sN: chars/s high/low" means the single take was split in the wrong place (a sentence lands in the next

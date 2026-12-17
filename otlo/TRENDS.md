@@ -68,8 +68,9 @@ skipped shortlist with scores (one line each). No other content.
   `otlo/STRATEGY.md`. 25–35 s, hook on screen at t=0, real visuals first. QA must pass with no warnings, including the
   text inventory proofread (`text_inventory.txt`) and `previews.jpg` (full screen / feed 4:5 / grid 3:4) looked at.
 - Publish at the next allowed window (08:00–09:00, 11:00–18:30, 20:30–22:30 IST; never within 60 min of 10:00/19:30
-  or another post): `vidiq_video_upload` (raw.githubusercontent URL), `vidiq_instagram_publish_reel` on account
-  29167885212872260, containerId into the ready file and pushed before continuing, never a second container. If she
+  or another post): `vidiq_video_upload` (raw.githubusercontent URL), then publish as in RUNBOOK 8-PUBLISH
+  (`vidiq_social_post_draft_create` → postId + revision into the ready file and pushed → `vidiq_social_post_publish`;
+  the old `vidiq_instagram_publish_reel` no longer exists), never a second draft for one post. If she
   wrote "show me first", send the Reel and cover and wait for her yes instead.
 - Record: ready file `otlo/ready/<date>-<HHMM>-trend.json` (with `proposal_id`), calendar row, `otlo/logs/<date>.md`,
   and mark the proposal "BUILT <permalink>" in its proposals file.
