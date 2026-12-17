@@ -1,0 +1,36 @@
+<!-- OTLO STUDIO v8 3D DEMO (17 Dec 2026): not a Reel to post. One shot per new tool, on the Sattvik voice, to test the
+ 3D module and the new helpers: card3d (s1), diorama (s2), map3d dive to Sola (s3), stack3d coins (s4), reveal + pop (s5), petals (s6). -->
+<!--STYLE-->
+.hl{position:absolute;left:0;width:1080px;text-align:center;font:800 104px/1.1 'Anek Gujarati';color:var(--ivory);opacity:0}
+.hl em{font-style:normal;color:var(--haldi)}
+.ph{position:absolute;left:140px;top:430px;width:800px;height:600px;border-radius:18px;overflow:hidden;opacity:0;box-shadow:0 26px 60px rgba(0,0,0,.6)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:640px;top:960px;padding:14px 30px 8px;border-radius:40px;background:var(--kumkum);font:800 54px 'Anek Gujarati';color:#fff;opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div class="s3d" id="c1" style="left:0;top:210px;width:1080px;height:1180px"></div>
+<div class="s3d full" id="d2" style="left:0;top:0;width:1080px;height:1920px"></div>
+<div class="hl" id="t2" style="top:1180px"><span class="ln">ભૂલાયેલાં <em>અનાજ</em></span></div>
+<div class="s3d" id="m3" style="left:0;top:210px;width:1080px;height:1180px"></div>
+<div class="hl" id="t3" style="top:300px"><span class="ln"><em>સોલા</em>, અમદાવાદ</span></div>
+<div class="s3d" id="k4" style="left:0;top:330px;width:1080px;height:1060px"></div>
+<div class="hl" id="t4" style="top:230px"><span class="ln"><em>૬૦</em> સ્ટોલ</span></div>
+<div class="ph" id="p5"><img src="img/dhokla.jpg"></div>
+<div class="badge" id="b5">૨ વાનગી</div>
+<div class="s3d full" id="f6" style="left:0;top:0;width:1080px;height:1920px"></div>
+<div class="hl" id="t6" style="top:820px"><span class="ln">સૌ માટે <em>ખુલ્લો</em></span></div>
+<!--/WORLD-->
+<!--BUILD-->
+
+scene3d('#c1', L.s1.s, L.s1.e - L.s1.s + .2, {type: 'card3d', img: 'img/bajra.jpg'});
+scene3d('#d2', L.s2.s, L.s2.e - L.s2.s + .1, {type: 'diorama', layers: [{img: 'img/kodo.jpg', z: -900, x: -230, y: 560, w: 560}, {img: 'img/nagli.jpg', z: -450, x: 230, y: 260, w: 500}, {img: 'img/samo.jpg', z: 0, x: -150, y: -20, w: 420}]});
+words('#t2', L.s2.s + 1.2); leave('#t2', L.s2.e - .2);
+scene3d('#m3', L.s3.s, L.s3.e - L.s3.s + .1, {type: 'map3d', to: [72.52, 23.07]});
+words('#t3', L.s3.s + .2); leave('#t3', L.s3.e - .2);
+scene3d('#k4', L.s4.s, L.s4.e - L.s4.s + .1, {type: 'stack3d', n: 60, kind: 'block', color: 0xE8A317, cols: 6});
+words('#t4', L.s4.s + .2); leave('#t4', L.s4.e - .2);
+reveal('#p5', L.s5.s, 'l'); pop('#b5', L.s5.s + 1.4);
+leave(['#p5', '#b5'], L.s5.e - .2);
+scene3d('#f6', L.s6.s, END_AT - L.s6.s, {type: 'petals', n: 140, out: false});
+words('#t6', L.s6.s + .2); leave('#t6', END_AT - .3);
+<!--/BUILD-->

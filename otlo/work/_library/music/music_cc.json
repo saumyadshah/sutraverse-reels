@@ -1,0 +1,100 @@
+{
+ "tracks": [
+  {
+   "name": "otlo-culture-2",
+   "q": [
+    "indian folk instrumental",
+    "sitar instrumental",
+    "indian flute instrumental"
+   ]
+  },
+  {
+   "name": "otlo-culture-3",
+   "q": [
+    "santoor instrumental",
+    "bansuri",
+    "raga instrumental"
+   ]
+  },
+  {
+   "name": "otlo-food-1",
+   "q": [
+    "tabla groove",
+    "bollywood instrumental",
+    "indian upbeat instrumental"
+   ]
+  },
+  {
+   "name": "otlo-food-2",
+   "q": [
+    "acoustic guitar warm instrumental",
+    "cozy acoustic",
+    "happy acoustic guitar"
+   ]
+  },
+  {
+   "name": "otlo-cinema-2",
+   "q": [
+    "cinematic uplifting",
+    "inspiring piano strings",
+    "feel good orchestral"
+   ]
+  },
+  {
+   "name": "otlo-cinema-3",
+   "q": [
+    "retro funk instrumental",
+    "70s groove",
+    "vintage organ funk"
+   ]
+  },
+  {
+   "name": "otlo-city-2",
+   "q": [
+    "lofi hip hop",
+    "chill lofi beat",
+    "lofi instrumental"
+   ]
+  },
+  {
+   "name": "otlo-city-3",
+   "q": [
+    "upbeat travel",
+    "energetic corporate",
+    "happy upbeat"
+   ]
+  },
+  {
+   "name": "otlo-explainer-2",
+   "q": [
+    "pizzicato curious",
+    "playful marimba",
+    "quirky curious"
+   ]
+  },
+  {
+   "name": "otlo-explainer-3",
+   "q": [
+    "ambient background calm",
+    "minimal electronic background",
+    "calm documentary"
+   ]
+  },
+  {
+   "name": "otlo-garba-2",
+   "q": [
+    "dhol",
+    "indian festival drums",
+    "bhangra instrumental"
+   ]
+  },
+  {
+   "name": "otlo-comedy-2",
+   "q": [
+    "comedy funny instrumental",
+    "silly cartoon music",
+    "goofy playful"
+   ]
+  }
+ ]
+}

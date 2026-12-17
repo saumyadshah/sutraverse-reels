@@ -70,6 +70,9 @@ html = shell.replace('{{DUR}}', str(DUR)).replace('{{STYLE}}', part('STYLE')).re
 for sub in ('vendor', 'fonts'): (hf / sub).mkdir(exist_ok=True)
 for f in ('gsap.min.js', 'DrawSVGPlugin.min.js', 'MotionPathPlugin.min.js', 'd3-array.min.js', 'd3-geo.min.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
 shutil.copy(ROOT / 'runtime/geo/gujarat.js', hf / 'vendor/gujarat.js'); shutil.copy(ROOT / 'runtime/otlo-char.js', hf / 'vendor/otlo-char.js')
+if 'scene3d(' in comp:     # v8 3D scenes: Three.js r186 (MIT) + the OTLO 3D module, loaded only when a comp uses them
+    for f in ('three.module.js', 'three.core.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
+    shutil.copy(ROOT / 'runtime/otlo-3d8.js', hf / 'vendor/otlo-3d8.js')
 fsrc = {'anek.woff2': ROOT / 'node_modules/@fontsource-variable/anek-gujarati/files/anek-gujarati-gujarati-wdth-normal.woff2',
         'baloo800.woff2': ROOT / 'runtime/fonts/baloo-bhai-2-gujarati-800-normal.woff2',
         'fira600.ttf': ROOT / 'fonts/FiraSans-SemiBold.ttf',
@@ -130,6 +133,9 @@ chain = ("highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=420:t=q:w=1.4:g=
 run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-af', chain, '-ar', str(SR), '-ac', '1', str(tmp2)])
 v = rd(tmp2)[:N]; v = np.pad(v, (0, N - len(v))); v /= np.abs(v).max() + 1e-9
 mus = S.get('music', {}).get('track'); m = np.zeros(N, np.float32)
+_mc = ROOT.parent / 'work/_library/music/music_credits.json'      # v8: Openverse beds; a CC BY bed needs its credit line in the caption
+MUSIC_CREDIT = (json.load(open(_mc)).get(mus, {}).get('credit_line', '') if _mc.exists() and mus else '')
+if MUSIC_CREDIT: print('MUSIC CREDIT (put this line in the caption):', MUSIC_CREDIT)
 mp = ROOT.parent / 'work/_library/music' / f'{mus}.wav' if mus else None
 if mp and mp.exists():
     x = rd(mp); off = int(float(S.get('music', {}).get('start', 0)) * SR); x = x[off:off + N]; x = np.pad(x, (0, N - len(x)))
@@ -276,7 +282,7 @@ qa = {'engine': 'hyperframes 0.10.33 + ffmpeg-skill', 'duration': DUR, 'lines': 
       'check_warnings': [w.get('code') for w in warns], 'platform_check': 'FAIL' not in c.stdout.split('checks,')[-1] if 'checks,' in c.stdout else None,
       'platform_report': c.stdout.strip().splitlines()[-1] if c.stdout.strip() else '',
       'chars_per_sec': [round(len(l['gu']) / max(.1, l['e'] - l['s']), 1) for l in lines],
-      'sfx_to_voice_peak': SFX_PEAK_RATIO, 'flash_frames_repaired': [round(i / _fps, 3) for i in FLASH]}
+      'sfx_to_voice_peak': SFX_PEAK_RATIO, 'music_credit': MUSIC_CREDIT, 'flash_frames_repaired': [round(i / _fps, 3) for i in FLASH]}
 json.dump(qa, open(d / 'qa_v6.json', 'w'), ensure_ascii=False, indent=1)
 for p in ('video.mp4', 'reel_raw.mp4', 'vo_all.wav', 'mix.wav', 'vo_list.txt'): (d / p).unlink(missing_ok=True)
 print(json.dumps({k: qa[k] for k in ('duration', 'check_errors', 'check_warnings', 'platform_report', 'chars_per_sec', 'sfx_to_voice_peak', 'flash_frames_repaired')}, ensure_ascii=False))

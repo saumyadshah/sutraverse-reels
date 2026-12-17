@@ -1,3 +1,45 @@
+# OTLO STUDIO v8 (17 Dec 2026, Saumya: "improve the content studio", "more animations, 3d scenes, upgrading otlo studio"). Adds to v6/v7; nothing there changes.
+Every tool here is free. Her rules still hold: Sadaltager voice, warm and natural (never dramatic), Anek Gujarati + Baloo Bhai 2 only,
+camera moves only with a reason, no cut-off text. Test video of every new shot: `otlo/work/_samples/v8-3d-demo/` (NOT a Reel to post).
+### v8.1 3D shots (Three.js r186, `runtime/otlo-3d8.js`, deterministic on the HyperFrames seek clock)
+- Markup: `<div class="s3d" id="m3" style="left:0;top:210px;width:1080px;height:1180px"></div>` (keep it in the content band).
+  BUILD: `scene3d('#m3', at, dur, {type, ...})`. It fades the host in and out and adds the sound. hfbuild copies Three.js only when used.
+- `card3d {img}`: a real photo or official poster rises from a tilt and settles facing us; a light sweeps across. Use for the hero image.
+- `diorama {layers:[{img,z,x,y,w}], push:.18}`: photos at different depths, one slow dolly in. Use for "step into this place".
+- `map3d {to:[lon,lat]}`: extruded Gujarat with district lines; the camera dives from the whole state to a kumkum pin. Use once per
+  Reel, when the place matters (put the place name as an HTML title, never in 3D). Lon/lat from a real source.
+- `stack3d {n, kind:'coin'|'block'|'cup', color, cols:6}`: n objects drop into a stack while the camera rises with it. Use for a
+  quantity or money said in the voice (pair it with `count()` on an HTML number). n up to 400; 1 object = a round unit, say so in text.
+- `petals {n:140}`: marigold petals fall across the frame. Payoffs and festivals only, at most once per Reel, never under a warning.
+- Max two 3D shots per Reel; the rest stays the drawn world, photos and proof pages. No text, faces or logos are ever built in 3D.
+### v8.2 More motion helpers (shell.html)
+- `reveal(sel, at, 'l'|'r'|'u'|'d')` photo uncovers like a turned page. `pop(sel, at)` small badges land with overshoot + pop.
+- `ticks('.item', [t1, t2, ...])` checklist, each tick on its spoken word. `footage(sel, at, {out})` a real clip rises into a frame.
+### v8.3 Real footage (free)
+- script.json `images`: `{"id":"clip1","source":"commons_video","query":"Kankaria lake","seconds":6}` (CC0/PD/CC BY/CC BY-SA,
+  credited) or `"pexels_video"` (needs a free Pexels API key saved as the GitHub secret PEXELS_API_KEY; skipped until then).
+  Output `img/clip1.mp4`, H.264 1080 wide, 30 fps, muted. Markup: `<div class="foot" id="f1" style="left:90px;top:300px;width:900px;
+  height:1000px"><video class="clip" src="img/clip1.mp4" muted playsinline data-start="12.4" data-duration="5.5" data-track-index="5">
+  </video></div>` then `footage('#f1', 12.4, {out: 17.7})`. Never play, pause or seek a video from script. Look at the clip first.
+### v8.4 Sharper photos
+- `"upscale": true` in script.json: the build upscales every photo under 1400 px (Real-ESRGAN x4plus, free, on the build server),
+  keeps the original in `img/orig/`. Use for small Commons photos; never on posters with text (it can smear letters).
+### v8.5 Sound
+- Real recorded CC0 effects in `work/_library/sfx` (Openverse, 22 kinds, up to 3 takes each, credits.json). hfbuild uses a real take
+  for every sfx() cue it has and rotates takes; it falls back to the synthesized sound otherwise. `"sfx": "synth"` forces the old sound.
+  The sonic logo (sting, chime) stays synthesized. New kinds: coin, shutter, tick, pop, paper, page, bell, clap, dhol, rise and more.
+- Music: Google shut Lyria RealTime down on 15 Dec 2026 and Lyria 3 has no free tier, so new beds are real instrumental tracks from
+  Openverse (CC0 or CC BY), `work/_library/music/music_cc.json` -> lab job `musiclib`. Up to 12 new beds (otlo-food-1/2, culture-2/3,
+  cinema-2/3, city-2/3, explainer-2/3, garba-2, comedy-2) next to the 6 old ones; vary `music.track` day to day. A CC BY bed prints a
+  `MUSIC CREDIT` line (also in qa_v6.json `music_credit`) that must go in the caption. Listen first: never a bed with singing.
+### v8.6 Voice expression (test, 17 Dec)
+- make_vo.py accepts an optional `"tag"` per line (one or two plain words: curious, warmly, impressed, smiling, cheerfully, clearly).
+  Gemini 3.1 Flash TTS performs the tag and does not read it; older models would read it aloud, so tagged scripts use 3.1 only.
+  Dark tags (whisper, dramatic, suspense, serious, sad, deep...) are dropped automatically. **Not on by default**: Saumya picks after
+  listening to `otlo/voicetest/2026-12-17-expression/LISTEN.md` (A current, B tags, C scene brief, D Indic Parler-TTS Yash).
+### v8.7 Lab jobs (never block a Reel build)
+- `.github/workflows/otlo-lab.yml`, queue `otlo/toolkit/lab_queue.txt` (`<dir> expression|sfxlib|music|upscale`). Push the queue to run.
+
 # OTLO STUDIO v6 + v7 (v6 11 Dec, v7 proof pages + pace 15 Dec 2026): ONE WORLD, ONE CAMERA, VOICE-CLOCKED. Mandatory for every new Reel; v5 voice rules still apply.
 Built after Saumya's 11 Dec brief (audit of 10 tools, professional motion design, one explainer identity).
 **Approved standard (Saumya, 11 Dec 2026 12:54, "Perfect and approved"): `otlo/work/_samples/v6b-sattvik/`** (comp.html + reel.mp4 + qa_v6.json). Match it. Build: `python3 otlo/toolkit/bin/hfbuild.py <dir>`.

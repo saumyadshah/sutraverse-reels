@@ -1,4 +1,4 @@
 # Otlo lab queue (see .github/workflows/otlo-lab.yml). One job per line: <dir> <mode>. Jobs skip what they already made.
 otlo/voicetest/2026-12-17-expression expression
-otlo/work/_library/sfx sfxlib
-otlo/work/_library/music music
+otlo/work/_library/music musiclib
+otlo/work/_samples/v8-3d-demo demo

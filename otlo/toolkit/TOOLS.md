@@ -52,3 +52,11 @@ Examples: `otlo/work/2026-11-28-1230-rani-ki-vav-note/`, `otlo/work/2026-11-28-1
 | Vincentwei1021/video-shotcraft (Apache-2.0) | Remotion product-promo studio from website screenshots, 150 shot recipes | not installed | **Rejected for now**: built for product/SaaS promos; its Remotion runtime (≈760 MB) duplicates HyperFrames | gallery is a shot-idea reference only |
 | Vincentwei1021/video-talkcraft | Narration-locked Remotion talking-video studio (108 recipe cards) | not installed | **Rejected: PolyForm Noncommercial licence** (commercial use needs the author's permission; OTLO is commercial) | — (ask the author if ever needed) |
 | Vincentwei1021/anything2explainer | 2–8 min 16:9 English/Chinese explainers, 1–3 h agent runs | not installed | **Rejected: PolyForm Noncommercial licence + wrong format** (long landscape, no Gujarati) | — |
+
+## 17 Dec 2026: OTLO STUDIO v8 (free tools added; details in STUDIO.md v8)
+- Three.js r186 (MIT, already vendored) now drives 3D shots through `runtime/otlo-3d8.js` (card3d, diorama, map3d, stack3d, petals).
+- Openverse CC0 sound effects (`toolkit/sfx/fetch_sfx.py`, lab job), Real-ESRGAN x4plus via spandrel (`toolkit/img/upscale.py`, BSD-3),
+  Wikimedia Commons video + Pexels video (free key) in `get_images.py`, Openverse CC0/CC BY music beds (`music/fetch_music.py`).
+- Lyria RealTime (make_music.py) stopped working on 15 Dec 2026; Lyria 3 is paid only ($0.04 a clip): not used.
+- Voice test: Gemini 3.1 Flash TTS inline tags vs Indic Parler-TTS (Apache-2.0, Gujarati voices Yash/Neha). IndicF5 (MIT) can clone a
+  voice but needs a consenting speaker's clip: not used. Sarvam Bulbul is paid after a small signup credit: not used (free-only rule).

@@ -9,6 +9,12 @@ Reads script.json "images": [
   {"id": "poster", "source": "og", "url": "https://<official or ticketing page>", "credit": "..."} -> the page's og:image
   {"id": "still", "source": "url", "url": "https://<direct official image URL>", "credit": "..."}     -> downloaded as is
   {"id": "scene", "source": "ai", "prompt": "..."}  -> Gemini first, then the free Pollinations (Flux) API if Gemini fails
+  v8 FOOTAGE (17 Dec 2026), real moving pictures, muted, cut to a short clip:
+  {"id": "clip1", "source": "commons_video", "query": "Kankaria lake Ahmedabad", "seconds": 6, "start": 0} -> img/clip1.mp4
+        freely licensed Wikimedia Commons video (CC0 / PD / CC BY / CC BY-SA), credit in credits.json like photos
+  {"id": "clip2", "source": "pexels_video", "query": "indian street food frying", "seconds": 6} -> img/clip2.mp4
+        Pexels free licence (no attribution needed; we still credit). Only runs when the PEXELS_API_KEY secret exists.
+  Clips are transcoded to H.264 1080 px wide, 30 fps, no audio, and used in a comp with the footage() helper.
 ]
 Movies/events: ALWAYS official artwork first (wiki_poster / og / url); "ai" is for illustrations and mood scenes only,
 never a fake poster, a real person, a logo or text.
@@ -121,4 +127,47 @@ for im in S.get('images', []):
             credits.append({"id": iid, "title": p['title'], "author": author, "licence": lic, "url": ii.get('descriptionurl')})
             print(iid, 'ok', p['title'], lic); got = True; break
         if not got: print(iid, 'COMMONS: no freely licensed match')
+    elif src in ('commons_video', 'pexels_video'):
+        import subprocess, tempfile
+        def cut(url, meta):
+            with tempfile.TemporaryDirectory() as td:
+                raw = pathlib.Path(td) / 'raw'; r = requests.get(url, headers=UA, timeout=300, stream=True); n = 0
+                with open(raw, 'wb') as f:
+                    for ch in r.iter_content(1 << 20):
+                        n += len(ch); f.write(ch)
+                        if n > 250 << 20: raise RuntimeError('video over 250 MB')
+                subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(im.get('start', 0)), '-i', str(raw), '-t', str(im.get('seconds', 6)), '-an',
+                                '-vf', 'scale=1080:-2:flags=lanczos,fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium',
+                                '-movflags', '+faststart', str(out / f'{iid}.mp4')], check=True)
+            credits.append({"id": iid, **meta}); print(iid, 'ok', src, meta.get('title', '')[:80])
+        try:
+            if src == 'commons_video':
+                q = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
+                    "action": "query", "format": "json", "generator": "search", "gsrsearch": im['query'] + " filetype:video",
+                    "gsrnamespace": 6, "gsrlimit": 30, "prop": "videoinfo", "viprop": "url|extmetadata|size|derivatives"}).json()
+                used = {c.get('title') for c in credits}; got = False
+                for p in sorted(q.get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99)):
+                    vi = (p.get('videoinfo') or [{}])[0]; md = vi.get('extmetadata', {}); lic = md.get('LicenseShortName', {}).get('value', '')
+                    if p['title'] in used or not OK.match(lic.strip()) or vi.get('width', 0) < im.get('min_width', 960): continue
+                    if float(vi.get('duration', 0) or 0) < im.get('start', 0) + im.get('seconds', 6): continue
+                    ders = [x for x in vi.get('derivatives', []) if x.get('width', 0) >= 960 and x.get('width', 0) <= 1920]
+                    url = (min(ders, key=lambda x: x.get('width', 0)) if ders else vi)['src' if ders else 'url']
+                    author = re.sub('<[^>]+>', '', md.get('Artist', {}).get('value', 'unknown')).strip()
+                    cut(url, {"title": p['title'], "author": author, "licence": lic, "url": vi.get('descriptionurl')}); got = True; break
+                if not got: print(iid, 'COMMONS VIDEO: no freely licensed match')
+            else:
+                pk = os.getenv('PEXELS_API_KEY')
+                if not pk: print(iid, 'PEXELS: no PEXELS_API_KEY secret, skipped'); continue
+                q = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": pk}, timeout=60,
+                                 params={"query": im['query'], "orientation": im.get('orientation', 'portrait'), "per_page": 15}).json()
+                used = {c.get('url') for c in credits}; got = False
+                for v in q.get('videos', []):
+                    if v.get('url') in used or v.get('duration', 0) < im.get('start', 0) + im.get('seconds', 6): continue
+                    fs = sorted([f for f in v.get('video_files', []) if f.get('file_type') == 'video/mp4' and 1000 <= max(f.get('width') or 0, f.get('height') or 0) <= 2200],
+                                key=lambda f: f.get('width') or 0)
+                    if not fs: continue
+                    cut(fs[-1]['link'], {"title": "Pexels video " + str(v.get('id')), "author": (v.get('user') or {}).get('name', ''), "licence": "Pexels licence", "url": v.get('url')})
+                    got = True; break
+                if not got: print(iid, 'PEXELS: no match')
+        except Exception as e: print(iid, src, 'ERROR', type(e).__name__, str(e)[:160])
 (out/'credits.json').write_text(json.dumps(credits, indent=1, ensure_ascii=False))
