@@ -1,4 +1,4 @@
-A-sadaltager-current ok via gemini-3.1-flash-tts-preview: 42.2 s, 11.5 chars/s
-B-sadaltager-tags ok via gemini-3.1-flash-tts-preview: 42.8 s, 11.4 chars/s
-C-sadaltager-scene ok via gemini-3.1-flash-tts-preview: 42.8 s, 11.4 chars/s
-parler FAILED: OSError: Could not load this library: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torchaudio/lib/_torchaudio.so
+A-sadaltager-current: kept
+B-sadaltager-tags: kept
+C-sadaltager-scene: kept
+parler FAILED: AttributeError: module 'torch.jit' has no attribute 'script'

@@ -1,0 +1,82 @@
+{
+ "otlo-culture-2": {
+  "id": "df619d8c-2ccd-4942-89f7-b7d68b7b23ae",
+  "title": "Solyuga",
+  "creator": "KraftiM",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/118254",
+  "credit_line": "Music: Solyuga by KraftiM (CC BY, jamendo)"
+ },
+ "otlo-culture-3": {
+  "id": "4f4e377a-9383-453c-aa2e-c51c77e58baf",
+  "title": "kRaga3",
+  "creator": "KraftiM",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/118260",
+  "credit_line": "Music: kRaga3 by KraftiM (CC BY, jamendo)"
+ },
+ "otlo-food-2": {
+  "id": "7bdb9782-2d15-4680-99b0-204b39d66166",
+  "title": "Madly, Deeply (Acoustic)",
+  "creator": "Melanie Ungar",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/1204668",
+  "credit_line": "Music: Madly, Deeply (Acoustic) by Melanie Ungar (CC BY, jamendo)"
+ },
+ "otlo-cinema-2": {
+  "id": "73981092-3149-4442-b17e-500d1785cdc2",
+  "title": "The little demon's lullaby",
+  "creator": "zero-project",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/1688116",
+  "credit_line": "Music: The little demon's lullaby by zero-project (CC BY, jamendo)"
+ },
+ "otlo-city-2": {
+  "id": "b386828e-b628-45f6-b900-6441a49cc977",
+  "title": "Lofy",
+  "creator": "macouno",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/317391",
+  "credit_line": "Music: Lofy by macouno (CC BY, jamendo)"
+ },
+ "otlo-city-3": {
+  "id": "afad660c-3327-430a-9385-29120e93e47e",
+  "title": "Piya-Vaggo (Pleasure)",
+  "creator": "Ostenvegr",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/1135855",
+  "credit_line": "Music: Piya-Vaggo (Pleasure) by Ostenvegr (CC BY, jamendo)"
+ },
+ "otlo-garba-2": {
+  "id": "35e6e2c1-47a0-4384-86c8-c7db3cf7fe8c",
+  "title": "Reaggeton Bhangra",
+  "creator": "MumBai Mafia",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/1469399",
+  "credit_line": "Music: Reaggeton Bhangra by MumBai Mafia (CC BY, jamendo)"
+ },
+ "otlo-comedy-2": {
+  "id": "cc0b8192-e122-4add-86e3-53cbacdf1ec8",
+  "title": "Rocinante blues",
+  "creator": "Orquesta Arrecife",
+  "license": "by",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "provider": "jamendo",
+  "page": "https://www.jamendo.com/track/1571767",
+  "credit_line": "Music: Rocinante blues by Orquesta Arrecife (CC BY, jamendo)"
+ }
+}

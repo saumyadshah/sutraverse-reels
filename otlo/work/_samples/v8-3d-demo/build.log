@@ -1,0 +1,11 @@
+HyperFrames requires Node.js >= 22.19 (current: 20.20.2). Switch Node versions and retry.
+Traceback (most recent call last):
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/hfbuild.py", line 102, in <module>
+    run(['npx', '-y', 'hyperframes@0.10.33', 'render', '-o', str(d / 'video.mp4')], cwd=hf)
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/hfbuild.py", line 22, in <lambda>
+    run = lambda c, **k: subprocess.run(c, check=True, **k)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['npx', '-y', 'hyperframes@0.10.33', 'render', '-o', '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/_samples/v8-3d-demo/video.mp4']' returned non-zero exit status 1.
+BUILD FAILED
