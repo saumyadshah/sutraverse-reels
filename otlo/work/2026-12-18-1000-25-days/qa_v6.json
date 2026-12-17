@@ -1,11 +1,11 @@
 {
  "engine": "hyperframes 0.10.33 + ffmpeg-skill",
- "duration": 34.4,
+ "duration": 34.73,
  "lines": [
   {
    "id": "s1",
    "s": 0.0,
-   "e": 4.86,
+   "e": 4.78,
    "gu": "કેનેડાથી ભાઈ આવે છે, આરામ કરવા. પણ અમદાવાદ એને આરામ કરવા દેશે?",
    "en": [
     "A brother flies in from Canada, to rest.",
@@ -15,8 +15,8 @@
   },
   {
    "id": "s2",
-   "s": 4.86,
-   "e": 11.02,
+   "s": 4.78,
+   "e": 10.5,
    "gu": "પચીસ ડિસેમ્બરે ઊતરે, ને એ જ દિવસે શોપિંગ ફેસ્ટિવલ શરૂ. છ થીમવાળી સ્ટ્રીટ!",
    "en": [
     "He lands on 25 December,",
@@ -27,8 +27,8 @@
   },
   {
    "id": "s3",
-   "s": 11.02,
-   "e": 16.28,
+   "s": 10.5,
+   "e": 15.76,
    "gu": "ભૂખ લાગી? તો સોલામાં સાત્વિક, ભુલાયેલાં અનાજની વાનગીઓ, ઓગણત્રીસ સુધી.",
    "en": [
     "Hungry? There's Sattvik, in Sola:",
@@ -39,8 +39,8 @@
   },
   {
    "id": "s4",
-   "s": 16.28,
-   "e": 21.104,
+   "s": 15.76,
+   "e": 20.605,
    "gu": "કાંકરિયા કાર્નિવલની તારીખ હજી આવી નથી, પણ ભાઈ તો તૈયાર થઈને બેઠો છે!",
    "en": [
     "Kankaria Carnival's dates aren't out yet,",
@@ -50,8 +50,8 @@
   },
   {
    "id": "s5",
-   "s": 21.104,
-   "e": 26.144,
+   "s": 20.605,
+   "e": 25.685,
    "gu": "પહેલી જાન્યુઆરીથી ફ્લાવર શો, ને ચૌદમીએ ઉત્તરાયણ, આખો દિવસ ધાબે.",
    "en": [
     "From 1 January, the Flower Show.",
@@ -61,11 +61,11 @@
   },
   {
    "id": "s6",
-   "s": 26.144,
-   "e": 32.104,
-   "gu": "અઢારમીએ પાછી ફ્લાઇટ. ને આરામ? એ હવે પ્લેનમાં! આ પ્લાન પરદેશવાળા ભાઈને મોકલો.",
+   "s": 25.685,
+   "e": 32.425,
+   "gu": "અઢાર જાન્યુઆરીએ પાછી ફ્લાઇટ. ને આરામ? એ હવે પ્લેનમાં! આ પ્લાન પરદેશવાળા ભાઈને મોકલો.",
    "en": [
-    "On the 18th, he flies back.",
+    "On 18 January, he flies back.",
     "And the rest? Now, on the plane!",
     "Send this plan to your brother abroad."
    ],
@@ -96,8 +96,6 @@
   "container_overflow",
   "escaped_container",
   "panel_out_of_canvas",
-  "escaped_container",
-  "escaped_container",
   "escaped_container",
   "escaped_container",
   "container_overflow",
@@ -131,19 +129,23 @@
   "outside_safe_zone",
   "outside_safe_zone",
   "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
   "outside_safe_zone"
  ],
  "platform_check": true,
  "platform_report": "  13 checks, 0 failed, 1 warnings",
  "chars_per_sec": [
+  13.0,
   12.8,
-  11.9,
   13.1,
-  14.1,
-  12.5,
-  12.8
+  14.0,
+  12.4,
+  12.5
  ],
- "sfx_to_voice_peak": 0.52,
+ "sfx_to_voice_peak": 0.62,
  "music_credit": "",
  "flash_frames_repaired": []
 }

@@ -224,14 +224,14 @@ tl.fromTo('#kB', {opacity: 0, x: 120, y: 120}, {opacity: 1, x: 0, y: 0, duration
 out(['#str', '#kA', '#kB', '#g5'], s6 - .3); travel(s6 - .28, 5940, 960, 1, .8); ride(s6 - .2, 5425, 1.0); leak(s6 - .3, .4, 1.0);
 tl.set('#fP', {opacity: 1}, s6 - .3); tl.fromTo('#fP', {clipPath: 'ellipse(16% 18% at 50% 60%)'}, {clipPath: 'ellipse(90% 90% at 50% 55%)', duration: 1.0, ease: 'power2.inOut'}, s6 - .25); show('#fS', s6 + .1, .5);
 tl.fromTo('#iF', {scale: 1.16}, {scale: 1.02, duration: 6, ease: 'none'}, s6 - .3); cred('#cF', s6 + .6, at('s6', .6));
-words('#hF', s6 + .45, .1); words('#hF2', at('s6', .34), .12); sfx('chime', at('s6', .36));
+words('#hF', s6 + .45, .1); words('#hF2', at('s6', .42), .12); sfx('chime', at('s6', .44));
 tl.to(q('.ch-armR'), {rotation: 0, duration: .3}, s6);
-tl.to('#shades', {opacity: 0, duration: .2}, at('s6', .24)); tl.fromTo('#mask', {opacity: 0, y: 20}, {opacity: 1, y: 70, duration: .35, ease: E, immediateRender: false}, at('s6', .27));
-tl.to(q('.ch-head'), {rotation: 16, duration: .8, ease: 'sine.inOut'}, at('s6', .34));
-['#z1', '#z2', '#z3'].forEach((z, i) => tl.fromTo(z, {opacity: 0, y: 40, x: -20}, {opacity: .95, y: 0, x: 0, duration: .5, ease: 'sine.out'}, at('s6', .38) + i * .22));
-out(['#hF', '#hF2', '.zz'], at('s6', .59)); tl.to('#duo', {opacity: 0, duration: .3}, at('s6', .6)); tl.to('#fS', {backgroundColor: 'rgba(14,13,18,.45)', duration: .4}, at('s6', .6));
-tl.fromTo('#bp', {opacity: 0, y: 260, rotation: 5}, {opacity: 1, y: 0, rotation: -1, duration: .5, ease: E}, at('s6', .61)); sfx('paper', at('s6', .61));
-tl.fromTo('.bp .rw', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: .3, stagger: .09, ease: E}, at('s6', .625)); for (let i = 0; i < 5; i++) sfx('tick', at('s6', .625) + i * .09 + .05);
+tl.to('#shades', {opacity: 0, duration: .2}, at('s6', .28)); tl.fromTo('#mask', {opacity: 0, y: 20}, {opacity: 1, y: 70, duration: .35, ease: E, immediateRender: false}, at('s6', .31));
+tl.to(q('.ch-head'), {rotation: 16, duration: .8, ease: 'sine.inOut'}, at('s6', .40));
+['#z1', '#z2', '#z3'].forEach((z, i) => tl.fromTo(z, {opacity: 0, y: 40, x: -20}, {opacity: .95, y: 0, x: 0, duration: .5, ease: 'sine.out'}, at('s6', .45) + i * .2));
+out(['#hF', '#hF2', '.zz'], at('s6', .61)); tl.to('#duo', {opacity: 0, duration: .3}, at('s6', .615)); tl.to('#fS', {backgroundColor: 'rgba(14,13,18,.45)', duration: .4}, at('s6', .6));
+tl.fromTo('#bp', {opacity: 0, y: 260, rotation: 5}, {opacity: 1, y: 0, rotation: -1, duration: .5, ease: E}, at('s6', .625)); sfx('paper', at('s6', .625));
+tl.fromTo('.bp .rw', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: .3, stagger: .09, ease: E}, at('s6', .64)); for (let i = 0; i < 5; i++) sfx('tick', at('s6', .64) + i * .09 + .05);
 tl.fromTo('.bp .ft em', {scale: 1}, {scale: 1.1, display: 'inline-block', duration: .25, yoyo: true, repeat: 1, ease: 'sine.inOut'}, at('s6', .86)); sfx('chime', at('s6', .86));
 tl.to('#bp', {opacity: 0, duration: .2}, END_AT - .2); out('.kick', END_AT - .2, .2);
 <!--/BUILD-->
