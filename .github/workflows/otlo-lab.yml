@@ -1,0 +1,52 @@
+name: Otlo lab
+# Studio upgrade jobs that must never hold up a Reel build (17 Dec 2026): own queue, own concurrency group.
+# Trigger: push a change to otlo/toolkit/lab_queue.txt; each line is "<dir> <mode>":
+#   <dir> expression  voice expression test (toolkit/vo/expression_test.py): Gemini takes with/without cues + Indic Parler-TTS (CPU)
+#   <dir> sfxlib      real CC0 sound effects from Openverse into <dir> (toolkit/sfx/fetch_sfx.py)
+#   <dir> music       more library tracks from <dir>/music.json (toolkit/music/make_music.py, Lyria RealTime)
+#   <dir> upscale     upscale every image under 1400 px in <dir>/img (toolkit/img/upscale.py, Real-ESRGAN x4plus on CPU)
+# Every job skips files it already made, so a re-run costs nothing.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["otlo/toolkit/lab_queue.txt"]
+permissions:
+  contents: write
+concurrency: { group: otlo-lab, cancel-in-progress: false }
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet requests numpy pillow google-genai soundfile
+      - name: Run lab queue
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          while read -r wd mode <&3; do
+            [ -z "$wd" ] && continue
+            case "$wd" in \#*) continue;; esac
+            if [ "$mode" = "expression" ]; then
+              pip install -q torch --index-url https://download.pytorch.org/whl/cpu >/dev/null 2>&1 || true
+              pip install -q "git+https://github.com/huggingface/parler-tts.git" >/dev/null 2>&1 || echo "parler-tts install failed"
+              timeout 2400 python3 otlo/toolkit/vo/expression_test.py "$wd" || true
+            elif [ "$mode" = "sfxlib" ]; then timeout 900 python3 otlo/toolkit/sfx/fetch_sfx.py "$wd" || true
+            elif [ "$mode" = "music" ]; then timeout 1800 python3 otlo/toolkit/music/make_music.py "$wd" || true; cat "$wd/music_log.txt" 2>/dev/null
+            elif [ "$mode" = "upscale" ]; then
+              pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu >/dev/null 2>&1 || true
+              pip install -q spandrel >/dev/null 2>&1 || true
+              timeout 1500 python3 otlo/toolkit/img/upscale.py "$wd" || true
+            fi
+          done 3< otlo/toolkit/lab_queue.txt
+      - name: Commit outputs
+        run: |
+          git config user.name "Otlo bot"; git config user.email "saumyadshah@users.noreply.github.com"
+          git add -A otlo/work otlo/voicetest
+          git diff --cached --quiet || git commit -m "Otlo lab: outputs via GitHub Actions"
+          for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; sleep 5; done

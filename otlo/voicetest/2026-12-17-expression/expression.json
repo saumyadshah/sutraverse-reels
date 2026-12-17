@@ -1,0 +1,71 @@
+{
+ "about": "17 Dec 2026 voice expression test on the approved Sattvik script (Saumya: 'unhappy with the AI voice expression'). Same words, same voice, different ways of directing it, plus one free open-source engine. Judge by ear; nothing here changes production until she picks.",
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "તમારાં દાદીમાના રસોડામાં જે અનાજ રોજ વપરાતાં, એમાંથી કેટલાંનાં નામ તમને યાદ છે?",
+   "tag": "curious"
+  },
+  {
+   "id": "s2",
+   "gu": "નાગલી, બાજરી, કોદરા, સામો. આ જ ભૂલાયેલાં અનાજ માટે અમદાવાદમાં પાંચ દિવસનો મેળો ભરાય છે, સાત્વિક.",
+   "tag": "warmly"
+  },
+  {
+   "id": "s3",
+   "gu": "પચીસથી ઓગણત્રીસ ડિસેમ્બર, સોલાના ભાગવત વિદ્યાપીઠમાં, સવારે અગિયારથી રાત્રે નવ.",
+   "tag": "clearly"
+  },
+  {
+   "id": "s4",
+   "gu": "બે હજાર ચોવીસમાં અહીં સાઇઠ સ્ટોલ હતા, ચારસોથી વધુ વાનગીઓ, ને પંચોતેર હજારથી વધુ લોકો.",
+   "tag": "impressed"
+  },
+  {
+   "id": "s5",
+   "gu": "ને દરેક સ્ટોલ પર ઓછામાં ઓછી બે વાનગી મિલેટની, જેમ કે મિલેટના ઢોકળાં.",
+   "tag": "smiling"
+  },
+  {
+   "id": "s6",
+   "gu": "પ્રવેશ બધા માટે ખુલ્લો છે. તમે સૌથી પહેલાં શું ચાખશો? જેની સાથે જશો, એને ટેગ કરો.",
+   "tag": "cheerfully"
+  }
+ ],
+ "variants": [
+  {
+   "name": "A-sadaltager-current",
+   "engine": "gemini",
+   "voice": "Sadaltager",
+   "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key numbers and names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+   "tags": false,
+   "what": "Today's production setting (baseline)."
+  },
+  {
+   "name": "B-sadaltager-tags",
+   "engine": "gemini",
+   "voice": "Sadaltager",
+   "direction": "Read the following Gujarati text as a confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the key numbers and names. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice. Let the tone follow the words: the bracketed cue before each sentence says how that sentence feels. Never read the cues aloud.",
+   "tags": true,
+   "what": "Same voice and brief, plus one gentle expression cue per sentence (curious, warmly, clearly, impressed, smiling, cheerfully)."
+  },
+  {
+   "name": "C-sadaltager-scene",
+   "engine": "gemini",
+   "voice": "Sadaltager",
+   "tags": true,
+   "direction": "# AUDIO PROFILE\nA friendly Amdavadi presenter of a Gujarati culture and food show: confident, warm, genuinely interested in the story.\n\n# THE SCENE\nEvening, on an otla with two friends over chai. He has just found out about this food fair and is telling them, close to the microphone, relaxed and smiling.\n\n# DIRECTOR'S NOTES\nNatural spoken Gujarati, steady medium pace, real interest in his voice. Curious lift on the question, a little impressed on the big numbers, a smile on the food line, cheerful invitation at the end. Never dramatic, never whispered, never a deep trailer voice, no long pauses. The bracketed cues are performance notes: never read them aloud.\n\n# TRANSCRIPT",
+   "what": "Google's recommended full director's brief (profile, scene, notes) plus the expression cues."
+  },
+  {
+   "name": "D-indic-parler-yash",
+   "engine": "parler",
+   "speaker": "Yash",
+   "description": "Yash speaks in a warm, friendly and expressive tone at a moderate pace, like a presenter telling friends an interesting story. The recording is very clear and close-sounding with no background noise.",
+   "what": "AI4Bharat Indic Parler-TTS (free, open source, Apache-2.0), Gujarati male speaker Yash, runs on GitHub's computers."
+  }
+ ],
+ "gemini_models": [
+  "gemini-3.1-flash-tts-preview"
+ ]
+}

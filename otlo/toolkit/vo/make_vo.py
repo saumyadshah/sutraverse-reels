@@ -23,7 +23,11 @@ def single_take(cfg, out, key):
         hosts = "\n".join(f"- {CAST[v][0]} ({v}): {CAST[v][1]}" for v in spk.values() if v in CAST)
         scene = "Two hosts chat with each other in front of friends: quick, natural back-and-forth, they react to each other, tease a little, and finish each other's point."
     else:
-        text = "\n\n".join(l["gu"] for l in lines)
+        # 17 Dec 2026: optional gentle expression cue per line ("tag": "curious"), sent inline as [curious] (Gemini 3.1 Flash TTS
+        # audio tags). Only warm cues; banned moods are dropped so the old 'horror' read can never come back.
+        BAN = ("whisper", "dark", "low", "night", "myster", "suspense", "dramatic", "ominous", "sad", "serious", "scary", "deep")
+        tg = lambda l: (f"[{l['tag']}] " if l.get("tag") and not any(b in l["tag"].lower() for b in BAN) else "")
+        text = "\n\n".join(tg(l) + l["gu"] for l in lines)
         v = cfg["voice"]; hosts = f"This episode's host: {CAST[v][0]} ({v}), {CAST[v][1]}." if v in CAST else ""
         scene = "The host is telling friends something she or he just found out and can't wait to share."
     # performed from a director's brief (persona.md + this Reel's direction), in Google's recommended
@@ -38,6 +42,8 @@ def single_take(cfg, out, key):
         speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": name[k], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for k, v in spk.items()]}}
     else:
         speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cfg["voice"]}}}
+    if any(l.get("tag") for l in lines) and not cfg.get("models"):   # cues are read aloud by older models: 3.1 Flash only
+        cfg = dict(cfg, models=["gemini-3.1-flash-tts-preview"])
     models = cfg.get("models") or (["gemini-2.5-pro-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]   # 3.8 flash reads the brief aloud (6 Dec)
                                    if cfg.get("persona", True) else ["gemini-2.5-pro-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"])
     for rnd in range(5):

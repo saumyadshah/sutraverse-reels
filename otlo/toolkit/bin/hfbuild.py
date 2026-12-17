@@ -151,7 +151,29 @@ def add(at, y):
 for kind, at in [e for e in ev if str(e[0]).startswith('file:')]:   # recorded cues (e.g. crowd reactions): file:<path in reel dir>[@gain]
     nm, _, gn = kind[5:].partition('@'); y = rd(d / nm) * float(gn or 1); add(at, y)
 ev = [e for e in ev if not str(e[0]).startswith('file:')]
+# 17 Dec 2026: REAL recorded cues (CC0, otlo/work/_library/sfx, fetched by sfx/fetch_sfx.py) replace the synthesized ones when present.
+# Repeated cues rotate through the takes (<kind>.wav, <kind>_2.wav, <kind>_3.wav) so no Reel hits the same whoosh ten times.
+# script.json "sfx": "synth" keeps the old synthesized set. sting + chime always stay synthesized (OTLO sonic logo).
+# Each kind is scaled to the same peak as its synthesized cue, so the v7 SFX-under-voice check still holds.
+SFXLIB = ROOT.parent / 'work/_library/sfx'
+PEAK = {'whoosh': .30, 'pop': .28, 'paper': .20, 'stamp': .45, 'tick': .14, 'marker': .10, 'grain': .30, 'scratch': .20, 'boing': .22,
+        'buzz': .16, 'page': .20, 'shutter': .22, 'coin': .22, 'sizzle': .16, 'pour': .16, 'bell': .20, 'crowd': .12, 'clap': .18,
+        'firework': .22, 'dhol': .34, 'rise': .20, 'thud': .40}
+LEAD = {'whoosh': .25, 'rise': None}           # seconds the cue starts before its moment (rise ends on it)
+_use = {}; _real = 0
+def real_cue(kind, at):
+    global _real
+    if S.get('sfx', 'real') == 'synth' or kind not in PEAK: return False
+    takes = [f for f in (SFXLIB / f'{kind}.wav', SFXLIB / f'{kind}_2.wav', SFXLIB / f'{kind}_3.wav') if f.exists()]
+    if not takes: return False
+    k = _use.get(kind, 0); _use[kind] = k + 1
+    y = rd(takes[k % len(takes)]); pk = np.abs(y).max()
+    if pk < 1e-4: return False
+    y = y / pk * PEAK[kind]; lead = LEAD.get(kind, 0)
+    if lead is None: lead = len(y) / SR
+    add(at - lead, y); _real += 1; return True
 for kind, at in ev:
+    if real_cue(kind, at): continue
     if kind == 'whoosh':
         n = int(.55 * SR); x = np.arange(n) / SR; nz = np.convolve(rng.standard_normal(n), np.ones(18) / 18, 'same')
         add(at - .2, .30 * nz * np.sin(np.pi * np.clip(x / .55, 0, 1)) ** 2)
@@ -210,7 +232,7 @@ wr(d / 'mix.wav', st, 2)
 for p in (tmp, tmp2): p.unlink(missing_ok=True)
 run(ff + ['-i', str(d / 'video.mp4'), '-i', str(d / 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
           '-ar', '48000', '-movflags', '+faststart', '-t', str(DUR), str(d / 'reel_raw.mp4')])
-print('sound design cues:', len(ev))
+print('sound design cues:', len(ev), '| real recorded:', _real)
 
 # 6. ffmpeg-skill: loudness to Reels target, platform compliance, contact sheet
 run(['python3', str(FF / 'loudness.py'), str(d / 'reel_raw.mp4'), '-I', '-14', '--tp', '-1.5', '-o', str(d / 'reel.mp4'), '--overwrite'])
