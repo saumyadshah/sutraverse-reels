@@ -1,16 +1,16 @@
 air1 exists
 air2 COMMONS: no freely licensed match
 air3 exists
-plane COMMONS: no freely licensed match
+plane ok File:Air Canada Express (Jazz) Embraer E175SU Landing at Laguardia Airport.jpg CC BY 4.0
 window exists
 carn1 COMMONS: no freely licensed match
 utt1 COMMONS: no freely licensed match
 utt2 exists
 fs3 exists
-teen COMMONS: no freely licensed match
+teen ok File:Nizami book depot (8).jpg CC BY 4.0
 millet COMMONS: no freely licensed match
 take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 36.1 s, cuts [5.43, 11.62, 17.45, 22.51, 28.19]
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 35.4 s, cuts [5.27, 12.05, 16.9, 23.07, 28.51]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
