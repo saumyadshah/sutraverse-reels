@@ -29,16 +29,19 @@ camera moves only with a reason, no cut-off text. Test video of every new shot: 
   for every sfx() cue it has and rotates takes; it falls back to the synthesized sound otherwise. `"sfx": "synth"` forces the old sound.
   The sonic logo (sting, chime) stays synthesized. New kinds: coin, shutter, tick, pop, paper, page, bell, clap, dhol, rise and more.
 - Music: Google shut Lyria RealTime down on 15 Dec 2026 and Lyria 3 has no free tier, so new beds are real instrumental tracks from
-  Openverse (CC0 or CC BY), `work/_library/music/music_cc.json` -> lab job `musiclib`. Up to 12 new beds (otlo-food-1/2, culture-2/3,
-  cinema-2/3, city-2/3, explainer-2/3, garba-2, comedy-2) next to the 6 old ones; vary `music.track` day to day. A CC BY bed prints a
+  Openverse (CC0 or CC BY), `work/_library/music/music_cc.json` -> lab job `musiclib`. 6 new beds came in on 17 Dec (otlo-culture-2 Solyuga, culture-3 kRaga3, cinema-2, city-2 Lofy,
+  city-3 Piya-Vaggo, comedy-2), all CC BY; a song and a bhangra track were dropped as off-brand. Food, explainer and garba found
+  nothing usable, so those keep the old bed. New beds are opt-in: set `music.track` to one by name; vary day to day. A CC BY bed prints a
   `MUSIC CREDIT` line (also in qa_v6.json `music_credit`) that must go in the caption. Listen first: never a bed with singing.
 ### v8.6 Voice expression (test, 17 Dec)
 - make_vo.py accepts an optional `"tag"` per line (one or two plain words: curious, warmly, impressed, smiling, cheerfully, clearly).
   Gemini 3.1 Flash TTS performs the tag and does not read it; older models would read it aloud, so tagged scripts use 3.1 only.
   Dark tags (whisper, dramatic, suspense, serious, sad, deep...) are dropped automatically. **Not on by default**: Saumya picks after
-  listening to `otlo/voicetest/2026-12-17-expression/LISTEN.md` (A current, B tags, C scene brief, D Indic Parler-TTS Yash).
+  listening to `otlo/voicetest/2026-12-17-expression/LISTEN.md` (A current, B tags, C scene brief). Indic Parler-TTS was dropped: it
+  would not install on the free build server (torch clash), and Sadaltager stays the presenter anyway.
 ### v8.7 Lab jobs (never block a Reel build)
-- `.github/workflows/otlo-lab.yml`, queue `otlo/toolkit/lab_queue.txt` (`<dir> expression|sfxlib|music|upscale`). Push the queue to run.
+- `.github/workflows/otlo-lab.yml`, queue `otlo/toolkit/lab_queue.txt` (`<dir> expression|sfxlib|musiclib|upscale|demo`). Push the queue to run.
+  Lab and any render job need Node 22+ (HyperFrames 0.10.33); otlo-build.yml still pins Node 20 and only fetches assets.
 
 # OTLO STUDIO v6 + v7 (v6 11 Dec, v7 proof pages + pace 15 Dec 2026): ONE WORLD, ONE CAMERA, VOICE-CLOCKED. Mandatory for every new Reel; v5 voice rules still apply.
 Built after Saumya's 11 Dec brief (audit of 10 tools, professional motion design, one explainer identity).
