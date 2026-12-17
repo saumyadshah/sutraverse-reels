@@ -3,3 +3,15 @@ OK otlo-garba 14400044
 OK otlo-cinema 14400044
 OK otlo-city 14400044
 OK otlo-explainer 14400044
+FAIL otlo-culture-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-culture-3 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-food-1 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-food-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-cinema-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-cinema-3 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-city-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-city-3 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-explainer-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-explainer-3 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-garba-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
+FAIL otlo-comedy-2 NotImplementedError('Live music generation is no longer supported. See https://aistudio.google.com/docs/deprecations#lyria-preview-models for more details.')
