@@ -1,0 +1,237 @@
+<!-- OTLO STUDIO v6 + v7 · "He came to rest" (25 days of Ahmedabad, 25 Dec to 18 Jan) · plan 2026-12-14 row 9 (Fri 18 Dec 10:00)
+ Series: Amdavad ma Aa Weekend (holiday edition). Style: continuous action in an airport concourse. Accent: wayfinding yellow on ink.
+ Story: a brother flies in from Canada to rest; every plan hangs a gate sign over him and sticks a sticker on his suitcase;
+ he finally rests on the flight home. One baggage belt runs through the whole world and the camera rides along it to the right.
+ Path: A arrivals (540,960) > B shopping (1620) > C Sattvik (2700) > D Kankaria (3780) > E flowers, then kites (4860) > F plane window (5940). -->
+<!--STYLE-->
+:root{--accent:#FFC72C;--sign:#FFC72C;--blk:#15131A}
+#world{position:absolute;left:0;top:0;width:6480px;height:1920px}
+.wall{position:absolute;left:-600px;top:-600px;width:7680px;height:3120px;background:linear-gradient(180deg,#1B1822 0,#131118 55%,#0E0D12 100%)}
+.full{position:absolute;overflow:hidden;opacity:0}
+.full img,.cw img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.cw{position:absolute;top:170px;width:1010px;height:1110px;border-radius:36px;overflow:hidden;box-shadow:0 0 0 10px #2A2632,0 0 0 14px #0E0D12}
+.cw .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,18,.72),rgba(14,13,18,.12) 46%,rgba(14,13,18,.55) 100%)}
+.belt{position:absolute;left:-600px;top:1288px;width:7680px;height:50px;background:#26232D;border-top:8px solid var(--sign);overflow:hidden}
+.belt i{position:absolute;left:-400px;top:0;width:8400px;height:50px;background:repeating-linear-gradient(100deg,#26232D 0 62px,#3A3544 62px 70px)}
+.hl{position:absolute;font:800 150px/1.12 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.hl .ln{display:block;line-height:1.16}
+.hl em{font-style:normal;color:var(--sign)}
+.strike{position:absolute;height:18px;border-radius:9px;background:var(--kumkum);transform:scaleX(0);transform-origin:left center}
+/* hanging gate sign: number, plan, dates */
+.gs{position:absolute;width:900px;height:250px;opacity:0;transform-origin:50% -300px}
+.gs .rod{position:absolute;top:-420px;width:8px;height:425px;background:#5A5463}
+.gs .bd{position:absolute;inset:0;border-radius:20px;background:var(--sign);box-shadow:0 26px 50px rgba(0,0,0,.6)}
+.gs .no{position:absolute;left:22px;top:22px;width:170px;height:206px;border-radius:12px;background:var(--blk);color:var(--sign);font:800 150px/226px 'Baloo Bhai 2';text-align:center}
+.gs .nm{position:absolute;left:222px;top:24px;font:800 88px/1.2 'Anek Gujarati';font-stretch:80%;color:var(--blk);white-space:nowrap}
+.gs .dt{position:absolute;left:222px;right:22px;top:138px;height:90px;border-radius:12px;background:var(--blk);color:#fff;font:800 56px/100px 'Baloo Bhai 2';padding-left:26px;white-space:nowrap}
+.gs .dt em{font-style:normal;color:var(--sign)}
+/* mini signs that drop on him in the hook */
+.ms{position:absolute;top:650px;width:150px;height:150px;border-radius:18px;background:var(--sign);opacity:0;box-shadow:0 16px 30px rgba(0,0,0,.55)}
+.ms::before{content:'';position:absolute;left:72px;top:-60px;width:6px;height:60px;background:#D3C9B6}
+.ms svg{position:absolute;left:23px;top:23px;width:104px;height:104px}
+/* street signpost */
+.pole{position:absolute;width:18px;height:670px;background:#8C8794;border-radius:9px;transform-origin:50% 100%}
+.arm{position:absolute;height:88px;border-radius:10px;background:#1E5AA8;border:4px solid #fff;color:#fff;font:800 48px/88px 'Anek Gujarati';padding:0 26px;white-space:nowrap;opacity:0;box-shadow:0 10px 22px rgba(0,0,0,.45)}
+/* thali */
+.th{position:absolute;width:520px;height:520px;border-radius:50%;opacity:0;background:radial-gradient(circle at 38% 30%,#F3F2EF 0,#C9C7C3 45%,#8F8C88 100%);box-shadow:inset 0 0 0 12px #E9E7E3,inset 0 0 0 20px #9A9793,0 30px 50px rgba(0,0,0,.6)}
+.kt{position:absolute;width:206px;height:206px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 8px #EDEBE7,0 10px 18px rgba(0,0,0,.5);opacity:0}
+.kt img{width:100%;height:100%;object-fit:cover}
+.kl{position:absolute;font:800 44px/1.25 'Anek Gujarati';color:var(--blk);background:var(--sign);padding:4px 16px 0;border-radius:8px;opacity:0;white-space:nowrap}
+.q{position:absolute;font:800 260px/1 'Baloo Bhai 2';color:var(--sign);opacity:0;text-shadow:0 10px 30px rgba(0,0,0,.7)}
+.tag2{position:absolute;font:800 64px/1.25 'Anek Gujarati';color:var(--ivory);background:var(--kumkum);padding:10px 28px 4px;border-radius:12px;opacity:0;white-space:nowrap}
+.cr{position:absolute;left:96px;top:1350px;font:600 30px/1.2 'Fira Sans';color:var(--mute);opacity:0;white-space:nowrap}
+/* the brother and his suitcase */
+#duo{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#bro{position:absolute;left:50px;top:742px;width:244px;height:549px}
+#case{position:absolute;left:286px;top:952px;width:236px;height:336px}
+#case>svg{position:absolute;left:0;top:0;overflow:visible}
+.stk{position:absolute;width:92px;height:92px;border-radius:50%;background:#F4EAD7;border:4px solid #15131A;opacity:0}
+.stk svg{position:absolute;left:8px;top:8px;width:68px;height:68px}
+svg.kites{position:absolute;left:4320px;top:0;overflow:visible}
+.zz{position:absolute;font:800 90px/1 'Fira Sans';color:#fff;opacity:0}
+/* boarding pass summary */
+.bp{position:absolute;width:930px;height:1030px;border-radius:30px;background:#F6EFE0;color:var(--blk);opacity:0;box-shadow:0 40px 80px rgba(0,0,0,.7);overflow:hidden}
+.bp .hd{position:absolute;left:0;right:0;top:0;height:170px;background:var(--sign)}
+.bp .hd b{position:absolute;left:40px;top:26px;font:800 92px/1.25 'Anek Gujarati';font-stretch:80%;white-space:nowrap}
+.bp .hd u{position:absolute;right:40px;top:38px;text-align:right;text-decoration:none;font:600 32px/1.45 'Fira Sans';letter-spacing:2px;white-space:nowrap}
+.bp .rw{position:absolute;left:36px;right:36px;height:122px;border-bottom:3px dashed #CDBFA4}
+.bp .rw i{position:absolute;left:0;top:20px;width:82px;height:82px;border-radius:12px;background:var(--blk);color:var(--sign);font:800 62px/92px 'Baloo Bhai 2';text-align:center}
+.bp .rw b{position:absolute;left:106px;top:30px;font:800 58px/1.2 'Anek Gujarati';font-stretch:80%;white-space:nowrap}
+.bp .rw s{position:absolute;right:0;top:34px;text-decoration:none;font:800 46px/1.25 'Baloo Bhai 2';color:#8C2A20;white-space:nowrap}
+.bp .ft{position:absolute;left:0;right:0;bottom:0;height:196px;background:var(--blk);color:var(--ivory);text-align:center;font:800 84px/1.2 'Anek Gujarati';font-stretch:80%;padding-top:50px;white-space:nowrap}
+.bp .ft em{font-style:normal;color:var(--sign)}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <!-- A · arrivals -->
+ <div class="full" id="aP" style="left:-90px;top:-60px;width:1260px;height:1350px"><img src="img/air3.jpg" style="object-position:50% 50%"></div>
+ <div class="full" id="aS" style="left:-90px;top:-60px;width:1260px;height:1350px;background:linear-gradient(180deg,rgba(14,13,18,.86),rgba(14,13,18,.34) 42%,rgba(14,13,18,.05) 70%,rgba(14,13,18,.6))"></div>
+ <!-- windows on the city -->
+ <div class="cw" style="left:1115px"><img id="iB" src="img/manek.jpg"><div class="sh"></div></div>
+ <div class="cw" style="left:2195px"><img id="iC" src="img/dhokla.jpg" style="filter:blur(5px) brightness(.55)"><div class="sh"></div></div>
+ <div class="cw" style="left:3275px"><img id="iD" src="img/k2.jpg" style="object-position:30% 50%;filter:brightness(1.35)"><div class="sh" style="opacity:.6"></div></div>
+ <div class="cw" style="left:4355px;background:#B9C1C9"><img id="iE" src="img/fs3.jpg" style="top:310px;height:800px;object-position:70% 50%;-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)"><div class="sh" style="opacity:.55"></div></div>
+ <div class="cw" id="wE2" style="left:4355px;opacity:0;background:#6E80A2"><img id="iE2" src="img/utt2.jpg" style="top:330px;height:780px;object-position:60% 50%;-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)"><div class="sh" style="opacity:.45"></div></div>
+ <div class="full" id="fP" style="left:5400px;top:-60px;width:1080px;height:1350px"><img id="iF" src="img/window.jpg" style="object-position:50% 60%"></div>
+ <div class="full" id="fS" style="left:5400px;top:-60px;width:1080px;height:1350px;background:linear-gradient(180deg,rgba(14,13,18,.78),rgba(14,13,18,.1) 50%,rgba(14,13,18,.45))"></div>
+ <div class="belt"><i id="slats"></i></div>
+
+ <div class="hl" id="hA" style="left:90px;top:318px;font-size:168px"><span class="ln"><em>૨૫ દિવસ</em></span></div>
+ <div class="hl" id="hA2" style="left:610px;top:332px;font-size:148px"><span class="ln">આરામ?</span></div>
+ <div class="strike" id="xA" style="left:602px;top:424px;width:370px"></div>
+ <div class="ms" id="m1" style="left:96px"></div><div class="ms" id="m2" style="left:272px"></div><div class="ms" id="m3" style="left:448px"></div><div class="ms" id="m4" style="left:624px"></div><div class="ms" id="m5" style="left:800px"></div>
+
+ <!-- B · shopping -->
+ <div class="gs" id="g1" style="left:1170px;top:300px"><div class="rod" style="left:120px"></div><div class="rod" style="right:120px"></div><div class="bd"></div><div class="no">૧</div><div class="nm">શોપિંગ ફેસ્ટિવલ</div><div class="dt"><em>૨૫ ડિસે.</em> → ૧૭ જાન્યુ.</div></div>
+ <div class="proof torn" id="pB" style="left:1150px;top:620px"></div>
+ <div class="pole" id="pole" style="left:1870px;top:612px"></div>
+ <div class="arm" id="r1" style="left:1650px;top:630px">સિંધુ ભવન રોડ</div>
+ <div class="arm" id="r2" style="left:1740px;top:736px">રિવરફ્રન્ટ</div>
+ <div class="arm" id="r3" style="left:1800px;top:842px">માણેકચોક</div>
+ <div class="arm" id="r4" style="left:1680px;top:948px">સીજી રોડ</div>
+ <div class="arm" id="r5" style="left:1790px;top:1054px">વસ્ત્રાપુર</div>
+ <div class="arm" id="r6" style="left:1700px;top:1160px">નિકોલ</div>
+
+ <!-- C · Sattvik -->
+ <div class="gs" id="g2" style="left:2250px;top:300px"><div class="rod" style="left:120px"></div><div class="rod" style="right:120px"></div><div class="bd"></div><div class="no">૨</div><div class="nm">સાત્વિક, સોલા</div><div class="dt"><em>૨૫</em> → ૨૯ ડિસે.</div></div>
+ <div class="proof" id="pC" style="left:2260px;top:620px"></div>
+ <div class="th" id="th" style="left:2670px;top:690px"></div>
+ <div class="kt" id="k1" style="left:2720px;top:745px"><img src="img/kodo.jpg"></div>
+ <div class="kt" id="k2" style="left:2940px;top:770px"><img src="img/nagli.jpg"></div>
+ <div class="kt" id="k3" style="left:2815px;top:970px"><img src="img/dhokla.jpg"></div>
+ <div class="kl" id="l1" style="left:2742px;top:900px">કોદરા</div><div class="kl" id="l2" style="left:2976px;top:926px">નાગલી</div><div class="kl" id="l3" style="left:2842px;top:1130px">ઢોકળાં</div>
+
+ <!-- D · Kankaria -->
+ <div class="gs" id="g3" style="left:3330px;top:300px"><div class="rod" style="left:120px"></div><div class="rod" style="right:120px"></div><div class="bd"></div><div class="no">૩</div><div class="nm">કાંકરિયા કાર્નિવલ</div><div class="dt" id="d3"><em>તારીખ:</em> હજી બાકી</div></div>
+ <div class="q" id="q1" style="left:3850px;top:640px">?</div><div class="q" id="q2" style="left:4075px;top:700px;font-size:190px">?</div>
+ <div class="tag2" id="tD" style="left:3830px;top:1010px">ભાઈ તૈયાર!</div>
+
+ <!-- E · flowers, kites -->
+ <div class="gs" id="g4" style="left:4410px;top:300px"><div class="rod" style="left:120px"></div><div class="rod" style="right:120px"></div><div class="bd"></div><div class="no">૪</div><div class="nm">ફ્લાવર શો</div><div class="dt"><em>૧</em> → ૧૮ જાન્યુ.</div></div>
+ <div class="gs" id="g5" style="left:4410px;top:300px"><div class="rod" style="left:120px"></div><div class="rod" style="right:120px"></div><div class="bd"></div><div class="no">૫</div><div class="nm">ઉત્તરાયણ</div><div class="dt"><em>૧૪ જાન્યુ.</em> ધાબે!</div></div>
+ <svg class="kites" width="1080" height="1920"><path id="str" d="M312 1075 C460 1080 640 1010 780 850" fill="none" stroke="#fff" stroke-width="4" opacity="0"/>
+  <g id="kA" opacity="0"><path d="M780 710 L870 800 L780 910 L690 800Z" fill="#C7362B"/><path d="M780 710 L870 800 L780 800Z M780 910 L690 800 L780 800Z" fill="#FFC72C"/><path d="M780 910 l-26 44 h52z" fill="#FFC72C"/><path d="M780 710 V910 M690 800 Q780 750 870 800" stroke="#15131A" stroke-width="5" fill="none"/></g>
+  <g id="kB" opacity="0"><path d="M940 980 L990 1030 L940 1092 L890 1030Z" fill="#2BB3A6"/><path d="M940 980 V1092 M890 1030 H990" stroke="#15131A" stroke-width="4"/></g></svg>
+
+ <!-- F · the flight home -->
+ <div class="hl" id="hF" style="left:5490px;top:290px;font-size:128px"><span class="ln">૧૮મીએ <em>પાછી ફ્લાઇટ</em></span></div>
+ <div class="hl" id="hF2" style="left:5490px;top:452px;font-size:158px"><span class="ln"><em>આરામ</em> પ્લેનમાં!</span></div>
+
+ <div id="duo"><div id="bro" class="st-char" data-look="yuvak"></div>
+  <div id="case"><svg width="236" height="336" viewBox="0 0 236 336"><path d="M78 70 V10 Q78 2 86 2 H150 Q158 2 158 10 V70" fill="none" stroke="#B9B4C0" stroke-width="10"/><rect x="6" y="66" width="224" height="248" rx="26" fill="#1F8F86" stroke="#15131A" stroke-width="6"/><path d="M62 70 V310 M174 70 V310" stroke="#166B64" stroke-width="8"/><circle cx="50" cy="322" r="13" fill="#15131A"/><circle cx="186" cy="322" r="13" fill="#15131A"/></svg>
+   <div class="stk" id="s1k" style="left:18px;top:82px"></div><div class="stk" id="s2k" style="left:124px;top:78px"></div><div class="stk" id="s3k" style="left:70px;top:148px"></div><div class="stk" id="s4k" style="left:14px;top:212px"></div><div class="stk" id="s5k" style="left:130px;top:212px"></div></div></div>
+ <div class="zz" id="z1" style="left:5740px;top:760px">z</div><div class="zz" id="z2" style="left:5800px;top:690px;font-size:120px">z</div><div class="zz" id="z3" style="left:5880px;top:620px;font-size:150px">z</div>
+
+ <div class="bp" id="bp" style="left:5475px;top:262px"><div class="hd"><b>અમદાવાદ પ્લાન</b><u>25 DEC → 18 JAN<br>25 DAYS · 5 PLANS</u></div>
+  <div class="rw" style="top:182px"><i>૧</i><b>શોપિંગ ફેસ્ટિવલ</b><s>૨૫ ડિસે.–૧૭ જાન્યુ.</s></div>
+  <div class="rw" style="top:308px"><i>૨</i><b>સાત્વિક, સોલા</b><s>૨૫–૨૯ ડિસે.</s></div>
+  <div class="rw" style="top:434px"><i>૩</i><b>કાંકરિયા કાર્નિવલ</b><s>તારીખ બાકી</s></div>
+  <div class="rw" style="top:560px"><i>૪</i><b>ફ્લાવર શો</b><s>૧–૧૮ જાન્યુ.</s></div>
+  <div class="rw" style="top:686px;border:0"><i>૫</i><b>ઉત્તરાયણ</b><s>૧૪ જાન્યુ.</s></div>
+  <div class="ft">ભાઈને <em>મોકલો</em></div></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">અમદાવાદમાં</span>25 Dec – 18 Jan</div>
+<div class="cr" id="cA">Photo: Brihaspati · CC BY-SA 4.0</div><div class="cr" id="cB">Photo: Pravega · CC0</div><div class="cr" id="cC">Example photos · Commons</div>
+<div class="cr" id="cD">Earlier carnival · Mahargh Shah · CC BY-SA 3.0</div><div class="cr" id="cE">2025 show · Nizil Shah · CC BY-SA 4.0</div><div class="cr" id="cE2">Photo: Shailya · CC BY-SA 3.0</div><div class="cr" id="cF">Photo: Salwa Farwaneh Dameh · CC0</div>
+<!--/HUD-->
+<!--BUILD-->
+const [s1, s2, s3, s4, s5, s6] = ['s1', 's2', 's3', 's4', 's5', 's6'].map(i => L[i].s);
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id);
+const out = (sel, t, d = .24) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+const cred = (sel, a, b) => { show(sel, a, .3); out(sel, b); };
+const sign = (sel, t) => { tl.fromTo(sel, {opacity: 0, y: -380, rotation: 5}, {opacity: 1, y: 0, rotation: -2.5, duration: .5, ease: E}, t);
+  tl.to(sel, {rotation: 1.4, duration: .4, ease: 'sine.inOut'}, t + .5); tl.to(sel, {rotation: 0, duration: .45, ease: 'sine.inOut'}, t + .9); sfx('thud', t + .25); };
+// ---- icons: one per plan, reused on the mini signs (hook) and the suitcase stickers (pay-off)
+const IC = ['<path d="M20 36 H80 L86 92 H14Z" fill="#C7362B"/><path d="M34 44 V28 Q34 12 50 12 Q66 12 66 28 V44" fill="none" stroke="#15131A" stroke-width="7"/>',
+ '<path d="M10 52 H90 Q86 88 50 88 Q14 88 10 52Z" fill="#8C5A2B"/><path d="M50 50 V14 M50 28 q-18 -2 -20 -18 M50 28 q18 -2 20 -18 M50 44 q-18 -2 -20 -16 M50 44 q18 -2 20 -16" stroke="#3C7A3A" stroke-width="7" fill="none" stroke-linecap="round"/>',
+ '<circle cx="50" cy="44" r="32" fill="none" stroke="#1B2A4A" stroke-width="8"/><path d="M50 12 V76 M18 44 H82 M27 21 L73 67 M73 21 L27 67" stroke="#1B2A4A" stroke-width="5"/><path d="M50 44 L30 94 M50 44 L70 94" stroke="#C7362B" stroke-width="8"/>',
+ '<g fill="#D2306A"><circle cx="50" cy="24" r="17"/><circle cx="75" cy="42" r="17"/><circle cx="65" cy="71" r="17"/><circle cx="35" cy="71" r="17"/><circle cx="25" cy="42" r="17"/></g><circle cx="50" cy="50" r="13" fill="#15131A"/>',
+ '<path d="M50 6 L88 44 L50 84 L12 44Z" fill="#1E5AA8"/><path d="M50 6 V84 M12 44 Q50 24 88 44" stroke="#15131A" stroke-width="5" fill="none"/><path d="M50 84 l-12 14 h24z" fill="#C7362B"/>'];
+IC.forEach((p, i) => { const s = `<svg viewBox="0 0 100 100">${p}</svg>`; document.getElementById('m' + (i + 1)).innerHTML = s; document.getElementById('s' + (i + 1) + 'k').innerHTML = s; });
+// ---- the brother: kit character, own tweens (present from frame 0), red hoodie, eye mask and sunglasses ride on his head
+window.OTLO_TWEENS = [];
+const bro = document.getElementById('bro'), q = s => bro.querySelector(s);
+bro.querySelectorAll('[fill="#2F5D50"]').forEach(e => e.setAttribute('fill', '#C7362B')); bro.querySelectorAll('[fill="#1F3F36"]').forEach(e => e.setAttribute('fill', '#F4EAD7'));
+const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+g.innerHTML = `<g id="mask"><path d="M118 92 Q200 74 282 92 L282 106 Q200 90 118 106Z" fill="#1B2A4A"/><path d="M142 78 Q200 64 258 78 Q268 118 236 120 Q212 120 200 106 Q188 120 164 120 Q132 118 142 78Z" fill="#2B4278" stroke="#FFC72C" stroke-width="4"/></g>
+ <g id="shades" opacity="0"><path d="M122 158 H278" stroke="#15131A" stroke-width="7"/><path d="M146 152 H194 Q194 190 170 190 Q146 190 146 152Z M206 152 H254 Q254 190 230 190 Q206 190 206 152Z" fill="#15131A"/><path d="M156 160 l14 0 M216 160 l14 0" stroke="#8FB8FF" stroke-width="5"/></g>`;
+q('.ch-head').appendChild(g);
+const walk = (a, b) => { const n = Math.max(2, Math.round((b - a) / .22)); tl.to('#bro', {y: -12, duration: (b - a) / (n + n % 2), repeat: n + n % 2 - 1, yoyo: true, ease: 'sine.inOut'}, a); };
+const ride = (t, x, d = 1.0) => { tl.to('#duo', {x, duration: d, ease: 'power2.inOut'}, t); walk(t + .05, t + d - .05); };
+const stick = (n, t) => { tl.fromTo('#s' + n + 'k', {opacity: 0, scale: 2.6, rotation: -40}, {opacity: 1, scale: 1, rotation: [-10, 8, -4, 12, -8][n - 1], duration: .3, ease: 'power3.in'}, t); sfx('stamp', t + .26);
+  tl.to('#case', {y: 8, duration: .08, yoyo: true, repeat: 1}, t + .28); };
+tl.fromTo('#slats', {x: 0}, {x: 360, duration: window.DUR, ease: 'none'}, 0);
+for (let t = 1.1; t < s6; t += 2.6) tl.to(q('.ch-eyes'), {scaleY: .1, duration: .07, yoyo: true, repeat: 1}, t);
+
+// s1 · frame 0: the real arrivals hall already moving, the claim up, he rolls in; then five signs drop on his "rest"
+cut(0, 540, 930, 1.04); gsap.set(['#aP', '#aS', '#hA', '#hA2'], {opacity: 1});
+tl.fromTo('#aP img', {scale: 1.16, x: 40}, {scale: 1.04, x: -30, duration: s2 + .4, ease: 'none'}, 0);
+tl.fromTo('#duo', {x: -60}, {x: 190, duration: 2.2, ease: 'power1.out'}, 0); walk(0, 2.1);
+tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .5, ease: E}, 0); tl.fromTo('#hA2 .ln', {y: 14}, {y: 0, duration: .6, ease: E}, 0); kicker(.4); sfx('whoosh', .2);
+cred('#cA', .5, s2 - .35); look(.3, 540, 960, 1, 1.6, 'power2.inOut');
+[1, 2, 3, 4, 5].forEach((n, i) => { const t = at('s1', .56) + i * .2; tl.fromTo('#m' + n, {opacity: 0, y: -260, rotation: -14}, {opacity: 1, y: 0, rotation: [-5, 4, -3, 5, -4][i], duration: .42, ease: E}, t); sfx('pop', t + .2); });
+tl.to(q('.ch-head'), {rotation: -12, duration: .3, ease: E}, at('s1', .6)); tl.to(q('.ch-head'), {rotation: 10, duration: .5, ease: 'sine.inOut'}, at('s1', .76)); tl.to(q('.ch-head'), {rotation: 0, duration: .3}, s2 - .2);
+tl.to([q('.ch-armL'), q('.ch-armR')], {rotation: i => i ? -38 : 38, duration: .3, ease: E}, at('s1', .84)); tl.to([q('.ch-armL'), q('.ch-armR')], {rotation: 0, duration: .3}, s2 + .1);
+tl.to('#xA', {scaleX: 1, duration: .35, ease: 'expo.out'}, at('s1', .86)); sfx('marker', at('s1', .86));
+
+// s2 · he lands on 25 December; the page that says so; the signpost with six streets
+out(['#hA', '#hA2', '#xA', '.ms'], s2 - .32); travel(s2 - .3, 1620, 960, 1, .85); out(['#aP', '#aS'], s2 + .3, .2);
+tl.fromTo('#iB', {scale: 1.12}, {scale: 1.0, duration: 6.4, ease: 'none'}, s2 - .3); cred('#cB', s2 + .5, s3 - .35);
+sign('#g1', s2 + .34);
+proof('#pB', at('s2', .2), {page: 'asf', crop: [215, 500, 1370, 190], w: 910, site: 'gujaratsamachar.com', date: '25 NOV 2026', tilt: -1.5, marks: [{p: 'December 25', at: at('s2', .34)}], out: at('s2', .60)});
+ride(at('s2', .40), 1100, 1.1);
+tl.fromTo('#pole', {scaleY: 0, opacity: 1}, {scaleY: 1, duration: .4, ease: E}, at('s2', .66));
+gsap.set('#pole', {opacity: 0}); tl.set('#pole', {opacity: 1}, at('s2', .66));
+[1, 2, 3, 4, 5, 6].forEach((n, i) => { const t = at('s2', .70) + i * .14; tl.fromTo('#r' + n, {opacity: 0, x: i % 2 ? 90 : -60, rotation: i % 2 ? 8 : -8}, {opacity: 1, x: 0, rotation: i % 2 ? 1.5 : -1.5, duration: .35, ease: E}, t); sfx('pop', t + .1); });
+stick(1, at('s2', .88));
+
+// s3 · hungry: the official page, then a thali of forgotten grains
+out(['#pole', '.arm'], s3 - .3); out('#g1', s3 - .2); travel(s3 - .28, 2700, 960, 1, .85);
+tl.fromTo('#iC', {scale: 1.2}, {scale: 1.06, duration: 6, ease: 'none'}, s3 - .3); cred('#cC', at('s3', .5), s4 - .35);
+sign('#g2', s3 + .34);
+proof('#pC', s3 + .62, {page: 'sattvik', crop: [200, 350, 960, 490], w: 880, site: 'sristi.org', date: 'OFFICIAL PAGE', marks: [{p: 'December 2026', rect: [240, 596, 460, 48], at: at('s3', .30)}], out: at('s3', .46)});
+ride(at('s3', .34), 2185, 1.0);
+tl.fromTo('#th', {opacity: 0, x: 420, rotation: 120}, {opacity: 1, x: 0, rotation: 0, duration: .6, ease: E}, at('s3', .47)); sfx('whoosh', at('s3', .5));
+[1, 2, 3].forEach((n, i) => { const t = at('s3', .56) + i * .34; tl.fromTo('#k' + n, {opacity: 0, scale: .4, y: -60}, {opacity: 1, scale: 1, y: 0, duration: .38, ease: E}, t); enter('#l' + n, t + .12, {y: 18, d: .3}); sfx('pop', t + .12); });
+stick(2, at('s3', .86)); tl.to('#g2 .dt', {scale: 1.06, transformOrigin: '20% 50%', duration: .22, yoyo: true, repeat: 1}, at('s3', .84));
+
+// s4 · the honest turn: Kankaria's dates are not out, but he is dressed and waiting
+out(['#th', '.kt', '.kl'], s4 - .3); out('#g2', s4 - .2); travel(s4 - .28, 3780, 960, 1, .85); ride(s4 - .2, 3265, 1.1);
+tl.fromTo('#iD', {scale: 1.0}, {scale: 1.14, duration: 5.6, ease: 'none'}, s4 - .3); cred('#cD', s4 + .5, s5 - .35);
+sign('#g3', s4 + .34);
+[['#q1', .34], ['#q2', .44]].forEach(([e, f], i) => { tl.fromTo(e, {opacity: 0, y: -80, rotation: -20}, {opacity: 1, y: 0, rotation: i ? 12 : -8, duration: .4, ease: E}, at('s4', f)); sfx('pop', at('s4', f) + .1); tl.to(e, {rotation: i ? -8 : 8, duration: .7, yoyo: true, repeat: 2, ease: 'sine.inOut'}, at('s4', f) + .4); });
+tl.to(q('.ch-head'), {rotation: -9, duration: .3}, at('s4', .36)); tl.to(q('.ch-head'), {rotation: 0, duration: .3}, at('s4', .56));
+tl.to('#mask', {opacity: 0, y: -40, duration: .25}, at('s4', .58)); tl.fromTo('#shades', {opacity: 0, y: -90}, {opacity: 1, y: 0, duration: .4, ease: E}, at('s4', .62)); sfx('shutter', at('s4', .68));
+tl.to(q('.ch-armR'), {rotation: -150, duration: .35, ease: E}, at('s4', .66)); tl.to(q('.ch-foreR'), {rotation: 25, duration: .18, yoyo: true, repeat: 5, ease: 'sine.inOut'}, at('s4', .72)); tl.to([q('.ch-armR'), q('.ch-foreR')], {rotation: 0, duration: .3}, s5 - .3);
+stamp('#tD', at('s4', .72), -5); stick(3, at('s4', .88));
+
+// s5 · January: the flower elephant, then the window turns to sky and he flies a kite
+out(['.q', '#tD'], s5 - .3); out('#g3', s5 - .2); travel(s5 - .28, 4860, 960, 1, .85); ride(s5 - .2, 4345, 1.1);
+tl.fromTo('#iE', {scale: 1.14, x: 20}, {scale: 1.0, x: 0, duration: 3.4, ease: 'none'}, s5 - .3); cred('#cE', s5 + .5, at('s5', .48));
+sign('#g4', s5 + .34); stick(4, at('s5', .36));
+const u = at('s5', .5);
+reveal('#wE2', u - .1, 'u', .6); tl.fromTo('#iE2', {scale: 1.0}, {scale: 1.12, duration: 3.2, ease: 'none'}, u - .1); show('#cE2', u + .4, .3); out('#cE2', s6 - .35);
+tl.to('#g4', {rotationX: -90, opacity: 0, duration: .25, ease: I}, u); tl.fromTo('#g5', {opacity: 0, y: 0, rotationX: 80}, {opacity: 1, rotationX: 0, duration: .4, ease: E}, u + .22); sfx('page', u + .1);
+tl.to(q('.ch-armR'), {rotation: -75, duration: .4, ease: E}, u + .2);
+draw('#str', u + .4, .6); tl.fromTo('#kA', {opacity: 0, x: -380, y: 320, scale: .4, transformOrigin: '50% 50%'}, {opacity: 1, x: 0, y: 0, scale: 1, duration: .7, ease: E}, u + .35); sfx('whoosh', u + .5);
+tl.to('#kA', {rotation: 10, x: 16, y: -14, duration: .6, yoyo: true, repeat: 1, ease: 'sine.inOut'}, u + 1.1);
+tl.fromTo('#kB', {opacity: 0, x: 120, y: 120}, {opacity: 1, x: 0, y: 0, duration: .5, ease: E}, u + .9); stick(5, at('s5', .86));
+
+// s6 · 18 January: the plane window; the rest, at last; then the whole plan on one boarding pass
+out(['#str', '#kA', '#kB', '#g5'], s6 - .3); travel(s6 - .28, 5940, 960, 1, .8); ride(s6 - .2, 5425, 1.0); leak(s6 - .3, .4, 1.0);
+tl.set('#fP', {opacity: 1}, s6 - .3); tl.fromTo('#fP', {clipPath: 'ellipse(16% 18% at 50% 60%)'}, {clipPath: 'ellipse(90% 90% at 50% 55%)', duration: 1.0, ease: 'power2.inOut'}, s6 - .25); show('#fS', s6 + .1, .5);
+tl.fromTo('#iF', {scale: 1.16}, {scale: 1.02, duration: 6, ease: 'none'}, s6 - .3); cred('#cF', s6 + .6, at('s6', .6));
+words('#hF', s6 + .45, .1); words('#hF2', at('s6', .34), .12); sfx('chime', at('s6', .36));
+tl.to(q('.ch-armR'), {rotation: 0, duration: .3}, s6);
+tl.to('#shades', {opacity: 0, duration: .2}, at('s6', .24)); tl.fromTo('#mask', {opacity: 0, y: 20}, {opacity: 1, y: 70, duration: .35, ease: E, immediateRender: false}, at('s6', .27));
+tl.to(q('.ch-head'), {rotation: 16, duration: .8, ease: 'sine.inOut'}, at('s6', .34));
+['#z1', '#z2', '#z3'].forEach((z, i) => tl.fromTo(z, {opacity: 0, y: 40, x: -20}, {opacity: .95, y: 0, x: 0, duration: .5, ease: 'sine.out'}, at('s6', .38) + i * .22));
+out(['#hF', '#hF2', '.zz'], at('s6', .59)); tl.to('#duo', {opacity: 0, duration: .3}, at('s6', .6)); tl.to('#fS', {backgroundColor: 'rgba(14,13,18,.45)', duration: .4}, at('s6', .6));
+tl.fromTo('#bp', {opacity: 0, y: 260, rotation: 5}, {opacity: 1, y: 0, rotation: -1, duration: .5, ease: E}, at('s6', .61)); sfx('paper', at('s6', .61));
+tl.fromTo('.bp .rw', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: .3, stagger: .09, ease: E}, at('s6', .625)); for (let i = 0; i < 5; i++) sfx('tick', at('s6', .625) + i * .09 + .05);
+tl.fromTo('.bp .ft em', {scale: 1}, {scale: 1.1, display: 'inline-block', duration: .25, yoyo: true, repeat: 1, ease: 'sine.inOut'}, at('s6', .86)); sfx('chime', at('s6', .86));
+tl.to('#bp', {opacity: 0, duration: .2}, END_AT - .2); out('.kick', END_AT - .2, .2);
+<!--/BUILD-->
