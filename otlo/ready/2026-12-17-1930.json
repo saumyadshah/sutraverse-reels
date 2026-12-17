@@ -5,7 +5,7 @@
  "title": "Kankaria: the pebble that named a lake (story version)",
  "series": "Ae Kem? (culture)",
  "plan": "otlo/plans/2026-12-14.md #8",
- "needs_approval": true,
+ "needs_approval": false,
  "why_held": "Built in chat 17 Dec on Saumya's ask; she sees it before it posts. No PUBLISH run may post it; only a chat session after her yes adds approved and schedules it in vidIQ.",
  "vidiq_upload": "7d9c790d-4639-4c4a-b86a-32f18f2bedf8",
  "tags": [
@@ -46,5 +46,12 @@
   "dir": "otlo/work/2026-12-17-1930-kankaria-575",
   "vidiq_upload": "e2ea0681-d923-4e6d-9577-7c108efb6b37",
   "why": "Saumya, 17 Dec 16:42 IST: the facts version was too straightforward; she asked for storytelling hooks."
+ },
+ "approved": "Saumya, 17 Dec 2026 18:01 IST: 'Schedule it'",
+ "vidiq_post": {
+  "postId": "074cdf7f-7fe2-4289-ae1d-7c0bded37859",
+  "publicationId": "4758abe1-5f55-4d55-9751-75a3840c5b60",
+  "status": "scheduled",
+  "scheduledFor": "2026-12-17T19:30:00+05:30"
  }
 }
