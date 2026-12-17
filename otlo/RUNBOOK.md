@@ -29,6 +29,8 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
 - Voice: warm, natural Gujarati (numbers and years spoken in Gujarati words), no horror or robotic delivery.
 - QA on the exported reel.mp4: story, hook timing, transitions, voice and pronunciation, audio balance, typography,
   subtitles, cropped text, logos, safe framing, cover, encode.
+- **Visual standard = the posted Kankaria story Reel (Saumya, 17 Dec 23:35): real photos, proof page, 3D scenes, many visual changes.**
+  The v9 flat map / time ribbon / cartoon-cast tests were rejected; see STUDIO.md top. Nothing may look simpler than Kankaria.
 - APPROVED by Saumya 17 Dec 23:03 ("Approved" on the studio upgrade doc): story spine template
   `toolkit/templates/story.md` (fill it first, keep it in the work dir), the six story forms, the kits in STUDIO §v8
   (map + timeline, characters), the pronunciation pass (`vo/lexicon.py`, automatic in make_vo; add names to

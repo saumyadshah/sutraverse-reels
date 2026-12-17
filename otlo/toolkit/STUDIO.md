@@ -1,5 +1,11 @@
-# OTLO STUDIO v9 (17 Dec 2026, Saumya approved the studio upgrade: "storytelling first"). Adds to v8; nothing there changes.
-Test videos (NOT Reels to post): `otlo/work/_samples/v9-map-timeline/` and `otlo/work/_samples/v9-characters/`.
+# REFERENCE STANDARD (Saumya, 17 Dec 23:35): `otlo/work/2026-12-17-1930-kankaria-story/` (posted https://www.instagram.com/reel/DhDXNLryrcT/).
+**Match it: a story told through real photos, a proof page, 3D scenes (Three.js, v8.1) and many visual changes.** Saumya called the v9 kit
+test videos "very bad": the flat 2D map, the time ribbon and the cartoon cast (otlo-char rigs) must NOT carry a Reel. Use them at most
+as a 2-second accent inside a Kankaria-level Reel, or not at all; for place, use `map3d` (v8.1); for time, use real photos + 3D.
+Keep from v9: the story spine (story.md) and the Gujarati pronunciation pass. Never ship anything that looks simpler than Kankaria.
+
+# OTLO STUDIO v9 (17 Dec 2026). Adds to v8; nothing there changes. Kit tests REJECTED by Saumya (see above):
+`otlo/work/_samples/v9-map-timeline/` and `otlo/work/_samples/v9-characters/` are examples of what NOT to ship.
 ### v9.0 Story first
 - Fill `toolkit/templates/story.md` in the work dir BEFORE script.json: form, hook question, two hooks (different mechanisms), 3–5 beats,
   payoff, CTA, retell test. Pick ONE of six forms: documentary-proof · map-journey · timeline · character-scene · data-story · cinematic.
