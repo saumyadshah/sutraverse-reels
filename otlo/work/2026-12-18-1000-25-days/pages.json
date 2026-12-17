@@ -1,0 +1,31 @@
+{
+ "pages": [
+  {
+   "name": "asf",
+   "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-shopping-festival-2026-27-to-kick-off-on-december-25-with-six-themed-districts-73644700847",
+   "phrases": [
+    "December 25",
+    "January 17"
+   ],
+   "offset": 260
+  },
+  {
+   "name": "flower",
+   "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-flower-show-tickets-hiked-by-rs-20-atal-bridge-entry-now-compulsory-with-ticket-99061425471",
+   "phrases": [
+    "January 1 to 18",
+    "Atal Bridge"
+   ],
+   "offset": 360
+  },
+  {
+   "name": "sattvik",
+   "url": "https://www.sristi.org/sattvik",
+   "phrases": [
+    "December 2026",
+    "Sola"
+   ],
+   "offset": 300
+  }
+ ]
+}
