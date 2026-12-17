@@ -1,157 +1,157 @@
 {
- "voice": "Sadaltager",
- "single_take": true,
- "persona": false,
- "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
- "studio": true,
- "subs": "bilingual",
- "models": [
-  "gemini-3.1-flash-tts-preview",
-  "gemini-2.5-flash-preview-tts"
- ],
- "speed": 1.0,
- "music": {
-  "track": "otlo-culture"
- },
- "max_duration": 40,
- "lines": [
-  {
-   "id": "s1",
-   "gu": "એક નાનકડા કાંકરાએ અમદાવાદના સૌથી જાણીતા તળાવને નામ આપ્યું, એવું કહેવાય છે.",
-   "en": [
-    "One tiny pebble gave Ahmedabad's",
-    "best-known lake its name, they say."
-   ]
+  "voice": "Sadaltager",
+  "single_take": true,
+  "persona": false,
+  "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+  "studio": true,
+  "subs": "bilingual",
+  "models": [
+    "gemini-3.1-flash-tts-preview",
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "speed": 1.0,
+  "music": {
+    "track": "otlo-culture"
   },
-  {
-   "id": "s2",
-   "gu": "પંદરમી સદી. સુલતાન કુતુબુદ્દીનને મોટું તળાવ જોઈતું હતું, ને જગ્યા પસંદ કરવા એમણે સંત શાહ આલમને કહ્યું.",
-   "en": [
-    "The 1400s. Sultan Qutb-ud-Din wanted a great lake,",
-    "and asked the saint Shah Alam to choose the spot."
-   ]
-  },
-  {
-   "id": "s3",
-   "gu": "ખોદકામમાંથી પસાર થતાં સંતના પગે એક કાંકરો વાગ્યો, ને તળાવનું નામ પડ્યું, કાંકરિયા.",
-   "en": [
-    "Walking through the dig, the saint",
-    "cut his foot on a pebble,",
-    "and the lake got its name: Kankaria."
-   ]
-  },
-  {
-   "id": "s4",
-   "gu": "પણ ચૌદસો એકાવનના શિલાલેખમાં નામ કંઈક બીજું જ છે, હૌઝ-એ-કુતુબ, એટલે કુતુબનું તળાવ.",
-   "en": [
-    "But the 1451 inscription",
-    "gives another name: Hauz-e-Qutb,",
-    "the Pond of Qutb."
-   ]
-  },
-  {
-   "id": "s5",
-   "gu": "ને એ તળાવ ગોળ પણ નથી. ગણી જુઓ, ચોત્રીસ બાજુ! આ વર્ષે એ પાંચસો પંચોતેર વર્ષનું થયું.",
-   "en": [
-    "And it isn't even round.",
-    "Count them: thirty-four sides!",
-    "This year, it turned 575."
-   ]
-  },
-  {
-   "id": "s6",
-   "gu": "કાંકરિયા જનાર મિત્રને, આ વાર્તા મોકલો.",
-   "en": [
-    "Send this story to the friend",
-    "heading to Kankaria."
-   ],
-   "tail": 2.6
-  }
- ],
- "images": [
-  {
-   "id": "k1",
-   "source": "commons",
-   "query": "Kankaria Lake",
-   "min_width": 800
-  },
-  {
-   "id": "k2",
-   "source": "commons",
-   "query": "Kankaria Lake Ahmedabad",
-   "min_width": 800
-  },
-  {
-   "id": "k3",
-   "source": "commons",
-   "query": "Kankaria Lake aerial",
-   "min_width": 800
-  },
-  {
-   "id": "k4",
-   "source": "commons",
-   "query": "Kankaria lake night",
-   "min_width": 800
-  },
-  {
-   "id": "k5",
-   "source": "commons",
-   "query": "Kankaria Lakefront",
-   "min_width": 800
-  },
-  {
-   "id": "k6",
-   "source": "commons",
-   "query": "Nagina Wadi",
-   "min_width": 800
-  },
-  {
-   "id": "k7",
-   "source": "commons",
-   "query": "Nagina Wadi Kankaria",
-   "min_width": 800
-  },
-  {
-   "id": "k8",
-   "source": "commons",
-   "query": "Kankaria Lake 19th century",
-   "min_width": 800
-  },
-  {
-   "id": "k9",
-   "source": "commons",
-   "query": "Kankaria tank Ahmedabad old photograph",
-   "min_width": 800
-  },
-  {
-   "id": "k10",
-   "source": "commons",
-   "query": "Hauz-i-Qutb Ahmedabad",
-   "min_width": 800
-  },
-  {
-   "id": "k11",
-   "source": "commons",
-   "query": "Kankaria Ahmedabad sunset",
-   "min_width": 800
-  },
-  {
-   "id": "k12",
-   "source": "commons",
-   "query": "Kankaria toy train",
-   "min_width": 800
-  },
-  {
-   "id": "k13",
-   "source": "commons",
-   "query": "Kankaria lake fountain",
-   "min_width": 800
-  },
-  {
-   "id": "k14",
-   "source": "commons",
-   "query": "Kankaria Ahmedabad steps",
-   "min_width": 800
-  }
- ]
+  "max_duration": 40,
+  "lines": [
+    {
+      "id": "s1",
+      "gu": "એક નાનકડા કાંકરાએ અમદાવાદના સૌથી જાણીતા તળાવને નામ આપ્યું, એવું કહેવાય છે.",
+      "en": [
+        "One tiny pebble gave Ahmedabad's",
+        "best-known lake its name, they say."
+      ]
+    },
+    {
+      "id": "s2",
+      "gu": "સદીઓ પહેલાંની વાત. સુલતાન કુતુબુદ્દીનને મોટું તળાવ જોઈતું હતું, ને જગ્યા પસંદ કરવા એમણે સંત શાહ આલમને કહ્યું.",
+      "en": [
+        "Centuries ago, Sultan Qutb-ud-Din wanted a great lake,",
+        "and asked the saint Shah Alam to choose the spot."
+      ]
+    },
+    {
+      "id": "s3",
+      "gu": "ખોદકામમાંથી પસાર થતાં સંતના પગે એક કાંકરો વાગ્યો, ને તળાવનું નામ પડ્યું, કાંકરિયા.",
+      "en": [
+        "Walking through the dig, the saint",
+        "cut his foot on a pebble,",
+        "and the lake got its name: Kankaria."
+      ]
+    },
+    {
+      "id": "s4",
+      "gu": "પણ તળાવના જૂના શિલાલેખમાં નામ કંઈક બીજું જ છે, હૌઝ-એ-કુતુબ, એટલે કુતુબનું તળાવ.",
+      "en": [
+        "But the lake's old inscription",
+        "gives another name: Hauz-e-Qutb,",
+        "the Pond of Qutb."
+      ]
+    },
+    {
+      "id": "s5",
+      "gu": "ને એ તળાવ ગોળ પણ નથી. ગણી જુઓ, ચોત્રીસ બાજુ! આ વર્ષે એ પાંચસો પંચોતેર વર્ષનું થયું.",
+      "en": [
+        "And it isn't even round.",
+        "Count them: thirty-four sides!",
+        "This year, it turned 575."
+      ]
+    },
+    {
+      "id": "s6",
+      "gu": "કાંકરિયા જનાર મિત્રને, આ વાર્તા મોકલો.",
+      "en": [
+        "Send this story to the friend",
+        "heading to Kankaria."
+      ],
+      "tail": 2.6
+    }
+  ],
+  "images": [
+    {
+      "id": "k1",
+      "source": "commons",
+      "query": "Kankaria Lake",
+      "min_width": 800
+    },
+    {
+      "id": "k2",
+      "source": "commons",
+      "query": "Kankaria Lake Ahmedabad",
+      "min_width": 800
+    },
+    {
+      "id": "k3",
+      "source": "commons",
+      "query": "Kankaria Lake aerial",
+      "min_width": 800
+    },
+    {
+      "id": "k4",
+      "source": "commons",
+      "query": "Kankaria lake night",
+      "min_width": 800
+    },
+    {
+      "id": "k5",
+      "source": "commons",
+      "query": "Kankaria Lakefront",
+      "min_width": 800
+    },
+    {
+      "id": "k6",
+      "source": "commons",
+      "query": "Nagina Wadi",
+      "min_width": 800
+    },
+    {
+      "id": "k7",
+      "source": "commons",
+      "query": "Nagina Wadi Kankaria",
+      "min_width": 800
+    },
+    {
+      "id": "k8",
+      "source": "commons",
+      "query": "Kankaria Lake 19th century",
+      "min_width": 800
+    },
+    {
+      "id": "k9",
+      "source": "commons",
+      "query": "Kankaria tank Ahmedabad old photograph",
+      "min_width": 800
+    },
+    {
+      "id": "k10",
+      "source": "commons",
+      "query": "Hauz-i-Qutb Ahmedabad",
+      "min_width": 800
+    },
+    {
+      "id": "k11",
+      "source": "commons",
+      "query": "Kankaria Ahmedabad sunset",
+      "min_width": 800
+    },
+    {
+      "id": "k12",
+      "source": "commons",
+      "query": "Kankaria toy train",
+      "min_width": 800
+    },
+    {
+      "id": "k13",
+      "source": "commons",
+      "query": "Kankaria lake fountain",
+      "min_width": 800
+    },
+    {
+      "id": "k14",
+      "source": "commons",
+      "query": "Kankaria Ahmedabad steps",
+      "min_width": 800
+    }
+  ]
 }
