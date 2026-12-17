@@ -4,7 +4,8 @@
 // module builds one transparent canvas inside each host. No text is ever drawn in 3D (titles stay HTML in the approved fonts).
 // Presets (camera moves are part of the shot's meaning, never random):
 //   card3d  {img, tilt=16}                 a real photo/poster card rises from a tilt and settles facing us; a light sweeps across it
-//   diorama {layers:[{img,z,x,y,w}], push} stacked photo planes, one slow dolly push into the place (parallax)
+//   diorama {layers:[{img,z,x,y,w}], push} stacked photo planes, one slow dolly push into the place (parallax).
+//           Keep every layer inside x 60-1020 / y 220-1150 at the END of the push (w about 320-400); snapshot to check.
 //   map3d   {to:[lon,lat], tint}           extruded Gujarat with district lines; the camera dives from the whole state to a pin
 //   stack3d {n, kind:'coin'|'block'|'cup', color, cols}  n objects drop into a stack, the camera rises with it (scale, quantity)
 //   petals  {n=140, seed}                  marigold petals fall across the frame (payoffs and celebrations only)
