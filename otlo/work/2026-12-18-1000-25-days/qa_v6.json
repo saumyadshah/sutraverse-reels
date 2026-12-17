@@ -96,11 +96,9 @@
   "container_overflow",
   "escaped_container",
   "panel_out_of_canvas",
-  "escaped_container",
-  "escaped_container",
   "container_overflow",
   "panel_out_of_canvas",
-  "rotation_pivot_drift",
+  "outside_safe_zone",
   "outside_safe_zone",
   "outside_safe_zone",
   "outside_safe_zone",
@@ -142,7 +140,7 @@
   12.3,
   12.8
  ],
- "sfx_to_voice_peak": 0.62,
+ "sfx_to_voice_peak": 0.49,
  "music_credit": "",
  "flash_frames_repaired": []
 }
