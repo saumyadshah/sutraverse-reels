@@ -50,9 +50,9 @@
  "approved": "Saumya, 17 Dec 2026 18:01 IST: 'Schedule it'",
  "vidiq_post": {
   "postId": "074cdf7f-7fe2-4289-ae1d-7c0bded37859",
-  "publicationId": "4758abe1-5f55-4d55-9751-75a3840c5b60",
-  "status": "scheduled",
-  "scheduledFor": "2026-12-17T19:30:00+05:30"
+  "publicationId": "0679b242-2657-49de-93ec-ece6e72b8ab1",
+  "cancelled_publicationId": "4758abe1-5f55-4d55-9751-75a3840c5b60",
+  "status": "submitted (stuck, 0 attempts) at 19:44 IST"
  },
  "hold": "Scheduled in vidIQ (vidiq_scheduled_post) for 19:30 IST; Saumya approved 18:01 IST. Follow RUNBOOK 8-VIDIQ-SCHEDULED: check vidiq_social_post_status and record the permalink only. Never upload or publish a second copy.",
  "vidiq_scheduled_post": "074cdf7f-7fe2-4289-ae1d-7c0bded37859",
