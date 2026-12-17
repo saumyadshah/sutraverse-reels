@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "કેનેડાથી ભાઈ આવે છે આરામ કરવા, પણ અમદાવાદ એને આરામ કરવા દેશે?",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers a natural, conversational, and warm tone perfectly suited for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.74,
+   "speech_rate_cps": 83.3,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 147.0,
+   "pitch_variety_semitones": 4.84
+  },
+  "cer": 0.857
+ },
+ "s2": {
+  "ai": {
+   "transcript": "૨૫ ડિસેમ્બરે ઉતરે ને એ જ દિવસે શોપિંગ ફેસ્ટિવલ શરૂ. છ થીમ વાળી સ્ટ્રીટ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "A bright, clear, and engaging conversational delivery that fits the explainer brief very well.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 6.26,
+   "speech_rate_cps": 71.2,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 188.0,
+   "pitch_variety_semitones": 4.31
+  },
+  "cer": 0.842
+ },
+ "s3": {
+  "ai": {
+   "transcript": "ભૂખ લાગી? તો સોલામાં સાત્વિક ભુલાયેલા અનાજની વાનગીઓ.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a warm, conversational, and professional tone that perfectly fits the requirements for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.9,
+   "speech_rate_cps": 91.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.44,
+   "pitch_median_hz": 117.0,
+   "pitch_variety_semitones": 6.33
+  },
+  "cer": 0.872
+ },
+ "s4": {
+  "ai": {
+   "transcript": "ઓગણત્રીસ સુધી. કાંકરિયા કાર્નિવલની તારીખ હજી આવી નથી, પણ ભાઈ તો તૈયાર થઈને બેઠો છે.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and conversational, perfectly fitting the requirements for a friendly explainer video.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.84,
+   "speech_rate_cps": 72.3,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 176.0,
+   "pitch_variety_semitones": 5.11
+  },
+  "cer": 0.803
+ },
+ "s5": {
+  "ai": {
+   "transcript": "પહેલી જાન્યુઆરી હતી ફ્લાવર શો ને ૧૪ મીએ ઉત્તરાયણ આખો દિવસ ધાબે",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 9,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and conversational, perfectly fitting the requirements for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.14,
+   "speech_rate_cps": 87.4,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 134.0,
+   "pitch_variety_semitones": 7.32
+  },
+  "cer": 0.863
+ },
+ "s6": {
+  "ai": {
+   "transcript": "18 જાન્યુઆરીએ પાછી ફ્લાઇટ એટલે આરામ હવે પ્લેનમાં. આ પ્લાન પરદેશવાળા ભાઈને મોકલો.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the requirements for a conversational explainer.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.48,
+   "speech_rate_cps": 70.0,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 151.0,
+   "pitch_variety_semitones": 7.11
+  },
+  "cer": 0.809
+ }
+}
