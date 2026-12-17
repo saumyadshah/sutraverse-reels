@@ -53,5 +53,6 @@
   "publicationId": "4758abe1-5f55-4d55-9751-75a3840c5b60",
   "status": "scheduled",
   "scheduledFor": "2026-12-17T19:30:00+05:30"
- }
+ },
+ "hold": "Already scheduled in vidIQ for 19:30 IST (post 074cdf7f, Saumya approved 18:01 IST). PUBLISH/CATCH-UP runs must not upload or publish a second copy; record the permalink only."
 }
