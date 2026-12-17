@@ -1,0 +1,146 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 39.72,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.68,
+   "gu": "એક નાનકડા કાંકરાએ અમદાવાદના સૌથી જાણીતા તળાવને નામ આપ્યું, એવું કહેવાય છે.",
+   "en": [
+    "One tiny pebble gave Ahmedabad's",
+    "best-known lake its name, they say."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.68,
+   "e": 14.54,
+   "gu": "સદીઓ પહેલાંની વાત. સુલતાન કુતુબુદ્દીનને મોટું તળાવ જોઈતું હતું, ને જગ્યા પસંદ કરવા એમણે સંત શાહ આલમને કહ્યું.",
+   "en": [
+    "Centuries ago, Sultan Qutb-ud-Din wanted a great lake,",
+    "and asked the saint Shah Alam to choose the spot."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 14.54,
+   "e": 21.06,
+   "gu": "ખોદકામમાંથી પસાર થતાં સંતના પગે એક કાંકરો વાગ્યો, ને તળાવનું નામ પડ્યું, કાંકરિયા.",
+   "en": [
+    "Walking through the dig, the saint",
+    "cut his foot on a pebble,",
+    "and the lake got its name: Kankaria."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 21.06,
+   "e": 26.8,
+   "gu": "પણ તળાવના જૂના શિલાલેખમાં નામ કંઈક બીજું જ છે, હૌઝ-એ-કુતુબ, એટલે કુતુબનું તળાવ.",
+   "en": [
+    "But the lake's old inscription",
+    "gives another name: Hauz-e-Qutb,",
+    "the Pond of Qutb."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 26.8,
+   "e": 34.34,
+   "gu": "ને એ તળાવ ગોળ પણ નથી. ગણી જુઓ, ચોત્રીસ બાજુ! આ વર્ષે એ પાંચસો પંચોતેર વર્ષનું થયું.",
+   "en": [
+    "And it isn't even round.",
+    "Count them: thirty-four sides!",
+    "This year, it turned 575."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 34.34,
+   "e": 37.12,
+   "gu": "કાંકરિયા જનાર મિત્રને, આ વાર્તા મોકલો.",
+   "en": [
+    "Send this story to the friend",
+    "heading to Kankaria."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  13.0,
+  12.3,
+  12.6,
+  13.8,
+  11.0,
+  13.7
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

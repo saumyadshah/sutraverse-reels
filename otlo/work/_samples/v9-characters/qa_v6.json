@@ -1,0 +1,221 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 46.67,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.837,
+   "gu": "દુનિયા કી હર બોલી જીતી હૈ… આજ રિશ્તા પક્કા કરને આયા હૂં.",
+   "en": [
+    "I've won every auction in the world…",
+    "today I'm here to fix my rishta."
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s2",
+   "s": 6.087,
+   "e": 8.301,
+   "gu": "આવો આવો… શું કરો છો?",
+   "en": [
+    "Come, come… what do you do?"
+   ],
+   "who": "masi"
+  },
+  {
+   "id": "s3",
+   "s": 8.401,
+   "e": 9.807,
+   "gu": "બિઝનેસ.",
+   "en": [
+    "Business."
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s4",
+   "s": 9.907,
+   "e": 12.152,
+   "gu": "કયો બિઝનેસ? શેર બજાર?",
+   "en": [
+    "Which business? Share market?"
+   ],
+   "who": "masi"
+  },
+  {
+   "id": "s5",
+   "s": 12.252,
+   "e": 14.389,
+   "gu": "પૂરા બાઝાર હી મેરા હૈ.",
+   "en": [
+    "The whole market is mine."
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s6",
+   "s": 14.689,
+   "e": 17.201,
+   "gu": "સારું… પણ પી.એફ. કપાય છે?",
+   "en": [
+    "Fine… but does your PF get deducted?"
+   ],
+   "who": "masi"
+  },
+  {
+   "id": "s7",
+   "s": 17.552,
+   "e": 18.547,
+   "gu": "પી.એફ.?",
+   "en": [
+    "…PF?"
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s8",
+   "s": 18.697,
+   "e": 19.8,
+   "gu": "કુંડળી લાવ્યા?",
+   "en": [
+    "Did you bring your kundli?"
+   ],
+   "who": "fua"
+  },
+  {
+   "id": "s9",
+   "s": 19.9,
+   "e": 21.611,
+   "gu": "મુનીમ! કુંડલી ભેજો, અભી!",
+   "en": [
+    "Munim! Send the kundli, now!"
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s10",
+   "s": 22.011,
+   "e": 26.277,
+   "gu": "જૈન છો ને? કાંદા-લસણ તો નથી ખાતા ને?",
+   "en": [
+    "You're Jain, right?",
+    "You don't eat onion and garlic, do you?"
+   ],
+   "who": "masi"
+  },
+  {
+   "id": "s11",
+   "s": 27.377,
+   "e": 30.16,
+   "gu": "મૈં… શેર હૂં.",
+   "en": [
+    "I… am a lion."
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s12",
+   "s": 30.31,
+   "e": 30.995,
+   "gu": "હાય હાય!",
+   "en": [
+    "Haay haay!"
+   ],
+   "who": "masi"
+  },
+  {
+   "id": "s13",
+   "s": 31.595,
+   "e": 33.86,
+   "gu": "કેનેડાવાળો છોકરો આવ્યો!",
+   "en": [
+    "The Canada boy is here!"
+   ],
+   "who": "fua"
+  },
+  {
+   "id": "s14",
+   "s": 35.86,
+   "e": 38.856,
+   "gu": "મુનીમ… કેનેડા કા વીઝા કિતને કા હૈ?",
+   "en": [
+    "Munim… how much is a Canada visa?"
+   ],
+   "who": "sheru"
+  },
+  {
+   "id": "s15",
+   "s": 39.456,
+   "e": 44.071,
+   "gu": "દુનિયા જીતી… પણ ગુજરાતી માસીનો ઇન્ટરવ્યૂ નહીં!",
+   "en": [
+    "Won the world… but not a Gujarati masi's interview!"
+   ],
+   "who": "host"
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "panel_out_of_canvas",
+  "rotation_pivot_drift",
+  "rotation_pivot_drift",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  9.6,
+  9.0,
+  5.0,
+  9.4,
+  10.3,
+  10.0,
+  7.0,
+  12.7,
+  14.0,
+  8.4,
+  4.7,
+  11.7,
+  10.2,
+  11.3,
+  10.0
+ ],
+ "sfx_to_voice_peak": 0.67,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

@@ -1,0 +1,57 @@
+<!-- OTLO STUDIO v9 KIT TEST (17 Dec 2026, not a Reel to post): map journey (otlo-map.js) + time ribbon (otlo-time.js) on the Kankaria
+ story voice. Story form: map-journey + timeline. A hook photo → B Gujarat map dives to Ahmedabad, then Kankaria → C the lake photo
+ → D the ribbon runs 1411 → 1451 → 2026 under the twist and the payoff → E share. -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.hl{position:absolute;left:0;right:0;text-align:center;font:800 104px/1.08 'Anek Gujarati';color:var(--ivory);opacity:0}
+.hl em{font-style:normal;color:var(--haldi)}
+.hl .ln{display:block}
+.ph{position:absolute;overflow:hidden;border-radius:18px;opacity:0;box-shadow:0 0 0 2px rgba(244,234,215,.2),0 30px 60px rgba(0,0,0,.6)}
+.ph img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.cr{position:absolute;right:16px;bottom:12px;font:600 18px 'Fira Sans';color:#D9D1C1;background:rgba(14,13,18,.6);padding:4px 12px;border-radius:14px}
+.ttl{position:absolute;left:0;right:0;top:290px;text-align:center;font:800 64px/1.1 'Anek Gujarati';color:var(--ivory);opacity:0}
+.ttl small{display:block;font:600 26px 'Fira Sans';letter-spacing:6px;color:var(--mute);margin-top:8px}
+.big{position:absolute;left:0;right:0;top:470px;text-align:center;font:800 150px/1 'Anek Gujarati';color:var(--haldi);opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <div class="ph" id="pA" style="left:90px;top:300px;width:900px;height:640px"><img src="img/k3.jpg"><div class="cr">Vickey Chauhan · CC BY-SA 4.0</div></div>
+ <div class="hl" id="hA" style="top:1000px"><span class="ln">એક <em>કાંકરો</em>,</span><span class="ln">એક તળાવનું નામ</span></div>
+
+ <div class="st-map" id="mp" data-at="5.6" style="left:40px;top:330px;width:1000px;height:1040px">
+  <i class="zoom" data-ll="23.02,72.57" data-k="3.4" data-at="7.4" data-dur="1.8"></i>
+  <i class="pin" data-ll="23.02,72.57" data-at="9.0" data-out="11.7" data-label="અમદાવાદ" data-sub="Ahmedabad" data-side="r"></i>
+  <i class="zoom" data-ll="23.006,72.601" data-k="7" data-at="11.6" data-dur="1.6"></i>
+  <i class="pin" data-ll="23.006,72.601" data-at="13.0" data-label="કાંકરિયા" data-sub="Kankaria" data-side="l"></i>
+ </div>
+
+ <div class="ph" id="pC" style="left:90px;top:300px;width:900px;height:1060px"><img src="img/k7.jpg"><div class="cr">Bagichanomali · CC BY-SA 3.0</div></div>
+ <div class="hl" id="hC" style="top:1000px"><span class="ln">કાંકરિયા</span></div>
+
+ <div class="ttl" id="tD">ઇતિહાસની લાઈન<small>AHMEDABAD · KANKARIA</small></div>
+ <div class="st-time" id="tm" data-from="1280" data-to="2150" data-span="230" data-at="21.2" style="left:0;top:470px;width:1080px;height:900px">
+  <i class="ev" data-y="1411" data-at="21.9" data-label="અમદાવાદ વસ્યું" data-sub="Ahmedabad founded"></i>
+  <i class="ev" data-y="1451" data-at="24.2" data-label="હૌઝ-એ-કુતુબ" data-sub="The Pond of Qutb" data-img="img/k1.jpg"></i>
+  <i class="ev" data-y="2026" data-at="32.3" data-label="૫૭૫ વર્ષ" data-sub="575 years"></i>
+ </div>
+
+ <div class="hl" id="hE" style="top:780px"><span class="ln">મિત્રને</span><span class="ln"><em>મોકલો</em></span></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">એ કેમ?</span>Kit test · v9</div>
+<!--/HUD-->
+<!--BUILD-->
+kicker(.3);
+reveal('#pA', .1, 'u', .8); tl.fromTo('#pA img', {scale: 1.12}, {scale: 1, duration: 5.4, ease: 'none'}, .1);
+words('#hA', 1.2); leave(['#pA', '#hA'], 5.3);
+// B: the map (module draws the state, dives to Ahmedabad, then to the lake)
+tl.to('#mp', {opacity: 0, duration: .4}, 14.2);
+// C: the lake
+reveal('#pC', 14.4, 'l', .7); tl.fromTo('#pC img', {scale: 1.0}, {scale: 1.1, duration: 6.4, ease: 'none'}, 14.4);
+words('#hC', 19.0); leave(['#pC', '#hC'], 20.6);
+// D: the ribbon
+enter('#tD', 21.0, {y: 30}); tl.to(['#tm', '#tD'], {opacity: 0, duration: .4}, 34.0);
+// E: share
+words('#hE', 34.5); sfx('chime', 34.6); leave('#hE', 36.9);
+<!--/BUILD-->
