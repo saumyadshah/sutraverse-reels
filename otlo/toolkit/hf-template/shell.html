@@ -72,6 +72,41 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
 .foot{position:absolute;overflow:hidden;border-radius:18px;opacity:0;box-shadow:0 0 0 2px rgba(244,234,215,.18),0 28px 60px rgba(0,0,0,.55)}
 .foot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .foot .src{position:absolute;right:14px;bottom:12px;font:600 18px 'Fira Sans';letter-spacing:1px;color:#D9D1C1;background:rgba(14,13,18,.6);padding:4px 12px;border-radius:14px}
+/* v9 (17 Dec 2026): map journey (otlo-map.js), time ribbon (otlo-time.js), characters (otlo-char.js: .st-char rigs, .st-pup image puppets) */
+.st-char,.st-pup{position:absolute;z-index:6}
+.st-pup img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.st-map{position:absolute;z-index:5}
+.st-map>.zoom,.st-map>.pin,.st-map>.route,.st-time>.ev{display:none}
+.mp-svg{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.mp-nb{fill:none;stroke:rgba(244,234,215,.18);stroke-width:1.2}
+.mp-fill{fill:rgba(232,163,23,.10)}
+.mp-dist{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1}
+.mp-line{fill:none;stroke:var(--accent,#E8A317);stroke-width:4;stroke-linejoin:round}
+.mp-route{fill:none;stroke:#F4EAD7;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mp-layer{position:absolute;inset:0;pointer-events:none}
+.mp-pin{position:absolute;width:0;height:0}
+.mp-pin b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 8px rgba(199,54,43,.25),0 6px 18px rgba(0,0,0,.5)}
+.mp-pin span{position:absolute;top:-30px;white-space:nowrap;font:800 46px/1.1 'Anek Gujarati';color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.8)}
+.mp-pin.r span{left:30px}.mp-pin.l span{right:30px;text-align:right}
+.mp-pin small{display:block;font:600 22px 'Fira Sans';letter-spacing:4px;color:#D9CFBD;text-transform:uppercase}
+.st-time{position:absolute;overflow:hidden;opacity:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.tm-axis{position:absolute;height:4px;margin-top:-2px;background:linear-gradient(90deg,rgba(244,234,215,.25),rgba(244,234,215,.6),rgba(244,234,215,.25));transform-origin:left center}
+.tm-tick{position:absolute;width:2px;height:22px;margin-left:-1px;background:rgba(244,234,215,.35)}
+.tm-tick.big{height:44px;background:rgba(244,234,215,.6)}
+.tm-yr{position:absolute;transform:translateX(-50%);font:600 24px 'Fira Sans';letter-spacing:2px;color:var(--mute)}
+.tm-ev{position:absolute;width:0;height:0}
+.tm-dot{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 7px rgba(199,54,43,.25)}
+.tm-stem{position:absolute;left:-1px;width:2px;height:70px;background:rgba(244,234,215,.55)}
+.tm-ev.up .tm-stem{top:-84px;transform-origin:50% 100%}.tm-ev.dn .tm-stem{top:14px;transform-origin:50% 0}
+.tm-card{position:absolute;left:-170px;width:340px;text-align:center}
+.tm-ev.up .tm-card{bottom:90px}.tm-ev.dn .tm-card{top:90px}
+.tm-card img{display:block;width:260px;height:170px;margin:0 auto 12px;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px rgba(244,234,215,.2),0 16px 34px rgba(0,0,0,.55)}
+.tm-card b{display:block;font:800 54px/1 'Anek Gujarati';color:var(--haldi)}
+.tm-card span{display:block;margin-top:6px;font:800 40px/1.15 'Anek Gujarati';color:var(--ivory)}
+.tm-card small{display:block;margin-top:4px;font:600 22px 'Fira Sans';letter-spacing:3px;text-transform:uppercase;color:#D9CFBD}
+.tm-head{position:absolute;width:0;height:0;z-index:3}
+.tm-head i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;background:var(--haldi);transform:rotate(45deg);box-shadow:0 0 30px rgba(232,163,23,.6)}
+.tm-now{position:absolute;left:0;right:0;top:0;text-align:center;font:800 96px/1 'Anek Gujarati';color:var(--ivory);text-shadow:0 4px 16px rgba(0,0,0,.7)}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="1080" data-height="1920">
  <div id="bg"></div>
@@ -81,7 +116,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
  <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
   <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
 </div>
-<script src="vendor/otlo-char.js"></script>
+<script src="vendor/otlo-char.js"></script><script src="vendor/otlo-map.js"></script><script src="vendor/otlo-time.js"></script>
 <script>
 const tl = gsap.timeline({paused: true});
 const L = {}; window.LINES.forEach(l => L[l.id] = l);
@@ -197,7 +232,7 @@ const scene3d = (sel, at, dur, o = {}) => {
   const s = {card3d: 'whoosh', map3d: 'whoosh', stack3d: 'coin', diorama: 'whoosh'}[o.type]; if (s && o.sfx !== false) sfx(s, at); };
 // ---- the film
 {{BUILD}}
-(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters (otlo-char.js)
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters, puppets, maps, time ribbons (otlo-char/map/time.js)
 // ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
 tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
 tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);

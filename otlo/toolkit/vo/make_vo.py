@@ -3,6 +3,13 @@ Needs GEMINI_API_KEY or GOOGLE_API_KEY. Never prints the key."""
 import pathlib, base64, io, json, os, sys, wave, time, pathlib, requests
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 cfg = json.load(open(sys.argv[1])); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+# 17 Dec 2026 (Saumya): every take is read in Gujarati words. lexicon.speak() turns digits/years/amounts and listed
+# names into Gujarati for the voice only (subtitles keep the script's text). Latin words left over are warned about.
+sys.path.insert(0, str(pathlib.Path(__file__).parent)); from lexicon import speak as _speak
+for _l in cfg["lines"]:
+    _l["gu"] = _speak(_l["gu"])
+    _latin = __import__("re").findall(r"[A-Za-z][A-Za-z'-]+", _l["gu"])
+    if _latin: print("LEXICON WARN", _l.get("id"), "Latin words still in the voice text:", _latin, "-> add to vo/lexicon.json", flush=True)
 key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
 if not key: sys.exit("NO_KEY: GEMINI_API_KEY / GOOGLE_API_KEY not set")
 log = []

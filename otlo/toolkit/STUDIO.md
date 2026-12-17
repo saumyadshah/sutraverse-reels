@@ -1,3 +1,30 @@
+# OTLO STUDIO v9 (17 Dec 2026, Saumya approved the studio upgrade: "storytelling first"). Adds to v8; nothing there changes.
+Test videos (NOT Reels to post): `otlo/work/_samples/v9-map-timeline/` and `otlo/work/_samples/v9-characters/`.
+### v9.0 Story first
+- Fill `toolkit/templates/story.md` in the work dir BEFORE script.json: form, hook question, two hooks (different mechanisms), 3–5 beats,
+  payoff, CTA, retell test. Pick ONE of six forms: documentary-proof · map-journey · timeline · character-scene · data-story · cinematic.
+- Voice: `vo/lexicon.py` runs inside make_vo on every take: digits, years, ₹ amounts (7.65 કરોડ → સાત કરોડ પાંસઠ લાખ), % and names
+  in `vo/lexicon.json` become Gujarati words. Subtitles keep the script's own text. `LEXICON WARN` = Latin word left: add it to lexicon.json.
+### v9.1 Map journey (`runtime/otlo-map.js`, now loaded in the v6 shell)
+- `<div class="st-map" data-at="5.6" style="left:40px;top:330px;width:1000px;height:1040px">` with children
+  `<i class="zoom" data-ll="lat,lon" data-k="3.4" data-at data-dur>`, `<i class="pin" data-ll data-at data-out? data-label data-sub data-side="r|l">`,
+  `<i class="route" data-from="lat,lon" data-to="lat,lon" data-at>`. State outline draws on, districts are texture (2011 lines: never
+  label them). Pins are kumkum. Use `data-out` to clear a pin before a nearer one lands (pins closer than ~60 px collide).
+- At zoom > 5 the map has little detail: cut to a photo of the place right after the pin lands.
+### v9.2 Time ribbon (`runtime/otlo-time.js`)
+- `<div class="st-time" data-from="1280" data-to="2150" data-span="230" data-at style="left:0;top:470px;width:1080px;height:900px">`
+  with `<i class="ev" data-y="1451" data-at="24.2" data-label="…" data-sub="…" data-img="img/x.jpg"?>`. The diamond travels to each
+  year on its spoken word, the big running year counts in Gujarati numerals at the top of the box, cards alternate above/below.
+  Keep `from`/`to` at least span/2 beyond the first/last event so the playhead stays centred. Max 4 events; one with a photo.
+### v9.3 Characters (`runtime/otlo-char.js`)
+- Rigged cast (dada, ba, yuvak, yuvati, baal): `<div class="st-char" data-look="ba" data-who="masi" data-at data-flip="1"
+  data-gesture="nod@6.3,think@10,shock@30.4">`. `data-who` = the script.json `who` tag: the mouth and head move on every line that
+  speaker says (no typed ranges). Idle breathing + blinks run the whole Reel. Gestures: wave, point, think, shrug, nod, laugh, shock,
+  facepalm, lean, hop. Characters never stand in for real named people.
+- Image puppet from supplied art (Sheru Bhai): `<div class="st-pup" data-who="sheru" data-poses="img/namaste.png@.1,img/smug.png@8.4,…">`.
+  Poses swap with a squash and settle, he bobs on his own lines. Keep poses the same crop (all upper-body or all full-body) and hide the
+  bottom edge behind furniture.
+
 # OTLO STUDIO v8 (17 Dec 2026, Saumya: "improve the content studio", "more animations, 3d scenes, upgrading otlo studio"). Adds to v6/v7; nothing there changes.
 Every tool here is free. Her rules still hold: Sadaltager voice, warm and natural (never dramatic), Anek Gujarati + Baloo Bhai 2 only,
 camera moves only with a reason, no cut-off text. Test video of every new shot: `otlo/work/_samples/v8-3d-demo/` (NOT a Reel to post).

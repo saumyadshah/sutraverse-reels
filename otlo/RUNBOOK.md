@@ -29,6 +29,11 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
 - Voice: warm, natural Gujarati (numbers and years spoken in Gujarati words), no horror or robotic delivery.
 - QA on the exported reel.mp4: story, hook timing, transitions, voice and pronunciation, audio balance, typography,
   subtitles, cropped text, logos, safe framing, cover, encode.
+- APPROVED by Saumya 17 Dec 23:03 ("Approved" on the studio upgrade doc): story spine template
+  `toolkit/templates/story.md` (fill it first, keep it in the work dir), the six story forms, the kits in STUDIO §v8
+  (map + timeline, characters), the pronunciation pass (`vo/lexicon.py`, automatic in make_vo; add names to
+  `vo/lexicon.json`), Metricool as backup publisher (8-PUBLISH), and vidIQ AI b-roll for generic cinematic shots only
+  (never real people, never presented as news footage; say "AI visual" in the caption credits; at most 1 clip per Reel).
 
 ## OTLO STUDIO v2 (Saumya, 6 Dec 2026: complete quality upgrade; overrides every older look rule, including the brand banner below)
 Every Reel is built on the studio system. Read `otlo/toolkit/STUDIO.md` in full before writing anything.
@@ -433,6 +438,13 @@ Not sponsored.                              (when the subject could look promoti
   (INSTAGRAM, publishAt = slot time) → `vidiq_social_post_publish` → store postId + revision in the ready file.
 
 ### 8-CATCH-UP. No missed slots (Saumya, 29 Nov 2026)
+- **Backup publisher (Saumya approved 17 Dec 2026): Metricool.** Only when vidIQ cannot post (upload, draft or publish fails twice, or
+  the account cannot publish): call Metricool `getBrandSettings`; if an Instagram account for @otlo.gujarat is connected, call
+  `createScheduledPost` (blogId from that result; date = now + 3 min, Asia/Kolkata; providers [{"network":"instagram"}];
+  instagramData {"type":"REEL","showReelOnFeed":true}; media [raw.githubusercontent URL of reel.mp4]; text = the caption;
+  autoPublish true). Write `metricool_post` (its id/plannerUrl) into the ready file and push. Never use both for one slot: a ready
+  file with `vidiq_post` that is still running is not sent to Metricool. As of 17 Dec Metricool has NO network connected
+  (blog 7486477): until Saumya connects Instagram there, log "Metricool not connected" and alert as before.
 - Catch-up runs fire at 10:25 and 19:55 IST. If the slot's ready file has no permalink, they publish it late
   (continuing an existing container, never a second one) and record "posted late". If they still can't, they email
   Saumya "OTLO ACTION NEEDED" with the failed step. A PUBLISH run that is blocked must log the exact step and push,

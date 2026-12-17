@@ -1,7 +1,7 @@
 // OTLO animated map (Studio v3). Needs vendor/d3-array.min.js, vendor/d3-geo.min.js, geo/gujarat.js, gsap + DrawSVGPlugin.
 // <div class="st-map" data-at="1" style="left:..;top:..;width:..;height:..">
 //   <i class="zoom" data-ll="21.72,71.97" data-k="3.2" data-at="3" data-dur="1.6"></i>   camera move (design clock)
-//   <i class="pin" data-ll="21.72,71.97" data-at="3.4" data-label="સિહોર" data-sub="Sihor" data-side="r"></i>
+//   <i class="pin" data-ll="21.72,71.97" data-at="3.4" data-out="6" data-label="સિહોર" data-sub="Sihor" data-side="r"></i>  (data-out optional)
 //   <i class="route" data-from="23.03,72.58" data-to="21.72,71.97" data-at="4"></i>
 // The state outline draws itself on, districts are a faint texture (2011 boundaries: never label them), neighbours dimmer.
 (function(){
@@ -36,7 +36,7 @@
       const [la, lo] = ll(pn.dataset.ll), xy = proj([lo, la]);
       const el = document.createElement('div'); el.className = 'mp-pin ' + (pn.dataset.side === 'l' ? 'l' : 'r');
       el.innerHTML = `<b></b><span>${pn.dataset.label || ''}${pn.dataset.sub ? `<small>${pn.dataset.sub}</small>` : ''}</span>`;
-      layer.appendChild(el); pins.push({el, xy, at: +pn.dataset.at}); });
+      layer.appendChild(el); pins.push({el, xy, at: +pn.dataset.at, out: pn.dataset.out !== undefined ? +pn.dataset.out : null}); });
     const apply = () => { const {k, cx, cy} = camState, tx = W/2 - cx*k, ty = H/2 - cy*k;
       cam.setAttribute('transform', `translate(${tx.toFixed(2)},${ty.toFixed(2)}) scale(${k.toFixed(4)})`);
       pins.forEach(p => { p.el.style.left = (tx + p.xy[0]*k) + 'px'; p.el.style.top = (ty + p.xy[1]*k) + 'px'; }); };
@@ -51,7 +51,8 @@
       box.querySelectorAll('.zoom').forEach(z => { const [la, lo] = ll(z.dataset.ll), xy = proj([lo, la]);
         tl.to(camState, {k: +z.dataset.k || 2.5, cx: xy[0], cy: xy[1], duration: +z.dataset.dur || 1.5, ease: 'power3.inOut', onUpdate: apply}, +z.dataset.at); });
       pins.forEach(p => { tl.fromTo(p.el.querySelector('b'), {scale: 0}, {scale: 1, duration: .45, ease: 'back.out(3)'}, p.at);
-        tl.fromTo(p.el.querySelector('span'), {opacity: 0, x: p.el.classList.contains('l') ? 20 : -20}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out'}, p.at + .12); });
+        tl.fromTo(p.el.querySelector('span'), {opacity: 0, x: p.el.classList.contains('l') ? 20 : -20}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out'}, p.at + .12);
+        if (p.out !== null) tl.to(p.el, {opacity: 0, duration: .3}, p.out); });   // v9: data-out hides a pin before a closer one lands
       box.querySelectorAll('.route').forEach(r => tl.fromTo(r._p, {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.1, ease: 'power2.inOut'}, +r.dataset.at));
     });
   });

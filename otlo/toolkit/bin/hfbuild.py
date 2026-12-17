@@ -70,6 +70,7 @@ html = shell.replace('{{DUR}}', str(DUR)).replace('{{STYLE}}', part('STYLE')).re
 for sub in ('vendor', 'fonts'): (hf / sub).mkdir(exist_ok=True)
 for f in ('gsap.min.js', 'DrawSVGPlugin.min.js', 'MotionPathPlugin.min.js', 'd3-array.min.js', 'd3-geo.min.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
 shutil.copy(ROOT / 'runtime/geo/gujarat.js', hf / 'vendor/gujarat.js'); shutil.copy(ROOT / 'runtime/otlo-char.js', hf / 'vendor/otlo-char.js')
+for _m in ('otlo-map.js', 'otlo-time.js'): shutil.copy(ROOT / 'runtime' / _m, hf / 'vendor' / _m)   # v9 kits
 if 'scene3d(' in comp:     # v8 3D scenes: Three.js r186 (MIT) + the OTLO 3D module, loaded only when a comp uses them
     for f in ('three.module.js', 'three.core.js'): shutil.copy(ROOT / 'runtime/vendor' / f, hf / 'vendor' / f)
     shutil.copy(ROOT / 'runtime/otlo-3d8.js', hf / 'vendor/otlo-3d8.js')

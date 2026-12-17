@@ -1,4 +1,4 @@
-// OTLO character kit (Studio v4): rigged, flat-illustrated Gujarati characters, animated on the design clock.
+// OTLO character kit (Studio v4; v9 17 Dec 2026: data-who auto-talk, whole-Reel idle, nod/laugh/shock/facepalm/lean/hop): rigged, flat-illustrated Gujarati characters, animated on the design clock.
 // <div class="st-char" data-look="dada|ba|yuvak|yuvati|baal" data-at="2" data-flip="1"
 //      data-talk="2.2-4.0,6.1-7.5" data-gesture="wave@2.4,point@5.2,think@7" style="left:..;top:..;width:400px;height:900px"></div>
 // Parts are separate groups (head, eyes, mouth, arms with shoulder+elbow pivots, legs), so a scene can also
@@ -66,18 +66,59 @@
     const P = build(box), at = +box.dataset.at || 0;
     (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
       tl.fromTo(box, {y: 80, opacity: 0}, {y: 0, opacity: 1, duration: .55, ease: 'back.out(1.6)'}, at);
-      tl.to(P.torso, {scaleY: 1.012, duration: 1.4, ease: 'sine.inOut', repeat: 9, yoyo: true}, at);
-      tl.to(P.head, {rotation: 2, duration: 1.8, ease: 'sine.inOut', repeat: 7, yoyo: true}, at + .3);
-      for (let t = at + 1.6; t < at + 14; t += 2.7) tl.to(P.eyes, {scaleY: .1, duration: .07, yoyo: true, repeat: 1}, t);
-      (box.dataset.talk || '').split(',').filter(Boolean).forEach(r => { const [s, e] = r.split('-').map(Number), n = Math.max(1, Math.round((e - s) / .13));
+      // v9 (17 Dec 2026): idle life for the whole Reel, not just 14 s; blinks at uneven gaps so it never looks mechanical
+      const END = window.DUR || 60, life = END - at, seed = (box.id || 'c').length * 7;
+      tl.to(P.torso, {scaleY: 1.012, duration: 1.4, ease: 'sine.inOut', repeat: Math.ceil(life / 1.4), yoyo: true}, at);
+      tl.to(P.head, {rotation: 2, duration: 1.8, ease: 'sine.inOut', repeat: Math.ceil(life / 1.8), yoyo: true}, at + .3);
+      for (let t = at + 1.2 + (seed % 5) * .2, k = 0; t < END; t += 2.1 + ((k++ * 37 + seed) % 13) / 10) tl.to(P.eyes, {scaleY: .1, duration: .07, yoyo: true, repeat: 1}, t);
+      // v9: data-who="ba" talks on every voice line whose script.json "who" is "ba" (timings from hfbuild), no hand-typed ranges
+      const ranges = (box.dataset.talk || '').split(',').filter(Boolean);
+      if (box.dataset.who) (window.LINES || []).filter(l => l.who === box.dataset.who).forEach(l => ranges.push(`${l.s + .05}-${l.e - .1}`));
+      ranges.forEach(r => { const [s, e] = r.split('-').map(Number), n = Math.max(1, Math.round((e - s) / .13));
         tl.to(P.mouth, {attr: {ry: 11}, duration: .065, ease: 'none', yoyo: true, repeat: n * 2 - 1}, s);
         tl.to(P.head, {y: -3, duration: .26, yoyo: true, repeat: Math.max(1, Math.round((e - s) / .26)) - 1, ease: 'sine.inOut'}, s); });
       (box.dataset.gesture || '').split(',').filter(Boolean).forEach(g => { const [kind, t0] = g.split('@'), t = +t0;
         if (kind === 'wave') { tl.to(P.armR, {rotation: -150, duration: .35, ease: 'power2.out'}, t); tl.to(P.foreR, {rotation: 25, duration: .18, yoyo: true, repeat: 5, ease: 'sine.inOut'}, t + .3); tl.to(P.armR, {rotation: 0, duration: .4}, t + 1.5); }
         if (kind === 'point') { tl.to(P.armR, {rotation: -95, duration: .35, ease: 'power3.out'}, t); tl.to(P.foreR, {rotation: -10, duration: .35}, t); tl.to([P.armR, P.foreR], {rotation: 0, duration: .45}, t + 1.8); }
         if (kind === 'think') { tl.to(P.armL, {rotation: 35, duration: .4}, t); tl.to(P.foreL, {rotation: 140, duration: .4}, t); tl.to(P.head, {rotation: -8, duration: .5}, t); tl.to([P.armL, P.foreL, P.head], {rotation: 0, duration: .5}, t + 2); }
+        // v9 gestures: nod, laugh, shock, facepalm, lean, hop
+        if (kind === 'nod') tl.to(P.head, {rotation: 6, y: 6, duration: .18, yoyo: true, repeat: 3, ease: 'sine.inOut'}, t);
+        if (kind === 'laugh') { tl.to(P.mouth, {attr: {ry: 14, rx: 20}, duration: .12}, t); tl.to(P.torso, {scaleY: 1.04, duration: .11, yoyo: true, repeat: 7, ease: 'sine.inOut'}, t);
+          tl.to(P.head, {rotation: -7, duration: .3, ease: 'power2.out'}, t); tl.to(P.mouth, {attr: {ry: 3, rx: 14}, duration: .2}, t + 1.1); tl.to(P.head, {rotation: 0, duration: .4}, t + 1.1); }
+        if (kind === 'shock') { tl.to(P.eyes, {scale: 1.45, duration: .12, ease: 'back.out(3)'}, t); tl.to(P.mouth, {attr: {ry: 16, rx: 12}, duration: .12}, t);
+          tl.to(P.torso, {y: -14, duration: .14, yoyo: true, repeat: 1, ease: 'power2.out'}, t); tl.to([P.armL, P.armR], {rotation: (i) => i ? -55 : 55, duration: .2}, t);
+          tl.to(P.eyes, {scale: 1, duration: .3}, t + 1.1); tl.to(P.mouth, {attr: {ry: 3, rx: 14}, duration: .2}, t + 1.1); tl.to([P.armL, P.armR], {rotation: 0, duration: .4}, t + 1.1); }
+        if (kind === 'facepalm') { tl.to(P.armR, {rotation: -150, duration: .3, ease: 'power3.out'}, t); tl.to(P.foreR, {rotation: -95, duration: .3}, t);
+          tl.to(P.head, {rotation: 10, y: 8, duration: .35}, t + .15); tl.to([P.armR, P.foreR, P.head], {rotation: 0, y: 0, duration: .45}, t + 1.6); }
+        if (kind === 'lean') { tl.to(P.torso, {rotation: -6, duration: .45, ease: 'power2.out'}, t); tl.to(P.head, {rotation: -6, duration: .45}, t); tl.to([P.torso, P.head], {rotation: 0, duration: .5}, t + 1.6); }
+        if (kind === 'hop') tl.to(box, {y: -60, duration: .22, yoyo: true, repeat: 1, ease: 'power2.out'}, t);
         if (kind === 'shrug') { tl.to([P.armL, P.armR], {rotation: (i) => i ? -40 : 40, duration: .3}, t); tl.to([P.foreL, P.foreR], {rotation: (i) => i ? 70 : -70, duration: .3}, t); tl.to([P.armL, P.armR, P.foreL, P.foreR], {rotation: 0, duration: .4}, t + 1.2); }
       });
+    });
+  });
+})();
+// v9 IMAGE PUPPET (17 Dec 2026): a character from supplied art (cut-out poses, e.g. Sheru Bhai from Saumya's board).
+// <div class="st-pup" id="sheru" data-who="sheru" data-at="1" data-poses="img/stand.png@1,img/shock.png@6.2,img/laugh.png@9"
+//      style="left:..;top:..;width:520px;height:900px"></div>
+// Each pose swaps with a quick squash-and-settle (never a dissolve); on his voice lines he bobs on the beat; idle breathing throughout.
+(function(){
+  document.querySelectorAll('.st-pup').forEach(box => {
+    const poses = (box.dataset.poses || '').split(',').filter(Boolean).map(p => { const [src, t] = p.split('@'); return {src, t: +t}; });
+    poses.forEach((p, i) => { const im = document.createElement('img'); im.src = p.src; im.className = 'pp';
+      Object.assign(im.style, {position: 'absolute', left: 0, bottom: 0, width: '100%', height: '100%', objectFit: 'contain', objectPosition: '50% 100%', opacity: 0, transformOrigin: '50% 100%'});
+      box.appendChild(im); p.el = im; });
+    box.style.transformOrigin = '50% 100%';
+    const at = +box.dataset.at || 0, END = window.DUR || 60;
+    (window.OTLO_TWEENS = window.OTLO_TWEENS || []).push(tl => {
+      tl.fromTo(box, {y: 90, opacity: 0}, {y: 0, opacity: 1, duration: .5, ease: 'back.out(1.6)'}, at);
+      tl.to(box, {scaleY: 1.012, scaleX: .996, duration: 1.5, ease: 'sine.inOut', yoyo: true, repeat: Math.ceil((END - at) / 1.5)}, at);
+      poses.forEach((p, i) => {
+        tl.set(p.el, {opacity: 1}, p.t); if (i) tl.set(poses[i - 1].el, {opacity: 0}, p.t);
+        tl.fromTo(p.el, {scaleY: .9, scaleX: 1.06}, {scaleY: 1, scaleX: 1, duration: .32, ease: 'back.out(3)'}, p.t);
+      });
+      if (box.dataset.who) (window.LINES || []).filter(l => l.who === box.dataset.who).forEach(l => {
+        const n = Math.max(1, Math.round((l.e - l.s) / .3));
+        tl.to(poses.map(p => p.el), {y: -7, rotation: .8, duration: .15, yoyo: true, repeat: n * 2 - 1, ease: 'sine.inOut'}, l.s + .05); });
     });
   });
 })();
