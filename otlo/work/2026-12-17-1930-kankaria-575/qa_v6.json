@@ -1,0 +1,147 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 27.56,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 3.96,
+   "gu": "કાંકરિયા ગોળ નથી, ને એનું અસલી નામ પણ કાંકરિયા નથી!",
+   "en": [
+    "Kankaria isn't round,",
+    "and its real name isn't Kankaria!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 3.96,
+   "e": 6.52,
+   "gu": "ગણી જુઓ, એને ચોત્રીસ બાજુ છે.",
+   "en": [
+    "Count them:",
+    "it has thirty-four sides."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 6.52,
+   "e": 11.58,
+   "gu": "ચૌદસો એકાવનના શિલાલેખમાં એનું નામ છે, હૌઝ-એ-કુતુબ, એટલે કુતુબનું તળાવ.",
+   "en": [
+    "A 1451 inscription names it",
+    "Hauz-e-Qutb,",
+    "the Pond of Qutb."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 11.58,
+   "e": 15.3,
+   "gu": "એટલે આ વર્ષે આ તળાવ પાંચસો પંચોતેર વર્ષનું થયું.",
+   "en": [
+    "So this year,",
+    "the lake turned 575."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 15.3,
+   "e": 22.1,
+   "gu": "ને કાંકરિયા નામ? કહેવાય છે, ખોદકામમાં નીકળેલા કાંકરથી, કે એક સંતના પગે વાગેલા કાંકરાથી.",
+   "en": [
+    "And the name Kankaria? It's said:",
+    "from the limestone dug out,",
+    "or a pebble that hurt a saint's foot."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 22.1,
+   "e": 24.96,
+   "gu": "કાંકરિયા ફરવા જનાર મિત્રને, આ હમણાં જ મોકલો.",
+   "en": [
+    "Send this now to the friend",
+    "heading to Kankaria."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.9,
+  11.3,
+  13.8,
+  12.9,
+  12.8,
+  15.4
+ ],
+ "sfx_to_voice_peak": 0.62,
+ "flash_frames_repaired": []
+}
