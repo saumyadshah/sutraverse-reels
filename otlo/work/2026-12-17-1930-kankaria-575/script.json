@@ -1,0 +1,156 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture"
+ },
+ "max_duration": 34,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "કાંકરિયા ગોળ નથી, ને એનું અસલી નામ પણ કાંકરિયા નથી!",
+   "en": [
+    "Kankaria isn't round,",
+    "and its real name isn't Kankaria!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગણી જુઓ, એને ચોત્રીસ બાજુ છે.",
+   "en": [
+    "Count them:",
+    "it has thirty-four sides."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ચૌદસો એકાવનના શિલાલેખમાં એનું નામ છે, હૌઝ-એ-કુતુબ, એટલે કુતુબનું તળાવ.",
+   "en": [
+    "A 1451 inscription names it",
+    "Hauz-e-Qutb,",
+    "the Pond of Qutb."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "એટલે આ વર્ષે આ તળાવ પાંચસો પંચોતેર વર્ષનું થયું.",
+   "en": [
+    "So this year,",
+    "the lake turned 575."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને કાંકરિયા નામ? કહેવાય છે, ખોદકામમાં નીકળેલા કાંકરથી, કે એક સંતના પગે વાગેલા કાંકરાથી.",
+   "en": [
+    "And the name Kankaria? It's said:",
+    "from the limestone dug out,",
+    "or a pebble that hurt a saint's foot."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "કાંકરિયા ફરવા જનાર મિત્રને, આ હમણાં જ મોકલો.",
+   "en": [
+    "Send this now to the friend",
+    "heading to Kankaria."
+   ],
+   "tail": 2.6
+  }
+ ],
+ "images": [
+  {
+   "id": "k1",
+   "source": "commons",
+   "query": "Kankaria Lake",
+   "min_width": 800
+  },
+  {
+   "id": "k2",
+   "source": "commons",
+   "query": "Kankaria Lake Ahmedabad",
+   "min_width": 800
+  },
+  {
+   "id": "k3",
+   "source": "commons",
+   "query": "Kankaria Lake aerial",
+   "min_width": 800
+  },
+  {
+   "id": "k4",
+   "source": "commons",
+   "query": "Kankaria lake night",
+   "min_width": 800
+  },
+  {
+   "id": "k5",
+   "source": "commons",
+   "query": "Kankaria Lakefront",
+   "min_width": 800
+  },
+  {
+   "id": "k6",
+   "source": "commons",
+   "query": "Nagina Wadi",
+   "min_width": 800
+  },
+  {
+   "id": "k7",
+   "source": "commons",
+   "query": "Nagina Wadi Kankaria",
+   "min_width": 800
+  },
+  {
+   "id": "k8",
+   "source": "commons",
+   "query": "Kankaria Lake 19th century",
+   "min_width": 800
+  },
+  {
+   "id": "k9",
+   "source": "commons",
+   "query": "Kankaria tank Ahmedabad old photograph",
+   "min_width": 800
+  },
+  {
+   "id": "k10",
+   "source": "commons",
+   "query": "Hauz-i-Qutb Ahmedabad",
+   "min_width": 800
+  },
+  {
+   "id": "k11",
+   "source": "commons",
+   "query": "Kankaria Ahmedabad sunset",
+   "min_width": 800
+  },
+  {
+   "id": "k12",
+   "source": "commons",
+   "query": "Kankaria toy train",
+   "min_width": 800
+  },
+  {
+   "id": "k13",
+   "source": "commons",
+   "query": "Kankaria lake fountain",
+   "min_width": 800
+  },
+  {
+   "id": "k14",
+   "source": "commons",
+   "query": "Kankaria Ahmedabad steps",
+   "min_width": 800
+  }
+ ]
+}
