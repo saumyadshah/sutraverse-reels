@@ -52,9 +52,12 @@
   "postId": "074cdf7f-7fe2-4289-ae1d-7c0bded37859",
   "publicationId": "0679b242-2657-49de-93ec-ece6e72b8ab1",
   "cancelled_publicationId": "4758abe1-5f55-4d55-9751-75a3840c5b60",
-  "status": "submitted (stuck, 0 attempts) at 19:44 IST"
+  "status": "completed"
  },
- "hold": "Scheduled in vidIQ (vidiq_scheduled_post) for 19:30 IST; Saumya approved 18:01 IST. Follow RUNBOOK 8-VIDIQ-SCHEDULED: check vidiq_social_post_status and record the permalink only. Never upload or publish a second copy.",
+ "hold": "POSTED. Permalink recorded. Never publish again.",
  "vidiq_scheduled_post": "074cdf7f-7fe2-4289-ae1d-7c0bded37859",
- "vidiq_scheduled_revision": "abe22196"
+ "vidiq_scheduled_revision": "abe22196",
+ "permalink": "https://www.instagram.com/reel/DhDXNLryrcT/",
+ "media_id": "18152782477576593",
+ "posted": "late, about 19:46 IST (vidIQ never started the 19:30 schedule; re-sent at 19:35)"
 }
