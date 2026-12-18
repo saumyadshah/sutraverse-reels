@@ -27,3 +27,4 @@ Supplied by Saumya (owner) in chat, 28 Nov 2026. Treat as verified for tagging. 
 | Events | Ahmedabad Shopping Festival | @ahmedabadshoppingfest |
 | Spotlight | Chandravilas | @chandravilas_restuarant (spelling as on Instagram) |
 | Tourism | Gujarat Tourism | @gujarattourism |
+| Hun Ane Anand | actor and producer Monal Gajjar (supplied by Saumya, 18 Dec 2026) | @monal_gajjar |
