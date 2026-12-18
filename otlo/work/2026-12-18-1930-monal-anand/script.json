@@ -169,42 +169,6 @@
    "min_width": 1000
   },
   {
-   "id": "bank",
-   "source": "commons",
-   "query": "bank branch Ahmedabad",
-   "min_width": 900
-  },
-  {
-   "id": "bank",
-   "source": "commons",
-   "query": "State Bank of India branch",
-   "min_width": 900
-  },
-  {
-   "id": "bank",
-   "source": "commons",
-   "query": "bank India building",
-   "min_width": 900
-  },
-  {
-   "id": "notes",
-   "source": "commons",
-   "query": "Indian rupee notes",
-   "min_width": 900
-  },
-  {
-   "id": "notes",
-   "source": "commons",
-   "query": "Indian 100 rupee banknotes",
-   "min_width": 900
-  },
-  {
-   "id": "notes",
-   "source": "commons",
-   "query": "Indian currency",
-   "min_width": 900
-  },
-  {
    "id": "abdn",
    "source": "commons",
    "query": "Ahmedabad skyline night",
@@ -214,96 +178,6 @@
    "id": "abdn",
    "source": "commons",
    "query": "Sabarmati Riverfront Ahmedabad",
-   "min_width": 900
-  },
-  {
-   "id": "projector",
-   "source": "commons",
-   "query": "film projector cinema",
-   "min_width": 900
-  },
-  {
-   "id": "projector",
-   "source": "commons",
-   "query": "35mm movie projector",
-   "min_width": 900
-  },
-  {
-   "id": "photos",
-   "source": "commons",
-   "query": "passport photographs",
-   "min_width": 900
-  },
-  {
-   "id": "photos",
-   "source": "commons",
-   "query": "photographer camera studio portrait lights",
-   "min_width": 900
-  },
-  {
-   "id": "photos",
-   "source": "commons",
-   "query": "photo studio lighting",
-   "min_width": 900
-  },
-  {
-   "id": "crown",
-   "source": "commons",
-   "query": "Miss India crown",
-   "min_width": 900
-  },
-  {
-   "id": "crown",
-   "source": "commons",
-   "query": "tiara",
-   "min_width": 900
-  },
-  {
-   "id": "crown",
-   "source": "commons",
-   "query": "crown jewellery",
-   "min_width": 900
-  },
-  {
-   "id": "tel",
-   "source": "commons",
-   "query": "Hyderabad cinema theatre",
-   "min_width": 900
-  },
-  {
-   "id": "tel",
-   "source": "commons",
-   "query": "Prasads IMAX Hyderabad",
-   "min_width": 900
-  },
-  {
-   "id": "tel",
-   "source": "commons",
-   "query": "cinema hall Hyderabad",
-   "min_width": 900
-  },
-  {
-   "id": "brush",
-   "source": "commons",
-   "query": "paint brushes artist",
-   "min_width": 900
-  },
-  {
-   "id": "brush",
-   "source": "commons",
-   "query": "artist paintbrush",
-   "min_width": 900
-  },
-  {
-   "id": "clap",
-   "source": "commons",
-   "query": "clapperboard",
-   "min_width": 900
-  },
-  {
-   "id": "clap",
-   "source": "commons",
-   "query": "film slate",
    "min_width": 900
   },
   {
