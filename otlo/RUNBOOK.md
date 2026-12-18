@@ -413,6 +413,8 @@ Not sponsored.                              (when the subject could look promoti
 - At the slot time: reuse the ready file's `vidiq_upload` if it has one, else `vidiq_video_upload` with the raw URL of
   `reel.mp4`. Then `vidiq_social_post_draft_create` (text = the caption from `caption_file`; media = that uploadId as
   video; destination INSTAGRAM, platformAccountId `29167885212872260`; NO publishAt, so it goes out now).
+  **If the ready file has `collaborators` (each one approved by Saumya), pass that list as `collaborators` in the INSTAGRAM destination.**
+  If vidIQ refuses the post because of a collaborator, remove only the collaborator from the draft, publish on time and log it.
   **Write `vidiq_post` (postId) and `vidiq_revision` into the ready file and push before publishing.** Then
   `vidiq_social_post_publish` (postId, revision), then `vidiq_social_post_status` every ~10 s until completed; write
   `permalink` into the ready file. A ready file that already has `vidiq_post` is never drafted again (go to recovery).
