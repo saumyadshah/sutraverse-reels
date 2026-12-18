@@ -36,7 +36,7 @@
   "duration_s": 37.76,
   "lufs": -14.1,
   "cover_check": [],
-  "caption_chars": 1863,
+  "caption_chars": 1948,
   "hashtags": 5,
   "proofread": true,
   "previews_checked": true,
@@ -47,5 +47,8 @@
    "Some plain dark space around the cards; about a quarter second of near-empty frame between the map and the Rann photo"
   ]
  },
- "review": "Strongest: his face in frame 0 and the uncle's sentence marked in the report. Weakest: the Rann photo holds about 3.5 s, helped by the stamp and the 550 count; the wait beat reuses the portrait (replaced a cartoon paddle)."
+ "review": "Strongest: his face in frame 0 and the uncle's sentence marked in the report. Weakest: the Rann photo holds about 3.5 s, helped by the stamp and the 550 count; the wait beat reuses the portrait (replaced a cartoon paddle).",
+ "approved": "Saumya in chat, 18 Dec 2026: 'Post it, have IPL auction in keywords and hashtags' (answer to: post at 13:00 today?)",
+ "cover_in_first_frame": true,
+ "post_by": "chat session at 13:00 IST (send_later); other runs leave this file alone"
 }
