@@ -1,50 +1,45 @@
-PAGE pb ok {'they started laughing': [220, 600, 1360, 448], 'two more years': [220, 600, 1360, 448]} 
-PAGE igb ok {'Begins a New Journey as Producer': [1122, 209, 404, 36], 'Monal Gajjar Films': [1594, 209, 150, 36]} 
-PAGE kn ok {'નિર્માતા તરીકે': [1522, 601, 92, 46]} 
-PAGE dist BLOCKED {} blocked words: access denied; scroll_to phrase not found: 25 Dec; phrase not in view: 25 Dec; phrase not in view: Hun Ane Anand
-haa_big ok url https://metronewsgujarat.com/wp-content/uploads/2026/08/Hu-NA-anand-poster-image.jpeg
+PAGE wiki ok {'Miss Gujarat': [240, 1052, 180, 34], 'Sudigadu': [210, 540, 135, 34]} 
+PAGE films ok {} phrase not in view: Hun Ane Anand
 haa_big exists
-haa_ban ok url https://cdn.district.in/movies-assets/images/cinema/hun--339a7320-ab41-11f1-b54a-d99706131
-haa_alt ok url https://cdn.district.in/movies-assets/images/cinema/humm-37c5f460-ab41-11f1-b54a-d99706131
-p_sudigadu wiki page: Sudigadu | infobox image: Sudigadu Poster.jpg
-p_sudigadu ok wiki_poster https://upload.wikimedia.org/wikipedia/en/e/e7/Sudigadu_Poster.jpg?utm_source=en.wikipedia
-p_vv wiki page: Vanavarayan Vallavarayan | infobox image: Vanavarayan Vallavarayan.jpg
-p_vv ok wiki_poster https://upload.wikimedia.org/wikipedia/en/f/f4/Vanavarayan_Vallavarayan.jpg?utm_source=en.
-p_sigaram wiki page: Sigaram Thodu | infobox image: Sigaram Thodu.jpg
-p_sigaram ok wiki_poster https://upload.wikimedia.org/wikipedia/en/d/dc/Sigaram_Thodu.jpg?utm_source=en.wikipedia.o
-p_dracula wiki page: Dracula 2012 | infobox image: Againdracula.jpg
-p_dracula ok wiki_poster https://upload.wikimedia.org/wikipedia/en/2/20/Againdracula.jpg?utm_source=en.wikipedia.or
-p_man wiki page: Monal Gajjar | infobox image: Monal Gajjar (cropped).jpg
-p_man ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/1/1d/Monal_Gajjar_%28cropped%29.jpg?utm_sou
-p_kaagaz wiki page: Kaagaz | infobox image: Kaagaz film poster.jpg
-p_kaagaz ok wiki_poster https://upload.wikimedia.org/wikipedia/en/4/49/Kaagaz_film_poster.jpg?utm_source=en.wikipe
-p_reva wiki page: Reva (film) | infobox image: Reva Poster Full.jpg
-p_reva ok wiki_poster https://upload.wikimedia.org/wikipedia/en/a/a1/Reva_Poster_Full.jpg?utm_source=en.wikipedi
-p_thai wiki page: Thai Jashe! | infobox image: Thai Jashe - Movie Poster.jpg
-p_thai ok wiki_poster https://upload.wikimedia.org/wikipedia/en/0/0f/Thai_Jashe_-_Movie_Poster.jpg?utm_source=en
-p_shubh wiki page: Shubh Yatra | infobox image: Shubh Yatra Poster.jpg
-p_shubh ok wiki_poster https://upload.wikimedia.org/wikipedia/en/e/e9/Shubh_Yatra_Poster.jpg?utm_source=en.wikipe
-p_kasoombo wiki page: Kasoombo | infobox image: Kasoombo.jpeg
-p_kasoombo ok wiki_poster https://upload.wikimedia.org/wikipedia/en/b/bf/Kasoombo.jpeg?utm_source=en.wikipedia.org&u
-monal ok File:Monal Gajjar (cropped).jpg CC BY-SA 4.0
-bank1 ok File:ING VYSYA BANK-AMSTERDAM-Dr. Murali Mohan Gurram.jpg CC BY-SA 3.0 nl
-bank2 COMMONS: no freely licensed match
-cash COMMONS: no freely licensed match
-abd COMMONS: no freely licensed match
-abd2 ok File:Ashram Road, Ahmedabad, Gujarat, India (2015).jpg CC BY 3.0
-hyd ok File:Charminar Hyderabad night view.jpg CC BY-SA 4.0
-hyd2 ok File:Sculpture Ramoji 17 03 2012.JPG CC BY-SA 3.0
-cine ok File:Tervetuloa ainutlaatuiseen Maximiin.jpg CC BY-SA 4.0
-cam ok File:Shooting Shot Of Jalachhayam-2.jpg CC BY-SA 4.0
+haa_big exists
+haa_ban exists
+p_sudigadu exists
+p_vv exists
+p_sigaram exists
+p_dracula exists
+p_kaagaz exists
+p_reva exists
+p_thai exists
+p_shubh exists
+p_kasoombo exists
+monal exists
+abd2 exists
+hyd exists
+cine exists
+cam exists
+bank COMMONS: no freely licensed match
+bank ok File:State Bank of India.tiruvannamalai Branch..jpg CC BY-SA 4.0
+bank exists
+notes ok File:Both sides of ₹2,000 Indian rupee bank note.jpg CC BY-SA 4.0
+notes exists
+notes exists
+abdn COMMONS: no freely licensed match
+abdn ok File:Sabarmati Riverfront in evening.jpg CC BY-SA 4.0
+projector COMMONS: no freely licensed match
+projector ok File:1920's Bing Home 35mm projector.jpg CC BY-SA 4.0
+photos ok File:Two modern standard passport photographs.jpg CC BY-SA 3.0
+photos exists
+photos exists
 crown COMMONS: no freely licensed match
-paint COMMONS: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 37.7 s, cuts [6.64, 14.62, 20.48, 26.11, 34.01]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+crown COMMONS: no freely licensed match
+crown COMMONS: no freely licensed match
+tel ok File:Rajyalaxmi theatre Uppal.jpg CC BY-SA 3.0
+tel exists
+tel exists
+brush COMMONS: no freely licensed match
+brush COMMONS: no freely licensed match
+clap COMMONS: no freely licensed match
+clap COMMONS: no freely licensed match
+screen COMMONS: no freely licensed match
+screen ok File:Screening of the Spring Blender Open Movie.jpg CC BY-SA 3.0
 ASSETS OK

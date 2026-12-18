@@ -1,0 +1,26 @@
+{
+ "name": "wiki",
+ "url": "https://en.wikipedia.org/wiki/Monal_Gajjar",
+ "captured_at": "2026-12-18T09:09:16+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "Miss Gujarat": [
+   240,
+   1052,
+   180,
+   34
+  ],
+  "Sudigadu": [
+   210,
+   540,
+   135,
+   34
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "Monal Gajjar - Wikipedia"
+}
