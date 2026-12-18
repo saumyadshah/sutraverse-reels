@@ -54,5 +54,10 @@
  ],
  "collaborators_approved": "Saumya in chat, 18 Dec 2026 16:32 IST: 'Yes' to inviting @monal_gajjar as collaborator on this Reel",
  "publish_note": "In vidiq_social_post_draft_create, put collaborators: [\"monal_gajjar\"] in the INSTAGRAM destination. If vidIQ refuses the post because of the collaborator, remove only the collaborator (vidiq_social_post_draft_update), publish on time and say so in the log and reply.",
- "audio_fix_18dec_1650": "Saumya: an English voice at the film stamp. The stamp effect was a recording of a person saying 'rubber stamp' (at 5.3 s and 24.2 s). Audio remixed without it; picture unchanged. Old cue no longer found anywhere in the mix. Upload the current reel.mp4."
+ "audio_fix_18dec_1650": "Saumya: an English voice at the film stamp. The stamp effect was a recording of a person saying 'rubber stamp' (at 5.3 s and 24.2 s). Audio remixed without it; picture unchanged. Old cue no longer found anywhere in the mix. Upload the current reel.mp4.",
+ "vidiq_upload": "5b5348ac-3892-4c89-812e-39adf1d430a3",
+ "vidiq_post": "23c303c0-1ace-45cb-b043-72efd3e21936",
+ "vidiq_revision": "37c638ce",
+ "posted_early": "Saumya in chat, 18 Dec 2026 ~16:55 IST: 'How about posting it now, keep the slot in evening empty'",
+ "hold": "Being posted now from chat. The 19:25 and 19:55 runs must post NOTHING at 19:30 today."
 }
