@@ -1,0 +1,187 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema-2"
+ },
+ "max_duration": 40,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "કચ્છના ખેડૂતનો દીકરો આઈપીએલમાં! પણ ત્યાં એ એકલો નથી પહોંચ્યો.",
+   "en": [
+    "A Kutch farmer's son is in the IPL!",
+    "But he didn't get there alone."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "નામ રાજ લીંબાણી, ગામ દયાપર. સાતમું ધોરણ પૂરું કરીને, ક્રિકેટ માટે એ સાડા પાંચસો કિલોમીટર દૂર વડોદરા ગયો.",
+   "en": [
+    "Raj Limbani, from Dayapar village.",
+    "After class 7, he moved about 550 km",
+    "to Vadodara, for cricket."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "રાજને ત્યાં ઘર મળે, એટલે એના મોટા પપ્પાએ પોતાની નોકરીની બદલી વડોદરા કરાવી.",
+   "en": [
+    "So that Raj would have a home there,",
+    "his elder uncle got his own job",
+    "transferred to Vadodara."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પછી અન્ડર નાઇન્ટીન એશિયા કપ, નેપાળ સામે. માત્ર તેર રન આપ્યા, ને સાત વિકેટ લીધી!",
+   "en": [
+    "Then the Under-19 Asia Cup, against Nepal.",
+    "Just 13 runs given, and 7 wickets taken!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "છતાં આઈપીએલની હરાજીમાં રાહ જોવી પડી. હવે એકવીસ વર્ષે, લખનૌ સુપર જાયન્ટ્સે એને ત્રીસ લાખમાં લીધો.",
+   "en": [
+    "Still, the IPL auctions made him wait.",
+    "Now, at 21, Lucknow Super Giants",
+    "have signed him for ₹30 lakh."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "કચ્છના તમારા મિત્રને, આ વાર્તા મોકલો.",
+   "en": [
+    "Send this story to",
+    "your friend from Kutch."
+   ],
+   "tail": 2.6
+  }
+ ],
+ "images": [
+  {
+   "id": "limb",
+   "source": "commons",
+   "query": "Raj Limbani",
+   "min_width": 900
+  },
+  {
+   "id": "daya",
+   "source": "commons",
+   "query": "Dayapar Kutch village",
+   "min_width": 900
+  },
+  {
+   "id": "road",
+   "source": "commons",
+   "query": "Kutch road Rann landscape",
+   "min_width": 900
+  },
+  {
+   "id": "farm",
+   "source": "commons",
+   "query": "farmer field Kutch Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "farm2",
+   "source": "commons",
+   "query": "castor field Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "village",
+   "source": "commons",
+   "query": "Kutch village house",
+   "min_width": 900
+  },
+  {
+   "id": "vad",
+   "source": "commons",
+   "query": "Laxmi Vilas Palace Vadodara",
+   "min_width": 900
+  },
+  {
+   "id": "vad2",
+   "source": "commons",
+   "query": "Vadodara railway station",
+   "min_width": 900
+  },
+  {
+   "id": "moti",
+   "source": "commons",
+   "query": "Moti Bagh Stadium Vadodara",
+   "min_width": 900
+  },
+  {
+   "id": "ball",
+   "source": "commons",
+   "query": "cricket ball red seam",
+   "min_width": 900
+  },
+  {
+   "id": "ball2",
+   "source": "commons",
+   "query": "cricket ball grass",
+   "min_width": 900
+  },
+  {
+   "id": "stumps",
+   "source": "commons",
+   "query": "cricket stumps bails",
+   "min_width": 900
+  },
+  {
+   "id": "stad",
+   "source": "commons",
+   "query": "Ekana Cricket Stadium Lucknow",
+   "min_width": 900
+  },
+  {
+   "id": "stad2",
+   "source": "commons",
+   "query": "Indian Premier League match stadium night",
+   "min_width": 900
+  },
+  {
+   "id": "bus",
+   "source": "commons",
+   "query": "GSRTC bus Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "kids",
+   "source": "commons",
+   "query": "village cricket India boys playing",
+   "min_width": 900
+  },
+  {
+   "id": "bowler",
+   "source": "commons",
+   "query": "fast bowler silhouette cricket",
+   "min_width": 900
+  },
+  {
+   "id": "vid",
+   "source": "commons_video",
+   "query": "cricket bowling",
+   "seconds": 5
+  },
+  {
+   "id": "lsg",
+   "source": "wiki_logo",
+   "page": "Lucknow Super Giants",
+   "credit": "Lucknow Super Giants"
+  }
+ ]
+}
