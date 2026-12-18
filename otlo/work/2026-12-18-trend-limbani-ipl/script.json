@@ -11,7 +11,7 @@
  ],
  "speed": 1.0,
  "music": {
-  "track": "otlo-cinema-2"
+  "track": "otlo-cinema"
  },
  "max_duration": 40,
  "lines": [
@@ -28,25 +28,25 @@
    "gu": "નામ રાજ લીંબાણી, ગામ દયાપર. સાતમું ધોરણ પૂરું કરીને, ક્રિકેટ માટે એ સાડા પાંચસો કિલોમીટર દૂર વડોદરા ગયો.",
    "en": [
     "Raj Limbani, from Dayapar village.",
-    "After class 7, he moved about 550 km",
-    "to Vadodara, for cricket."
+    "After finishing class 7,",
+    "he moved about 550 km to Vadodara, for cricket."
    ]
   },
   {
    "id": "s3",
    "gu": "રાજને ત્યાં ઘર મળે, એટલે એના મોટા પપ્પાએ પોતાની નોકરીની બદલી વડોદરા કરાવી.",
    "en": [
-    "So that Raj would have a home there,",
-    "his elder uncle got his own job",
-    "transferred to Vadodara."
+    "So Raj would have a home there,",
+    "his elder uncle",
+    "got his own job transferred to Vadodara."
    ]
   },
   {
    "id": "s4",
    "gu": "પછી અન્ડર નાઇન્ટીન એશિયા કપ, નેપાળ સામે. માત્ર તેર રન આપ્યા, ને સાત વિકેટ લીધી!",
    "en": [
-    "Then the Under-19 Asia Cup, against Nepal.",
-    "Just 13 runs given, and 7 wickets taken!"
+    "Then the Under-19 Asia Cup,",
+    "against Nepal: 13 runs given, 7 wickets taken!"
    ]
   },
   {
@@ -54,8 +54,8 @@
    "gu": "છતાં આઈપીએલની હરાજીમાં રાહ જોવી પડી. હવે એકવીસ વર્ષે, લખનૌ સુપર જાયન્ટ્સે એને ત્રીસ લાખમાં લીધો.",
    "en": [
     "Still, the IPL auctions made him wait.",
-    "Now, at 21, Lucknow Super Giants",
-    "have signed him for ₹30 lakh."
+    "Now, at 21,",
+    "Lucknow Super Giants sign him for ₹30 lakh."
    ]
   },
   {
@@ -82,45 +82,9 @@
    "min_width": 900
   },
   {
-   "id": "ball2",
-   "source": "commons",
-   "query": "cricket ball grass",
-   "min_width": 900
-  },
-  {
    "id": "stumps",
    "source": "commons",
    "query": "cricket stumps bails",
-   "min_width": 900
-  },
-  {
-   "id": "bus",
-   "source": "commons",
-   "query": "GSRTC bus Gujarat",
-   "min_width": 900
-  },
-  {
-   "id": "lakh",
-   "source": "commons",
-   "query": "Lakhpat Fort",
-   "min_width": 900
-  },
-  {
-   "id": "lakh2",
-   "source": "commons",
-   "query": "Lakhpat Kutch",
-   "min_width": 900
-  },
-  {
-   "id": "kv",
-   "source": "commons",
-   "query": "Kutch village",
-   "min_width": 900
-  },
-  {
-   "id": "kf",
-   "source": "commons",
-   "query": "Kutch farmer",
    "min_width": 900
   },
   {
@@ -130,57 +94,9 @@
    "min_width": 900
   },
   {
-   "id": "cf",
-   "source": "commons",
-   "query": "cotton field Gujarat",
-   "min_width": 900
-  },
-  {
-   "id": "cas",
-   "source": "commons",
-   "query": "Ricinus communis field India",
-   "min_width": 900
-  },
-  {
    "id": "vs",
    "source": "commons",
    "query": "Vadodara Junction",
-   "min_width": 900
-  },
-  {
-   "id": "eka",
-   "source": "commons",
-   "query": "Ekana Stadium",
-   "min_width": 900
-  },
-  {
-   "id": "kids",
-   "source": "commons",
-   "query": "children playing cricket India",
-   "min_width": 900
-  },
-  {
-   "id": "kids2",
-   "source": "commons",
-   "query": "gully cricket India",
-   "min_width": 900
-  },
-  {
-   "id": "maid",
-   "source": "commons",
-   "query": "cricket maidan India",
-   "min_width": 900
-  },
-  {
-   "id": "net",
-   "source": "commons",
-   "query": "cricket nets practice bowling",
-   "min_width": 900
-  },
-  {
-   "id": "nak",
-   "source": "commons",
-   "query": "Nakhatrana",
    "min_width": 900
   }
  ]

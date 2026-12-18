@@ -1,0 +1,51 @@
+{
+ "dir": "otlo/work/2026-12-18-trend-limbani-ipl",
+ "time": "2026-12-18T13:00+05:30",
+ "caption_file": "otlo/work/2026-12-18-trend-limbani-ipl/caption.txt",
+ "proposal_id": "P1218A-1",
+ "title": "Dayapar to the IPL: Raj Limbani didn't get there alone (STUDIO v8)",
+ "series": "OTLO Trend (Gujarat today)",
+ "needs_approval": true,
+ "approval_note": "Topic approved by Saumya in chat 18 Dec ('Approve P1218A-1'), hook A. Posting waits for her 'Post it'. Good until Sat 19 Dec 10:00 IST; re-check the story after that.",
+ "hooks": {
+  "picked": "A: Dayapar to IPL (underdog)",
+  "other": "B: 13 runs, 7 wickets (number)"
+ },
+ "facts_verified_18_dec": [
+  "LSG, Rs 30 lakh, 16 Dec: DeshGujarat, Outlook, Gujarat First, ETV Bharat, News18",
+  "Farmer's son: News18, RevSportz (his own quote), Times of India",
+  "About 550 km, left after class 7: RevSportz (547 km), News18 (550 km); Sportskeeda 550 km",
+  "Uncle's job transfer to Vadodara: ETV Bharat, Sportskeeda",
+  "7/13 v Nepal, U19 Asia Cup Dec 2023: Pioneer/PTI, DeshGujarat",
+  "Missed earlier auctions: ETV Bharat (three years), News18 (two years), so the voice gives no count"
+ ],
+ "dropped": "14 km daily cycling: Times of India only",
+ "quality_bar": {
+  "topic_test": "6/6",
+  "frame0": "his face on the published page, already moving, claim on screen at t=0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no embedded subtitle track; subtitles are burned in)",
+  "chars_per_sec": [
+   13.7,
+   12.5,
+   13.3,
+   12.4,
+   12.2,
+   14.7
+  ],
+  "duration_s": 37.76,
+  "lufs": -14.1,
+  "cover_check": [],
+  "caption_chars": 1863,
+  "hashtags": 5,
+  "proofread": true,
+  "previews_checked": true,
+  "not_perfect": [
+   "Voice checked by timing and pauses only, not by ear",
+   "37.8 s, over the 26-30 s in the proposal",
+   "Raj's photos are captures of news pages (ETV Bharat, DeshGujarat), not licensed photos",
+   "Some plain dark space around the cards; about a quarter second of near-empty frame between the map and the Rann photo"
+  ]
+ },
+ "review": "Strongest: his face in frame 0 and the uncle's sentence marked in the report. Weakest: the Rann photo holds about 3.5 s, helped by the stamp and the 550 count; the wait beat reuses the portrait (replaced a cartoon paddle)."
+}
