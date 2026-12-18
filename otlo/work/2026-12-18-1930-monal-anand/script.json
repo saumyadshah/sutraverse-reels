@@ -1,42 +1,322 @@
 {
- "voice": "Sadaltager", "single_take": true, "persona": false,
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
  "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
- "studio": true, "subs": "bilingual", "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"], "speed": 1.0,
- "music": {"track": "otlo-cinema-2"}, "max_duration": 40,
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema-2"
+ },
+ "max_duration": 40,
  "lines": [
-  {"id": "s1", "gu": "એના ફોટા જોઈને ઓડિશનમાં લોકો હસી પડ્યા. ને આ ક્રિસમસે, એ પોતાની ફિલ્મ લાવે છે.", "en": ["At the audition, they laughed at her photos.", "This Christmas, she's bringing her own film."]},
-  {"id": "s2", "gu": "અમદાવાદની મોનલ ગજ્જર ત્યારે બેંકમાં કામ કરતી. એણે હાર ન માની. બીજાં બે વર્ષ નોકરી કરી, ને પૈસા બચાવ્યા.", "en": ["Ahmedabad's Monal Gajjar worked at a bank then.", "She didn't give up. Two more years in the job, saving money."]},
-  {"id": "s3", "gu": "પછી બની મિસ ગુજરાત. ને પહેલી ફિલ્મ મળી, પણ ગુજરાતી નહીં, તેલુગુ!", "en": ["Then she became Miss Gujarat. And her first film?", "Not Gujarati. Telugu!"]},
-  {"id": "s4", "gu": "એક પછી એક, છ ભાષાની ફિલ્મો. પણ પ્રોડ્યુસર? દર વખતે બીજું કોઈ.", "en": ["One after another, films in six languages.", "But the producer? Always someone else."]},
-  {"id": "s5", "gu": "આ વખતે નહીં. પચીસમી ડિસેમ્બરે આવે છે, હું અને આનંદ. હીરોઇન પણ મોનલ, ને પ્રોડ્યુસર પણ મોનલ.", "en": ["Not this time. On 25 December comes Hun Ane Anand.", "The heroine is Monal, and so is the producer."]},
-  {"id": "s6", "gu": "જેના સપના પર કોઈ હસ્યું હોય, એને આ વાર્તા મોકલો.", "en": ["Know someone whose dream got laughed at?", "Send them this story."], "tail": 2.6}
+  {
+   "id": "s1",
+   "gu": "એના ફોટા જોઈને ઓડિશનમાં લોકો હસી પડ્યા. ને આ ક્રિસમસે, એ પોતાની ફિલ્મ લાવે છે.",
+   "en": [
+    "At the audition, they laughed at her photos.",
+    "This Christmas, she's bringing her own film."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અમદાવાદની મોનલ ગજ્જર ત્યારે બેંકમાં કામ કરતી. એણે હાર ન માની. બીજાં બે વર્ષ નોકરી કરી, ને પૈસા બચાવ્યા.",
+   "en": [
+    "Ahmedabad's Monal Gajjar worked at a bank then.",
+    "She didn't give up. Two more years in the job, saving money."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "પછી બની મિસ ગુજરાત. ને પહેલી ફિલ્મ મળી, પણ ગુજરાતી નહીં, તેલુગુ!",
+   "en": [
+    "Then she became Miss Gujarat. And her first film?",
+    "Not Gujarati. Telugu!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "એક પછી એક, છ ભાષાની ફિલ્મો. પણ પ્રોડ્યુસર? દર વખતે બીજું કોઈ.",
+   "en": [
+    "One after another, films in six languages.",
+    "But the producer? Always someone else."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "આ વખતે નહીં. પચીસમી ડિસેમ્બરે આવે છે, હું અને આનંદ. હીરોઇન પણ મોનલ, ને પ્રોડ્યુસર પણ મોનલ.",
+   "en": [
+    "Not this time. On 25 December comes Hun Ane Anand.",
+    "The heroine is Monal, and so is the producer."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "જેના સપના પર કોઈ હસ્યું હોય, એને આ વાર્તા મોકલો.",
+   "en": [
+    "Know someone whose dream got laughed at?",
+    "Send them this story."
+   ],
+   "tail": 2.6
+  }
  ],
  "images": [
-  {"id": "haa_big", "source": "url", "url": "https://metronewsgujarat.com/wp-content/uploads/2026/08/Hu-NA-anand-poster-image.jpeg", "credit": "Official poster, Hun Ane Anand"},
-  {"id": "haa_big", "source": "url", "url": "https://karnawatinews.com/wp-content/uploads/2026/08/Hu-NA-anand-poster-image.jpeg", "credit": "Official poster, Hun Ane Anand"},
-  {"id": "haa_ban", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/hun--339a7320-ab41-11f1-b54a-d997061313da.jpg", "credit": "Official banner, Hun Ane Anand (via District)"},
-  {"id": "haa_alt", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/humm-37c5f460-ab41-11f1-b54a-d997061313da.jpg", "credit": "Official artwork, Hun Ane Anand (via District)"},
-  {"id": "p_sudigadu", "source": "wiki_poster", "page": "Sudigadu", "credit": "Official poster, Sudigadu (2012)"},
-  {"id": "p_vv", "source": "wiki_poster", "page": "Vanavarayan Vallavarayan", "credit": "Official poster, Vanavarayan Vallavarayan (2014)"},
-  {"id": "p_sigaram", "source": "wiki_poster", "page": "Sigaram Thodu", "credit": "Official poster, Sigaram Thodu (2014)"},
-  {"id": "p_dracula", "source": "wiki_poster", "page": "Dracula 2012", "credit": "Official poster, Dracula 2012"},
-  {"id": "p_man", "source": "wiki_poster", "page": "Man Udhaan Vara", "credit": "Official poster, Man Udhaan Vara (2019)"},
-  {"id": "p_kaagaz", "source": "wiki_poster", "page": "Kaagaz film 2021", "credit": "Official poster, Kaagaz (2021)"},
-  {"id": "p_reva", "source": "wiki_poster", "page": "Reva 2018 film", "credit": "Official poster, Reva (2018)"},
-  {"id": "p_thai", "source": "wiki_poster", "page": "Thai Jashe!", "credit": "Official poster, Thai Jashe! (2016)"},
-  {"id": "p_shubh", "source": "wiki_poster", "page": "Shubh Yatra", "credit": "Official poster, Shubh Yatra (2023)"},
-  {"id": "p_kasoombo", "source": "wiki_poster", "page": "Kasoombo", "credit": "Official poster, Kasoombo (2024)"},
-  {"id": "monal", "source": "commons", "query": "Monal Gajjar", "min_width": 400},
-  {"id": "bank1", "source": "commons", "query": "ING Vysya Bank", "min_width": 800},
-  {"id": "bank2", "source": "commons", "query": "bank branch interior counter India", "min_width": 900},
-  {"id": "cash", "source": "commons", "query": "Indian rupee banknotes 500 bundle", "min_width": 900},
-  {"id": "abd", "source": "commons", "query": "Ellis Bridge Ahmedabad", "min_width": 1000},
-  {"id": "abd2", "source": "commons", "query": "Ashram Road Ahmedabad", "min_width": 1000},
-  {"id": "hyd", "source": "commons", "query": "Charminar Hyderabad night", "min_width": 1000},
-  {"id": "hyd2", "source": "commons", "query": "Ramoji Film City", "min_width": 1000},
-  {"id": "cine", "source": "commons", "query": "cinema auditorium red seats screen", "min_width": 1000},
-  {"id": "cam", "source": "commons", "query": "film camera set shooting India", "min_width": 1000},
-  {"id": "crown", "source": "commons", "query": "beauty pageant crown tiara", "min_width": 800},
-  {"id": "paint", "source": "commons", "query": "red oil paint brush strokes texture", "min_width": 1000}
+  {
+   "id": "haa_big",
+   "source": "url",
+   "url": "https://metronewsgujarat.com/wp-content/uploads/2026/08/Hu-NA-anand-poster-image.jpeg",
+   "credit": "Official poster, Hun Ane Anand"
+  },
+  {
+   "id": "haa_big",
+   "source": "url",
+   "url": "https://karnawatinews.com/wp-content/uploads/2026/08/Hu-NA-anand-poster-image.jpeg",
+   "credit": "Official poster, Hun Ane Anand"
+  },
+  {
+   "id": "haa_ban",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/hun--339a7320-ab41-11f1-b54a-d997061313da.jpg",
+   "credit": "Official banner, Hun Ane Anand (via District)"
+  },
+  {
+   "id": "p_sudigadu",
+   "source": "wiki_poster",
+   "page": "Sudigadu",
+   "credit": "Official poster, Sudigadu (2012)"
+  },
+  {
+   "id": "p_vv",
+   "source": "wiki_poster",
+   "page": "Vanavarayan Vallavarayan",
+   "credit": "Official poster, Vanavarayan Vallavarayan (2014)"
+  },
+  {
+   "id": "p_sigaram",
+   "source": "wiki_poster",
+   "page": "Sigaram Thodu",
+   "credit": "Official poster, Sigaram Thodu (2014)"
+  },
+  {
+   "id": "p_dracula",
+   "source": "wiki_poster",
+   "page": "Dracula 2012",
+   "credit": "Official poster, Dracula 2012"
+  },
+  {
+   "id": "p_kaagaz",
+   "source": "wiki_poster",
+   "page": "Kaagaz film 2021",
+   "credit": "Official poster, Kaagaz (2021)"
+  },
+  {
+   "id": "p_reva",
+   "source": "wiki_poster",
+   "page": "Reva 2018 film",
+   "credit": "Official poster, Reva (2018)"
+  },
+  {
+   "id": "p_thai",
+   "source": "wiki_poster",
+   "page": "Thai Jashe!",
+   "credit": "Official poster, Thai Jashe! (2016)"
+  },
+  {
+   "id": "p_shubh",
+   "source": "wiki_poster",
+   "page": "Shubh Yatra",
+   "credit": "Official poster, Shubh Yatra (2023)"
+  },
+  {
+   "id": "p_kasoombo",
+   "source": "wiki_poster",
+   "page": "Kasoombo",
+   "credit": "Official poster, Kasoombo (2024)"
+  },
+  {
+   "id": "monal",
+   "source": "commons",
+   "query": "Monal Gajjar",
+   "min_width": 400
+  },
+  {
+   "id": "abd2",
+   "source": "commons",
+   "query": "Ashram Road Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "hyd",
+   "source": "commons",
+   "query": "Charminar Hyderabad night",
+   "min_width": 1000
+  },
+  {
+   "id": "cine",
+   "source": "commons",
+   "query": "cinema auditorium red seats screen",
+   "min_width": 1000
+  },
+  {
+   "id": "cam",
+   "source": "commons",
+   "query": "film camera set shooting India",
+   "min_width": 1000
+  },
+  {
+   "id": "bank",
+   "source": "commons",
+   "query": "bank branch Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "bank",
+   "source": "commons",
+   "query": "State Bank of India branch",
+   "min_width": 900
+  },
+  {
+   "id": "bank",
+   "source": "commons",
+   "query": "bank India building",
+   "min_width": 900
+  },
+  {
+   "id": "notes",
+   "source": "commons",
+   "query": "Indian rupee notes",
+   "min_width": 900
+  },
+  {
+   "id": "notes",
+   "source": "commons",
+   "query": "Indian 100 rupee banknotes",
+   "min_width": 900
+  },
+  {
+   "id": "notes",
+   "source": "commons",
+   "query": "Indian currency",
+   "min_width": 900
+  },
+  {
+   "id": "abdn",
+   "source": "commons",
+   "query": "Ahmedabad skyline night",
+   "min_width": 900
+  },
+  {
+   "id": "abdn",
+   "source": "commons",
+   "query": "Sabarmati Riverfront Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "projector",
+   "source": "commons",
+   "query": "film projector cinema",
+   "min_width": 900
+  },
+  {
+   "id": "projector",
+   "source": "commons",
+   "query": "35mm movie projector",
+   "min_width": 900
+  },
+  {
+   "id": "photos",
+   "source": "commons",
+   "query": "passport photographs",
+   "min_width": 900
+  },
+  {
+   "id": "photos",
+   "source": "commons",
+   "query": "photographer camera studio portrait lights",
+   "min_width": 900
+  },
+  {
+   "id": "photos",
+   "source": "commons",
+   "query": "photo studio lighting",
+   "min_width": 900
+  },
+  {
+   "id": "crown",
+   "source": "commons",
+   "query": "Miss India crown",
+   "min_width": 900
+  },
+  {
+   "id": "crown",
+   "source": "commons",
+   "query": "tiara",
+   "min_width": 900
+  },
+  {
+   "id": "crown",
+   "source": "commons",
+   "query": "crown jewellery",
+   "min_width": 900
+  },
+  {
+   "id": "tel",
+   "source": "commons",
+   "query": "Hyderabad cinema theatre",
+   "min_width": 900
+  },
+  {
+   "id": "tel",
+   "source": "commons",
+   "query": "Prasads IMAX Hyderabad",
+   "min_width": 900
+  },
+  {
+   "id": "tel",
+   "source": "commons",
+   "query": "cinema hall Hyderabad",
+   "min_width": 900
+  },
+  {
+   "id": "brush",
+   "source": "commons",
+   "query": "paint brushes artist",
+   "min_width": 900
+  },
+  {
+   "id": "brush",
+   "source": "commons",
+   "query": "artist paintbrush",
+   "min_width": 900
+  },
+  {
+   "id": "clap",
+   "source": "commons",
+   "query": "clapperboard",
+   "min_width": 900
+  },
+  {
+   "id": "clap",
+   "source": "commons",
+   "query": "film slate",
+   "min_width": 900
+  },
+  {
+   "id": "screen",
+   "source": "commons",
+   "query": "cinema screen audience",
+   "min_width": 900
+  },
+  {
+   "id": "screen",
+   "source": "commons",
+   "query": "movie theatre audience",
+   "min_width": 900
+  }
  ]
 }

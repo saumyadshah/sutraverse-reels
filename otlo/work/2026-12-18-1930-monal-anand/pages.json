@@ -1,6 +1,21 @@
-{"pages": [
- {"name": "pb", "url": "https://planetbollywood.com/wp/interviews/for-an-outsider-getting-an-opportunity-in-bollywood-is-very-difficult-monal-gajjar/", "phrases": ["they started laughing", "two more years"], "offset": 300},
- {"name": "igb", "url": "https://igbtv.com/gujarati-film-hun-ane-anand-set-for-christmas-release-official-teaser-out-monal-gajjar-begins-a-new-journey-as-producer-with-monal-gajjar-films", "phrases": ["Begins a New Journey as Producer", "Monal Gajjar Films"], "offset": 200},
- {"name": "kn", "url": "https://karnawatinews.com/index.php/2026/08/31/hun-ane-anand-teaser-out-actress-monal-gajjar-begins-new-journey-as-a-producer-this-christmas/", "phrases": ["નિર્માતા તરીકે"], "offset": 300},
- {"name": "dist", "url": "https://www.district.in/movies/hun-ane-anand-movie-tickets-in-vele-MV232956", "phrases": ["25 Dec", "Hun Ane Anand"], "offset": 300}
-]}
+{
+ "pages": [
+  {
+   "name": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Monal_Gajjar",
+   "phrases": [
+    "Miss Gujarat",
+    "Sudigadu"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "films",
+   "url": "https://en.wikipedia.org/wiki/List_of_Gujarati_films_of_2026",
+   "phrases": [
+    "Hun Ane Anand"
+   ],
+   "offset": 500
+  }
+ ]
+}
