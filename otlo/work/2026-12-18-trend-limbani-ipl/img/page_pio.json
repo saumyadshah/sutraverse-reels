@@ -1,0 +1,26 @@
+{
+ "name": "pio",
+ "url": "https://dailypioneer.com/2023/sports/raj-takes-7-13-as-india-beat-nepal-to-enter-semis.html",
+ "captured_at": "2026-12-18T02:21:43+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "7/13": [
+   512,
+   793,
+   164,
+   102
+  ],
+  "Nepal": [
+   1206,
+   793,
+   218,
+   102
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "Raj takes 7/13 as India beat Nepal to enter semis"
+}
