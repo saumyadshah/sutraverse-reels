@@ -1,6 +1,6 @@
 {
  "dir": "otlo/work/2026-12-18-trend-limbani-ipl",
- "time": "2026-12-18T13:00+05:30",
+ "time": "2026-12-18T08:34+05:30",
  "caption_file": "otlo/work/2026-12-18-trend-limbani-ipl/caption.txt",
  "proposal_id": "P1218A-1",
  "title": "Dayapar to the IPL: Raj Limbani didn't get there alone (STUDIO v8)",
@@ -48,8 +48,10 @@
   ]
  },
  "review": "Strongest: his face in frame 0 and the uncle's sentence marked in the report. Weakest: the Rann photo holds about 3.5 s, helped by the stamp and the 550 count; the wait beat reuses the portrait (replaced a cartoon paddle).",
- "approved": "Saumya in chat, 18 Dec 2026: 'Post it, have IPL auction in keywords and hashtags' (answer to: post at 13:00 today?)",
+ "approved": "Saumya in chat, 18 Dec 2026: 'Post it, have IPL auction in keywords and hashtags' (answer to: post at 13:00 today?); then 'Post now only' (08:33 IST)",
  "cover_in_first_frame": true,
- "post_by": "chat session at 13:00 IST (send_later); other runs leave this file alone",
- "vidiq_upload": "636d3212-e238-44a8-942c-460d18792c0f"
+ "post_by": "chat session, now (13:00 reminder deleted)",
+ "vidiq_upload": "636d3212-e238-44a8-942c-460d18792c0f",
+ "vidiq_post": "e4ff4277-988d-4906-90a8-457ff34bca54",
+ "vidiq_revision": "d820d53f"
 }
