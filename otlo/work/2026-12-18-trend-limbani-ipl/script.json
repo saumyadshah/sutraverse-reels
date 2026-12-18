@@ -70,57 +70,9 @@
  ],
  "images": [
   {
-   "id": "limb",
-   "source": "commons",
-   "query": "Raj Limbani",
-   "min_width": 900
-  },
-  {
-   "id": "daya",
-   "source": "commons",
-   "query": "Dayapar Kutch village",
-   "min_width": 900
-  },
-  {
-   "id": "road",
-   "source": "commons",
-   "query": "Kutch road Rann landscape",
-   "min_width": 900
-  },
-  {
-   "id": "farm",
-   "source": "commons",
-   "query": "farmer field Kutch Gujarat",
-   "min_width": 900
-  },
-  {
-   "id": "farm2",
-   "source": "commons",
-   "query": "castor field Gujarat",
-   "min_width": 900
-  },
-  {
-   "id": "village",
-   "source": "commons",
-   "query": "Kutch village house",
-   "min_width": 900
-  },
-  {
    "id": "vad",
    "source": "commons",
    "query": "Laxmi Vilas Palace Vadodara",
-   "min_width": 900
-  },
-  {
-   "id": "vad2",
-   "source": "commons",
-   "query": "Vadodara railway station",
-   "min_width": 900
-  },
-  {
-   "id": "moti",
-   "source": "commons",
-   "query": "Moti Bagh Stadium Vadodara",
    "min_width": 900
   },
   {
@@ -142,46 +94,94 @@
    "min_width": 900
   },
   {
-   "id": "stad",
-   "source": "commons",
-   "query": "Ekana Cricket Stadium Lucknow",
-   "min_width": 900
-  },
-  {
-   "id": "stad2",
-   "source": "commons",
-   "query": "Indian Premier League match stadium night",
-   "min_width": 900
-  },
-  {
    "id": "bus",
    "source": "commons",
    "query": "GSRTC bus Gujarat",
    "min_width": 900
   },
   {
+   "id": "lakh",
+   "source": "commons",
+   "query": "Lakhpat Fort",
+   "min_width": 900
+  },
+  {
+   "id": "lakh2",
+   "source": "commons",
+   "query": "Lakhpat Kutch",
+   "min_width": 900
+  },
+  {
+   "id": "kv",
+   "source": "commons",
+   "query": "Kutch village",
+   "min_width": 900
+  },
+  {
+   "id": "kf",
+   "source": "commons",
+   "query": "Kutch farmer",
+   "min_width": 900
+  },
+  {
+   "id": "kl",
+   "source": "commons",
+   "query": "Kutch landscape",
+   "min_width": 900
+  },
+  {
+   "id": "cf",
+   "source": "commons",
+   "query": "cotton field Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "cas",
+   "source": "commons",
+   "query": "Ricinus communis field India",
+   "min_width": 900
+  },
+  {
+   "id": "vs",
+   "source": "commons",
+   "query": "Vadodara Junction",
+   "min_width": 900
+  },
+  {
+   "id": "eka",
+   "source": "commons",
+   "query": "Ekana Stadium",
+   "min_width": 900
+  },
+  {
    "id": "kids",
    "source": "commons",
-   "query": "village cricket India boys playing",
+   "query": "children playing cricket India",
    "min_width": 900
   },
   {
-   "id": "bowler",
+   "id": "kids2",
    "source": "commons",
-   "query": "fast bowler silhouette cricket",
+   "query": "gully cricket India",
    "min_width": 900
   },
   {
-   "id": "vid",
-   "source": "commons_video",
-   "query": "cricket bowling",
-   "seconds": 5
+   "id": "maid",
+   "source": "commons",
+   "query": "cricket maidan India",
+   "min_width": 900
   },
   {
-   "id": "lsg",
-   "source": "wiki_logo",
-   "page": "Lucknow Super Giants",
-   "credit": "Lucknow Super Giants"
+   "id": "net",
+   "source": "commons",
+   "query": "cricket nets practice bowling",
+   "min_width": 900
+  },
+  {
+   "id": "nak",
+   "source": "commons",
+   "query": "Nakhatrana",
+   "min_width": 900
   }
  ]
 }

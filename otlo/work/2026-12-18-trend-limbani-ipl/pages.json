@@ -1,14 +1,6 @@
 {
  "pages": [
   {
-   "name": "etv",
-   "url": "https://www.etvbharat.com/gu/sports/young-vadodara-cricketer-raj-limbani-selected-by-lucknow-super-giants-at-goa-ipl-2027-auction-gjs26121705023",
-   "phrases": [
-    "રાજ લીંબાણી"
-   ],
-   "offset": 200
-  },
-  {
    "name": "desh",
    "url": "https://deshgujarat.com/2026/12/16/kutch-pacer-raj-limbani-picked-by-lucknow-super-giants-in-ipl-2027-auction/",
    "phrases": [
@@ -16,15 +8,6 @@
     "₹30 lakh"
    ],
    "offset": 160
-  },
-  {
-   "name": "sk",
-   "url": "https://sportskeeda.com/cricket/who-raj-limbani-5-interesting-facts-india-s-u19-new-ball-superstar",
-   "phrases": [
-    "Manilal Patel",
-    "transferred"
-   ],
-   "offset": 420
   },
   {
    "name": "pio",
@@ -45,13 +28,27 @@
    "offset": 160
   },
   {
-   "name": "out",
-   "url": "https://www.outlookindia.com/sports/cricket/lucknow-super-giants-full-squad-ipl-2027-auction-retained-traded-bought-players-price",
+   "name": "etv",
+   "url": "https://www.etvbharat.com/gu/sports/young-vadodara-cricketer-raj-limbani-selected-by-lucknow-super-giants-at-goa-ipl-2027-auction-gjs26121705023",
    "phrases": [
-    "Raj Limbani Gets Rs 30L",
-    "Raj Limbani"
+    "મોટા પપ્પા",
+    "ત્રણ વર્ષ"
    ],
-   "offset": 200
+   "offset": 420
+  },
+  {
+   "name": "etvtop",
+   "url": "https://www.etvbharat.com/gu/sports/young-vadodara-cricketer-raj-limbani-selected-by-lucknow-super-giants-at-goa-ipl-2027-auction-gjs26121705023",
+   "phrases": []
+  },
+  {
+   "name": "rev",
+   "url": "https://revsportz.in/from-streets-to-practice-arenas-raj-limbanis-passion-has-many-playing-grounds/",
+   "phrases": [
+    "547",
+    "farmer"
+   ],
+   "offset": 400
   }
  ]
 }
