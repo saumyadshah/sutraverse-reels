@@ -58,6 +58,9 @@ camera moves only with a reason, no cut-off text. Test video of every new shot: 
 - `"upscale": true` in script.json: the build upscales every photo under 1400 px (Real-ESRGAN x4plus, free, on the build server),
   keeps the original in `img/orig/`. Use for small Commons photos; never on posters with text (it can smear letters).
 ### v8.5 Sound
+- **18 Dec 2026, Saumya: no English voice in the effects.** `stamp.wav` was a person saying "rubber stamp" (in every Reel with a stamp built since
+  17 Dec); it and the shouted applause takes are deleted. hfbuild now plays only takes in `sfx/vetted.json` (checked for speech by
+  `toolkit/sfx/vet_sfx.py`); run that after fetching any new take. Final check: transcribe the finished reel.mp4; only the script's words may be heard.
 - Real recorded CC0 effects in `work/_library/sfx` (Openverse, 22 kinds, up to 3 takes each, credits.json). hfbuild uses a real take
   for every sfx() cue it has and rotates takes; it falls back to the synthesized sound otherwise. `"sfx": "synth"` forces the old sound.
   The sonic logo (sting, chime) stays synthesized. New kinds: coin, shutter, tick, pop, paper, page, bell, clap, dhol, rise and more.

@@ -168,10 +168,14 @@ PEAK = {'whoosh': .30, 'pop': .28, 'paper': .20, 'stamp': .45, 'tick': .14, 'mar
         'firework': .22, 'dhol': .34, 'rise': .20, 'thud': .40}
 LEAD = {'whoosh': .25, 'rise': None}           # seconds the cue starts before its moment (rise ends on it)
 _use = {}; _real = 0
+# 18 Dec 2026 gate: only takes checked for spoken words (sfx/vet_sfx.py -> vetted.json, matched by sha256) may play; others use the synth cue.
+import hashlib
+_vp = SFXLIB / 'vetted.json'; VETTED = json.load(open(_vp))['vetted'] if _vp.exists() else {}
+def vetted(f): return f.exists() and VETTED.get(f.name) == hashlib.sha256(f.read_bytes()).hexdigest()
 def real_cue(kind, at):
     global _real
     if S.get('sfx', 'real') == 'synth' or kind not in PEAK: return False
-    takes = [f for f in (SFXLIB / f'{kind}.wav', SFXLIB / f'{kind}_2.wav', SFXLIB / f'{kind}_3.wav') if f.exists()]
+    takes = [f for f in (SFXLIB / f'{kind}.wav', SFXLIB / f'{kind}_2.wav', SFXLIB / f'{kind}_3.wav') if vetted(f)]
     if not takes: return False
     k = _use.get(kind, 0); _use[kind] = k + 1
     y = rd(takes[k % len(takes)]); pk = np.abs(y).max()

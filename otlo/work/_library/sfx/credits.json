@@ -71,14 +71,6 @@
   "provider": "freesound",
   "page": "https://freesound.org/people/Kingofgamers_cz/sounds/352914"
  },
- "stamp.wav": {
-  "id": "622292b5-764e-4fc5-a99c-6781b20e7007",
-  "title": "LL-Q1860 (eng)-Flame, not lame-rubber stamp",
-  "creator": "Speaker: Flame, not lame Recorder: Flame, not lame",
-  "license": "cc0",
-  "provider": "wikimedia_audio",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=157028816"
- },
  "stamp_2.wav": {
   "id": "f65de1b6-13d5-4a1e-a99a-6f00ce0be2c7",
   "title": "Thump.mp3",
@@ -398,30 +390,6 @@
   "license": "cc0",
   "provider": "freesound",
   "page": "https://freesound.org/people/jasonlee3071/sounds/686344"
- },
- "clap.wav": {
-  "id": "7b6094fc-551c-4b9d-bd92-c149a6309200",
-  "title": "smallcrowd.wav",
-  "creator": "sagetyrtle",
-  "license": "cc0",
-  "provider": "freesound",
-  "page": "https://freesound.org/people/sagetyrtle/sounds/32260"
- },
- "clap_2.wav": {
-  "id": "546eec8d-9612-4c6e-baf9-da108573a0f3",
-  "title": "Cheer 2.wav",
-  "creator": "jayfrosting",
-  "license": "cc0",
-  "provider": "freesound",
-  "page": "https://freesound.org/people/jayfrosting/sounds/333404"
- },
- "clap_3.wav": {
-  "id": "81b43c4e-9686-40b5-917d-46fe7121b10f",
-  "title": "Crowd.Yay.Applause.25ppl.Short.wav",
-  "creator": "jessepash",
-  "license": "cc0",
-  "provider": "freesound",
-  "page": "https://freesound.org/people/jessepash/sounds/139972"
  },
  "firework.wav": {
   "id": "6396bca2-ee10-452e-a292-0f7e1081be68",
