@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "એના ફોટા જોઈને ઓડિશનમાં લોકો હસી પડ્યા, ને આ ક્રિસમસે એ પોતાની ફિલ્મ લાવે છે.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear, engaging, and naturally conversational delivery that fits the explainer storytelling brief well.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 6.06,
+   "speech_rate_cps": 71.3,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 190.0,
+   "pitch_variety_semitones": 5.97
+  },
+  "cer": 0.822
+ },
+ "s2": {
+  "ai": {
+   "transcript": "અમદાવાદની મોનલ ગજ્જર ત્યારે બેંકમાં કામ કરતી. એણે હાર ન માની. બીજા બે વર્ષ નોકરી કરી ને પૈસા બચાવ્યા.",
+   "scores": {
+    "presenter_fit": 6,
+    "warmth": 6,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 8,
+    "consistency": 7,
+    "engagement": 6
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear and native pronunciation, but leans overly dramatic and hushed rather than conversational and friendly.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 7.12,
+   "speech_rate_cps": 62.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 130.0,
+   "pitch_variety_semitones": 5.13
+  },
+  "cer": 0.767
+ },
+ "s3": {
+  "ai": {
+   "transcript": "પછી બની મિસ ગુજરાત અને પહેલી ફિલ્મ મળી પણ ગુજરાતી નહીં તેલુગુ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a clear, natural, and conversational tone that fits the brief well.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.34,
+   "speech_rate_cps": 85.3,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 151.0,
+   "pitch_variety_semitones": 6.33
+  },
+  "cer": 0.86
+ },
+ "s4": {
+  "ai": {
+   "transcript": "એક પછી એક છ ભાષાની ફિલ્મો પણ પ્રોડ્યુસર દર વખતે બીજું કોઈ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 7,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a clear, natural, and conversational tone that fits the requirements for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.04,
+   "speech_rate_cps": 94.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 139.0,
+   "pitch_variety_semitones": 7.8
+  },
+  "cer": 0.866
+ },
+ "s5": {
+  "ai": {
+   "transcript": "આ વખતે નહીં, ૨૫મી ડિસેમ્બરે આવે છે. હું અને આનંદ. હિરોઈન પણ મોનલ ને પ્રોડ્યુસર પણ મોનલ.",
+   "scores": {
+    "presenter_fit": 5,
+    "warmth": 6,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 8,
+    "consistency": 7,
+    "engagement": 6
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The delivery leans too much into theatrical, dramatic acting rather than a clean, warm explainer presentation.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 7.26,
+   "speech_rate_cps": 64.7,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 144.0,
+   "pitch_variety_semitones": 6.73
+  },
+  "cer": 0.816
+ },
+ "s6": {
+  "ai": {
+   "transcript": "જેના સપના પર કોઈ હસ્યું હોય એને આ વાર્તા મોકલો",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear, engaging, and naturally conversational delivery that fits the explainer brief very well.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 3.24,
+   "speech_rate_cps": 142.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 114.0,
+   "pitch_variety_semitones": 6.96
+  },
+  "cer": 0.892
+ }
+}
