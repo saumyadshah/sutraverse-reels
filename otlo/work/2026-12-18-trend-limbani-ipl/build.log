@@ -1,36 +1,26 @@
-PAGE etv ok {'રાજ લીંબાણી': [1183, 328, 188, 56]} 
 PAGE desh ok {'Kutch Pacer Raj Limbani': [48, 320, 1152, 158], '₹30 lakh': [908, 1911, 178, 66]} 
-PAGE sk ok {} scroll_to phrase not found: Manilal Patel; phrase not in view: Manilal Patel; phrase not in view: transferred
 PAGE pio ok {'7/13': [512, 793, 164, 102], 'Nepal': [1206, 793, 218, 102]} 
 PAGE gf ok {'રાજ લીંબાણી': [873, 237, 138, 38], '30 લાખ': [1521, 237, 86, 38]} 
-PAGE out ok {'Raj Limbani Gets Rs 30L': [20, 400, 1760, 160], 'Raj Limbani': [20, 400, 1760, 160]} 
-limb COMMONS: no freely licensed match
-daya COMMONS: no freely licensed match
-road COMMONS: no freely licensed match
-farm COMMONS: no freely licensed match
-farm2 COMMONS: no freely licensed match
-village COMMONS: no freely licensed match
-vad ok File:Laxmi Vilas Palace - Vadodara.jpg CC BY 2.0
-vad2 COMMONS: no freely licensed match
-moti COMMONS: no freely licensed match
-ball ok File:GandM Purist 156g cricket ball n03.jpg CC BY 2.5
-ball2 ok File:Cricket ball at Church Times Cricket Cup final 2019.jpg CC BY-SA 4.0
-stumps ok File:Cricket stumps without bails.jpg CC BY-SA 3.0
-stad COMMONS: no freely licensed match
-stad2 COMMONS: no freely licensed match
-bus ok File:GSRTC bus depo Modasa.jpg CC BY-SA 4.0
+PAGE etv ok {'મોટા પપ્પા': [914, 768, 134, 46]} phrase not in view: ત્રણ વર્ષ
+PAGE etvtop ok {} 
+PAGE rev ok {'547': [898, 799, 60, 48], 'farmer': [846, 1338, 106, 48]} 
+vad exists
+ball exists
+ball2 exists
+stumps exists
+bus exists
+lakh COMMONS: no freely licensed match
+lakh2 COMMONS: no freely licensed match
+kv ok File:Navinal village kutch.jpg CC0
+kf COMMONS: no freely licensed match
+kl ok File:Traversing the arid landscape, Little Rann of Kutch (16059596064).jpg CC BY 2.0
+cf ok File:The Velvet of the Indian Ocean, c. 1700–1750. Indo-Portuguese monumental apparatus velvet panel.jpg CC BY-SA 4.0
+cas COMMONS: no freely licensed match
+vs ok File:Vadodara Junction.jpg CC BY-SA 3.0
+eka COMMONS: no freely licensed match
 kids COMMONS: no freely licensed match
-bowler COMMONS: no freely licensed match
-vid COMMONS VIDEO: no freely licensed match
-lsg wiki page: Lucknow Super Giants | infobox image: None
-lsg wiki_logo NO IMAGE FOUND
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 40.1 s, cuts [5.48, 14.84, 21.03, 28.13, 36.88]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+kids2 ok File:Sachin in action.jpg CC BY-SA 4.0
+maid ok File:Cricket on the Maidan - Kolkata - India (12249338793).jpg CC BY-SA 2.0
+net COMMONS: no freely licensed match
+nak ok File:Jayoti Dabeli Wala Nakhatrana.jpg CC BY-SA 3.0
 ASSETS OK
