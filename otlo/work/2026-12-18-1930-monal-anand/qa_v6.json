@@ -1,0 +1,138 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 36.66,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 6.06,
+   "gu": "એના ફોટા જોઈને ઓડિશનમાં લોકો હસી પડ્યા. ને આ ક્રિસમસે, એ પોતાની ફિલ્મ લાવે છે.",
+   "en": [
+    "At the audition, they laughed at her photos.",
+    "This Christmas, she's bringing her own film."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 6.06,
+   "e": 13.18,
+   "gu": "અમદાવાદની મોનલ ગજ્જર ત્યારે બેંકમાં કામ કરતી. એણે હાર ન માની. બીજાં બે વર્ષ નોકરી કરી, ને પૈસા બચાવ્યા.",
+   "en": [
+    "Ahmedabad's Monal Gajjar worked at a bank then.",
+    "She didn't give up. Two more years in the job, saving money."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 13.18,
+   "e": 18.52,
+   "gu": "પછી બની મિસ ગુજરાત. ને પહેલી ફિલ્મ મળી, પણ ગુજરાતી નહીં, તેલુગુ!",
+   "en": [
+    "Then she became Miss Gujarat. And her first film?",
+    "Not Gujarati. Telugu!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 18.52,
+   "e": 23.56,
+   "gu": "એક પછી એક, છ ભાષાની ફિલ્મો. પણ પ્રોડ્યુસર? દર વખતે બીજું કોઈ.",
+   "en": [
+    "One after another, films in six languages.",
+    "But the producer? Always someone else."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 23.56,
+   "e": 30.82,
+   "gu": "આ વખતે નહીં. પચીસમી ડિસેમ્બરે આવે છે, હું અને આનંદ. હીરોઇન પણ મોનલ, ને પ્રોડ્યુસર પણ મોનલ.",
+   "en": [
+    "Not this time. On 25 December comes Hun Ane Anand.",
+    "The heroine is Monal, and so is the producer."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 30.82,
+   "e": 34.06,
+   "gu": "જેના સપના પર કોઈ હસ્યું હોય, એને આ વાર્તા મોકલો.",
+   "en": [
+    "Know someone whose dream got laughed at?",
+    "Send them this story."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "negative_z_index",
+  "negative_z_index",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.9,
+  14.5,
+  12.0,
+  12.1,
+  12.4,
+  14.8
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
