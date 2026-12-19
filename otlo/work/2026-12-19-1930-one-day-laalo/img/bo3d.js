@@ -45,7 +45,7 @@ async function duel() { const {scene, cam, r} = stage('#duel', 40); scene.enviro
       cam.position.set(L(2.6, 1.5, u), 2.5, 11.1); cam.lookAt(-.36, 1.72, 0); r.render(scene, cam); return; }
     B.g.visible = A.p.visible = A.mir.visible = fl.visible = true; if (t < C.a - .05 || t > C.b + .05) return; const hb = build(B, t, C.l0, C.l1), ha = build(A, t, C.a0, C.a1);
     const k1 = io(seg(t, C.l0 - .1, C.l0 + 1.1)), k2 = io(seg(t, C.a0, C.a1)), kk = k1 * .55 + k2 * .45;
-    const d = L(12.2, 15.4, kk) - .5 * Math.sin(Math.min(1, t / 1.2) * Math.PI / 2) * (1 - kk), y = L(2.15, 2.62, kk), sw = L(-.9, .55, seg(t, C.a, C.b));
+    const d = L(12.2, 15.4, kk) - .5 * Math.sin(Math.min(1, t / 1.2) * Math.PI / 2) * (1 - kk), y = L(2.15, 2.82, kk), sw = L(-.9, .55, seg(t, C.a, C.b));
     cam.position.set(sw * 1.6, y + .35 * (1 - kk), d); cam.lookAt(0, y, 0); A.glow.material.opacity = .35 + .65 * k2; B.glow.material.opacity = .8 - .3 * k2;
     A.p.rotation.y = L(.22, .03, o3(seg(t, 0, 1.3))); B.p.rotation.y = L(-.22, -.03, o3(seg(t, 0, 1.3))); r.render(scene, cam); }; }
 
@@ -69,7 +69,7 @@ async function hall() { const {scene, cam, r} = stage('#hall', 60); const ROWS =
   const shirt = [0xE8A317, 0x2BB3A6, 0xF4EAD7, 0xC2185B, 0x4C78C9, 0xD9674A, 0x7FB069, 0xF4EAD7], hair = [0x17110d, 0x221812, 0x0f0c0b, 0x2c1e15, 0x17110d], col = new THREE.Color();
   const at = (i, j) => i * COLS + j, you = at(6, 9), seeds = [at(8, 7), at(10, 11), at(7, 10)], isL = [], ord = new Array(N).fill(Infinity), par = new Array(N).fill(-1); seeds.forEach(s => ord[s] = 0);
   const dist = (a, b) => Math.hypot((seats[a].x - seats[b].x) / SP, (seats[a].i - seats[b].i) * 1.1);
-  const todo = [...Array(N).keys()].filter(n => ord[n] === Infinity && n !== you && !(seats[n].i === 5 && Math.abs(seats[n].j - 9) < 2) && !(seats[n].i < 4 && Math.abs(seats[n].j - 9) < 3) && rnd() < .93).sort((a, b) => Math.min(...seeds.map(s => dist(a, s))) + rnd() * 1.6 - Math.min(...seeds.map(s => dist(b, s))) - rnd() * 1.6);
+  const todo = [...Array(N).keys()].filter(n => ord[n] === Infinity && n !== you && !(seats[n].i === 5 && Math.abs(seats[n].j - 9) < 2) && !(seats[n].i === 4 && Math.abs(seats[n].j - 9) < 3) && !(seats[n].i < 4 && Math.abs(seats[n].j - 9) < 3) && rnd() < .93).sort((a, b) => Math.min(...seeds.map(s => dist(a, s))) + rnd() * 1.6 - Math.min(...seeds.map(s => dist(b, s))) - rnd() * 1.6);
   const inn = [...seeds]; todo.forEach((n, k) => { const near = inn.slice().sort((a, b) => dist(a, n) - dist(b, n)).slice(0, 4); par[n] = near[Math.floor(rnd() * near.length)]; ord[n] = Math.pow((k + 1) / todo.length, .5); inn.push(n); });
   seats.forEach((s, n) => { isL[n] = rnd() < .42; col.setHex(hair[Math.floor(rnd() * 5)]); ppl.setColorAt(n, col); long.setColorAt(n, col); tor.setColorAt(n, col.setHex(shirt[Math.floor(rnd() * 8)])); }); ppl.frustumCulled = neck.frustumCulled = tor.frustumCulled = false; long.frustumCulled = ears.frustumCulled = false; scene.add(ppl, neck, tor, long, ears);
   const M0 = new THREE.Matrix4().makeScale(0, 0, 0); const arcM = new THREE.MeshBasicMaterial({color: 0xFFD35A, transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, fog: false}), arcs = [];
@@ -89,7 +89,7 @@ async function hall() { const {scene, cam, r} = stage('#hall', 60); const ROWS =
       ppl.setMatrixAt(n, M.compose(V.set(s.x, s.y + L(.9, 1.43, cl(k)) + bob, s.z - .2), Q, SC)); long.setMatrixAt(n, isL[n] ? M : M0); ears.setMatrixAt(n, isL[n] ? M0 : M); neck.setMatrixAt(n, M.compose(V.set(s.x, s.y + L(.8, 1.24, cl(k)), s.z - .2), Q, SC)); tor.setMatrixAt(n, M.compose(V.set(s.x, s.y + L(.6, .93, cl(k)), s.z - .22), Q, SC)); });
     [ppl, neck, tor, long, ears].forEach(m => m.instanceMatrix.needsUpdate = true);
     arcs.forEach(m => { const a = tm(m.userData.n) - .42, u = seg(t, a, a + .4), f = 1 - seg(t, a + .65, a + 1.15); m.visible = u > 0 && f > 0; m.geometry.setDrawRange(0, Math.floor(m.userData.c * o3(u) / 3) * 3); m.material.opacity = .95 * f; });
-    const yk = o3(seg(t, C.you, C.you + .45)) * (1 - seg(t, C.youOut, C.youOut + .4)); yl.material.opacity = .13 * yk; ys.material.opacity = .9 * yk; yb.visible = yk > .01; yb.material.opacity = yk;
+    const yk = o3(seg(t, C.you, C.you + .45)) * (1 - seg(t, C.youOut, C.youOut + .4)); yl.material.opacity = .03 * yk; ys.material.opacity = .9 * yk; yb.visible = yk > .01; yb.material.opacity = yk;
     const am = io(seg(t, C.film, C.film + .6)); scr[1].material.opacity = am; scr[1].visible = am > .01; sl.color.setRGB(L(.62, 1, am), L(.9, .78, am), L(1, .52, am)); halo.material.color.setRGB(1, L(1, .72, am), L(1, .4, am));
     // camera: [time, pos, look]
     const K = C.cam; let i = 0; while (i < K.length - 2 && t >= K[i + 1][0]) i++; const a = K[i], b = K[i + 1], u = io(seg(t, a[0], b[0])); cam.position.set(...a[1].map((v, q) => L(v, b[1][q], u))); cam.lookAt(...a[2].map((v, q) => L(v, b[2][q], u))); r.render(scene, cam); }; }
