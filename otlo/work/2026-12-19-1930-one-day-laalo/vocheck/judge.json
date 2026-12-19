@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "લાલો આખી સફરમાં જેટલું કમાઈ એનાથી વધુ અવૅન્જર્સ એક જ દિવસમાં કમાઈ ગઈ.",
+   "scores": {
+    "presenter_fit": 6,
+    "warmth": 6,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 8,
+    "consistency": 7,
+    "engagement": 7
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear and native Gujarati delivery, but too theatrical and dramatic rather than a natural, friendly explainer.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 5.56,
+   "speech_rate_cps": 79.4,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 164.0,
+   "pitch_variety_semitones": 5.82
+  },
+  "cer": 0.848
+ },
+ "s2": {
+  "ai": {
+   "transcript": "ગુરુવારે લગભગ સવા સો કરોડ રૂપિયા પણ બીજા જ દિવસે કમાણી 45 ટકા નીચે",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers a clear, professional, and natural-sounding Gujarati narration suitable for an explainer video.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.44,
+   "speech_rate_cps": 72.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 138.0,
+   "pitch_variety_semitones": 4.69
+  },
+  "cer": 0.857
+ },
+ "s3": {
+  "ai": {
+   "transcript": "લાલુની વાર્તા ઊંધી છે. પહેલા દિવસે ફક્ત બે લાખ, ને બીજું અઠવાડિયું પહેલા કરતાં પણ નબળું.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers the content with a natural, conversational, and professional tone perfectly suited for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.48,
+   "speech_rate_cps": 76.2,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 157.0,
+   "pitch_variety_semitones": 5.98
+  },
+  "cer": 0.803
+ },
+ "s4": {
+  "ai": {
+   "transcript": "પણ જેણે ફિલ્મ જોઈ એણે બીજાને કહ્યું ને ૩૧મા દિવસે એક જ દિવસમાં સાત કરોડ",
+   "scores": {
+    "presenter_fit": 4,
+    "warmth": 5,
+    "clarity": 7,
+    "natural_gujarati_pronunciation": 8,
+    "consistency": 7,
+    "engagement": 6
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The delivery is overly dramatic and whispery with theatrical pauses rather than the requested warm, conversational explainer tone.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 6.42,
+   "speech_rate_cps": 76.2,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 146.0,
+   "pitch_variety_semitones": 4.64
+  },
+  "cer": 0.846
+ },
+ "s5": {
+  "ai": {
+   "transcript": "મોટી ફિલ્મને એનો પહેલો દિવસ મોટી બનાવે, નાની ફિલ્મને તમે",
+   "scores": {
+    "presenter_fit": 5,
+    "warmth": 5,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 8,
+    "consistency": 7,
+    "engagement": 6
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear and native pronunciation, but delivered like a dramatic movie trailer rather than a warm, conversational explainer.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 4.3,
+   "speech_rate_cps": 118.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.36,
+   "pitch_median_hz": 129.0,
+   "pitch_variety_semitones": 7.3
+  },
+  "cer": 0.871
+ },
+ "s6": {
+  "ai": {
+   "transcript": "હમણાં અંબા થિયેટરમાં છે. જોઈ હોય તો મિત્રને આ મોકલો ને કહો કેવી લાગી.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Excellent, natural conversational tone with great clarity and friendly engagement that aligns perfectly with the brief.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 4.84,
+   "speech_rate_cps": 103.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 119.0,
+   "pitch_variety_semitones": 5.07
+  },
+  "cer": 0.848
+ }
+}

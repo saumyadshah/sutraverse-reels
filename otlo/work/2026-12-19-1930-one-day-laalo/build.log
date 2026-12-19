@@ -1,36 +1,30 @@
-PAGE bh1 ok {'124.92 CRORES': [1168, 520, 430, 70], 'HISTORY CREATED': [1074, 460, 524, 70]} 
-PAGE bh2 ok {'68.29 crores on Friday': [346, 520, 602, 70], '193.22 crores': [1560, 520, 188, 70]} 
-PAGE sac2 ok {'69.15': [924, 600, 96, 48]} phrase not in view: 45.3%
-PAGE ga ok {'45% Drop': [886, 282, 308, 84]} 
-PAGE lday ok {'Day 31': [74, 800, 100, 40]} phrase not in view: Day 1
-PAGE lweek ok {'just 2 lakhs on Day 1': [1072, 330, 270, 38], '2 lakhs': [1126, 330, 92, 38]} 
-PAGE koi ok {} scroll_to phrase not found: 96.44 crores; phrase not in view: 96.44 crores; phrase not in view: 50 lakh
-PAGE fpj ok {} scroll_to phrase not found: as word of mouth spread; phrase not in view: as word of mouth spread; phrase not in view: they told other people
-avg wiki page: Avengers: Doomsday | infobox image: Avengers Doomsday poster.jpg
-avg ok wiki_poster https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.
-laalo wiki page: Laalo – Krishna Sada Sahaayate | infobox image: Laalo - Krishna Sada Sahaayate Poster.jpg
-laalo ok wiki_poster https://upload.wikimedia.org/wikipedia/en/2/29/Laalo_-_Krishna_Sada_Sahaayate_Poster.jpg?u
-amba wiki page: Amba (2026 film) | infobox image: Amba Official Poster.jpg
-amba ok wiki_poster https://upload.wikimedia.org/wikipedia/en/6/62/Amba_Official_Poster.jpg?utm_source=en.wiki
-amba_dg ok og https://cdn.district.in/movies-assets/images/cinema/amba-cover-3ab27220-e7eb-11f1-a993-a73
-empty COMMONS: no freely licensed match
-empty2 ok File:Abandoned Theater (97702985).jpeg CC BY 3.0
-aud COMMONS: no freely licensed match
-aud2 COMMONS: no freely licensed match
-mplex ok File:CityGold Multiplex.JPG CC BY-SA 3.0
-mplex2 COMMONS: no freely licensed match
-mplex3 COMMONS: no freely licensed match
-mar COMMONS: no freely licensed match
-proj ok File:NEC Cinema DLP Beamer cebit2006.JPG CC BY-SA 3.0
-tick ok File:Parking Ticket, KG Cinemas, Coimbatore.jpg CC BY-SA 4.0
-queue COMMONS: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 38.9 s, cuts [6.07, 13.37, 20.76, 28.09, 32.51]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+PAGE lmov ok {'97.07': [1594, 600, 70, 38]} 
+PAGE lday1 ok {'Fri 10 Oct': [74, 400, 501, 40]} 
+PAGE lwk2 ok {} scroll_to phrase not found: Week 1 - Days 1–7; phrase not in view: Week 1 - Days 1–7; phrase not in view: Week 2 - Days 8–14
+PAGE tbi ok {} scroll_to phrase not found: word of mouth; phrase not in view: word of mouth
+PAGE koi60 ok {} scroll_to phrase not found: Laalo; phrase not in view: Laalo
+avg exists
+laalo exists
+amba exists
+amba_dg exists
+empty2 exists
+mplex exists
+laalo_a ok og https://cdn.sacnilk.com/image/news300/1000023978.jpg
+laalo_b ok og https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/
+laalo_c ok og https://www.pinkvilla.com/images/2025-11/1698710831_laalo.jpg
+laalo_d og NO IMAGE FOUND
+avg_a og NO IMAGE FOUND
+avg_b ok og https://cdn.sacnilk.com/image/movie/2026/7236.jpg
+avg_c ok og https://www.pinkvilla.com/images/2026-12/1627858224_1659297237_doomsday-5.webp
+laalo_e ok og https://cdn.sacnilk.com/image/movie/2025/12690.jpg
+seats ok File:HK 啟德商場 AirSide Kai Tak Mall 電影院 MCL Cinemas room interior row seats January 2024 R12S 03.jpg CC0
+seats2 ok File:Luxury Movie Theater Seats.jpg CC BY-SA 4.0
+crowd ok File:The Regent Showcase theater, an art deco former movie house on La Brea Avenue in the Hollywood section of Los Angeles, California LCCN2013631061.tif Public domain
+crowd2 COMMONS: no freely licensed match
+pvr ok File:PVR VR Mall 1.jpg CC BY-SA 4.0
+inox COMMONS: no freely licensed match
+single ok File:Star Theatre, Kolkata - Inside view 02.jpg CC BY-SA 4.0
+ahmc ok File:Wide angle Theatre on S. G. Road.jpg CC BY-SA 3.0
+raj COMMONS: no freely licensed match
+screen COMMONS: no freely licensed match
 ASSETS OK
