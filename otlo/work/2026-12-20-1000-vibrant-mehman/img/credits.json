@@ -14,13 +14,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:SG_Highway_Skyline.jpg"
  },
  {
-  "id": "sg2",
-  "title": "File:Bazaar at Sarkhej Gandhinagar Highway in Ahmedabad, India.jpg",
-  "author": "Kaipullai",
-  "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Bazaar_at_Sarkhej_Gandhinagar_Highway_in_Ahmedabad,_India.jpg"
- },
- {
   "id": "ash1",
   "title": "File:Ashram Road, Ahmedabad, Gujarat, India (2015).jpg",
   "author": "Pranav911",
@@ -40,13 +33,6 @@
   "author": "Rahilarious",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Oxygen_Park,_Sindhu_Bhavan_Road.jpg"
- },
- {
-  "id": "mm2",
-  "title": "File:Mahatma Mandir as seen from Swarnim Park.tif",
-  "author": "Veera.sj",
-  "licence": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Mahatma_Mandir_as_seen_from_Swarnim_Park.tif"
  },
  {
   "id": "fl3",
@@ -70,38 +56,10 @@
   "url": "https://commons.wikimedia.org/wiki/File:Mahatma_Mandir-Gandhinagar.jpg"
  },
  {
-  "id": "mmB",
-  "title": "File:Mahatma Mandir 2 by Kshitij.jpg",
-  "author": "Kshitij Charania",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Mahatma_Mandir_2_by_Kshitij.jpg"
- },
- {
-  "id": "mgA",
-  "title": "File:Calendula January 2008-1 filtered.jpg",
-  "author": "Alvesgaspar",
-  "licence": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Calendula_January_2008-1_filtered.jpg"
- },
- {
   "id": "pnA",
   "title": "File:Petunia flowers in Słobódka, powiat suwalski.jpg",
   "author": "Андрей Романенко",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Petunia_flowers_in_S%C5%82ob%C3%B3dka,_powiat_suwalski.jpg"
- },
- {
-  "id": "rgA",
-  "title": "File:Pattern kolam.jpg",
-  "author": "Durgha B",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Pattern_kolam.jpg"
- },
- {
-  "id": "gnA",
-  "title": "File:Gandhinagar Vidhansabha1.jpg",
-  "author": "unknown",
-  "licence": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gandhinagar_Vidhansabha1.jpg"
  }
 ]

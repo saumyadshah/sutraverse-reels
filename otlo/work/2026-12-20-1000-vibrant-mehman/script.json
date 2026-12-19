@@ -83,12 +83,6 @@
    "min_width": 1000
   },
   {
-   "id": "sg2",
-   "source": "commons",
-   "query": "Sarkhej Gandhinagar Highway",
-   "min_width": 1000
-  },
-  {
    "id": "ash1",
    "source": "commons",
    "query": "Ashram Road Ahmedabad",
@@ -104,12 +98,6 @@
    "id": "sb1",
    "source": "commons",
    "query": "Sindhu Bhavan Road Ahmedabad",
-   "min_width": 1000
-  },
-  {
-   "id": "mm2",
-   "source": "commons",
-   "query": "Mahatma Mandir convention centre",
    "min_width": 1000
   },
   {
@@ -131,105 +119,9 @@
    "min_width": 900
   },
   {
-   "id": "mmB",
-   "source": "commons",
-   "query": "Mahatma Mandir Gandhinagar",
-   "min_width": 900
-  },
-  {
-   "id": "vgA",
-   "source": "commons",
-   "query": "Vibrant Gujarat",
-   "min_width": 900
-  },
-  {
-   "id": "vgB",
-   "source": "commons",
-   "query": "Vibrant Gujarat 2015",
-   "min_width": 900
-  },
-  {
-   "id": "dkt",
-   "source": "commons",
-   "query": "Dandi Kutir Gandhinagar",
-   "min_width": 900
-  },
-  {
-   "id": "ptA",
-   "source": "commons",
-   "query": "Petunia pots",
-   "min_width": 900
-  },
-  {
-   "id": "ptB",
-   "source": "commons",
-   "query": "flower pots row",
-   "min_width": 900
-  },
-  {
-   "id": "mgA",
-   "source": "commons",
-   "query": "Marigold pot",
-   "min_width": 900
-  },
-  {
    "id": "pnA",
    "source": "commons",
    "query": "Petunia flowers street",
-   "min_width": 900
-  },
-  {
-   "id": "torA",
-   "source": "commons",
-   "query": "toran door decoration",
-   "min_width": 900
-  },
-  {
-   "id": "torB",
-   "source": "commons",
-   "query": "toran marigold doorway",
-   "min_width": 900
-  },
-  {
-   "id": "rgA",
-   "source": "commons",
-   "query": "rangoli entrance house",
-   "min_width": 900
-  },
-  {
-   "id": "gnA",
-   "source": "commons",
-   "query": "Gandhinagar Gujarat Vidhan Sabha",
-   "min_width": 900
-  },
-  {
-   "id": "ahA",
-   "source": "commons",
-   "query": "Ahmedabad street traffic",
-   "min_width": 900
-  },
-  {
-   "id": "ahB",
-   "source": "commons",
-   "query": "Ahmedabad auto rickshaw",
-   "min_width": 900
-  },
-  {
-   "id": "ahC",
-   "source": "commons",
-   "query": "Ahmedabad evening traffic",
-   "min_width": 900
-  },
-  {
-   "id": "scA",
-   "source": "commons",
-   "query": "scooter Ahmedabad",
-   "min_width": 900
-  },
-  {
-   "id": "air2",
-   "source": "commons",
-   "query": "Ahmedabad airport T2",
    "min_width": 900
   }
  ]
