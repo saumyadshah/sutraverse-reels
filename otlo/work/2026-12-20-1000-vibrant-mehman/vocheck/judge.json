@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "મહેમાન ત્રણ દિવસના ને ઘર સજાવાના સાત કરોડ પંચાણું લાખ",
+   "scores": {
+    "presenter_fit": 4,
+    "warmth": 4,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 7
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear native Gujarati pronunciation, but delivered in an overly dramatic, suspenseful podcast style rather than a warm conversational explainer.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 5.56,
+   "speech_rate_cps": 66.4,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 163.0,
+   "pitch_variety_semitones": 5.91
+  },
+  "cer": 0.855
+ },
+ "s2": {
+  "ai": {
+   "transcript": "ઘર એટલે અમદાવાદ. 10 થી 12 જાન્યુઆરી ગાંધીનગરમાં વાઈબ્રન્ટ ગુજરાત સમિટ છે.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a very natural, warm, and professional tone that perfectly fits the requirements for a Gujarati explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.26,
+   "speech_rate_cps": 71.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 139.0,
+   "pitch_variety_semitones": 6.52
+  },
+  "cer": 0.819
+ },
+ "s3": {
+  "ai": {
+   "transcript": "એરપોર્ટથી ડફનાળા, આશ્રમ રોડ, પકવાન, એસજી હાઈવે, સિંધુ ભવન, પાંચ રસ્તા ફૂલોથી સજ્જ છે.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The presenter has a clear, warm, and conversational tone that fits the brief well.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 7.2,
+   "speech_rate_cps": 50.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.12,
+   "pitch_median_hz": 124.0,
+   "pitch_variety_semitones": 6.01
+  },
+  "cer": 0.786
+ },
+ "s4": {
+  "ai": {
+   "transcript": "પણ કાયમ માટે નહીં. અહેવાલ કહે છે ફૂલ વધુમાં વધુ ત્રણ મહિના ટકશે.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The presenter sounds natural, warm, and professional, perfectly fitting the requirements for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.98,
+   "speech_rate_cps": 80.2,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 145.0,
+   "pitch_variety_semitones": 6.31
+  },
+  "cer": 0.836
+ },
+ "s5": {
+  "ai": {
+   "transcript": "એટલે સમિટ ત્રણ દિવસની ને ફૂલ ત્રણ મહિનાના તો ફૂલોના અસલી મહેમાન કોણ? તમે.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the requirements for a conversational explainer video.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.2,
+   "speech_rate_cps": 69.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.36,
+   "pitch_median_hz": 190.0,
+   "pitch_variety_semitones": 7.53
+  },
+  "cer": 0.809
+ },
+ "s6": {
+  "ai": {
+   "transcript": "રોજ આ રસ્તે જતાં મિત્રને આ મોકલો",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the brief for a friendly explainer.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 2.64,
+   "speech_rate_cps": 152.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.16,
+   "pitch_median_hz": 132.0,
+   "pitch_variety_semitones": 4.41
+  },
+  "cer": 0.918
+ }
+}
