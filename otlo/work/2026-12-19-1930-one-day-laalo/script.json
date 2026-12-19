@@ -91,27 +91,9 @@
    "credit": "Official artwork, Amba"
   },
   {
-   "id": "empty",
-   "source": "commons",
-   "query": "empty cinema auditorium seats",
-   "min_width": 1000
-  },
-  {
    "id": "empty2",
    "source": "commons",
    "query": "empty movie theatre seats",
-   "min_width": 1000
-  },
-  {
-   "id": "aud",
-   "source": "commons",
-   "query": "cinema audience India",
-   "min_width": 1000
-  },
-  {
-   "id": "aud2",
-   "source": "commons",
-   "query": "film audience watching cinema hall",
    "min_width": 1000
   },
   {
@@ -121,40 +103,112 @@
    "min_width": 1000
   },
   {
-   "id": "mplex2",
-   "source": "commons",
-   "query": "cinema hall Gujarat",
-   "min_width": 1000
+   "id": "laalo_a",
+   "source": "og",
+   "url": "https://www.sacnilk.com/news/Laalo_Box_Office_This_film_made_just_2_lakhs_on_Day_1_and_ended_up_collecting_a_WHOPPING_72_crores",
+   "credit": "Official artwork, Laalo – Krishna Sada Sahaayate"
   },
   {
-   "id": "mplex3",
-   "source": "commons",
-   "query": "PVR cinemas India",
-   "min_width": 1000
+   "id": "laalo_b",
+   "source": "og",
+   "url": "https://thebetterindia.com/culture/laalo-krishna-sada-sahaayate-ankit-sakhiya-first-rs-100-crore-gujarati-film-success-10991442",
+   "credit": "Official artwork, Laalo – Krishna Sada Sahaayate"
   },
   {
-   "id": "mar",
-   "source": "commons",
-   "query": "movie theater marquee night India",
-   "min_width": 1000
+   "id": "laalo_c",
+   "source": "og",
+   "url": "https://www.pinkvilla.com/entertainment/box-office/laalo-krishna-sada-sahayate-box-office-goes-berserk-becoming-first-gujarati-film-to-smash-5cr-in-a-single-day-1398322",
+   "credit": "Official artwork, Laalo – Krishna Sada Sahaayate"
   },
   {
-   "id": "proj",
-   "source": "commons",
-   "query": "film projector beam cinema",
-   "min_width": 1000
+   "id": "laalo_d",
+   "source": "og",
+   "url": "https://www.koimoi.com/box-office/laalo-box-office-collection-day-37-its-now-the-highest-grossing-gujarati-film-ever-overtakes-chaal-jeevi-laiyes-5-year-reign/",
+   "credit": "Official artwork, Laalo – Krishna Sada Sahaayate"
   },
   {
-   "id": "tick",
-   "source": "commons",
-   "query": "cinema ticket India",
-   "min_width": 1000
+   "id": "avg_a",
+   "source": "og",
+   "url": "https://www.marvel.com/movies/avengers-doomsday",
+   "credit": "Official artwork, Avengers: Doomsday (Marvel Studios)"
   },
   {
-   "id": "queue",
+   "id": "avg_b",
+   "source": "og",
+   "url": "https://www.sacnilk.com/movie/Avengers_Doomsday_2026",
+   "credit": "Official artwork, Avengers: Doomsday (Marvel Studios)"
+  },
+  {
+   "id": "avg_c",
+   "source": "og",
+   "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-marvel-superhero-ensemble-has-a-historic-rs-150-cr-opening-day-in-india-1406989",
+   "credit": "Official artwork, Avengers: Doomsday (Marvel Studios)"
+  },
+  {
+   "id": "laalo_e",
+   "source": "og",
+   "url": "https://www.sacnilk.com/movie/Laalo_Krishna_Sada_Sahaayate_2025",
+   "credit": "Official artwork, Laalo – Krishna Sada Sahaayate"
+  },
+  {
+   "id": "seats",
    "source": "commons",
-   "query": "queue cinema ticket counter",
-   "min_width": 1000
+   "query": "cinema seats red rows",
+   "min_width": 900
+  },
+  {
+   "id": "seats2",
+   "source": "commons",
+   "query": "movie theater seats",
+   "min_width": 900
+  },
+  {
+   "id": "crowd",
+   "source": "commons",
+   "query": "movie theater audience",
+   "min_width": 900
+  },
+  {
+   "id": "crowd2",
+   "source": "commons",
+   "query": "theatre audience crowd seated dark",
+   "min_width": 900
+  },
+  {
+   "id": "pvr",
+   "source": "commons",
+   "query": "PVR Cinemas",
+   "min_width": 900
+  },
+  {
+   "id": "inox",
+   "source": "commons",
+   "query": "INOX multiplex",
+   "min_width": 900
+  },
+  {
+   "id": "single",
+   "source": "commons",
+   "query": "cinema theatre building India",
+   "min_width": 900
+  },
+  {
+   "id": "ahmc",
+   "source": "commons",
+   "query": "Ahmedabad cinema theatre",
+   "min_width": 900
+  },
+  {
+   "id": "raj",
+   "source": "commons",
+   "query": "Raj Mandir cinema interior",
+   "min_width": 900
+  },
+  {
+   "id": "screen",
+   "source": "commons",
+   "query": "cinema screen light beam",
+   "min_width": 900
   }
  ]
 }
