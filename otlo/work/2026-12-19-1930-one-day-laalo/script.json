@@ -1,0 +1,160 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema"
+ },
+ "max_duration": 40,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "'લાલો' આખી સફરમાં જેટલું કમાઈ, એનાથી વધુ 'એવેન્જર્સ' એક જ દિવસમાં કમાઈ ગઈ!",
+   "en": [
+    "What Laalo earned in its entire run,",
+    "Avengers beat in a single day!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગુરુવારે, લગભગ સવાસો કરોડ રૂપિયા. પણ બીજા જ દિવસે? કમાણી પિસ્તાલીસ ટકા નીચે.",
+   "en": [
+    "On Thursday, about ₹125 crore.",
+    "And the very next day? Down 45 percent."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "'લાલો'ની વાર્તા ઊંધી છે. પહેલા દિવસે ફક્ત બે લાખ. ને બીજું અઠવાડિયું, પહેલા કરતાં પણ નબળું.",
+   "en": [
+    "Laalo's story runs backwards. Day one: just ₹2 lakh.",
+    "And week two was even weaker than week one."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પણ જેણે ફિલ્મ જોઈ, એણે બીજાને કહ્યું. ને એકત્રીસમા દિવસે, એક જ દિવસમાં સાત કરોડ!",
+   "en": [
+    "But whoever saw it told someone else.",
+    "And on day 31: ₹7 crore in a single day!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "મોટી ફિલ્મને, એનો પહેલો દિવસ મોટી બનાવે. નાની ફિલ્મને, તમે.",
+   "en": [
+    "A big film is made by its first day.",
+    "A small film is made by you."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "હમણાં 'અંબા' થિયેટરમાં છે. જોઈ હોય, તો મિત્રને આ મોકલો, ને કહો કેવી લાગી.",
+   "en": [
+    "Amba is in theatres right now. Seen it?",
+    "Send this to a friend and say how it was."
+   ],
+   "tail": 2.6
+  }
+ ],
+ "images": [
+  {
+   "id": "avg",
+   "source": "wiki_poster",
+   "page": "Avengers: Doomsday",
+   "credit": "Official poster, Avengers: Doomsday (Marvel Studios)"
+  },
+  {
+   "id": "laalo",
+   "source": "wiki_poster",
+   "page": "Laalo – Krishna Sada Sahaayate",
+   "credit": "Official poster, Laalo – Krishna Sada Sahaayate"
+  },
+  {
+   "id": "amba",
+   "source": "wiki_poster",
+   "page": "Amba (2026 film)",
+   "credit": "Official poster, Amba (Neemtree Entertainment)"
+  },
+  {
+   "id": "amba_dg",
+   "source": "og",
+   "url": "https://deshgujarat.com/2026/12/11/gujarati-film-amba-brings-girs-wildlife-culture-and-human-lion-bond-to-cinemas-in-a-visual-treat/",
+   "credit": "Official artwork, Amba"
+  },
+  {
+   "id": "empty",
+   "source": "commons",
+   "query": "empty cinema auditorium seats",
+   "min_width": 1000
+  },
+  {
+   "id": "empty2",
+   "source": "commons",
+   "query": "empty movie theatre seats",
+   "min_width": 1000
+  },
+  {
+   "id": "aud",
+   "source": "commons",
+   "query": "cinema audience India",
+   "min_width": 1000
+  },
+  {
+   "id": "aud2",
+   "source": "commons",
+   "query": "film audience watching cinema hall",
+   "min_width": 1000
+  },
+  {
+   "id": "mplex",
+   "source": "commons",
+   "query": "multiplex cinema Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "mplex2",
+   "source": "commons",
+   "query": "cinema hall Gujarat",
+   "min_width": 1000
+  },
+  {
+   "id": "mplex3",
+   "source": "commons",
+   "query": "PVR cinemas India",
+   "min_width": 1000
+  },
+  {
+   "id": "mar",
+   "source": "commons",
+   "query": "movie theater marquee night India",
+   "min_width": 1000
+  },
+  {
+   "id": "proj",
+   "source": "commons",
+   "query": "film projector beam cinema",
+   "min_width": 1000
+  },
+  {
+   "id": "tick",
+   "source": "commons",
+   "query": "cinema ticket India",
+   "min_width": 1000
+  },
+  {
+   "id": "queue",
+   "source": "commons",
+   "query": "queue cinema ticket counter",
+   "min_width": 1000
+  }
+ ]
+}

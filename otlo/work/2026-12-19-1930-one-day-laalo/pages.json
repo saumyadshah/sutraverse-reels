@@ -1,0 +1,10 @@
+{"pages":[
+{"name":"bh1","url":"https://www.bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-box-office-day-1-history-created-marvel-biggie-opens-at-a-monstrous-rs-124-92-crores-sells-36-lakh-tickets/","phrases":["124.92 CRORES","HISTORY CREATED"],"offset":260},
+{"name":"bh2","url":"https://www.bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-box-office-day-2-marvel-blockbuster-collects-rs-68-29-crores-on-friday-two-day-total-hits-rs-193-22-crores/","phrases":["68.29 crores on Friday","193.22 crores"],"offset":260},
+{"name":"sac2","url":"https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_2","phrases":["69.15","45.3%"],"offset":300},
+{"name":"ga","url":"https://www.greatandhra.com/movies/movie-news/day-2-avengers-suffers-a-45-drop-still-beats-endgame/","phrases":["45% Drop"],"offset":260},
+{"name":"lday","url":"https://www.sacnilk.com/quicknews/Laalo_Krishna_Sada_Sahaayate_2025_Box_Office_Collection_Day_45","phrases":["Day 31","Day 1"],"offset":400},
+{"name":"lweek","url":"https://www.sacnilk.com/news/Laalo_Box_Office_This_film_made_just_2_lakhs_on_Day_1_and_ended_up_collecting_a_WHOPPING_72_crores","phrases":["just 2 lakhs on Day 1","2 lakhs"],"offset":260},
+{"name":"koi","url":"https://www.koimoi.com/box-office/laalo-worldwide-box-office-closing-collection-gujarati-blockbuster-wraps-up-with-19188-returns-a-raging-blockbuster/","phrases":["96.44 crores","50 lakh"],"offset":400},
+{"name":"fpj","url":"https://www.freepressjournal.in/entertainment/the-100-crore-gujarati-juggernaut-how-director-ankit-sakhiyas-laalo-krishna-sada-sahaayate-prevented-23-people-from-committing-suicide-exclusive","phrases":["as word of mouth spread","they told other people"],"offset":420}
+]}
