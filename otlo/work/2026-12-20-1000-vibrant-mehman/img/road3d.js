@@ -79,7 +79,7 @@
     const tor = new THREE.Mesh(new THREE.CylinderGeometry(.2, .24, .68, 12), sh); tor.position.set(0, 1.3, .28); tor.rotation.x = -.08; tor.castShadow = true; g.add(tor);
     const hel = new THREE.Mesh(new THREE.SphereGeometry(.21, 18, 14), std(0xC7362B, {roughness: .3})); hel.position.set(0, 1.84, .24); hel.castShadow = true; g.add(hel); const nk2 = new THREE.Mesh(new THREE.CylinderGeometry(.07, .08, .14, 8), skin); nk2.position.set(0, 1.66, .26); g.add(nk2);
     [-1, 1].forEach(s => { const a = box(.1, .1, .72, sh, s * .27, 1.33, -.12, g); a.rotation.x = .42; a.rotation.y = s * -.08; const l = box(.15, .15, .55, jn, s * .16, .95, .08, g); l.rotation.x = 0; const k = box(.13, .5, .13, jn, s * .16, .68, -.18, g); });
-    box(.22, .1, .05, new THREE.MeshBasicMaterial({color: 0xFF3B2A}), 0, .78, .9, g, false); const t = glow(.9, 0xFF5040, g); t.position.set(0, .78, 1); g.tl = [t]; const hl = glow(2.6, 0xFFF0C8, g); hl.position.set(0, .9, -1.4); g.hl = hl; scene.add(g); return g; }
+    box(.22, .1, .05, new THREE.MeshBasicMaterial({color: 0xFF3B2A}), 0, .78, .9, g, false); const t = glow(.9, 0xFF5040, g); t.position.set(0, .78, 1); g.tl = [t]; const hl = glow(1.5, 0xFFF0C8, g); hl.position.set(0, .95, -1.3); g.hl = hl; scene.add(g); return g; }
   const cars = [car(0x14141A), car(0x14141A), car(0x1B2030)], ricks = [rick(), rick()], dcar = [car(0xD8D8DC), car(0x8C2F2A)], sc = scooter();
   // sky dome + light
   const skyC = document.createElement('canvas'); skyC.width = 16; skyC.height = 512; const sx = skyC.getContext('2d');
