@@ -67,7 +67,8 @@
     "Seen it? Send this to a friend,",
     "and say how it was."
    ],
-   "tail": 2.6
+   "tail": 2.3,
+   "pre": 0.55
   }
  ],
  "images": [

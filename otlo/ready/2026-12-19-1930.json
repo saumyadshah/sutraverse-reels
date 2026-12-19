@@ -1,0 +1,54 @@
+{
+ "dir": "otlo/work/2026-12-19-1930-one-day-laalo",
+ "time": "2026-12-19T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-19-1930-one-day-laalo/caption.txt",
+ "title": "One day vs 104 days: Avengers out-earned Laalo's whole run, but Laalo grew 350x by day 31",
+ "series": "Box Office no Hisaab",
+ "plan": "otlo/plans/2026-12-14.md #12 (APPROVED 13 Dec)",
+ "row": 74,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [
+  "@ankitsakhiyaofficial",
+  "@vijaygiribava",
+  "@reeva.rachh"
+ ],
+ "tags_source": "otlo/handles.md (supplied by Saumya, 28 Nov 2026)",
+ "change_from_plan": "The plan's Amba figures could not be confirmed (Sacnilk has none; one aggregator only), and Reserves A and B were both used on 14 Dec. Same slot, series, film and peg; the comparison is now Avengers' day 1 vs Laalo's whole run. Amba appears only as 'in theatres now', with no figure. Action is share, not comment 1/2.",
+ "why_send": "Anyone who was dragged to Laalo by a friend is in this story.",
+ "facts_verified_19_dec": [
+  "Avengers day 1 India net: Rs 124.92 cr (Bollywood Hungama), Rs 126.5 cr (Sacnilk); Pinkvilla Rs 115 cr without 3D charges",
+  "Day 2: Rs 68.29 cr (Bollywood Hungama), Rs 69.15 cr, down 45.3% (Sacnilk); '45% drop' (Great Andhra)",
+  "Laalo India net: Rs 96.44 cr (Koimoi closing), Rs 97.07 cr over 104 days (Sacnilk)",
+  "Laalo day 1 Rs 2 lakh; week 1 Rs 33 lakh, week 2 Rs 27 lakh (Sacnilk); weeks 0.40/0.30 cr gross (Pinkvilla)",
+  "Laalo day 31: Rs 7.10 cr net (Sacnilk), Rs 7.15 cr net (Bollymoviereviewz), Rs 8.5 cr gross (Pinkvilla)",
+  "Word of mouth, 'no one was watching it': Ankit Sakhiya, Free Press Journal; The Better India",
+  "Amba still running: Sacnilk day 9 and day 10 show tracking"
+ ],
+ "quality_bar": {
+  "studio": "v6 + v7 proof pages (Bollywood Hungama, Sacnilk x2) + custom Three.js: two towers, a cinema that fills seat by seat, a 45-day climb on real daily figures",
+  "matches Kankaria standard": "yes",
+  "topic_test": "6/6",
+  "frame0": "designed cover on frame 1 only, then both posters moving with '1 day > 104 days'",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed (1 optional: no muxed subtitle track; subtitles are burned in)",
+  "lufs": -14.1,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 36.9,
+  "chars_per_sec": [
+   13.5,
+   11.8,
+   14.0,
+   12.5,
+   13.7,
+   15.1
+  ],
+  "sfx_to_voice_peak": 0.49,
+  "flash_frames_repaired": [],
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 1899,
+  "hashtags": 5
+ },
+ "review": "Weakest moments: (1) 36.9 s against the 26-31 s plan target. (2) The automated voice judge called lines 1, 4 and 5 a little theatrical; two more takes were recorded and dropped (pitch drifted); the transcript matches the script on every line. (3) The remaining layout-check warnings include safe-zone notes for the shell's subtitles, kicker and headline band, as in earlier v6+ Reels. (4) Line 6 reads at 15.1 chars per second, above the 14 guide. (5) The film art on the cinema screen is composited; the hall is a 3D illustration."
+}
