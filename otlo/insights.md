@@ -135,3 +135,4 @@ Account 13–19 Dec: 131,066 views, 108,910 reached, 2,500 shares, 619 saves, +1
 - DROP: civic and infrastructure first-looks, event programmes, national outages, a second listing Reel on the same event: 134–245 plays and zero shares, five times out of five.
 - WATCH: story craft lifts shares per 1,000 (Monal 33, Kankaria 19) but not reach; the peg does that. Monal's first second lost 63%.
 - Plan w/c 21 Dec (otlo/plans/2026-12-21.md, PROPOSED): cinema/music/stars 5, city 3, culture-with-a-peg 6; three Uttarayan stories; every slot opens on a question.
+- 2026-12-19 17:14 IST: Saumya approved plan 2026-12-21 in chat, no changes. Calendar rows 81–94 set to To make.
