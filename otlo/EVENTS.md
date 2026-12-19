@@ -14,7 +14,7 @@ CONFIRMED = official page or two independent sources for this year's dates. EXPE
 | When | Event | Where | Status | Source(s) | Reel angle |
 |---|---|---|---|---|---|
 | 25–29 Dec 2026, 11:00–21:00 | Sattvik Traditional Food Festival (SRISTI) | Shri Bhagwat Vidyapith, Sola, Ahmedabad | CONFIRMED (official site) | sattvik.sristi.org; 2024 report: 75,000+ visitors | "Millet jalebi and forgotten grains: 5 days only" – dishes you won't find anywhere else; recipe competition 23 Dec |
-| last week of Dec (25–31 in 2025) | Kankaria Carnival (AMC) | Kankaria Lakefront | EXPECTED (not announced at 12 Dec; ahmedabad2go) | DeshGujarat 24 Dec 2025; Gujarat Samachar 2025 (free 16:00–22:00) | food courts + free concerts line-up, once AMC announces |
+| last week of Dec (25–31 in 2025) | Kankaria Carnival (AMC) | Kankaria Lakefront | EXPECTED (still not announced by AMC at 19 Dec; ahmedabad2go says the same. Travel blogs print 2026 dates: do not use) | DeshGujarat 24 Dec 2025; Gujarat Samachar 2025 (free 16:00–22:00) | food courts + free concerts line-up, once AMC announces |
 | 25–31 Dec in 2025 | Hungrito Food Fest | Ahmedabad (Vivenza by Gopi Farm in 2024) | EXPECTED (2026 not announced) | Curly Tales; Gujpreneur (40+ food stalls, 80+ flea stalls in 2025) | year-end food fest guide |
 | ongoing, Tent City 1 Nov 2026 – 7 Mar 2027 | Rann Utsav | Dhordo, Kutch | CONFIRMED (season) | TBO Academy; Gujarat Tourism | Kutchi food: dabeli, bajra rotla, kadhi; full-moon nights |
 | Dec–Jan season | Ponk (Surat), undhiyu + jalebi (Uttarayan) | Surat, Ahmedabad | SEASON | n/a, peg needed | only with a dated peg: Uttarayan 14 Jan undhiyu prices; ponk-nagar opening |
@@ -24,6 +24,8 @@ CONFIRMED = official page or two independent sources for this year's dates. EXPE
 | May 2027 | Kesar Mango Festival (farmers sell direct) | Vastrapur Haat | EXPECTED | IANS 15 May 2026 | mango prices from the farm |
 
 | 25 Dec 2026 – 17 Jan 2027 | Ahmedabad Shopping Festival (AMC), six themed streets | Ahmedabad | CONFIRMED (two sources) | Gujarat Samachar English 25 Nov 2026; Connect Gujarat | 25-day calendar Reel Fri 18 Dec; Reserve A |
+| 10–15 Jan 2027 | International Kite Festival (since 1989; 46+ countries) | Ahmedabad | CONFIRMED (official site, read 19 Dec; re-check for other cities) | ikf.gujarattourism.com | Reserve B in plans/2026-12-21.md: "From Japan, with a kite" |
+| 24 Jan 2027 (was 9 Jan) | Arijit Singh live | Ahmedabad | RESCHEDULED (PTI via Udayavani; NewsBytes; DeshGujarat, 19 Dec); refund requests by 25 Dec; permission not confirmed | – | Tue 22 Dec 10:00 Reel |
 | 10–12 Jan 2027 | Vibrant Gujarat Global Summit | Gandhinagar | CONFIRMED | Outlook India; Indian Embassy Budapest advisory | city angle only (roads, traffic) |
 | 14 Jan 2027 (Uttarayan) / 15 Jan (Makar Sankranti per panchang; Sun enters Makar ~21:14 IST on 14 Jan) | Uttarayan | all Gujarat | date nuance CONFIRMED (Prokerala; Hindutone/Drik) | – | "14 or 15?" Reel Tue 15 Dec |
 

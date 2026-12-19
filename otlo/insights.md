@@ -109,3 +109,29 @@ No plays/skip/watched/shares were recorded for any Reel since the 5 Dec read, so
 - 2026-12-16 TREND evening: proposed 1 (P1216P-1 Rapido suspended but drivers allege bookings continue, 34/40). Graded: P1215P-1 (Arijit) APPROVED 15 Dec and built; P1213A-1 (GT auction), P1213P-1 (Canada) and P1214A-1 (Lulu) EXPIRED unanswered; P1216A-1 (Mount Abu) still open till 17 Dec 10:00. No numbers recorded since the 5 Dec read. Note: yesterday's single-source Rapido item passed today once a Gujarati-language search found ETV Bharat, so search the story in Gujarati before dropping it; Gujarati film rankings trace to Sacnilk alone, so look for a trade outlet (Bollywood Hungama, Koimoi) first.
 - 2026-12-18 TREND evening: proposed 1 (P1218P-1 India–Sri Lanka decider, how to get home, 35/40). Graded: P1218A-1 (Raj Limbani) APPROVED same day with hook A and built; P1216P-1 (Rapido) and P1216A-1 (Mount Abu) EXPIRED unanswered; there are no 17 Dec proposal files. No new numbers recorded since the 5 Dec read. Note: the match was missing from EVENTS.md and only surfaced through ahmedabad2go "this weekend" the day before; add Narendra Modi Stadium fixtures and big concerts to EVENTS.md in the Saturday plan, so match-day guides can be proposed 48 h ahead.
 - 2026-12-19 TREND evening: proposed 1 (P1219P-1 Arijit's Ahmedabad show moved to 24 Jan, 32/40). Graded: P1218P-1 (match travel) went unanswered and was replaced by P1219A-2 (metro), which EXPIRED unanswered at 13:00; P1219A-1 (Surat diamond brokers) still open till 20 Dec 12:00. No new numbers recorded since the 5 Dec read. Note: two outlets are not enough when both carry the same unsourced figures (GSSSB 35,869 posts: totals don't add up), so check the arithmetic before scoring; follow-ups to an approved Reel are a quick source of passes, so search each approved trend story again 3-4 days later.
+
+## Weekly look-back, 19 Dec 2026 (13–19 Dec; vidIQ read 19 Dec 16:48 IST, 16 Reels, lifetime to date)
+| Reel | Plays | Skip % | Watched % | Shares | Saves |
+|---|---|---|---|---|---|
+| "Chinese manja" (17 Dec) | 21,703 | 32.3 | 50.1 | 185 | 39 |
+| Arijit: quit films, not the stage (13 Dec) | 5,931 | 42.8 | 27.6 | 64 | 15 |
+| Trend: Arijit show, no permission (15 Dec) | 1,978 | 43.0 | 32.6 | 18 | 2 |
+| 25 days of Ahmedabad, told as a brother's trip (18 Dec) | 1,551 | 37.9 | 28.4 | 26 | 5 |
+| Trend: Raj Limbani, IPL (18 Dec) | 915 | 44.5 | 39.6 | 7 | 2 |
+| Sheru Bhai rishta (15 Dec, trial) | 738 | 57.4 | 19.8 | 3 | 1 |
+| Gir safari ₹800 (13 Dec) | 460 | 59.9 | 24.3 | 1 | 4 |
+| Monal Gajjar's story (18 Dec) | 363 | 63.1 | 27.8 | 12 | 2 |
+| Uttarayan 14 or 15 (15 Dec) | 359 | 53.1 | 32.0 | 4 | 3 |
+| Maldharis and lions (16 Dec) | 308 | 38.4 | 37.9 | 0 | 1 |
+| ASF six streets (14 Dec, trial) | 245 | 81.5 | 11.1 | 0 | 1 |
+| Kankaria story (17 Dec) | 210 | 46.5 | 23.2 | 4 | 0 |
+| Flower Show (15 Dec) | 162 | 57.7 | 19.6 | 0 | 0 |
+| Bullet-train station (14 Dec) | 152 | 72.9 | 12.6 | 0 | 1 |
+| Trend: IndiGo outage (14 Dec) | 151 | 80.3 | 8.7 | 0 | 0 |
+| Sattvik (19 Dec, 7 h old) | 134 | 72.7 | 9.5 | 0 | 0 |
+vs STRATEGY §9: median plays 361 (goal 500) · skip 55.3% (< 45) · watched 25.3% (≥ 35) · shares per 1,000 9.2 (≥ 8, MET) · follows per 1,000 views 0.9 (≥ 6) · followers 381 (150, MET; was 257 on 13 Dec).
+Account 13–19 Dec: 131,066 views, 108,910 reached, 2,500 shares, 619 saves, +120 / −8 followers. The 16 Reels explain only 35,360 plays; ~95,700 views came from Reels older than 13 Dec, not identified (only last_7_days was read).
+- REPEAT: a myth-bust about something people are about to do (manja); live shows with a star (Arijit); an event told through a person (the brother from Canada: 10x the same events as listings); "send it to…" endings; a hometown name on a national stage (Limbani).
+- DROP: civic and infrastructure first-looks, event programmes, national outages, a second listing Reel on the same event: 134–245 plays and zero shares, five times out of five.
+- WATCH: story craft lifts shares per 1,000 (Monal 33, Kankaria 19) but not reach; the peg does that. Monal's first second lost 63%.
+- Plan w/c 21 Dec (otlo/plans/2026-12-21.md, PROPOSED): cinema/music/stars 5, city 3, culture-with-a-peg 6; three Uttarayan stories; every slot opens on a question.
