@@ -2,7 +2,7 @@
  "voice": "Sadaltager",
  "single_take": true,
  "persona": false,
- "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
  "studio": true,
  "subs": "bilingual",
  "models": [
@@ -17,55 +17,54 @@
  "lines": [
   {
    "id": "s1",
-   "gu": "મહેમાન ત્રણ દિવસના, ને ઘર સજાવવાના? સાત કરોડ પંચાણું લાખ!",
+   "gu": "મહેમાન ત્રણ દિવસના, ને ઘર સજાવવાના સાત કરોડ પંચાણું લાખ!",
    "en": [
-    "Guests for three days. The bill for",
-    "dressing up the house? ₹7.95 crore!"
+    "Guests for three days, and the bill",
+    "to dress up the house: ₹7.95 crore!"
    ]
   },
   {
    "id": "s2",
-   "gu": "ઘર એટલે આપણું અમદાવાદ. દસથી બાર જાન્યુઆરી, ગાંધીનગરમાં વાઇબ્રન્ટ ગુજરાત સમિટ છે.",
+   "gu": "ઘર એટલે અમદાવાદ. દસથી બાર જાન્યુઆરી, ગાંધીનગરમાં વાઇબ્રન્ટ ગુજરાત સમિટ છે.",
    "en": [
-    "The house is our Ahmedabad.",
-    "10 to 12 January, Gandhinagar hosts",
-    "the Vibrant Gujarat summit."
+    "The house is Ahmedabad.",
+    "From 10 to 12 January, Gandhinagar",
+    "hosts the Vibrant Gujarat summit."
    ]
   },
   {
    "id": "s3",
-   "gu": "એરપોર્ટથી ડફનાળા, આશ્રમ રોડ, હિંમતલાલ પાર્કથી પકવાન, એસજી હાઈવે, ને સિંધુ ભવન રોડ. પાંચ રસ્તા ફૂલોથી સજશે.",
+   "gu": "એરપોર્ટથી ડફનાળા, આશ્રમ રોડ, પકવાન, એસજી હાઈવે, સિંધુ ભવન. પાંચ રસ્તા ફૂલોથી સજશે.",
    "en": [
     "Airport to Dafnala, Ashram Road,",
-    "Himmatlal Park to Pakwan, SG Highway",
-    "and Sindhu Bhavan Road:",
+    "Pakwan, SG Highway, Sindhu Bhavan:",
     "five roads, dressed in flowers."
    ]
   },
   {
    "id": "s4",
-   "gu": "પણ આ શણગાર કાયમી નથી. અહેવાલ કહે છે, ફૂલ વધુમાં વધુ ત્રણ મહિના સારાં રહેશે.",
+   "gu": "પણ કાયમ માટે નહીં. અહેવાલ કહે છે, ફૂલ વધુમાં વધુ ત્રણ મહિના ટકશે.",
    "en": [
-    "But it isn't permanent.",
-    "Reports say the flowers will last",
+    "But not for good. Reports say",
+    "the flowers will last",
     "three months at most."
    ]
   },
   {
    "id": "s5",
-   "gu": "હવે ગણો. સમિટ ત્રણ દિવસની, ફૂલ ત્રણ મહિનાનાં. તો એ ફૂલોના અસલી મહેમાન કોણ? તમે!",
+   "gu": "એટલે સમિટ ત્રણ દિવસની, ને ફૂલ ત્રણ મહિનાનાં. તો ફૂલોના અસલી મહેમાન કોણ? તમે!",
    "en": [
-    "Now do the maths: a three-day summit,",
-    "three months of flowers.",
-    "So who is their real guest? You!"
+    "So: a three-day summit,",
+    "and three months of flowers.",
+    "Who is their real guest? You!"
    ]
   },
   {
    "id": "s6",
    "gu": "રોજ આ રસ્તે જતા મિત્રને, આ મોકલો.",
    "en": [
-    "Send this to a friend",
-    "who drives these roads every day."
+    "Send this to a friend who",
+    "drives these roads every day."
    ],
    "tail": 2.3
   }
@@ -75,12 +74,6 @@
    "id": "airA",
    "source": "commons",
    "query": "Sardar Vallabhbhai Patel International Airport Ahmedabad terminal",
-   "min_width": 1000
-  },
-  {
-   "id": "airB",
-   "source": "commons",
-   "query": "Ahmedabad airport",
    "min_width": 1000
   },
   {
@@ -114,57 +107,9 @@
    "min_width": 1000
   },
   {
-   "id": "pak",
-   "source": "commons",
-   "query": "Ahmedabad flyover",
-   "min_width": 1000
-  },
-  {
-   "id": "mm1",
-   "source": "commons",
-   "query": "Mahatma Mandir Gandhinagar",
-   "min_width": 1000
-  },
-  {
    "id": "mm2",
    "source": "commons",
    "query": "Mahatma Mandir convention centre",
-   "min_width": 1000
-  },
-  {
-   "id": "vg1",
-   "source": "commons",
-   "query": "Vibrant Gujarat Summit",
-   "min_width": 1000
-  },
-  {
-   "id": "vg2",
-   "source": "commons",
-   "query": "Vibrant Gujarat Global Summit delegates hall",
-   "min_width": 1000
-  },
-  {
-   "id": "riv",
-   "source": "commons",
-   "query": "Sabarmati Riverfront Ahmedabad",
-   "min_width": 1000
-  },
-  {
-   "id": "aer",
-   "source": "commons",
-   "query": "Ahmedabad skyline aerial",
-   "min_width": 1000
-  },
-  {
-   "id": "fl1",
-   "source": "commons",
-   "query": "petunia flower pots roadside",
-   "min_width": 1000
-  },
-  {
-   "id": "fl2",
-   "source": "commons",
-   "query": "marigold flower pots nursery India",
    "min_width": 1000
   },
   {
@@ -174,46 +119,118 @@
    "min_width": 1000
   },
   {
-   "id": "nur",
-   "source": "commons",
-   "query": "plant nursery India flower pots",
-   "min_width": 1000
-  },
-  {
-   "id": "div",
-   "source": "commons",
-   "query": "road median flowers India",
-   "min_width": 1000
-  },
-  {
-   "id": "fsh",
-   "source": "commons",
-   "query": "Ahmedabad flower show Sabarmati",
-   "min_width": 1000
-  },
-  {
    "id": "gnr",
    "source": "commons",
    "query": "Gandhinagar Gujarat road",
    "min_width": 1000
   },
   {
-   "id": "night",
+   "id": "mmA",
    "source": "commons",
-   "query": "Ahmedabad night road",
-   "min_width": 1000
+   "query": "Mahatma Mandir",
+   "min_width": 900
   },
   {
-   "id": "clip1",
-   "source": "commons_video",
-   "query": "Ahmedabad road",
-   "seconds": 6
+   "id": "mmB",
+   "source": "commons",
+   "query": "Mahatma Mandir Gandhinagar",
+   "min_width": 900
   },
   {
-   "id": "clip2",
-   "source": "commons_video",
-   "query": "Ahmedabad",
-   "seconds": 6
+   "id": "vgA",
+   "source": "commons",
+   "query": "Vibrant Gujarat",
+   "min_width": 900
+  },
+  {
+   "id": "vgB",
+   "source": "commons",
+   "query": "Vibrant Gujarat 2015",
+   "min_width": 900
+  },
+  {
+   "id": "dkt",
+   "source": "commons",
+   "query": "Dandi Kutir Gandhinagar",
+   "min_width": 900
+  },
+  {
+   "id": "ptA",
+   "source": "commons",
+   "query": "Petunia pots",
+   "min_width": 900
+  },
+  {
+   "id": "ptB",
+   "source": "commons",
+   "query": "flower pots row",
+   "min_width": 900
+  },
+  {
+   "id": "mgA",
+   "source": "commons",
+   "query": "Marigold pot",
+   "min_width": 900
+  },
+  {
+   "id": "pnA",
+   "source": "commons",
+   "query": "Petunia flowers street",
+   "min_width": 900
+  },
+  {
+   "id": "torA",
+   "source": "commons",
+   "query": "toran door decoration",
+   "min_width": 900
+  },
+  {
+   "id": "torB",
+   "source": "commons",
+   "query": "toran marigold doorway",
+   "min_width": 900
+  },
+  {
+   "id": "rgA",
+   "source": "commons",
+   "query": "rangoli entrance house",
+   "min_width": 900
+  },
+  {
+   "id": "gnA",
+   "source": "commons",
+   "query": "Gandhinagar Gujarat Vidhan Sabha",
+   "min_width": 900
+  },
+  {
+   "id": "ahA",
+   "source": "commons",
+   "query": "Ahmedabad street traffic",
+   "min_width": 900
+  },
+  {
+   "id": "ahB",
+   "source": "commons",
+   "query": "Ahmedabad auto rickshaw",
+   "min_width": 900
+  },
+  {
+   "id": "ahC",
+   "source": "commons",
+   "query": "Ahmedabad evening traffic",
+   "min_width": 900
+  },
+  {
+   "id": "scA",
+   "source": "commons",
+   "query": "scooter Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "air2",
+   "source": "commons",
+   "query": "Ahmedabad airport T2",
+   "min_width": 900
   }
  ]
 }

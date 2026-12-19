@@ -1,25 +1,11 @@
 {
  "pages": [
   {
-   "name": "dg",
-   "url": "https://deshgujarat.com/2026/12/11/five-key-roads-in-ahmedabad-to-get-rs-7-95-crore-makeover-ahead-of-vggs/",
-   "phrases": [
-    "Rs 7.95 Crore",
-    "Rs 7.95 crore"
-   ]
-  },
-  {
-   "name": "dg2",
-   "url": "https://deshgujarat.com/2026/12/11/five-key-roads-in-ahmedabad-to-get-rs-7-95-crore-makeover-ahead-of-vggs/",
-   "phrases": [
-    "three months"
-   ]
-  },
-  {
    "name": "gs",
    "url": "https://english.gujaratsamachar.com/news/ahmedabad/amc-spend-rs-955-crore-on-road-beautification-for-3-day-vibrant-gujarat-summit-2027-no-fresh-tenders-invited-78090147353",
    "phrases": [
-    "three months"
+    "Flower Decoration May Last Only Three Months",
+    "maximum of three months"
    ]
   },
   {
@@ -34,13 +20,22 @@
    "url": "https://sandesh.com/gujarat/news/ahmedabad/ahmedabad-to-beautify-5-major-roads-ahead-of-vibrant-summit",
    "phrases": [
     "7.95 કરોડ"
-   ]
+   ],
+   "offset": 60
   },
   {
    "name": "gstv",
    "url": "https://www.gstv.in/news/gujarat/ahmedabad/amcs-expenditure-of-crores-5-major-roads-of-the-city-will-be-beautified-for-the-vibrant-summit",
    "phrases": [
-    "ત્રણ મહિના"
+    "ત્રણ મહિના",
+    "7.95 કરોડ"
+   ]
+  },
+  {
+   "name": "hawk",
+   "url": "https://www.thehawk.in/news/states-and-uts/gujarat/ahmedabad-to-get-festive-makeover-ahead-of-vibrant-gujarat-summit-42-roads-identified-for-beautification",
+   "phrases": [
+    "January 10"
    ]
   }
  ]
