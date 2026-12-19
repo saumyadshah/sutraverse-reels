@@ -28,3 +28,8 @@ Supplied by Saumya (owner) in chat, 28 Nov 2026. Treat as verified for tagging. 
 | Spotlight | Chandravilas | @chandravilas_restuarant (spelling as on Instagram) |
 | Tourism | Gujarat Tourism | @gujarattourism |
 | Hun Ane Anand | actor and producer Monal Gajjar (supplied by Saumya, 18 Dec 2026) | @monal_gajjar |
+| Amba / Hun Ane Anand | composer Kedar (supplied by Saumya, 19 Dec 2026) | @dr.kedar |
+| Amba / Hun Ane Anand | composer Bhargav Purohit (supplied by Saumya, 19 Dec 2026) | @bhargav_purohit |
+| Sattvik | organiser SRISTI (supplied by Saumya, 19 Dec 2026) | @sristiorg |
+| Sattvik | festival page (supplied by Saumya, 19 Dec 2026) | @sattvik_food_festival |
+| Dayro | singer Kirtidan Gadhvi (supplied by Saumya, 19 Dec 2026) | @kirtidangadhviofficial |
