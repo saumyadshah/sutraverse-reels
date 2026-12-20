@@ -26,7 +26,7 @@
 #tk .whr small{display:block;font:600 22px 'Fira Sans';letter-spacing:5px;color:#5A5463}
 #tk .dt{position:absolute;right:0;top:0;width:250px;height:100%;text-align:center;color:var(--haldi);font:800 130px/1 'Baloo Bhai 2';padding-top:96px}
 #tk .dt small{display:block;font:800 44px 'Fira Sans';letter-spacing:6px;color:#F6EFE0}
-#tk .x{position:absolute;right:22px;top:170px;width:206px;height:18px;border-radius:9px;background:var(--kumkum);transform:scaleX(0) rotate(-14deg);transform-origin:left center}
+#tk .x{position:absolute;right:22px;top:170px;width:206px;height:18px;border-radius:9px;background:var(--kumkum);transform-origin:left center;z-index:3}
 #tk .gl{position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);transform:translateX(-120%)}
 /* the calendar */
 #cal{position:absolute;left:0;top:0;width:640px;height:700px;opacity:0;transform-style:preserve-3d}
@@ -41,7 +41,7 @@
 /* two doors */
 .dr{position:absolute;width:430px;height:900px;perspective:1600px;opacity:0}
 .dr .fr{position:absolute;inset:0;border-radius:24px 24px 6px 6px;background:#0B0A0E;box-shadow:inset 0 0 0 12px #3A3544}
-.dr .in{position:absolute;inset:30px 30px 0;border-radius:16px 16px 0 0;text-align:center;padding-top:300px;font:800 64px/1.15 'Anek Gujarati';color:#F6EFE0}
+.dr .in{opacity:0;position:absolute;inset:30px 30px 0;border-radius:16px 16px 0 0;text-align:center;padding-top:300px;font:800 64px/1.15 'Anek Gujarati';color:#F6EFE0}
 .dr .in small{display:block;margin-top:14px;font:600 26px/1.4 'Fira Sans';letter-spacing:3px;color:#D3C9B6}
 .dr .lf{position:absolute;inset:30px 30px 0;border-radius:16px 16px 0 0;transform-origin:0 50%;backface-visibility:hidden;
   background:linear-gradient(90deg,#6E3A26,#844A32 50%,#6E3A26);box-shadow:inset 0 0 0 10px #5A2E1E,inset 0 0 0 22px #8E5638}
@@ -56,13 +56,13 @@
 <!--WORLD-->
 <div id="world"><div class="wall"></div>
  <!-- A · hook: Arijit live, the ticket -->
- <div class="ph" id="pA" style="left:-60px;top:-60px;width:1200px;height:1440px;border-radius:0"><img src="img/arijit_live.jpg" style="object-position:50% 22%"><div class="sh"></div></div>
- <div class="hl" id="hA" style="top:250px"><span class="ln">ટિકિટ છે?</span><span class="ln"><em>૫ દિવસ!</em></span></div>
- <div class="p3" style="left:90px;top:860px;width:900px;height:400px"><div id="tk">
+ <div class="ph" id="pA" style="left:-60px;top:-60px;width:1200px;height:1440px;border-radius:0"><img src="img/arijit_live.jpg" style="object-position:50% 10%"><div class="sh"></div></div>
+ <div class="hl" id="hA" style="top:590px;font-size:140px"><span class="ln">ટિકિટ છે?</span><span class="ln"><em>૫ દિવસ!</em></span></div>
+ <div class="p3" style="left:90px;top:990px;width:900px;height:400px"><div id="tk">
   <div class="who">ARIJIT SINGH<small>LIVE IN CONCERT</small></div>
   <div class="whr">અમદાવાદ<small>NARENDRA MODI STADIUM</small></div>
   <div class="stub"></div><div class="dt">9<small>JAN</small></div><div class="x"></div><div class="gl"></div></div></div>
- <div class="cr" id="crA" style="left:66px;top:1300px">Photo: Adarsh Samani</div>
+ <div class="cr" id="crA" style="left:66px;top:925px">Photo: Adarsh Samani</div>
 
  <!-- B · the date moves -->
  <div class="ph" id="pB" style="left:1080px;top:150px;width:1080px;height:1200px"><img id="iB" src="img/stadium.jpg"><div class="sh" style="opacity:.75"></div></div>
@@ -85,13 +85,13 @@
  <div class="dr" id="d2" style="left:1650px;top:2230px"><div class="fr"></div>
   <div class="in" style="background:linear-gradient(180deg,#8C2A20,#5E1C15)">રિફંડ<small>ON thumpN<br>BY 25 DEC</small></div>
   <div class="lf" id="lf2"><b>૨</b><i></i><span>નહીં આવી શકો?</span></div></div>
- <div class="proof" id="pfD" style="left:1150px;top:2420px"></div>
+ <div class="proof torn" id="pfD" style="left:1130px;top:2350px"></div>
  <div class="ring5" id="r5" style="left:1700px;top:2720px"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" fill="#15131A" stroke="#3A3544" stroke-width="16"/>
   <circle id="arc5" cx="150" cy="150" r="130" fill="none" stroke="#E8A317" stroke-width="16" stroke-linecap="round" transform="rotate(-90 150 150)"/></svg><b>૫</b><small>દિવસ</small></div>
 
  <!-- E · share -->
  <div class="ph" id="pE" style="left:-60px;top:4020px;width:1200px;height:1420px;border-radius:0"><img id="iE" src="img/crowd.jpg"><div class="sh"></div></div>
- <div class="hl" id="hE" style="top:4180px;font-size:118px"><span class="ln">ગ્રૂપની ટિકિટ</span><span class="ln">જેની પાસે છે,</span><span class="ln"><em>એને મોકલો</em></span></div>
+ <div class="hl" id="hE" style="top:4300px;font-size:112px;line-height:1.25"><span class="ln">ગ્રૂપની ટિકિટ</span><span class="ln">જેની પાસે છે,</span><span class="ln"><em>એને મોકલો</em></span></div>
  <div class="cr" id="crE" style="left:66px;top:5240px">Crowd (illustrative): COPhotog · CC BY-SA 4.0</div>
 </div>
 <!--/WORLD-->
@@ -107,13 +107,13 @@ const cred = (sel, a, b) => { show(sel, a, .3); out(sel, b); };
 
 // A · frame 0: Arijit already on stage, the claim up; the ticket swings in, 9 JAN is struck on "નિર્ણય"
 cut(0, 540, 960, 1.06); gsap.set(['#pA', '#hA'], {opacity: 1});
-tl.fromTo('#pA img', {scale: 1.14, y: 30}, {scale: 1.02, y: -10, duration: s2 + .3, ease: 'none'}, 0);
+tl.fromTo('#pA img', {scale: 1.1, y: 20}, {scale: 1.02, y: -10, duration: s2 + .3, ease: 'none'}, 0);
 tl.fromTo('#hA .ln', {y: 16}, {y: 0, duration: .5, stagger: .1, ease: E}, 0); kicker(.3); look(.2, 540, 960, 1, 1.4, 'power2.inOut');
 cred('#crA', .6, s2 - .3);
 tl.fromTo('#tk', {opacity: 0, rotationX: 70, rotationY: -25, y: 260, z: -300}, {opacity: 1, rotationX: 12, rotationY: -8, y: 0, z: 0, duration: .8, ease: 'power3.out'}, at('s1', .22)); sfx('paper', at('s1', .24));
 tl.to('#tk', {rotationX: 4, rotationY: 6, duration: 2.2, ease: 'sine.inOut'}, at('s1', .22) + .8);
 tl.to('#tk .gl', {x: '120%', duration: .9, ease: 'power2.inOut'}, at('s1', .45));
-tl.to('#tk .x', {scaleX: 1, duration: .3, ease: 'expo.out'}, at('s1', .78)); sfx('marker', at('s1', .78));
+gsap.set('#tk .x', {scaleX: 0, rotation: -14}); tl.to('#tk .x', {scaleX: 1, duration: .3, ease: 'expo.out'}, at('s1', .78)); sfx('marker', at('s1', .78));
 tl.to('#tk .dt', {color: '#7A7280', duration: .3}, at('s1', .8));
 
 // B · the calendar flips from 9 to 24 on "ચોવીસમી"
@@ -122,7 +122,9 @@ travel(s2 - .3, 1620, 960, 1, .85); show('#pB', s2 - .4, .3);
 tl.fromTo('#iB', {scale: 1.18}, {scale: 1.02, duration: D('s2') + .8, ease: 'none'}, s2 - .3); cred('#crB', s2 + .5, s3 - .3);
 tl.fromTo('#cal', {opacity: 0, rotationX: -30, y: 80}, {opacity: 1, rotationX: 0, y: 0, duration: .55, ease: E}, s2 + .2);
 const fl = at('s2', .52), pgs = ['#pg9', '#pg12', '#pg15', '#pg20'];
-pgs.forEach((p, i) => { const t = fl - .62 + i * .17; tl.to(p, {rotationX: 105, opacity: 0, duration: .26, ease: 'power2.in'}, t); sfx('page', t + .02); });
+gsap.set(['#pg12', '#pg15', '#pg20', '#pg24'], {opacity: 0});
+const under = ['#pg12', '#pg15', '#pg20', '#pg24'];
+pgs.forEach((p, i) => { const t = fl - .62 + i * .17; tl.set(under[i], {opacity: 1}, t); tl.to(p, {rotationX: 105, opacity: 0, duration: .26, ease: 'power2.in'}, t); tl.set(p, {visibility: 'hidden'}, t + .27); sfx('page', t + .02); });
 tl.fromTo('#pg24', {scale: .96}, {scale: 1, duration: .3, ease: 'back.out(3)'}, fl); sfx('thud', fl);
 tl.fromTo('#chB', {opacity: 0, y: 40, rotation: -4}, {opacity: 1, y: 0, rotation: -2, duration: .45, ease: E}, fl + .3);
 
@@ -138,14 +140,13 @@ out(['#chC', '#hC'], s4 - .25);
 // D · two doors: 1 opens on "કંઈ કરવાનું નથી"; 2 opens on "રિફંડ", the page proves the 25th, five days run down
 travel(s4 - .3, 1620, 2880, 1, .85);
 tl.fromTo(['#d1', '#d2'], {opacity: 0, y: 80}, {opacity: 1, y: 0, duration: .5, stagger: .12, ease: E}, s4 - .05);
-tl.to('#lf1', {rotationY: -105, duration: .7, ease: 'power3.inOut'}, at('s4', .46)); sfx('click', at('s4', .46));
-look(at('s4', .44), 1395, 2780, 1.12, .7);
-look(s5 - .1, 1885, 2780, 1.12, .7);
-tl.to('#lf2', {rotationY: -105, duration: .7, ease: 'power3.inOut'}, at('s5', .2)); sfx('click', at('s5', .2));
-proof('#pfD', at('s5', .40), {page: 'nb', w: 860, site: 'newsbytesapp.com', date: '19 DEC 2026', tilt: -2, marks: [{p: 'by December 25', at: at('s5', .58)}], out: at('s5', .88)});
-look(at('s5', .38), 1620, 2880, 1, .5);
-tl.fromTo('#r5', {opacity: 0, scale: .5}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)'}, at('s5', .86));
-tl.fromTo('#arc5', {drawSVG: '0%'}, {drawSVG: '100%', duration: .9, ease: 'power2.out'}, at('s5', .88)); sfx('tick', at('s5', .9));
+proof('#pfD', s4 + .1, {page: 'ptv', crop: [960, 250, 840, 420], w: 980, site: 'english.publictv.in', date: '19 DEC 2026', tilt: -1.5, marks: [{p: '24 January 2027', at: at('s4', .26)}], out: at('s4', .50)});
+tl.set('#d1 .in', {opacity: 1}, at('s4', .56)); tl.to('#lf1 span', {opacity: 0, duration: .15}, at('s4', .56)); tl.to('#lf1', {rotationY: -105, duration: .7, ease: 'power3.inOut'}, at('s4', .56)); sfx('click', at('s4', .56));
+
+tl.set('#d2 .in', {opacity: 1}, at('s5', .2)); tl.to('#lf2 span', {opacity: 0, duration: .15}, at('s5', .2)); tl.to('#lf2', {rotationY: -105, duration: .7, ease: 'power3.inOut'}, at('s5', .2)); sfx('click', at('s5', .2));
+tl.fromTo('#r5', {opacity: 0, scale: .5}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)'}, at('s5', .55));
+tl.fromTo('#arc5', {drawSVG: '0%'}, {drawSVG: '100%', duration: .9, ease: 'power2.out'}, at('s5', .58)); sfx('tick', at('s5', .6));
+
 
 // E · the share ask over the crowd
 out(['#d1', '#d2', '#r5'], s6 - .25); travel(s6 - .3, 540, 4800, 1, .9); show('#pE', s6 - .35, .3);

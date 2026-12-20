@@ -1,0 +1,137 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 33.92,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.7,
+   "gu": "અરિજીતના શોની ટિકિટ છે? તો પાંચ દિવસમાં, એક નિર્ણય લેવાનો છે.",
+   "en": [
+    "Got a ticket for Arijit's show?",
+    "You have five days to decide."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.7,
+   "e": 11.0,
+   "gu": "નવમી જાન્યુઆરીનો અમદાવાદ શો, હવે ચોવીસમી જાન્યુઆરીએ થશે.",
+   "en": [
+    "The 9 January Ahmedabad show",
+    "now moves to 24 January."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 11.0,
+   "e": 16.88,
+   "gu": "કારણ? દસથી બાર જાન્યુઆરી, ગાંધીનગરમાં વાઇબ્રન્ટ ગુજરાત સમિટ.",
+   "en": [
+    "Why? The Vibrant Gujarat summit,",
+    "10 to 12 January, in Gandhinagar."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 16.88,
+   "e": 21.75,
+   "gu": "ચોવીસમીએ આવી શકશો? તો કંઈ કરવાનું નથી. જૂની ટિકિટ જ ચાલશે.",
+   "en": [
+    "Can you make the 24th? Do nothing.",
+    "Your old ticket still works."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 21.75,
+   "e": 27.77,
+   "gu": "નહીં આવી શકો? તો પચીસમી ડિસેમ્બર સુધીમાં, થમ્પએન પર રિફંડ માગો.",
+   "en": [
+    "Can't make it?",
+    "Ask thumpN for a refund by 25 December."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 27.77,
+   "e": 31.52,
+   "gu": "ગ્રૂપની ટિકિટ જેની પાસે છે, એને આ હમણાં મોકલો.",
+   "en": [
+    "Send this now to whoever",
+    "holds the group's tickets."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "container_overflow",
+  "escaped_container",
+  "content_overlap",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.7,
+  10.6,
+  10.2,
+  11.9,
+  10.5,
+  12.3
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

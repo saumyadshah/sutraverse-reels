@@ -1,0 +1,38 @@
+{
+ "dir": "otlo/work/2026-12-20-1300-arijit-new-date",
+ "time": "2026-12-20T13:00+05:30",
+ "caption_file": "otlo/work/2026-12-20-1300-arijit-new-date/caption.txt",
+ "title": "One ticket, two doors: Arijit's Ahmedabad show moves to 24 Jan (keep it or refund by 25 Dec)",
+ "series": "OTLO Trend (events)",
+ "needs_approval": true,
+ "approval_note": "Swapped in from plan 2026-12-21 #3 (Tue 22 Dec 10:00) at Saumya's request in chat, 20 Dec 07:23; slot set to today 13:00. News Reel: posting waits for her 'Post it'. Good until 25 Dec (refund deadline).",
+ "facts_verified_20_dec": [
+  "New date Sun 24 Jan 2027, clash with Vibrant Gujarat 10-12 Jan: organiser post (Saumya's screenshot), ANI 19 Dec, Public TV, NewsBytes, Dainik Jagran English, 10bmnews",
+  "Existing tickets valid: NewsMinimalist, Dainik Jagran English, 10bmnews",
+  "Refund on thumpN by 25 Dec, refunds start after 26 Dec: NewsBytes, NewsMinimalist",
+  "Venue permission for 24 Jan: not reported; never claimed"
+ ],
+ "tags": "none (handles not verified)",
+ "quality_bar": {
+  "standard": "Kankaria (STUDIO top): real photos, official post as 3D card, 3D map dive to Gandhinagar, CSS-3D ticket/calendar/doors, proof page with marker",
+  "story": "story.md",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "sfx_to_voice_peak": 0.49,
+  "flash_frames_repaired": [],
+  "duration_s": 33.92,
+  "chars_per_sec": [
+   10.7,
+   10.6,
+   10.2,
+   11.9,
+   10.5,
+   12.3
+  ],
+  "music": "otlo-city at gain 0.6 (very mild, per Saumya)",
+  "cover": "burned into frame 1",
+  "frames_reviewed": true,
+  "matches_kankaria_standard": "yes"
+ },
+ "review": "Strongest: Arijit's own face with the struck 9 JAN ticket in the first second, and the organiser's own post as a 3D card. Weakest: the proof page text is small on a phone; the refund fact is in the doors and caption, not on a page (ANI/NewsBytes block page capture)."
+}
