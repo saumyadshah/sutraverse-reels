@@ -1,0 +1,41 @@
+PAGE bt ok {} phrase not in view: Copra (dried coconut); phrase not in view: Chilli pickle is only allowed
+PAGE ai BLOCKED {} load failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.airindia.com/jp/en/travel-information/baggage-guidelines/restricted-baggage.html
+Call log:
+  - navigating to "https://www.airindia.com/jp/en/travel-information/baggage-guidelines/restricted-baggage.html", waiting until "domcontentloaded"
+
+PAGE gn ok {} scroll_to phrase not found: Copra (dried coconut); phrase not in view: Copra (dried coconut); phrase not in view: Chilli pickle
+PAGE zee ok {} scroll_to phrase not found: high amount of oil; phrase not in view: high amount of oil; phrase not in view: highly flammable
+cop1 COMMONS: no freely licensed match
+cop2 ok File:Copra collection, Kami Memperkenalkan Maluku dan Irian Barat, p16.jpg Public domain
+cop3 COMMONS: no freely licensed match
+cop4 COMMONS: no freely licensed match
+cop5 COMMONS: no freely licensed match
+suit1 ok File:A Neatly Packed Suitcase for a Holiday.jpg CC BY 2.0
+suit2 ok File:Messy Suitcase Packing for a Holiday.jpg CC BY 2.0
+suit3 ok File:Suitcase Overflowing When Packing.jpg CC BY 2.0
+pic1 COMMONS: no freely licensed match
+pic2 COMMONS: no freely licensed match
+pic3 ok File:Red chilli pickle in plate 4.jpg CC BY-SA 4.0
+pic4 COMMONS: no freely licensed match
+ghee1 ok File:Pedmedi Mard (Traditional Fenugreek Postpartum Health Mix).jpg CC BY-SA 4.0
+ghee2 COMMONS: no freely licensed match
+ghee3 ok File:Butterschmalz-3.jpg CC BY-SA 3.0
+thep1 ok File:Thepla 2.jpg CC BY-SA 4.0
+khak1 COMMONS: no freely licensed match
+air1 COMMONS: no freely licensed match
+air2 COMMONS: no freely licensed match
+air3 COMMONS: no freely licensed match
+belt1 COMMONS: no freely licensed match
+xr1 COMMONS: no freely licensed match
+oil1 ok File:Coconut oil 2.jpg CC BY-SA 4.0
+fire1 COMMONS: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 32.4 s, cuts [5.45, 12.76, 16.76, 20.37, 29.48]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
