@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "૨૦૨૬ ની નંબર વન ગુજરાતી ફિલ્મ કઈ? જવાબ ગયા રવિવારે જ બદલાયો.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "An excellent, engaging delivery with natural pronunciation and a conversational, friendly tone that fits the brief perfectly.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 5.52,
+   "speech_rate_cps": 66.4,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 130.0,
+   "pitch_variety_semitones": 5.89
+  },
+  "cer": 0.848
+ },
+ "s2": {
+  "ai": {
+   "transcript": "પહેલી મે એ આવી ધબકારો, સાત કરોડ થી વધુ કમાઈ ને મહિનાઓ સુધી સૌથી ઊંચે રહી.",
+   "scores": {
+    "presenter_fit": 4,
+    "warmth": 4,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 8,
+    "consistency": 7,
+    "engagement": 6
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear native pronunciation, but the delivery leans too heavily into dramatic, suspenseful trailer narration rather than a warm, conversational explainer.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 6.19,
+   "speech_rate_cps": 61.5,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 152.0,
+   "pitch_variety_semitones": 8.02
+  },
+  "cer": 0.819
+ },
+ "s3": {
+  "ai": {
+   "transcript": "પછી 27 નવેમ્બરે નવો પતંગ ચગ્યો. પહેલા દિવસે ફક્ત 20 લાખ",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 9,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the requirements for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.11,
+   "speech_rate_cps": 80.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 124.0,
+   "pitch_variety_semitones": 7.74
+  },
+  "cer": 0.871
+ },
+ "s4": {
+  "ai": {
+   "transcript": "પણ 17માં દિવસે કિંગ ઓફ સાળંગપુર સૌથી ઉપર ને આજે 8 કરોડથી વધુ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a clear, natural, and engaging tone suitable for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.92,
+   "speech_rate_cps": 70.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 122.0,
+   "pitch_variety_semitones": 5.7
+  },
+  "cer": 0.858
+ },
+ "s5": {
+  "ai": {
+   "transcript": "હવે ઉપર જુઓ આ વર્ષની 75 ફિલ્મો ભેગી કરો તોય ગયા વર્ષની લાલો એકલી હજી ઊંચી",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Lively, native, and engaging delivery with a natural conversational flow suitable for an explainer channel.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 6.68,
+   "speech_rate_cps": 60.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 154.0,
+   "pitch_variety_semitones": 7.86
+  },
+  "cer": 0.819
+ },
+ "s6": {
+  "ai": {
+   "transcript": "આ પાંચમાંથી તમે કઈ જોઈ? નંબર કોમેન્ટમાં લખો.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and professional, perfectly fitting the requirements for a Gujarati explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 3.3,
+   "speech_rate_cps": 125.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 220.0,
+   "pitch_variety_semitones": 5.97
+  },
+  "cer": 0.887
+ }
+}
