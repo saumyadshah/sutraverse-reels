@@ -1,65 +1,38 @@
-PAGE bt ok {'Copra (dried coconut)': [20, 520, 1760, 1072], 'Prohibited': [386, 694, 184, 42]} 
-PAGE bt2 ok {'Chilli pickle': [20, 800, 1760, 1072], '5 kg/l per passenger': [20, 800, 1760, 1072]} 
-PAGE ig ok {} scroll_to phrase not found: Dry Coconut/Copra not allowed; phrase not in view: Dry Coconut/Copra not allowed
-PAGE av ok {'Not allowed': [212, 279, 645, 45], 'checked baggage': [913, 238, 645, 32]} 
-PAGE zee ok {} scroll_to phrase not found: high amount of oil; phrase not in view: high amount of oil; phrase not in view: flammable
-PAGE fp ok {'rich in oil': [922, 600, 138, 42], 'highly flammable': [1250, 600, 274, 42]} 
-PAGE cam ok {'Copra': [340, 809, 268, 28], 'spontaneously combustible': [1198, 833, 299, 28]} 
 suit3 exists
 pic3 exists
 ghee3 exists
 thep1 exists
 oil1 exists
-z01 COMMONS: no freely licensed match
-z02 COMMONS: no freely licensed match
-z03 COMMONS: no freely licensed match
-z04 COMMONS: no freely licensed match
-z05 COMMONS: no freely licensed match
-z06 ok File:TimotyKorpav2.jpg Public domain
-z07 COMMONS: no freely licensed match
-z08 COMMONS: no freely licensed match
-z09 COMMONS: no freely licensed match
-z10 COMMONS: no freely licensed match
-z11 COMMONS: no freely licensed match
-z12 COMMONS: no freely licensed match
-z13 COMMONS: no freely licensed match
-z14 COMMONS: no freely licensed match
-z15 COMMONS: no freely licensed match
-z16 COMMONS: no freely licensed match
-z17 COMMONS: no freely licensed match
-z18 COMMONS: no freely licensed match
-z19 COMMONS: no freely licensed match
-z20 COMMONS: no freely licensed match
-z21 ok File:Vegetable masala and lime pickle on dosa - Massachusetts.jpg CC0
-z22 COMMONS: no freely licensed match
-z23 ok File:A Tibetan Pilgrim Lighting Ghee Lamps.jpg CC BY-SA 4.0
-z24 ok File:Ghee 2.jpg CC BY-SA 4.0
-z25 ok File:Pure Ghee-Homemade-Maharashtra.jpg CC BY-SA 4.0
-z26 ok File:Siddu and ghee.jpg CC BY-SA 4.0
-z27 ok File:Khakhra.JPG CC BY-SA 4.0
-z28 COMMONS: no freely licensed match
-z29 COMMONS: no freely licensed match
-z30 ok File:Suitcase BW 2025-08-17 14-54-11.jpg CC BY-SA 4.0
-z31 ok File:Belber Striped Suitcase.jpg CC BY-SA 4.0
-z32 COMMONS: no freely licensed match
-z33 ok File:VHHH baggage claim area.jpg CC BY-SA 3.0
-z34 ok File:WISAG baggage office, Schonefeld Airport.jpg CC BY-SA 4.0
-z35 ok File:Skukuza Airport Baggage Claim.jpg CC BY-SA 4.0
-z36 ok File:Armoured security hut at Islamabad International Airport.jpg CC0
-z37 ok File:Miami International Airport (MIA) June 2024 (22).jpg CC BY 4.0
-z38 ok File:2021 Arlington Independence Day Parade 054 (DFW Airport Security).jpg CC BY-SA 4.0
-z39 ok File:X-ray baggage 2017.jpg CC BY-SA 4.0
-z40 ok File:Airport security 01.JPG CC BY-SA 3.0
-z41 ok File:Aeropuerto Internacional de Tallinn, Estonia, 2012-08-05, DD 05.JPG CC BY-SA 3.0
-z42 ok File:Baggage carousel at Zurich International Airport.jpg CC BY-SA 4.0
-z43 ok File:Check-in counters at Suvarnabhumi International Airport.JPG CC BY-SA 3.0
-z44 ok File:Kualanamu Airport check-in counter (2).jpg CC BY-SA 4.0
-z45 COMMONS: no freely licensed match
-z46 ok File:Ahmedabad Airport Terminal 2.jpg CC BY 3.0
-z47 COMMONS: no freely licensed match
-z48 ok File:FIRE 01.JPG CC BY-SA 3.0
-z49 COMMONS: no freely licensed match
-z50 COMMONS: no freely licensed match
-z51 COMMONS: no freely licensed match
-z52 COMMONS: no freely licensed match
+z21 exists
+z24 exists
+z25 exists
+z27 exists
+z40 exists
+z42 exists
+z44 exists
+z46 exists
+z48 exists
+y01 ok File:Copra Making.png Public domain
+y02 ok File:Making copra at Chuuk, Micronesia in 1931.png Public domain
+y03 ok File:MA I296551 TePapa Copra-cutting-Swains full.jpg Public domain
+y04 ok File:MA I296547 TePapa Copra-drying-sheds-Swains full.jpg Public domain
+y05 ok File:Copra full.JPG CC BY 2.5
+y06 ok File:Timothy Kopra EVA.jpg Public domain
+y07 ok File:Kopra Makassar.jpg CC0
+y08 ok File:Jukka Kopra.jpg CC BY 2.0
+y09 COMMONS: no freely licensed match
+y10 ok File:Copra drying on Teraina.jpg Public domain
+y11 ok File:Yummy Dried Coconut.jpg CC BY 4.0
+y12 ok File:Dried Coconut.jpg CC BY-SA 4.0
+y13 ok File:On the way to Khopra Hill (75).jpg CC BY-SA 4.0
+y14 COMMONS: no freely licensed match
+y15 COMMONS: no freely licensed match
+y16 ok File:Mango pickle2.jpg CC BY-SA 4.0
+y17 ok File:Gundruk Ko Achaar.jpg CC BY-SA 4.0
+y18 ok File:Vegetables Momo streamed with Jhol achar - Bhatti Pasal 2024-11-26.jpg CC0
+y19 ok File:Indian women washing and cutting raw mangoes for mango pickle (Aam ka Achar) 01.jpg CC0
+y20 ok File:Single gherkin pickle jar, 2026-09-30.jpeg CC0
+y21 ok File:Sauces and pickles at Kaunas Central Market (Urmas) 2025.jpg CC0
+y22 COMMONS: no freely licensed match
+y23 COMMONS: no freely licensed match
 ASSETS OK
