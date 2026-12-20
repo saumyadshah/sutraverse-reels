@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "એક જ મેદાન બે વાર બસો તો તેર જાણે અમદાવાદને આ આંકડો યાદ રહી ગયો",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 9,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a warm, conversational, and clear tone that fits the requirements perfectly.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.94,
+   "speech_rate_cps": 80.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 235.0,
+   "pitch_variety_semitones": 6.71
+  },
+  "cer": 0.87
+ },
+ "s2": {
+  "ai": {
+   "transcript": "પહેલીવાર ૨૦૨૩નો વર્લ્ડ કપ ન્યુઝીલેન્ડના કોનવે અને રવિન્દ્ર ૨૭૩ની અણનમ ભાગીદારી નવ વિકેટે જીત",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers a clear, conversational, and professional tone suitable for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 8.62,
+   "speech_rate_cps": 56.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 163.0,
+   "pitch_variety_semitones": 6.36
+  },
+  "cer": 0.811
+ },
+ "s3": {
+  "ai": {
+   "transcript": "હવે આ શનિવાર, એ જ મેદાન, ભારત સામે ૩૧૨ નો ટાર્ગેટ અને રોહિત વહેલો આઉટ",
+   "scores": {
+    "presenter_fit": 4,
+    "warmth": 4,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 7
+   },
+   "flags": {
+    "dramatic_or_suspense": true,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear and punchy delivery, but far too dramatic, tense, and sensationalized for a warm, conversational explainer.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 5.66,
+   "speech_rate_cps": 86.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 134.0,
+   "pitch_variety_semitones": 7.36
+  },
+  "cer": 0.872
+ },
+ "s4": {
+  "ai": {
+   "transcript": "પછી ગિલના 132, કોહલીના 107 ને ભાગીદારી ફરી બરાબર 273 અણનમ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 7,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The presenter has a clear, conversational tone suitable for an explainer video, though the delivery is slightly fast.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 7.21,
+   "speech_rate_cps": 65.0,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 165.0,
+   "pitch_variety_semitones": 8.17
+  },
+  "cer": 0.902
+ },
+ "s5": {
+  "ai": {
+   "transcript": "જીત પણ એવી જ નવ વિકેટે ને વન ડે ના રન ચીઝ માં ભારત ની આ સૌથી મોટી ભાગીદારી",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a natural, conversational tone that fits the brief well, with clear and accurate Gujarati pronunciation.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.0,
+   "speech_rate_cps": 76.3,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.2,
+   "pitch_median_hz": 198.0,
+   "pitch_variety_semitones": 7.17
+  },
+  "cer": 0.854
+ },
+ "s6": {
+  "ai": {
+   "transcript": "આંકડો ઈજ, મેદાન ઈજ, બસ આ વખતે જોડી આપણી. સ્ટેડિયમમાં હતા, એ મિત્રને મોકલો.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 9,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds warm, conversational, and fits the brief well, though the delivery is slightly casual.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.26,
+   "speech_rate_cps": 80.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.28,
+   "pitch_median_hz": 152.0,
+   "pitch_variety_semitones": 6.57
+  },
+  "cer": 0.856
+ }
+}
