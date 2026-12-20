@@ -1,9 +1,0 @@
-{"pages":[
- {"name":"bt","url":"https://www.businesstoday.in/amp/india/story/from-coconut-to-jackfruit-heres-the-full-list-of-banned-items-indian-travellers-should-avoid-carrying-to-the-uae-546892-2026-08-03","phrases":["Copra (dried coconut)","Prohibited"],"scroll_to":"Copra (dried coconut)","offset":260},
- {"name":"bt2","url":"https://www.businesstoday.in/amp/india/story/from-coconut-to-jackfruit-heres-the-full-list-of-banned-items-indian-travellers-should-avoid-carrying-to-the-uae-546892-2026-08-03","phrases":["Chilli pickle","5 kg/l per passenger"],"scroll_to":"Chilli pickle","offset":400},
- {"name":"ig","url":"https://www.goindigo.in/baggage/dangerous-goods-policy.html","phrases":["Dry Coconut/Copra not allowed"],"wait_ms":6000},
- {"name":"av","url":"https://avsec.wingsinstitute.com/can-i-carry/coconut","phrases":["Not allowed","checked baggage"]},
- {"name":"zee","url":"https://zeenews.india.com/photos/business/why-is-copra-coconut-not-allowed-in-flight-check-list-of-banned-items-2791409","phrases":["high amount of oil","flammable"]},
- {"name":"fp","url":"https://www.freshplaza.com/north-america/article/9642190/iata-prohibits-a-specific-fruit-on-aircraft-due-to-its-potential-for-spontaneous-combustion/","phrases":["rich in oil","highly flammable"],"offset":300},
- {"name":"cam","url":"https://cameochemicals.noaa.gov/unna/1363","phrases":["Copra","spontaneously combustible"]}
-]}
