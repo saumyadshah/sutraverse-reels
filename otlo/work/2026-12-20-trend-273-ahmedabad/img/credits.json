@@ -1,30 +1,44 @@
 [
  {
-  "id": "gill2",
-  "title": "File:Shubman Gill.jpg",
-  "author": "CRICKETNEXT",
-  "licence": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shubman_Gill.jpg"
+  "id": "dusk",
+  "title": "File:Narendra Modi Stadium Ahmedabad.jpg",
+  "author": "Ishi6181",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_Ahmedabad.jpg"
  },
  {
-  "id": "gill3",
-  "title": "File:Shubman Gill 2023.jpg",
-  "author": "Bollywood Hungama",
-  "licence": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shubman_Gill_2023.jpg"
- },
- {
-  "id": "koh1",
-  "title": "File:Virat Kohli batting 2013.jpg",
-  "author": "Dee03",
+  "id": "aerial",
+  "title": "File:Aerial view of Narendra Modi Stadium.jpg",
+  "author": "Brihaspati",
   "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_batting_2013.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Narendra_Modi_Stadium.jpg"
  },
  {
-  "id": "rohit",
-  "title": "File:Rohit Sharma with Ritika Sajdeh.jpg",
-  "author": "Bollywood Hungama",
-  "licence": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_with_Ritika_Sajdeh.jpg"
+  "id": "gill",
+  "title": "Shubman Gill",
+  "author": "unknown",
+  "licence": "supplied by Saumya 20 Dec 2026; source and rights NOT confirmed",
+  "url": ""
+ },
+ {
+  "id": "kohli",
+  "title": "Virat Kohli",
+  "author": "unknown",
+  "licence": "supplied by Saumya 20 Dec 2026; source and rights NOT confirmed",
+  "url": ""
+ },
+ {
+  "id": "pair",
+  "title": "Kohli and Gill",
+  "author": "unknown",
+  "licence": "supplied by Saumya 20 Dec 2026; source and rights NOT confirmed",
+  "url": ""
+ },
+ {
+  "id": "nz",
+  "title": "Conway and Ravindra",
+  "author": "unknown",
+  "licence": "supplied by Saumya 20 Dec 2026; source and rights NOT confirmed",
+  "url": ""
  }
 ]

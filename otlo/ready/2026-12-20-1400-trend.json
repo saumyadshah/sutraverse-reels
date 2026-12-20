@@ -1,0 +1,31 @@
+{
+ "dir": "otlo/work/2026-12-20-trend-273-ahmedabad",
+ "time": "2026-12-20T14:00+05:30",
+ "caption_file": "otlo/work/2026-12-20-trend-273-ahmedabad/caption.txt",
+ "proposal_id": "P1220A-1",
+ "title": "273 not out, twice: the Ahmedabad ground that repeated a World Cup number",
+ "series": "OTLO Trend (cricket, Ahmedabad)",
+ "needs_approval": true,
+ "approval_note": "Topic approved by Saumya in chat 20 Dec, hook A. Waits for her 'Post it'. Good until Sun 20 Dec 22:30 IST.",
+ "facts_verified_20_dec": [
+  "273* Gill and Kohli, India's highest ODI chase stand: ESPN stats, Times of Sports, TBS",
+  "273* Conway and Ravindra, same ground, 2023: ESPN, Times of Sports, ICC, Business Standard",
+  "NZ by 9 wickets: ICC, Business Standard; India by 9 wickets: ESPN, TBS",
+  "Target 312, Rohit 25, 172*, 107*: ESPN, TBS"
+ ],
+ "photo_rights": "Four player photos supplied by Saumya, sources not given. Match dates not confirmed, labelled 'File photo'. Her stadium-gate image was not used.",
+ "quality_bar": {
+  "topic_test": "6/6",
+  "frame0": "both pairs already moving, 273* twice",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no embedded subtitle track)",
+  "duration_s": 42.3,
+  "lufs": -14.1,
+  "cover_check": [],
+  "hashtags": 5,
+  "proofread": true,
+  "previews_checked": true
+ },
+ "review": "Strongest: the bowl where 273 lights close the ring twice. Weakest: 42.3 s against a 22-26 s plan; the Saturday sky holds plain for about 1.5 s; the ESPN page sits alone for about 1 s.",
+ "cover_in_first_frame": true
+}

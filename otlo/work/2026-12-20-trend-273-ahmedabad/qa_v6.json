@@ -1,0 +1,161 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 42.29,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.944,
+   "gu": "એક જ મેદાન, બે વાર બસો તોંતેર! જાણે અમદાવાદને, આ આંકડો યાદ રહી ગયો.",
+   "en": [
+    "One ground. 273, twice!",
+    "As if Ahmedabad remembered the number."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.944,
+   "e": 14.568,
+   "gu": "પહેલી વાર, બે હજાર ત્રેવીસનો વર્લ્ડ કપ. ન્યૂઝીલેન્ડના કોનવે અને રવિન્દ્ર, બસો તોંતેરની અણનમ ભાગીદારી. નવ વિકેટે જીત.",
+   "en": [
+    "First time: the 2023 World Cup.",
+    "New Zealand's Conway and Ravindra,",
+    "an unbroken stand of 273.",
+    "Won by 9 wickets."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 14.568,
+   "e": 20.224,
+   "gu": "હવે આ શનિવાર, એ જ મેદાન. ભારત સામે ત્રણસો બારનો ટાર્ગેટ, ને રોહિત વહેલો આઉટ.",
+   "en": [
+    "Now this Saturday, the same ground.",
+    "India need 312,",
+    "and Rohit is out early."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 20.224,
+   "e": 27.431,
+   "gu": "પછી ગિલના એકસો બોતેર, કોહલીના એકસો સાત. ને ભાગીદારી? ફરી બરાબર બસો તોંતેર, અણનમ!",
+   "en": [
+    "Then Gill makes 172,",
+    "Kohli 107.",
+    "And the stand?",
+    "Again, exactly 273,",
+    "unbroken!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 27.431,
+   "e": 33.43,
+   "gu": "જીત પણ એવી જ, નવ વિકેટે. ને વન ડેના રન ચેઝમાં, ભારતની આ સૌથી મોટી ભાગીદારી.",
+   "en": [
+    "The same win too: by 9 wickets.",
+    "And in an ODI chase,",
+    "this is India's biggest stand."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 33.43,
+   "e": 39.686,
+   "gu": "આંકડો એ જ, મેદાન એ જ. બસ આ વખતે જોડી આપણી! સ્ટેડિયમમાં હતા, એ મિત્રને મોકલો.",
+   "en": [
+    "Same number, same ground.",
+    "Only this time, the pair was ours!",
+    "Send it to the friend who was there."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "negative_z_index",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "canvas_content_at_edge",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.3,
+  13.5,
+  13.4,
+  11.1,
+  12.5,
+  12.1
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

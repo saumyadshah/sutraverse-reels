@@ -1,33 +1,174 @@
 {
- "voice": "Sadaltager", "single_take": true, "persona": false,
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
  "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
- "studio": true, "subs": "bilingual",
- "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
- "speed": 1.0, "music": {"track": "otlo-explainer"}, "max_duration": 40,
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer"
+ },
+ "max_duration": 40,
  "lines": [
-  {"id": "s1", "gu": "એક જ મેદાન, બે વાર બસો તોંતેર! જાણે અમદાવાદને, આ આંકડો યાદ રહી ગયો.", "en": ["One ground. 273, twice!", "As if Ahmedabad remembered the number."]},
-  {"id": "s2", "gu": "પહેલી વાર, બે હજાર ત્રેવીસનો વર્લ્ડ કપ. ન્યૂઝીલેન્ડના કોનવે અને રવિન્દ્ર, બસો તોંતેરની અણનમ ભાગીદારી. નવ વિકેટે જીત.", "en": ["First time: the 2023 World Cup.", "New Zealand's Conway and Ravindra,", "an unbroken stand of 273. Won by 9 wickets."]},
-  {"id": "s3", "gu": "હવે આ શનિવાર, એ જ મેદાન. ભારત સામે ત્રણસો બારનો ટાર્ગેટ, ને રોહિત વહેલો આઉટ.", "en": ["Now this Saturday, the same ground.", "India need 312, and Rohit is out early."]},
-  {"id": "s4", "gu": "પછી ગિલના એકસો બોતેર, કોહલીના એકસો સાત. ને ભાગીદારી? ફરી, બરાબર બસો તોંતેર, અણનમ!", "en": ["Then Gill makes 172, Kohli 107.", "And the stand?", "Again, exactly 273, unbroken!"]},
-  {"id": "s5", "gu": "જીત પણ એવી જ, નવ વિકેટે. ને વન ડેના રન ચેઝમાં, ભારતની આ સૌથી મોટી ભાગીદારી.", "en": ["The same win too: by 9 wickets.", "And India's biggest stand in an ODI chase."]},
-  {"id": "s6", "gu": "આંકડો એ જ, મેદાન એ જ. બસ, આ વખતે જોડી આપણી! સ્ટેડિયમમાં હતા, એ મિત્રને મોકલો.", "en": ["Same number, same ground.", "Only this time, the pair was ours!", "Send it to the friend who was there."], "tail": 2.6}
+  {
+   "id": "s1",
+   "gu": "એક જ મેદાન, બે વાર બસો તોંતેર! જાણે અમદાવાદને, આ આંકડો યાદ રહી ગયો.",
+   "en": [
+    "One ground. 273, twice!",
+    "As if Ahmedabad remembered the number."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પહેલી વાર, બે હજાર ત્રેવીસનો વર્લ્ડ કપ. ન્યૂઝીલેન્ડના કોનવે અને રવિન્દ્ર, બસો તોંતેરની અણનમ ભાગીદારી. નવ વિકેટે જીત.",
+   "en": [
+    "First time: the 2023 World Cup.",
+    "New Zealand's Conway and Ravindra,",
+    "an unbroken stand of 273.",
+    "Won by 9 wickets."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "હવે આ શનિવાર, એ જ મેદાન. ભારત સામે ત્રણસો બારનો ટાર્ગેટ, ને રોહિત વહેલો આઉટ.",
+   "en": [
+    "Now this Saturday, the same ground.",
+    "India need 312,",
+    "and Rohit is out early."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પછી ગિલના એકસો બોતેર, કોહલીના એકસો સાત. ને ભાગીદારી? ફરી બરાબર બસો તોંતેર, અણનમ!",
+   "en": [
+    "Then Gill makes 172,",
+    "Kohli 107.",
+    "And the stand?",
+    "Again, exactly 273,",
+    "unbroken!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "જીત પણ એવી જ, નવ વિકેટે. ને વન ડેના રન ચેઝમાં, ભારતની આ સૌથી મોટી ભાગીદારી.",
+   "en": [
+    "The same win too: by 9 wickets.",
+    "And in an ODI chase,",
+    "this is India's biggest stand."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આંકડો એ જ, મેદાન એ જ. બસ આ વખતે જોડી આપણી! સ્ટેડિયમમાં હતા, એ મિત્રને મોકલો.",
+   "en": [
+    "Same number, same ground.",
+    "Only this time, the pair was ours!",
+    "Send it to the friend who was there."
+   ],
+   "tail": 2.6
+  }
  ],
  "images": [
-  {"id": "gill1", "source": "commons", "query": "Shubman Gill", "min_width": 500},
-  {"id": "gill2", "source": "commons", "query": "Shubman Gill", "min_width": 500},
-  {"id": "gill3", "source": "commons", "query": "Shubman Gill", "min_width": 500},
-  {"id": "koh1", "source": "commons", "query": "Virat Kohli batting", "min_width": 600},
-  {"id": "koh2", "source": "commons", "query": "Virat Kohli 2023", "min_width": 600},
-  {"id": "koh3", "source": "commons", "query": "Virat Kohli", "min_width": 600},
-  {"id": "con1", "source": "commons", "query": "Devon Conway", "min_width": 400},
-  {"id": "con2", "source": "commons", "query": "Devon Conway", "min_width": 400},
-  {"id": "rav1", "source": "commons", "query": "Rachin Ravindra", "min_width": 400},
-  {"id": "rav2", "source": "commons", "query": "Rachin Ravindra", "min_width": 400},
-  {"id": "st1", "source": "commons", "query": "Narendra Modi Stadium view from the gallery", "min_width": 900},
-  {"id": "st2", "source": "commons", "query": "Narendra Modi Stadium Ahmedabad", "min_width": 900},
-  {"id": "st3", "source": "commons", "query": "Narendra Modi Stadium match", "min_width": 900},
-  {"id": "st4", "source": "commons", "query": "Motera Stadium Ahmedabad", "min_width": 900},
-  {"id": "st5", "source": "commons", "query": "Narendra Modi Stadium night floodlights", "min_width": 900},
-  {"id": "rohit", "source": "commons", "query": "Rohit Sharma cricketer", "min_width": 500}
+  {
+   "id": "gill1",
+   "source": "commons",
+   "query": "Shubman Gill",
+   "min_width": 500
+  },
+  {
+   "id": "gill2",
+   "source": "commons",
+   "query": "Shubman Gill",
+   "min_width": 500
+  },
+  {
+   "id": "gill3",
+   "source": "commons",
+   "query": "Shubman Gill",
+   "min_width": 500
+  },
+  {
+   "id": "koh1",
+   "source": "commons",
+   "query": "Virat Kohli batting",
+   "min_width": 600
+  },
+  {
+   "id": "koh2",
+   "source": "commons",
+   "query": "Virat Kohli 2023",
+   "min_width": 600
+  },
+  {
+   "id": "koh3",
+   "source": "commons",
+   "query": "Virat Kohli",
+   "min_width": 600
+  },
+  {
+   "id": "con1",
+   "source": "commons",
+   "query": "Devon Conway",
+   "min_width": 400
+  },
+  {
+   "id": "con2",
+   "source": "commons",
+   "query": "Devon Conway",
+   "min_width": 400
+  },
+  {
+   "id": "rav1",
+   "source": "commons",
+   "query": "Rachin Ravindra",
+   "min_width": 400
+  },
+  {
+   "id": "rav2",
+   "source": "commons",
+   "query": "Rachin Ravindra",
+   "min_width": 400
+  },
+  {
+   "id": "st1",
+   "source": "commons",
+   "query": "Narendra Modi Stadium view from the gallery",
+   "min_width": 900
+  },
+  {
+   "id": "st2",
+   "source": "commons",
+   "query": "Narendra Modi Stadium Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "st3",
+   "source": "commons",
+   "query": "Narendra Modi Stadium match",
+   "min_width": 900
+  },
+  {
+   "id": "st4",
+   "source": "commons",
+   "query": "Motera Stadium Ahmedabad",
+   "min_width": 900
+  },
+  {
+   "id": "st5",
+   "source": "commons",
+   "query": "Narendra Modi Stadium night floodlights",
+   "min_width": 900
+  },
+  {
+   "id": "rohit",
+   "source": "commons",
+   "query": "Rohit Sharma cricketer",
+   "min_width": 500
+  }
  ]
 }
