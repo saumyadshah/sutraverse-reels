@@ -1,0 +1,68 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following Gujarati text as a confident, warm professional presenter giving a friend useful news: conversational, clear, steady medium pace, natural Gujarati pronunciation, a light smile in the voice. Emphasise only the dates and the word refund. No dramatic pauses, no whispering, no suspense, no deep movie-trailer voice.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-city",
+  "gain": 0.6
+ },
+ "max_duration": 34,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "અરિજીતના શોની ટિકિટ છે? તો પાંચ દિવસમાં, એક નિર્ણય લેવાનો છે.",
+   "en": [
+    "Got a ticket for Arijit's show?",
+    "You have five days to decide."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "નવમી જાન્યુઆરીનો અમદાવાદ શો, હવે ચોવીસમી જાન્યુઆરીએ થશે.",
+   "en": [
+    "The 9 January Ahmedabad show",
+    "now moves to 24 January."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "કારણ? દસથી બાર જાન્યુઆરી, ગાંધીનગરમાં વાઇબ્રન્ટ ગુજરાત સમિટ.",
+   "en": [
+    "Why? The Vibrant Gujarat summit,",
+    "10 to 12 January, in Gandhinagar."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ચોવીસમીએ આવી શકશો? તો કંઈ કરવાનું નથી. જૂની ટિકિટ જ ચાલશે.",
+   "en": [
+    "Can you make the 24th? Do nothing.",
+    "Your old ticket still works."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "નહીં આવી શકો? તો પચીસમી ડિસેમ્બર સુધીમાં, થમ્પએન પર રિફંડ માગો.",
+   "en": [
+    "Can't make it?",
+    "Ask thumpN for a refund by 25 December."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ગ્રૂપની ટિકિટ જેની પાસે છે, એને આ હમણાં મોકલો.",
+   "en": [
+    "Send this now to whoever",
+    "holds the group's tickets."
+   ]
+  }
+ ]
+}

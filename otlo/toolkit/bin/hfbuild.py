@@ -142,7 +142,7 @@ if mp and mp.exists():
     x = rd(mp); off = int(float(S.get('music', {}).get('start', 0)) * SR); x = x[off:off + N]; x = np.pad(x, (0, N - len(x)))
     m = x / (np.abs(x).max() + 1e-9) * np.minimum(1, np.minimum(t / .6, (DUR - t) / 2.2))
 env = np.convolve(np.abs(v), np.ones(2400) / 2400, 'same'); env = np.clip(env / .05, 0, 1); env = np.convolve(env, np.ones(9600) / 9600, 'same')
-music = m * (1 - .72 * env) * .5 * (1 + .35 * (t >= END_AT))          # ducks ~11 dB under the voice, lifts for the ident
+music = m * (1 - .72 * env) * .5 * float(S.get('music', {}).get('gain', 1)) * (1 + .35 * (t >= END_AT))   # music.gain: Saumya wants the bed very mild          # ducks ~11 dB under the voice, lifts for the ident
 # sound design cues from the page (window.SFX), synthesized so they are original and always identical
 import asyncio
 from playwright.async_api import async_playwright

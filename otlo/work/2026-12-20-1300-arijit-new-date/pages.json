@@ -1,0 +1,22 @@
+{
+ "pages": [
+  {
+   "name": "ani",
+   "url": "https://www.aninews.in/news/entertainment/bollywood/arijit-singh8217s-ahmedabad-concert-rescheduled-due-to-vibrant-gujarat-summit-clash20261219002858/",
+   "phrases": [
+    "Sunday, 24 January 2027",
+    "January 10 to 12"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "nb",
+   "url": "https://www.newsbytesapp.com/news/entertainment/singhs-ahmedabad-concert-shifts-to-january-24-for-vibrant-gujarat/tldr",
+   "phrases": [
+    "by December 25",
+    "Tickets valid"
+   ],
+   "offset": 200
+  }
+ ]
+}
