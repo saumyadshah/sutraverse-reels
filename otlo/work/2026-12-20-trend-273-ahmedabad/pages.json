@@ -1,0 +1,8 @@
+{"pages": [
+ {"name": "stats", "url": "https://africa.espn.com/cricket/story/_/id/50828729/ind-vs-sl-stats-shubman-gill-racks-runs-records-ahmedabad", "phrases": ["Shubman Gill racks up runs", "Ahmedabad"], "offset": 160},
+ {"name": "stats2", "url": "https://africa.espn.com/cricket/story/_/id/50828729/ind-vs-sl-stats-shubman-gill-racks-runs-records-ahmedabad", "phrases": ["273", "Conway"], "offset": 400},
+ {"name": "tos", "url": "https://www.timesofsports.com/cricket/news/list-of-records-milestones-scripted-in-ind-vs-sl-3rd-odi/", "phrases": ["273", "Conway"], "offset": 400},
+ {"name": "tbs", "url": "https://www.tbsnews.net/sports/gill-kohli-smash-records-india-clinch-odi-series-against-sri-lanka-1637811", "phrases": ["Gill, Kohli smash records", "273"], "offset": 160},
+ {"name": "bs", "url": "https://business-standard.com/cricket/world-cup/cricket-world-cup-2023-eng-vs-nz-ravindra-conway-bash-england-by-9-wkts-123100501249_1.html", "phrases": ["by 9 wkts", "273"], "offset": 160},
+ {"name": "icc", "url": "https://www.icc-cricket.com/tournaments/cricketworldcup/news/twin-tons-power-new-zealand-to-easy-world-cup-triumph", "phrases": ["273", "Conway"], "offset": 300}
+]}
