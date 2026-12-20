@@ -1,41 +1,416 @@
 {
- "voice": "Sadaltager", "single_take": true, "persona": false,
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
  "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
- "studio": true, "subs": "bilingual",
- "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
- "speed": 1.0, "music": {"track": "otlo-city-2"}, "max_duration": 38,
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-city-2"
+ },
+ "max_duration": 38,
  "lines": [
-  {"id": "s1", "gu": "મમ્મીનું અથાણું ફ્લાઇટમાં ચાલે. પણ સૂકું કોપરું? બિલકુલ નહીં!", "en": ["Mummy's pickle can fly.", "But dry coconut?", "Not at all!"]},
-  {"id": "s2", "gu": "ડિસેમ્બર પૂરો થવા આવ્યો, ને પરદેશ પાછા જનારની બેગ ભરાય છે. મમ્મી કહે, આ તો લઈ જ જા!", "en": ["December is ending, and bags are", "being packed for the trip back abroad.", "Mummy says: you must take this!"]},
-  {"id": "s3", "gu": "અથાણું ચાલે. પણ મરચાંનું હોય, તો ચેક-ઇન બેગમાં જ.", "en": ["Pickle is allowed.", "But chilli pickle goes in check-in only."]},
-  {"id": "s4", "gu": "ઘી પણ ચાલે. ચેક-ઇનમાં, પાંચ કિલો સુધી.", "en": ["Ghee is fine too.", "In check-in, up to five kilos."]},
-  {"id": "s5", "gu": "તો નાનકડા કોપરાએ શું બગાડ્યું? એમાં તેલ એટલું, કે ગરમી મળે, તો આગ પકડી શકે. એટલે બેમાંથી એકેય બેગમાં નહીં.", "en": ["So what did little copra do wrong?", "It holds so much oil that,", "given heat, it can catch fire.", "So it goes in neither bag."]},
-  {"id": "s6", "gu": "બેગ ભરતી મમ્મીને, આ હમણાં જ મોકલો.", "en": ["Send this right now", "to the mother packing the bag."], "tail": 2.3}
+  {
+   "id": "s1",
+   "gu": "મમ્મીનું અથાણું ફ્લાઇટમાં ચાલે. પણ સૂકું કોપરું? બિલકુલ નહીં!",
+   "en": [
+    "Mummy's pickle can fly.",
+    "But dry coconut?",
+    "Not at all!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ડિસેમ્બર પૂરો થવા આવ્યો, ને પરદેશ પાછા જનારની બેગ ભરાય છે. મમ્મી કહે, આ તો લઈ જ જા!",
+   "en": [
+    "December is ending, and bags are",
+    "being packed for the trip back abroad.",
+    "Mummy says: you must take this!"
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "અથાણું ચાલે. પણ મરચાંનું હોય, તો ચેક-ઇન બેગમાં જ.",
+   "en": [
+    "Pickle is allowed.",
+    "But chilli pickle goes in check-in only."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ઘી પણ ચાલે. ચેક-ઇનમાં, પાંચ કિલો સુધી.",
+   "en": [
+    "Ghee is fine too.",
+    "In check-in, up to five kilos."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "તો નાનકડા કોપરાએ શું બગાડ્યું? એમાં તેલ એટલું, કે ગરમી મળે, તો આગ પકડી શકે. એટલે બેમાંથી એકેય બેગમાં નહીં.",
+   "en": [
+    "So what did little copra do wrong?",
+    "It holds so much oil that,",
+    "given heat, it can catch fire.",
+    "So it goes in neither bag."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "બેગ ભરતી મમ્મીને, આ હમણાં જ મોકલો.",
+   "en": [
+    "Send this right now",
+    "to the mother packing the bag."
+   ],
+   "tail": 2.3
+  }
  ],
  "images": [
-  {"id": "cop1", "source": "commons", "query": "copra dried coconut", "min_width": 900},
-  {"id": "cop2", "source": "commons", "query": "copra", "min_width": 900},
-  {"id": "cop3", "source": "commons", "query": "copra drying coconut halves", "min_width": 900},
-  {"id": "cop4", "source": "commons", "query": "dry coconut kopra India", "min_width": 900},
-  {"id": "cop5", "source": "commons", "query": "copra Kerala", "min_width": 900},
-  {"id": "suit1", "source": "commons", "query": "open suitcase packed", "min_width": 900},
-  {"id": "suit2", "source": "commons", "query": "packing suitcase clothes", "min_width": 900},
-  {"id": "suit3", "source": "commons", "query": "open suitcase", "min_width": 900},
-  {"id": "pic1", "source": "commons", "query": "mango pickle India", "min_width": 900},
-  {"id": "pic2", "source": "commons", "query": "Indian pickle jar achar", "min_width": 900},
-  {"id": "pic3", "source": "commons", "query": "chilli pickle", "min_width": 900},
-  {"id": "pic4", "source": "commons", "query": "green chili pickle Indian", "min_width": 900},
-  {"id": "ghee1", "source": "commons", "query": "ghee jar", "min_width": 900},
-  {"id": "ghee2", "source": "commons", "query": "ghee clarified butter", "min_width": 900},
-  {"id": "ghee3", "source": "commons", "query": "desi ghee", "min_width": 900},
-  {"id": "thep1", "source": "commons", "query": "thepla Gujarati", "min_width": 900},
-  {"id": "khak1", "source": "commons", "query": "khakhra Gujarat", "min_width": 900},
-  {"id": "air1", "source": "commons", "query": "baggage x-ray scanner airport", "min_width": 900},
-  {"id": "air2", "source": "commons", "query": "airport check-in baggage India", "min_width": 900},
-  {"id": "air3", "source": "commons", "query": "Ahmedabad airport departure terminal", "min_width": 900},
-  {"id": "belt1", "source": "commons", "query": "luggage conveyor belt airport suitcases", "min_width": 900},
-  {"id": "xr1", "source": "commons", "query": "x-ray image luggage suitcase", "min_width": 800},
-  {"id": "oil1", "source": "commons", "query": "coconut oil", "min_width": 900},
-  {"id": "fire1", "source": "commons", "query": "flame black background", "min_width": 900}
+  {
+   "id": "suit3",
+   "source": "commons",
+   "query": "open suitcase",
+   "min_width": 900
+  },
+  {
+   "id": "pic3",
+   "source": "commons",
+   "query": "chilli pickle",
+   "min_width": 900
+  },
+  {
+   "id": "ghee3",
+   "source": "commons",
+   "query": "desi ghee",
+   "min_width": 900
+  },
+  {
+   "id": "thep1",
+   "source": "commons",
+   "query": "thepla Gujarati",
+   "min_width": 900
+  },
+  {
+   "id": "oil1",
+   "source": "commons",
+   "query": "coconut oil",
+   "min_width": 900
+  },
+  {
+   "id": "z01",
+   "source": "commons",
+   "query": "copra",
+   "min_width": 800
+  },
+  {
+   "id": "z02",
+   "source": "commons",
+   "query": "copra",
+   "min_width": 800
+  },
+  {
+   "id": "z03",
+   "source": "commons",
+   "query": "copra",
+   "min_width": 800
+  },
+  {
+   "id": "z04",
+   "source": "commons",
+   "query": "copra",
+   "min_width": 800
+  },
+  {
+   "id": "z05",
+   "source": "commons",
+   "query": "kopra",
+   "min_width": 800
+  },
+  {
+   "id": "z06",
+   "source": "commons",
+   "query": "kopra",
+   "min_width": 800
+  },
+  {
+   "id": "z07",
+   "source": "commons",
+   "query": "dried coconut",
+   "min_width": 800
+  },
+  {
+   "id": "z08",
+   "source": "commons",
+   "query": "dried coconut",
+   "min_width": 800
+  },
+  {
+   "id": "z09",
+   "source": "commons",
+   "query": "dried coconut",
+   "min_width": 800
+  },
+  {
+   "id": "z10",
+   "source": "commons",
+   "query": "coconut half",
+   "min_width": 800
+  },
+  {
+   "id": "z11",
+   "source": "commons",
+   "query": "coconut half",
+   "min_width": 800
+  },
+  {
+   "id": "z12",
+   "source": "commons",
+   "query": "coconut halves",
+   "min_width": 800
+  },
+  {
+   "id": "z13",
+   "source": "commons",
+   "query": "coconut halves",
+   "min_width": 800
+  },
+  {
+   "id": "z14",
+   "source": "commons",
+   "query": "coconut shell open",
+   "min_width": 800
+  },
+  {
+   "id": "z15",
+   "source": "commons",
+   "query": "achar",
+   "min_width": 800
+  },
+  {
+   "id": "z16",
+   "source": "commons",
+   "query": "achar",
+   "min_width": 800
+  },
+  {
+   "id": "z17",
+   "source": "commons",
+   "query": "achar",
+   "min_width": 800
+  },
+  {
+   "id": "z18",
+   "source": "commons",
+   "query": "mango pickle",
+   "min_width": 800
+  },
+  {
+   "id": "z19",
+   "source": "commons",
+   "query": "mango pickle",
+   "min_width": 800
+  },
+  {
+   "id": "z20",
+   "source": "commons",
+   "query": "mango pickle",
+   "min_width": 800
+  },
+  {
+   "id": "z21",
+   "source": "commons",
+   "query": "lime pickle",
+   "min_width": 800
+  },
+  {
+   "id": "z22",
+   "source": "commons",
+   "query": "pickle jar India",
+   "min_width": 800
+  },
+  {
+   "id": "z23",
+   "source": "commons",
+   "query": "ghee",
+   "min_width": 800
+  },
+  {
+   "id": "z24",
+   "source": "commons",
+   "query": "ghee",
+   "min_width": 800
+  },
+  {
+   "id": "z25",
+   "source": "commons",
+   "query": "ghee",
+   "min_width": 800
+  },
+  {
+   "id": "z26",
+   "source": "commons",
+   "query": "ghee",
+   "min_width": 800
+  },
+  {
+   "id": "z27",
+   "source": "commons",
+   "query": "khakhra",
+   "min_width": 800
+  },
+  {
+   "id": "z28",
+   "source": "commons",
+   "query": "suitcase",
+   "min_width": 800
+  },
+  {
+   "id": "z29",
+   "source": "commons",
+   "query": "suitcase",
+   "min_width": 800
+  },
+  {
+   "id": "z30",
+   "source": "commons",
+   "query": "suitcase",
+   "min_width": 800
+  },
+  {
+   "id": "z31",
+   "source": "commons",
+   "query": "suitcase",
+   "min_width": 800
+  },
+  {
+   "id": "z32",
+   "source": "commons",
+   "query": "open luggage",
+   "min_width": 800
+  },
+  {
+   "id": "z33",
+   "source": "commons",
+   "query": "airport baggage",
+   "min_width": 800
+  },
+  {
+   "id": "z34",
+   "source": "commons",
+   "query": "airport baggage",
+   "min_width": 800
+  },
+  {
+   "id": "z35",
+   "source": "commons",
+   "query": "airport baggage",
+   "min_width": 800
+  },
+  {
+   "id": "z36",
+   "source": "commons",
+   "query": "airport security",
+   "min_width": 800
+  },
+  {
+   "id": "z37",
+   "source": "commons",
+   "query": "airport security",
+   "min_width": 800
+  },
+  {
+   "id": "z38",
+   "source": "commons",
+   "query": "airport security",
+   "min_width": 800
+  },
+  {
+   "id": "z39",
+   "source": "commons",
+   "query": "x-ray baggage",
+   "min_width": 800
+  },
+  {
+   "id": "z40",
+   "source": "commons",
+   "query": "x-ray baggage",
+   "min_width": 800
+  },
+  {
+   "id": "z41",
+   "source": "commons",
+   "query": "baggage carousel",
+   "min_width": 800
+  },
+  {
+   "id": "z42",
+   "source": "commons",
+   "query": "baggage carousel",
+   "min_width": 800
+  },
+  {
+   "id": "z43",
+   "source": "commons",
+   "query": "check-in counter airport",
+   "min_width": 800
+  },
+  {
+   "id": "z44",
+   "source": "commons",
+   "query": "check-in counter airport",
+   "min_width": 800
+  },
+  {
+   "id": "z45",
+   "source": "commons",
+   "query": "Ahmedabad airport",
+   "min_width": 800
+  },
+  {
+   "id": "z46",
+   "source": "commons",
+   "query": "Ahmedabad airport",
+   "min_width": 800
+  },
+  {
+   "id": "z47",
+   "source": "commons",
+   "query": "fire flames",
+   "min_width": 800
+  },
+  {
+   "id": "z48",
+   "source": "commons",
+   "query": "fire flames",
+   "min_width": 800
+  },
+  {
+   "id": "z49",
+   "source": "commons",
+   "query": "candle flame",
+   "min_width": 800
+  },
+  {
+   "id": "z50",
+   "source": "commons",
+   "query": "steel tiffin",
+   "min_width": 800
+  },
+  {
+   "id": "z51",
+   "source": "commons",
+   "query": "coconut oil",
+   "min_width": 800
+  },
+  {
+   "id": "z52",
+   "source": "commons",
+   "query": "Air travel passengers India airport",
+   "min_width": 800
+  }
  ]
 }
