@@ -46,5 +46,9 @@
   "hashtags": 5,
   "cover_in_first_frame": true
  },
- "review": "Weakest moments: (1) 35.0 s against the 26-31 s plan target; (2) the automated voice judge found line 2 a little theatrical (transcript matches the script on every line); (3) the ranking and the 75-film total rest on Sacnilk alone, shown on screen and named in the caption; (4) layout check has 0 errors but still prints safe-area and structure warnings from the shell, as in earlier v6+ Reels. Fixed in review: badge now hops across the kites in the hook, panel text clears before it slides, day-17 number no longer sits on the kite."
+ "review": "Weakest moments: (1) 35.0 s against the 26-31 s plan target; (2) the automated voice judge found line 2 a little theatrical (transcript matches the script on every line); (3) the ranking and the 75-film total rest on Sacnilk alone, shown on screen and named in the caption; (4) layout check has 0 errors but still prints safe-area and structure warnings from the shell, as in earlier v6+ Reels. Fixed in review: badge now hops across the kites in the hook, panel text clears before it slides, day-17 number no longer sits on the kite.",
+ "vidiq_upload": "b49db4b9-d823-4248-8557-d3168ae20b54",
+ "vidiq_post": "9dfb46bd-79dd-4223-a92e-7a6215a89d42",
+ "vidiq_revision": "2d3337e1",
+ "vidiq_publication": "2f4c5273-2c6c-4aca-b14d-d3dde1343253"
 }
