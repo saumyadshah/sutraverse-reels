@@ -18,7 +18,7 @@
 .seal{position:absolute;padding:14px 38px 2px;border:7px solid #fff;border-radius:18px;color:#fff;background:var(--k);font:800 120px/1.25 'Baloo Bhai 2';opacity:0;white-space:nowrap;box-shadow:0 20px 40px rgba(0,0,0,.55)}
 .cr{position:absolute;left:96px;top:1384px;font:600 30px/1.1 'Fira Sans';color:#F4E6D2;opacity:0;white-space:nowrap;text-shadow:0 2px 8px #000,0 0 3px #000}
 .kick{color:#FFF0DA;text-shadow:0 2px 8px #000}.kick .tag{text-shadow:none}
-.bad{position:absolute;width:150px;height:150px;border-radius:50%;background:#FFF6E6;border:9px solid var(--accent);color:#1A1020;font:800 108px/1.28 'Baloo Bhai 2';text-align:center;opacity:0;box-shadow:0 16px 34px rgba(0,0,0,.5)}
+.bad{position:absolute;width:150px;height:150px;border-radius:50%;background:#FFF6E6;border:9px solid var(--accent);color:#1A1020;font:800 84px/1.68 'Baloo Bhai 2';text-align:center;opacity:0;box-shadow:0 16px 34px rgba(0,0,0,.5)}
 .cal{position:absolute;width:430px;height:470px;border-radius:26px;background:#FFF6E6;color:#1A1020;text-align:center;opacity:0;box-shadow:0 34px 70px rgba(0,0,0,.6);overflow:hidden}
 .cal .m{height:104px;background:var(--k);color:#fff;font:800 62px/1.75 'Anek Gujarati'}.cal .d{font:800 250px/1 'Baloo Bhai 2';margin-top:34px;height:230px}.cal .w{font:800 66px/1.2 'Anek Gujarati'}
 .post{position:absolute;border:9px solid #FFF6E6;border-radius:14px;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.6)}
@@ -36,6 +36,7 @@
  <div class="topsh" id="ts"></div>
  <!-- s1 -->
  <div class="hl" id="hA" style="top:280px;font-size:208px"><span class="ln">૨૦૨૬ની</span><span class="ln">નંબર <em id="q1">૧</em> ફિલ્મ?</span></div>
+ <div class="bad" id="bq" style="left:0;top:0">૧?</div>
  <div class="pan" id="p1"><img class="bgp" src="img/v_kites.jpg"><div class="sh" style="background:linear-gradient(180deg,rgba(70,26,60,.78),rgba(230,110,70,.22) 42%,rgba(230,110,70,.12) 62%,rgba(40,16,40,.82) 92%)"></div>
   <div class="hl" id="h1" style="top:290px;font-size:190px"><span class="ln">જવાબ</span><span class="ln"><em>બદલાયો!</em></span></div>
   <div class="cal" id="cal0" style="left:325px;top:810px"><div class="m">ડિસેમ્બર</div><div class="d">૧૨</div><div class="w">શનિવાર</div></div>
@@ -98,22 +99,25 @@ window.SKY = {crop: {dhab: [.275, .40, .46], kos: [.5, .46, .98], jom: [.5, .37,
 // s1 · frame 0: five poster kites already in the air, the question
 gsap.set(['#hA', '#ts'], {opacity: 1}); tl.fromTo('#hA .ln', {x: -16}, {x: 0, duration: .6, stagger: .07, ease: E}, 0); tl.set('.kick', {opacity: 1}, 0); sfx('whoosh', .15); cred('#r1', .4, 3.1);
 tl.fromTo('#q1', {scale: 1}, {scale: 1.18, duration: .2, yoyo: true, repeat: 3, ease: 'sine.inOut'}, 1.0); gsap.set('#q1', {display: 'inline-block'}); sfx('pop', 1.0);
-out('#hA', W.a - .05); pin('#p1', W.a); tl.fromTo('#p1 .bgp', {scale: 1.0}, {scale: 1.09, duration: 2.6, ease: 'none'}, W.a); cred('#r2', W.a + .5, W.b);
+// the No. 1 badge hops from kite to kite: which one is it?
+tl.fromTo('#bq', {opacity: 0, x: 500, y: 1060, scale: .4}, {opacity: 1, scale: 1, duration: .25, ease: 'back.out(2)'}, 1.15); sfx('pop', 1.2);
+[[770, 1270, 1.6], [175, 1285, 2.05], [90, 960, 2.45], [500, 1060, 2.85]].forEach(([x, y, at]) => { tl.to('#bq', {x, duration: .28, ease: 'sine.inOut'}, at); tl.to('#bq', {keyframes: [{y: y - 120, duration: .14, ease: 'sine.out'}, {y, duration: .14, ease: 'sine.in'}]}, at); sfx('pop', at + .28); });
+out('#bq', W.a + .02, .15); out('#hA', W.a - .05); pin('#p1', W.a); tl.fromTo('#p1 .bgp', {scale: 1.0}, {scale: 1.09, duration: 2.6, ease: 'none'}, W.a); cred('#r2', W.a + .5, W.b);
 tl.fromTo('#cal0', {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: .35, ease: E}, W.a + .35); tl.set('#cal1', {opacity: 1}, W.a + 1.12); tl.set('#cal1', {zIndex: 1}, 0); tl.set('#cal0', {zIndex: 2}, 0);
 tl.to('#cal0', {rotation: 24, x: 420, y: 560, opacity: 0, duration: .6, ease: 'power2.in'}, W.a + 1.15); sfx('page', W.a + 1.15); tl.fromTo('#cal1', {scale: 1}, {scale: 1.07, duration: .18, yoyo: true, repeat: 1}, W.a + 1.7);
 words('#h1', W.a + 1.25, .22); sfx('stamp', W.a + 1.6);
 
 // s2 · Dhabkaaro goes up; its real figure; months on top
-pout('#p1', W.b); pop('#c2', s2 + .45); words('#h2', s2 + 1.0); sfx('chime', s2 + 1.4);
+out(['#h1', '#cal1'], W.b - .08, .16); pout('#p1', W.b); pop('#c2', s2 + .45); words('#h2', s2 + 1.0); sfx('chime', s2 + 1.4);
 out(['#c2', '#h2', '#ts'], W.c); pin('#p2', W.c); tl.fromTo('#p2 .bgp', {scale: 1.12}, {scale: 1.0, duration: 2.6, ease: 'none'}, W.c);
-tl.fromTo('#n2', {opacity: 0, x: -50}, {opacity: 1, x: 0, duration: .35, ease: E}, s2 + 2.55); sfx('coin', s2 + 2.55); proof('#pf2', s2 + 2.75, {page: 'top5', crop: [440, 905, 900, 94], w: 820, site: 'sacnilk.com', date: 'Gujarati net, Rs crore', marks: [{p: '7.65', at: s2 + 3.15, rect: [990, 928, 92, 46]}], out: W.d - .05});
-pout('#p2', W.d); tl.to('#ts', {opacity: 1, duration: .3}, W.d + .2); words('#h3', s2 + 4.95, .14); show('#mo', W.d + .35, .2);
+tl.fromTo('#n2', {opacity: 0, x: -50}, {opacity: 1, x: 0, duration: .35, ease: E}, s2 + 2.55); sfx('coin', s2 + 2.55); proof('#pf2', s2 + 2.75, {page: 'top5', crop: [440, 905, 900, 94], w: 820, site: 'sacnilk.com', date: 'Gujarati net, Rs crore', marks: [{p: '7.65', at: s2 + 3.15, rect: [990, 928, 92, 46]}], out: W.d - .38});
+out('#n2', W.d - .08, .16); pout('#p2', W.d); tl.to('#ts', {opacity: 1, duration: .3}, W.d + .2); words('#h3', s2 + 4.95, .14); show('#mo', W.d + .35, .2);
 ['જૂન', 'જુલાઈ', 'ઓગસ્ટ', 'સપ્ટેમ્બર', 'ઓક્ટોબર', 'નવેમ્બર'].forEach((m, i) => { tl.set('#mo', {innerText: m}, W.d + .6 + i * .2); sfx('tick', W.d + .6 + i * .2); });
 
 // s3 · a new kite; day one
 out(['#h3', '#mo', '#ts'], W.e); pin('#p3', W.e); tl.fromTo('#p3 .bgp', {scale: 1.5}, {scale: 1.36, duration: 3.3, ease: 'none'}, W.e); cred('#r4', W.e + .5, W.f);
 stamp('#s3', s3 + .75, -4); words('#h4', s3 + 1.85, .16); sfx('paper', s3 + 1.9);
-pout('#p3', W.f); tl.to('#ts', {opacity: 1, duration: .25}, W.f + .2); words('#h5', s3 + 3.1, .12); tl.fromTo('#n5', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, transformOrigin: '0 50%', duration: .35, ease: E}, s3 + 4.02); sfx('coin', s3 + 4.02);
+out(['#h4', '#s3'], W.f - .02, .16); pout('#p3', W.f); tl.to('#ts', {opacity: 1, duration: .25}, W.f + .2); words('#h5', s3 + 3.1, .12); tl.fromTo('#n5', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, transformOrigin: '0 50%', duration: .35, ease: E}, s3 + 4.02); sfx('coin', s3 + 4.02);
 proof('#pf5', s3 + 3.4, {page: 'kday1', crop: [40, 236, 760, 250], w: 760, site: 'sacnilk.com', date: 'Day 1', tilt: -1.6, marks: [{p: 'Fri 27 Nov', at: s3 + 4.3, rect: [678, 360, 94, 42]}], out: s4 - .12});
 
 // s4 · seventeen days, real figures; then on top
@@ -127,14 +131,14 @@ show('#h6', W.h + .35); tl.fromTo('#po', {opacity: 0, y: 80, rotation: 9}, {opac
 proof('#pf6', s4 + 4.55, {page: 'top5', crop: [270, 690, 1090, 322], w: 820, site: 'sacnilk.com', date: '16 DEC 2026', marks: [{p: '8.16', at: s4 + 5.0, rect: [985, 826, 100, 50]}], out: W.i});
 
 // s5 · look up: 75 kites on one string; Laalo is still above
-pout('#p4', W.i); tl.to('#ts', {opacity: .9, duration: .3}, W.i + .2); show('#h7', s5 + 1.2, .2); count('#c75', s5 + 1.2, 75, 1.5); show('#n7', s5 + 2.2, .2); count('#r7', s5 + 2.2, 58, 1.0); tl.set('#r7', {innerText: '૫૮.૭૮'}, s5 + 3.24); for (let k = 0; k < 8; k++) sfx('tick', s5 + 1.25 + k * .18); ['pop', 'pop', 'thud'].forEach((k, i) => sfx(k, s5 + 2.75 + i * .2));
+out(['#h6', '#n6', '#po'], W.i - .08, .16); pout('#p4', W.i); tl.to('#ts', {opacity: .9, duration: .3}, W.i + .2); show('#h7', s5 + 1.2, .2); count('#c75', s5 + 1.2, 75, 1.5); show('#n7', s5 + 2.2, .2); count('#r7', s5 + 2.2, 58, 1.0); tl.set('#r7', {innerText: '૫૮.૭૮'}, s5 + 3.24); for (let k = 0; k < 8; k++) sfx('tick', s5 + 1.25 + k * .18); ['pop', 'pop', 'thud'].forEach((k, i) => sfx(k, s5 + 2.75 + i * .2));
 out(['#h7', '#n7'], s5 + 3.75); sfx('whoosh', s5 + 3.8); words('#h8', s5 + 4.3, .18); leak(s5 + 4.1, .45, 1.1); sfx('chime', s5 + 4.6);
 proof('#pf7', s5 + 3.95, {page: 'year', crop: [250, 590, 1320, 190], w: 830, site: 'sacnilk.com', date: '16 DEC 2026', tilt: -1.2, marks: [{p: '58.78', at: s5 + 4.35}, {p: '96.32', at: s5 + 4.85, style: 'underline'}], out: s5 + 5.0});
 out(['#h8'], s5 + 5.05); out('#ts', s5 + 5.1); show('#lT', s5 + 5.6, .25); show('#lnT', s5 + 5.6, .2); show('#lnL', s5 + 5.75, .2); show('#lL', s5 + 5.75, .25); sfx('pop', s5 + 5.6); sfx('gold', s5 + 5.85); tl.fromTo('#lL .b', {scale: 1}, {scale: 1.12, duration: .18, yoyo: true, repeat: 1, transformOrigin: '0 50%'}, s5 + 6.2);
 
 // s6 · five posters, five numbers
 out(['#lT', '#lnT', '#lL'], W.j); pin('#p6', W.j, .5); tl.fromTo('#p6 .bgp', {scale: 1.12}, {scale: 1.0, duration: 4, ease: 'none'}, W.j);
-[1, 2, 3, 4, 5].forEach((n, i) => pop('#k' + n, s6 + .3 + i * .16)); words('#h9', s6 + 1.45, .12);
+[1, 2, 3, 4, 5].forEach((n, i) => pop('#k' + n, s6 + .56 + i * .14)); words('#h9', s6 + 1.45, .12);
 tl.to('.card b', {scale: 1.25, duration: .16, yoyo: true, repeat: 1, stagger: .09}, s6 + 2.35); sfx('pop', s6 + 2.35);
 out(['.kick'], END_AT - .02, .2); out('#p6', END_AT + .1, .35);
 <!--/BUILD-->
