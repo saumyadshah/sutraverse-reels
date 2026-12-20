@@ -17,7 +17,7 @@
  "lines": [
   {
    "id": "s1",
-   "gu": "૨૦૨૬ની નંબર વન ગુજરાતી ફિલ્મ કઈ? આ જવાબ, ગયા રવિવારે જ બદલાયો!",
+   "gu": "૨૦૨૬ની નંબર વન ગુજરાતી ફિલ્મ કઈ? જવાબ, ગયા રવિવારે જ બદલાયો!",
    "en": [
     "Which is 2026's No. 1 Gujarati film?",
     "The answer changed only last Sunday!"
@@ -25,16 +25,16 @@
   },
   {
    "id": "s2",
-   "gu": "પહેલી મેએ 'ધબકારો' આવી. સાડા સાત કરોડથી વધુ કમાઈ, ને મહિનાઓ સુધી, સૌથી ઊંચો પતંગ એનો.",
+   "gu": "પહેલી મેએ આવી 'ધબકારો'. સાત કરોડથી વધુ કમાઈ, ને મહિનાઓ સુધી, સૌથી ઊંચે રહી.",
    "en": [
     "On 1 May came Dhabkaaro.",
-    "It earned over ₹7.5 crore,",
-    "and for months, the highest kite was hers."
+    "It earned over ₹7 crore,",
+    "and for months it stayed the highest."
    ]
   },
   {
    "id": "s3",
-   "gu": "પછી, સત્તાવીસ નવેમ્બરે, એક નવો પતંગ ચગ્યો. પહેલા દિવસની કમાણી? ફક્ત વીસ લાખ.",
+   "gu": "પછી, સત્તાવીસ નવેમ્બરે, નવો પતંગ ચગ્યો. પહેલા દિવસે? ફક્ત વીસ લાખ.",
    "en": [
     "Then on 27 November, a new kite went up.",
     "Its first day?",
@@ -52,7 +52,7 @@
   },
   {
    "id": "s5",
-   "gu": "હવે જરા ઉપર જુઓ. આ વર્ષની પંચોતેર ફિલ્મો ભેગી કરો, તોય ગયા વર્ષની 'લાલો' એકલી, હજી ઊંચે!",
+   "gu": "હવે ઉપર જુઓ. આ વર્ષની પંચોતેર ફિલ્મો ભેગી કરો, તોય ગયા વર્ષની 'લાલો' એકલી, હજી ઊંચે!",
    "en": [
     "Now look up.",
     "Add up all 75 films of this year,",
@@ -61,7 +61,7 @@
   },
   {
    "id": "s6",
-   "gu": "આ પાંચમાંથી, તમે કઈ ફિલ્મ જોઈ? નંબર કોમેન્ટમાં લખો.",
+   "gu": "આ પાંચમાંથી, તમે કઈ જોઈ? નંબર કોમેન્ટમાં લખો.",
    "en": [
     "Which of these five did you see?",
     "Write the number in the comments."
@@ -147,6 +147,36 @@
    "source": "commons",
    "query": "Indian fighter kite patang",
    "min_width": 900
+  },
+  {
+   "id": "dhab_d",
+   "source": "og",
+   "url": "https://www.district.in/movies/dhabkaaro-movie-tickets-MV218045",
+   "credit": "Official poster, Dhabkaaro (via District)"
+  },
+  {
+   "id": "jom_d",
+   "source": "og",
+   "url": "https://www.district.in/movies/jindagi-once-more-movie-tickets-MV222582",
+   "credit": "Official poster, Jindagi Once More (via District)"
+  },
+  {
+   "id": "dhab_91",
+   "source": "og",
+   "url": "https://www.91mobiles.com/entertainment/dhabkaaro-movie-222368",
+   "credit": "Official poster, Dhabkaaro"
+  },
+  {
+   "id": "dhab_nr",
+   "source": "og",
+   "url": "https://www.nowrunning.com/movie/32173/dhabkaaro/",
+   "credit": "Official poster, Dhabkaaro"
+  },
+  {
+   "id": "dhab_e",
+   "source": "og",
+   "url": "https://www.editorji.com/entertainment-news/nadiadwalas-dhabkaaro-gujarati-film-debut-1777447447304",
+   "credit": "Official poster, Dhabkaaro"
   }
  ]
 }
