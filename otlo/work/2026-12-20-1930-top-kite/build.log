@@ -1,0 +1,33 @@
+PAGE year ok {'58.78': [1380, 601, 96, 48], '96.32': [280, 721, 96, 48]} 
+PAGE top5 ok {'8.16': [979, 800, 541, 102], '7.65': [979, 902, 541, 101]} 
+PAGE dhab ok {'7.65': [1610, 601, 54, 38]} 
+PAGE kday ok {'8.32': [1284, 600, 74, 48]} phrase not in view: Fri 27 Nov
+PAGE kday1 ok {'Fri 27 Nov': [74, 399, 436, 40]} phrase not in view: Sun 13 Dec
+dhab_w wiki page: List of Gujarati films of 2026 | infobox image: None
+dhab_w wiki_poster NO IMAGE FOUND
+dhab_s ok og https://cdn.sacnilk.com/image/movie/2026/13587.jpg
+jom_w wiki page: List of Gujarati films of 2026 | infobox image: None
+jom_w wiki_poster NO IMAGE FOUND
+jom_s ok og https://cdn.sacnilk.com/image/movie/2026/13791.jpg
+mit_w wiki page: Mitrata (film) | infobox image: Mitrata Poster.jpg
+mit_w ok wiki_poster https://upload.wikimedia.org/wikipedia/en/9/91/Mitrata_Poster.jpg?utm_source=en.wikipedia.
+mit_s ok og https://cdn.sacnilk.com/image/movie/2026/14202.jpg
+llr_w wiki page: Lagan Laagii Re | infobox image: Lagan_Laagii_Re.png
+llr_w ok wiki_poster https://upload.wikimedia.org/wikipedia/en/e/e1/Lagan_Laagii_Re.png?utm_source=en.wikipedia
+llr_s ok og https://cdn.sacnilk.com/image/movie/2026/13194.jpg
+kos_w wiki page: King of Salangpur | infobox image: King of Salangpur.jpg
+kos_w ok wiki_poster https://upload.wikimedia.org/wikipedia/en/9/9f/King_of_Salangpur.jpg?utm_source=en.wikiped
+dhab_p ok og https://www.pinkvilla.com/images/2026-05/1730492792_dhabkaaro.webp
+dhab_f ok og https://images.filmibeat.com/img/2026/05/dhabkaarrood-1777899393.jpg
+kitesky COMMONS: no freely licensed match
+kite1 COMMONS: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 40.2 s, cuts [6.53, 14.18, 21.1, 28.31, 35.75]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
