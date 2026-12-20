@@ -1,41 +1,65 @@
-PAGE bt ok {} phrase not in view: Copra (dried coconut); phrase not in view: Chilli pickle is only allowed
-PAGE ai BLOCKED {} load failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.airindia.com/jp/en/travel-information/baggage-guidelines/restricted-baggage.html
-Call log:
-  - navigating to "https://www.airindia.com/jp/en/travel-information/baggage-guidelines/restricted-baggage.html", waiting until "domcontentloaded"
-
-PAGE gn ok {} scroll_to phrase not found: Copra (dried coconut); phrase not in view: Copra (dried coconut); phrase not in view: Chilli pickle
-PAGE zee ok {} scroll_to phrase not found: high amount of oil; phrase not in view: high amount of oil; phrase not in view: highly flammable
-cop1 COMMONS: no freely licensed match
-cop2 ok File:Copra collection, Kami Memperkenalkan Maluku dan Irian Barat, p16.jpg Public domain
-cop3 COMMONS: no freely licensed match
-cop4 COMMONS: no freely licensed match
-cop5 COMMONS: no freely licensed match
-suit1 ok File:A Neatly Packed Suitcase for a Holiday.jpg CC BY 2.0
-suit2 ok File:Messy Suitcase Packing for a Holiday.jpg CC BY 2.0
-suit3 ok File:Suitcase Overflowing When Packing.jpg CC BY 2.0
-pic1 COMMONS: no freely licensed match
-pic2 COMMONS: no freely licensed match
-pic3 ok File:Red chilli pickle in plate 4.jpg CC BY-SA 4.0
-pic4 COMMONS: no freely licensed match
-ghee1 ok File:Pedmedi Mard (Traditional Fenugreek Postpartum Health Mix).jpg CC BY-SA 4.0
-ghee2 COMMONS: no freely licensed match
-ghee3 ok File:Butterschmalz-3.jpg CC BY-SA 3.0
-thep1 ok File:Thepla 2.jpg CC BY-SA 4.0
-khak1 COMMONS: no freely licensed match
-air1 COMMONS: no freely licensed match
-air2 COMMONS: no freely licensed match
-air3 COMMONS: no freely licensed match
-belt1 COMMONS: no freely licensed match
-xr1 COMMONS: no freely licensed match
-oil1 ok File:Coconut oil 2.jpg CC BY-SA 4.0
-fire1 COMMONS: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 32.4 s, cuts [5.45, 12.76, 16.76, 20.37, 29.48]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+PAGE bt ok {'Copra (dried coconut)': [20, 520, 1760, 1072], 'Prohibited': [386, 694, 184, 42]} 
+PAGE bt2 ok {'Chilli pickle': [20, 800, 1760, 1072], '5 kg/l per passenger': [20, 800, 1760, 1072]} 
+PAGE ig ok {} scroll_to phrase not found: Dry Coconut/Copra not allowed; phrase not in view: Dry Coconut/Copra not allowed
+PAGE av ok {'Not allowed': [212, 279, 645, 45], 'checked baggage': [913, 238, 645, 32]} 
+PAGE zee ok {} scroll_to phrase not found: high amount of oil; phrase not in view: high amount of oil; phrase not in view: flammable
+PAGE fp ok {'rich in oil': [922, 600, 138, 42], 'highly flammable': [1250, 600, 274, 42]} 
+PAGE cam ok {'Copra': [340, 809, 268, 28], 'spontaneously combustible': [1198, 833, 299, 28]} 
+suit3 exists
+pic3 exists
+ghee3 exists
+thep1 exists
+oil1 exists
+z01 COMMONS: no freely licensed match
+z02 COMMONS: no freely licensed match
+z03 COMMONS: no freely licensed match
+z04 COMMONS: no freely licensed match
+z05 COMMONS: no freely licensed match
+z06 ok File:TimotyKorpav2.jpg Public domain
+z07 COMMONS: no freely licensed match
+z08 COMMONS: no freely licensed match
+z09 COMMONS: no freely licensed match
+z10 COMMONS: no freely licensed match
+z11 COMMONS: no freely licensed match
+z12 COMMONS: no freely licensed match
+z13 COMMONS: no freely licensed match
+z14 COMMONS: no freely licensed match
+z15 COMMONS: no freely licensed match
+z16 COMMONS: no freely licensed match
+z17 COMMONS: no freely licensed match
+z18 COMMONS: no freely licensed match
+z19 COMMONS: no freely licensed match
+z20 COMMONS: no freely licensed match
+z21 ok File:Vegetable masala and lime pickle on dosa - Massachusetts.jpg CC0
+z22 COMMONS: no freely licensed match
+z23 ok File:A Tibetan Pilgrim Lighting Ghee Lamps.jpg CC BY-SA 4.0
+z24 ok File:Ghee 2.jpg CC BY-SA 4.0
+z25 ok File:Pure Ghee-Homemade-Maharashtra.jpg CC BY-SA 4.0
+z26 ok File:Siddu and ghee.jpg CC BY-SA 4.0
+z27 ok File:Khakhra.JPG CC BY-SA 4.0
+z28 COMMONS: no freely licensed match
+z29 COMMONS: no freely licensed match
+z30 ok File:Suitcase BW 2025-08-17 14-54-11.jpg CC BY-SA 4.0
+z31 ok File:Belber Striped Suitcase.jpg CC BY-SA 4.0
+z32 COMMONS: no freely licensed match
+z33 ok File:VHHH baggage claim area.jpg CC BY-SA 3.0
+z34 ok File:WISAG baggage office, Schonefeld Airport.jpg CC BY-SA 4.0
+z35 ok File:Skukuza Airport Baggage Claim.jpg CC BY-SA 4.0
+z36 ok File:Armoured security hut at Islamabad International Airport.jpg CC0
+z37 ok File:Miami International Airport (MIA) June 2024 (22).jpg CC BY 4.0
+z38 ok File:2021 Arlington Independence Day Parade 054 (DFW Airport Security).jpg CC BY-SA 4.0
+z39 ok File:X-ray baggage 2017.jpg CC BY-SA 4.0
+z40 ok File:Airport security 01.JPG CC BY-SA 3.0
+z41 ok File:Aeropuerto Internacional de Tallinn, Estonia, 2012-08-05, DD 05.JPG CC BY-SA 3.0
+z42 ok File:Baggage carousel at Zurich International Airport.jpg CC BY-SA 4.0
+z43 ok File:Check-in counters at Suvarnabhumi International Airport.JPG CC BY-SA 3.0
+z44 ok File:Kualanamu Airport check-in counter (2).jpg CC BY-SA 4.0
+z45 COMMONS: no freely licensed match
+z46 ok File:Ahmedabad Airport Terminal 2.jpg CC BY 3.0
+z47 COMMONS: no freely licensed match
+z48 ok File:FIRE 01.JPG CC BY-SA 3.0
+z49 COMMONS: no freely licensed match
+z50 COMMONS: no freely licensed match
+z51 COMMONS: no freely licensed match
+z52 COMMONS: no freely licensed match
 ASSETS OK

@@ -1,0 +1,182 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "મમ્મીનું અથાણું ફ્લાઈટમાં ચાલે પણ સૂકું કોપરું બિલકુલ નહીં.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers the lines with a natural, conversational, and warm tone perfectly suited for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.64,
+   "speech_rate_cps": 88.2,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 150.0,
+   "pitch_variety_semitones": 7.33
+  },
+  "cer": 0.829
+ },
+ "s2": {
+  "ai": {
+   "transcript": "ડિસેમ્બર પૂરો થવા આવ્યો ને પરદેશ પાછા જનારની બેગ ભરાય છે. મમ્મી કહે આ તો લઈ જ જા.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers a warm, natural, and conversational performance that perfectly fits the professional explainer persona.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.48,
+   "speech_rate_cps": 59.5,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 130.0,
+   "pitch_variety_semitones": 6.25
+  },
+  "cer": 0.784
+ },
+ "s3": {
+  "ai": {
+   "transcript": "અથાણું ચાલે પણ મરચાનું હોય તો ચેક-ઇન બેગમાં જ.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and perfectly fits the criteria for a professional yet conversational explainer.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 3.48,
+   "speech_rate_cps": 123.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 182.0,
+   "pitch_variety_semitones": 7.38
+  },
+  "cer": 0.871
+ },
+ "s4": {
+  "ai": {
+   "transcript": "ઘી પણ ચાલે ચેક ઇનમાં પાંચ કિલો સુધી",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 7,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear, engaging, and conversational delivery with natural Gujarati pronunciation that fits the explainer brief well.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 3.18,
+   "speech_rate_cps": 144.8,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.36,
+   "pitch_median_hz": 175.0,
+   "pitch_variety_semitones": 6.5
+  },
+  "cer": 0.902
+ },
+ "s5": {
+  "ai": {
+   "transcript": "તો નાનકડા કોપરાએ શું બગાડ્યું? એમાં તેલ એટલું કે ગરમી મળે તો આગ પકડી શકે. એટલે બેમાંથી એકેય બેગમાં નહીં",
+   "scores": {
+    "presenter_fit": 7,
+    "warmth": 7,
+    "clarity": 8,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "Clear, engaging, and well-articulated delivery with natural Gujarati inflection, though slightly theatrical rather than purely conversational.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 8.28,
+   "speech_rate_cps": 48.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 118.0,
+   "pitch_variety_semitones": 7.58
+  },
+  "cer": 0.714
+ },
+ "s6": {
+  "ai": {
+   "transcript": "બેગ ભરતી મમ્મીને આ હમણાં જ મોકલો.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, warm, and conversational, fitting the requirements for a friendly explainer.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 2.34,
+   "speech_rate_cps": 147.6,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.08,
+   "pitch_median_hz": 120.0,
+   "pitch_variety_semitones": 7.13
+  },
+  "cer": 0.909
+ }
+}

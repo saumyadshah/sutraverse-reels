@@ -1,0 +1,26 @@
+{
+ "name": "fp",
+ "url": "https://www.freshplaza.com/north-america/article/9642190/iata-prohibits-a-specific-fruit-on-aircraft-due-to-its-potential-for-spontaneous-combustion/",
+ "captured_at": "2026-12-20T16:09:59+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "rich in oil": [
+   922,
+   600,
+   138,
+   42
+  ],
+  "highly flammable": [
+   1250,
+   600,
+   274,
+   42
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "IATA prohibits a specific fruit on aircraft due to its potential for spontaneous combustion"
+}

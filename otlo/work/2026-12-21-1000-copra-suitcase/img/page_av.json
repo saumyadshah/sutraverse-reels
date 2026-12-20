@@ -1,0 +1,26 @@
+{
+ "name": "av",
+ "url": "https://avsec.wingsinstitute.com/can-i-carry/coconut",
+ "captured_at": "2026-12-20T16:09:48+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "Not allowed": [
+   212,
+   279,
+   645,
+   45
+  ],
+  "checked baggage": [
+   913,
+   238,
+   645,
+   32
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "Can I Carry Dry coconut / copra on a Flight in India?"
+}
