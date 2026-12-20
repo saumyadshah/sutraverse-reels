@@ -1,0 +1,49 @@
+{
+ "dir": "otlo/work/2026-12-21-1000-copra-suitcase",
+ "time": "2026-12-21T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-21-1000-copra-suitcase/caption.txt",
+ "title": "Mummy's pickle can fly, dry coconut can't: the December suitcase",
+ "series": "Ae Kem?",
+ "plan": "otlo/plans/2026-12-21.md #1 (APPROVED 19 Dec)",
+ "row": 81,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [],
+ "change_from_plan": "Proof pages are FreshPlaza (oil, flammable) and Wings Institute AVSEC (quotes the BCAS list), because Business Today hides its list behind 'Read more', and Air India, IndiGo and Gulf News blocked the capture. The Zee News page now returns 404, so it is not cited.",
+ "why_send": "Every NRI family has a mother packing a suitcase this week.",
+ "facts_verified_20_dec": [
+  "Copra prohibited in cabin and check-in: Air India restricted baggage page, Business Today (BCAS), Wings Institute (BCAS Annexure-I item 7), Gulf News, IndiGo ('Dry Coconut/Copra not allowed')",
+  "Pickle allowed in both, chilli pickle check-in only: Air India, Business Today, Gulf News",
+  "Ghee: cabin per liquid limits, check-in up to 5 kg/l per passenger: Air India, Business Today, Gulf News",
+  "Oil makes copra flammable: FreshPlaza, Zee News (cached copy); UN 1363 class 4.2 spontaneously combustible: NOAA CAMEO",
+  "US: declare food, up to $1,000 for a first offence: US CBP"
+ ],
+ "quality_bar": {
+  "studio": "v6 + v7 proof pages (2) + v8.1 custom Three.js suitcase, ghee tins and X-ray",
+  "matches Kankaria standard": "yes",
+  "topic_test": "5/6",
+  "frame0": "designed cover on frame 1 only, then a real overfull suitcase moving with 'Pickle yes, copra no!'",
+  "hyperframes_check_errors": 0,
+  "layout_notes": "non-blocking check warnings remain (safe-area notes for TikTok/Shorts on kicker, headline and subtitles; photos larger than their frame), as in earlier Reels",
+  "reels_check": "13 checks, 0 failed (1 optional: no muxed subtitle track; subtitles are burned in)",
+  "lufs": -14.0,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 30.7,
+  "chars_per_sec": [
+   13.1,
+   12.8,
+   14.1,
+   11.9,
+   12.8,
+   14.5
+  ],
+  "sfx_to_voice_peak": 0.53,
+  "flash_frames_repaired": [],
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2188,
+  "hashtags": 5,
+  "cover_in_first_frame": true
+ },
+ "review": "Weakest moments: (1) the opening suitcase is a stock photo with children's clothes, not a Gujarati family's bag; the 3D bag with dabbas and pickle follows at 4.6 s. (2) Small print on the two source pages is only readable at the marked words. (3) The X-ray beat is short (2 s) and carries a monitor plus a source page. Fixed in review: a bystander's face cropped out of the airport photo, the plane no longer crosses the credit, marks no longer cover the table labels."
+}

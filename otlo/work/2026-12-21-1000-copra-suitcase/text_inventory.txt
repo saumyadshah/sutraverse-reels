@@ -1,0 +1,73 @@
+== comp.html
+અથાણું
+હા,
+કોપરું
+ના!
+Photo: familydestinationsguide.com · CC BY 2.0
+ડિસેમ્બરની
+છેલ્લી બેગ
+MUMMY
+આ તો લઈ જ જા!
+3D illustration
+પરદેશ
+પાછા
+Ahmedabad Airport, Terminal 2 · CC BY 3.0
+અથાણું?
+હા
+મરચાંનું
+હોય તો
+કેબિન
+CABIN
+ચેક-ઇન
+CHECK-IN
+ઘી પણ
+હા
+ચેક-ઇનમાં
+CHECK-IN BAG
+૫
+કિલો સુધી
+Ghee (clarified butter) · Rainer Z., CC BY-SA 3.0
+નાનકડા
+કોપરાએ
+?
+Copra, dried coconut · Wikimedia Commons
+એમાં
+તેલ!
+ગરમી →
+આગ
+બેમાંથી
+એકેય નહીં
+BAG SCREENING · 3D ILLUSTRATION
+બેગ ભરતી
+મમ્મીને
+મોકલો
+એ કેમ?
+The December suitcase
+== cover.html
+અથાણું
+હા,
+કોપરું
+ના!
+== voice + subtitles
+s1 મમ્મીનું અથાણું ફ્લાઇટમાં ચાલે. પણ સૂકું કોપરું? બિલકુલ નહીં!
+   Mummy's pickle can fly.
+   But dry coconut?
+   Not at all!
+s2 ડિસેમ્બર પૂરો થવા આવ્યો, ને પરદેશ પાછા જનારની બેગ ભરાય છે. મમ્મી કહે, આ તો લઈ જ જા!
+   December is ending, and bags are
+   being packed for the trip back abroad.
+   Mummy says: you must take this!
+s3 અથાણું ચાલે. પણ મરચાંનું હોય, તો ચેક-ઇન બેગમાં જ.
+   Pickle is allowed.
+   But chilli pickle goes in check-in only.
+s4 ઘી પણ ચાલે. ચેક-ઇનમાં, પાંચ કિલો સુધી.
+   Ghee is fine too.
+   In check-in, up to five kilos.
+s5 તો નાનકડા કોપરાએ શું બગાડ્યું? એમાં તેલ એટલું, કે ગરમી મળે, તો આગ પકડી શકે. એટલે બેમાંથી એકેય બેગમાં નહીં.
+   So what did little copra do wrong?
+   It holds so much oil that,
+   given heat, it can catch fire.
+   So it goes in neither bag.
+s6 બેગ ભરતી મમ્મીને, આ હમણાં જ મોકલો.
+   Send this right now
+   to the mother packing the bag.

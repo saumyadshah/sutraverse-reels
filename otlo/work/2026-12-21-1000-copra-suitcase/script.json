@@ -89,57 +89,15 @@
    "min_width": 900
   },
   {
-   "id": "thep1",
-   "source": "commons",
-   "query": "thepla Gujarati",
-   "min_width": 900
-  },
-  {
    "id": "oil1",
    "source": "commons",
    "query": "coconut oil",
    "min_width": 900
   },
   {
-   "id": "z21",
-   "source": "commons",
-   "query": "lime pickle",
-   "min_width": 800
-  },
-  {
-   "id": "z24",
-   "source": "commons",
-   "query": "ghee",
-   "min_width": 800
-  },
-  {
-   "id": "z25",
-   "source": "commons",
-   "query": "ghee",
-   "min_width": 800
-  },
-  {
-   "id": "z27",
-   "source": "commons",
-   "query": "khakhra",
-   "min_width": 800
-  },
-  {
    "id": "z40",
    "source": "commons",
    "query": "x-ray baggage",
-   "min_width": 800
-  },
-  {
-   "id": "z42",
-   "source": "commons",
-   "query": "baggage carousel",
-   "min_width": 800
-  },
-  {
-   "id": "z44",
-   "source": "commons",
-   "query": "check-in counter airport",
    "min_width": 800
   },
   {
@@ -155,69 +113,9 @@
    "min_width": 800
   },
   {
-   "id": "y01",
-   "source": "commons",
-   "query": "intitle:copra",
-   "min_width": 700
-  },
-  {
-   "id": "y02",
-   "source": "commons",
-   "query": "intitle:copra",
-   "min_width": 700
-  },
-  {
-   "id": "y03",
-   "source": "commons",
-   "query": "intitle:copra",
-   "min_width": 700
-  },
-  {
-   "id": "y04",
-   "source": "commons",
-   "query": "intitle:copra",
-   "min_width": 700
-  },
-  {
    "id": "y05",
    "source": "commons",
    "query": "intitle:copra",
-   "min_width": 700
-  },
-  {
-   "id": "y06",
-   "source": "commons",
-   "query": "intitle:kopra",
-   "min_width": 700
-  },
-  {
-   "id": "y07",
-   "source": "commons",
-   "query": "intitle:kopra",
-   "min_width": 700
-  },
-  {
-   "id": "y08",
-   "source": "commons",
-   "query": "intitle:kopra",
-   "min_width": 700
-  },
-  {
-   "id": "y09",
-   "source": "commons",
-   "query": "intitle:copra drying",
-   "min_width": 700
-  },
-  {
-   "id": "y10",
-   "source": "commons",
-   "query": "intitle:copra drying",
-   "min_width": 700
-  },
-  {
-   "id": "y11",
-   "source": "commons",
-   "query": "intitle:\"dried coconut\"",
    "min_width": 700
   },
   {
@@ -227,69 +125,9 @@
    "min_width": 700
   },
   {
-   "id": "y13",
-   "source": "commons",
-   "query": "intitle:khopra",
-   "min_width": 700
-  },
-  {
-   "id": "y14",
-   "source": "commons",
-   "query": "intitle:pickle mango",
-   "min_width": 700
-  },
-  {
-   "id": "y15",
-   "source": "commons",
-   "query": "intitle:pickle mango",
-   "min_width": 700
-  },
-  {
    "id": "y16",
    "source": "commons",
    "query": "intitle:pickle mango",
-   "min_width": 700
-  },
-  {
-   "id": "y17",
-   "source": "commons",
-   "query": "intitle:achaar",
-   "min_width": 700
-  },
-  {
-   "id": "y18",
-   "source": "commons",
-   "query": "intitle:achar",
-   "min_width": 700
-  },
-  {
-   "id": "y19",
-   "source": "commons",
-   "query": "intitle:achar",
-   "min_width": 700
-  },
-  {
-   "id": "y20",
-   "source": "commons",
-   "query": "intitle:pickle jar",
-   "min_width": 700
-  },
-  {
-   "id": "y21",
-   "source": "commons",
-   "query": "intitle:pickle jar",
-   "min_width": 700
-  },
-  {
-   "id": "y22",
-   "source": "commons",
-   "query": "intitle:pickles India",
-   "min_width": 700
-  },
-  {
-   "id": "y23",
-   "source": "commons",
-   "query": "intitle:pickles India",
    "min_width": 700
   }
  ]
