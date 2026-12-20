@@ -1,0 +1,48 @@
+{
+ "pages": [
+  {
+   "name": "year",
+   "url": "https://www.sacnilk.com/news/laalo-krishna-sada-sahaayate-alone-outearned-2026s-entire-gujarati-film-slate-year-ender-2026",
+   "phrases": [
+    "58.78",
+    "96.32"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "top5",
+   "url": "https://www.sacnilk.com/news/laalo-krishna-sada-sahaayate-alone-outearned-2026s-entire-gujarati-film-slate-year-ender-2026",
+   "phrases": [
+    "8.16",
+    "7.65"
+   ],
+   "offset": 400
+  },
+  {
+   "name": "dhab",
+   "url": "https://www.sacnilk.com/movie/Dhabkaaro_2026",
+   "phrases": [
+    "7.65"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "kday",
+   "url": "https://www.sacnilk.com/quicknews/King_of_Salangpur_2026_Box_Office_Collection_Day_21",
+   "phrases": [
+    "8.32",
+    "Fri 27 Nov"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "kday1",
+   "url": "https://www.sacnilk.com/quicknews/King_of_Salangpur_2026_Box_Office_Collection_Day_21",
+   "phrases": [
+    "Fri 27 Nov",
+    "Sun 13 Dec"
+   ],
+   "offset": 200
+  }
+ ]
+}

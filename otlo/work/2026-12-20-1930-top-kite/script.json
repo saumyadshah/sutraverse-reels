@@ -1,0 +1,152 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture"
+ },
+ "max_duration": 40,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "૨૦૨૬ની નંબર વન ગુજરાતી ફિલ્મ કઈ? આ જવાબ, ગયા રવિવારે જ બદલાયો!",
+   "en": [
+    "Which is 2026's No. 1 Gujarati film?",
+    "The answer changed only last Sunday!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પહેલી મેએ 'ધબકારો' આવી. સાડા સાત કરોડથી વધુ કમાઈ, ને મહિનાઓ સુધી, સૌથી ઊંચો પતંગ એનો.",
+   "en": [
+    "On 1 May came Dhabkaaro.",
+    "It earned over ₹7.5 crore,",
+    "and for months, the highest kite was hers."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "પછી, સત્તાવીસ નવેમ્બરે, એક નવો પતંગ ચગ્યો. પહેલા દિવસની કમાણી? ફક્ત વીસ લાખ.",
+   "en": [
+    "Then on 27 November, a new kite went up.",
+    "Its first day?",
+    "Just ₹20 lakh."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પણ સત્તરમા દિવસે, 'કિંગ ઓફ સાળંગપુર' સૌથી ઉપર! ને આજે, આઠ કરોડથી વધુ.",
+   "en": [
+    "But on day 17,",
+    "King of Salangpur was on top!",
+    "Today: over ₹8 crore."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હવે જરા ઉપર જુઓ. આ વર્ષની પંચોતેર ફિલ્મો ભેગી કરો, તોય ગયા વર્ષની 'લાલો' એકલી, હજી ઊંચે!",
+   "en": [
+    "Now look up.",
+    "Add up all 75 films of this year,",
+    "and last year's Laalo alone still flies higher!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આ પાંચમાંથી, તમે કઈ ફિલ્મ જોઈ? નંબર કોમેન્ટમાં લખો.",
+   "en": [
+    "Which of these five did you see?",
+    "Write the number in the comments."
+   ],
+   "tail": 2.3
+  }
+ ],
+ "images": [
+  {
+   "id": "dhab_w",
+   "source": "wiki_poster",
+   "page": "Dhabkaaro",
+   "credit": "Official poster, Dhabkaaro"
+  },
+  {
+   "id": "dhab_s",
+   "source": "og",
+   "url": "https://www.sacnilk.com/movie/Dhabkaaro_2026",
+   "credit": "Official poster, Dhabkaaro"
+  },
+  {
+   "id": "jom_w",
+   "source": "wiki_poster",
+   "page": "Jindagi Once More",
+   "credit": "Official poster, Jindagi Once More"
+  },
+  {
+   "id": "jom_s",
+   "source": "og",
+   "url": "https://www.sacnilk.com/movie/Jindagi_Once_More_2026",
+   "credit": "Official poster, Jindagi Once More"
+  },
+  {
+   "id": "mit_w",
+   "source": "wiki_poster",
+   "page": "Mitrata",
+   "credit": "Official poster, Mitrata"
+  },
+  {
+   "id": "mit_s",
+   "source": "og",
+   "url": "https://www.sacnilk.com/movie/Mitrata_2026",
+   "credit": "Official poster, Mitrata"
+  },
+  {
+   "id": "llr_w",
+   "source": "wiki_poster",
+   "page": "Lagan Laagii Re",
+   "credit": "Official poster, Lagan Laagii Re"
+  },
+  {
+   "id": "llr_s",
+   "source": "og",
+   "url": "https://www.sacnilk.com/movie/Lagan_Laagii_Re_2026",
+   "credit": "Official poster, Lagan Laagii Re"
+  },
+  {
+   "id": "kos_w",
+   "source": "wiki_poster",
+   "page": "King of Salangpur",
+   "credit": "Official poster, King of Salangpur"
+  },
+  {
+   "id": "dhab_p",
+   "source": "og",
+   "url": "https://www.pinkvilla.com/entertainment/box-office/dhabkaaro-india-box-office-collections-deven-bhojani-and-aarjav-trivedi-starrer-gujarati-film-collects-rs-2-65-crore-in-5-days-1402841",
+   "credit": "Official artwork, Dhabkaaro"
+  },
+  {
+   "id": "dhab_f",
+   "source": "og",
+   "url": "https://www.filmibeat.com/bollywood/box-office/2026/dhabkaaro-box-office-collection-scripts-record-2-12-cr-opening-weekend-in-gujarati-cinema-514689.html",
+   "credit": "Official artwork, Dhabkaaro"
+  },
+  {
+   "id": "kitesky",
+   "source": "commons",
+   "query": "kites flying sky Ahmedabad Uttarayan terrace",
+   "min_width": 1200
+  },
+  {
+   "id": "kite1",
+   "source": "commons",
+   "query": "Indian fighter kite patang",
+   "min_width": 900
+  }
+ ]
+}
