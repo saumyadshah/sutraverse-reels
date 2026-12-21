@@ -1,0 +1,50 @@
+{
+ "dir": "otlo/work/2026-12-21-1930-manja-parcels",
+ "time": "2026-12-21T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-21-1930-manja-parcels/caption.txt",
+ "title": "75 parcels in a Surat godown: how the banned manja travels, and 3 questions for your shop",
+ "series": "OTLO Trend (Uttarayan)",
+ "plan": "otlo/plans/2026-12-21.md #2 (APPROVED 19 Dec)",
+ "row": 82,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [],
+ "change_from_plan": "Line 3 shortened ('it wasn't staying in Gujarat, it was going to other states'; 'reports say' moved to the caption) so the voice keeps pace. Frame 0 is a real aerial photo of Surat with the claim, because Commons had no free godown or parcel photo; the 3D parcels stack lands at 0.8 s. The kite-shop photo is from Lucknow (credited, generic). Hook A used.",
+ "why_send": "Every family is about to buy firki for Uttarayan; three questions at the shop are easy to pass on.",
+ "facts_verified_21_dec": [
+  "Chalthan, 75 parcels, about ₹4.5 lakh, bound for other states, Kadodara GIDC police, 12 Dec: Gujarat Samachar, ETV Bharat Gujarati, Gujarat First",
+  "Vadodara, 420 reels, ₹2.31 lakh, Harni / Sama-Savli Road, PCB: DeshGujarat (11 Dec), Gujarat Samachar (10 Dec)",
+  "Glass-coated thread incl. cotton covered by the ban (Jan 2025): LiveLaw, Bar & Bench; Sep 2026 hearing: glass-coated restricted, plain cotton permissible: DeshGujarat",
+  "Chalthan location: indiamapia.com (21.08 N, 72.99 E) and mdwiki (21.14 N, 72.96 E); pin at 21.13, 72.96",
+  "Uttarayan 14 Jan 2027 = 24 days from 21 Dec"
+ ],
+ "quality_bar": {
+  "studio": "v6 shell + v7 proof pages (ETV window, Gujarat Samachar, ETV clipping, DeshGujarat clipping) + v8.1 3D (stack3d 75 parcels, map3d Chalthan)",
+  "matches Kankaria standard": "yes",
+  "topic_test": "6/6",
+  "frame0": "designed cover on frame 1 only, then a real aerial photo of Surat already moving with '૭૫ પાર્સલ. અંદર શું?'; 3D parcels land at 0.8 s",
+  "hyperframes_check_errors": 0,
+  "layout_notes": "non-blocking check warnings remain (TikTok/Shorts safe-area notes, nested-structure notes), as in earlier Reels",
+  "reels_check": "13 checks, 0 failed (1 optional: no muxed subtitle track; subtitles are burned in)",
+  "lufs": -14.1,
+  "true_peak_dbtp": -1.5,
+  "duration_s": 29.6,
+  "chars_per_sec": [
+   12.0,
+   10.0,
+   15.8,
+   11.4,
+   13.6,
+   12.4
+  ],
+  "voice_check": "Gemini transcript matches every line (s3 'ને એ' run together; s5 'પાયેલી' heard as 'પાઈલી'); s2 slow because of natural pauses, s3 quick but complete",
+  "sfx_to_voice_peak": 0.49,
+  "flash_frames_repaired": [],
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2076,
+  "hashtags": 5,
+  "cover_in_first_frame": true
+ },
+ "review": "Weakest moments: (1) frame 0 is a city aerial, not the godown (no free photo exists); the 3D parcel stack and count follow within a second. (2) Line 3 is quick (about 3 s): the 3D map, the road with three threads and an ETV clipping share it, so the clipping is only a glance. (3) The kite-shop photo is from Lucknow, used as a generic shop and credited as such. Fixed in review: the ETV photo is cropped to the seized reels only (no officer's face, no name), the Gujarat Samachar crop stops above the paragraph naming the accused, the 'no' stamps now hold about 0.7 s, the price page is bigger and sits on the blurred seizure photo."
+}

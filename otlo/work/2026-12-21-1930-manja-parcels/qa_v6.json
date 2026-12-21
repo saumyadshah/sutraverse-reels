@@ -1,0 +1,145 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 29.6,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.26,
+   "gu": "સુરતના એક ગોડાઉનમાં, પંચોતેર પાર્સલ. અંદર શું હતું?",
+   "en": [
+    "75 parcels in a Surat godown.",
+    "What was inside?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.26,
+   "e": 10.54,
+   "gu": "પોલીસ કહે છે, પ્રતિબંધિત ચાઈનીઝ દોરી. કિંમત, લગભગ સાડા ચાર લાખ.",
+   "en": [
+    "Banned 'Chinese' kite string, police say.",
+    "Worth about ₹4.5 lakh."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 10.54,
+   "e": 13.52,
+   "gu": "ને એ ગુજરાતમાં નહીં, બીજાં રાજ્યોમાં જવાની હતી.",
+   "en": [
+    "And it wasn't staying in Gujarat:",
+    "it was headed to other states."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 13.52,
+   "e": 17.54,
+   "gu": "એ જ અઠવાડિયે વડોદરામાં, ચારસો વીસ ફિરકી પકડાઈ!",
+   "en": [
+    "The same week in Vadodara:",
+    "420 reels seized."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 17.54,
+   "e": 22.62,
+   "gu": "તો દુકાને ત્રણ સવાલ પૂછો. નાયલોનની છે? પ્લાસ્ટિકની છે? કાચ પાયેલી છે?",
+   "en": [
+    "So ask the shop three things.",
+    "Is it nylon? Is it plastic?",
+    "Is it glass-coated?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 22.62,
+   "e": 27.3,
+   "gu": "ત્રણેયનો જવાબ ના હોય, તો જ લો. ફિરકી લેવા જનારને, આ મોકલો.",
+   "en": [
+    "Buy only if all three answers are no.",
+    "Send this to whoever is buying the firki."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "gsap_tween_tail",
+  "container_overflow",
+  "escaped_container",
+  "container_overflow",
+  "escaped_container",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.0,
+  10.0,
+  15.8,
+  11.4,
+  13.6,
+  12.4
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
