@@ -5,33 +5,181 @@
  "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
  "studio": true,
  "subs": "bilingual",
- "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
  "speed": 1.0,
- "music": {"track": "otlo-city-3"},
+ "music": {
+  "track": "otlo-explainer"
+ },
  "max_duration": 38,
  "lines": [
-  {"id": "s1", "gu": "સુરતના એક ગોડાઉનમાં, પંચોતેર પાર્સલ. અંદર શું હતું?", "en": ["75 parcels in a Surat godown.", "What was inside?"]},
-  {"id": "s2", "gu": "પોલીસ કહે છે, પ્રતિબંધિત ચાઈનીઝ દોરી. કિંમત, લગભગ સાડા ચાર લાખ.", "en": ["Banned 'Chinese' kite string, police say.", "Worth about ₹4.5 lakh."]},
-  {"id": "s3", "gu": "ને એ ફક્ત ગુજરાત માટે નહોતી. અહેવાલ મુજબ, બીજાં રાજ્યોમાં જવાની હતી.", "en": ["And not only for Gujarat:", "reports say it was bound for other states."]},
-  {"id": "s4", "gu": "એ જ અઠવાડિયે વડોદરામાં, ચારસો વીસ ફિરકી પકડાઈ.", "en": ["The same week in Vadodara:", "420 reels seized."]},
-  {"id": "s5", "gu": "તો દુકાને ત્રણ સવાલ પૂછો. નાયલોનની છે? પ્લાસ્ટિકની છે? કાચ પાયેલી છે?", "en": ["So ask the shop three things.", "Is it nylon? Is it plastic?", "Is it glass-coated?"]},
-  {"id": "s6", "gu": "ત્રણેયનો જવાબ ના હોય, તો જ લો. ફિરકી લેવા જનારને, આ મોકલો.", "en": ["Buy only if all three answers are no.", "Send this to whoever is buying the firki."], "tail": 2.3}
+  {
+   "id": "s1",
+   "gu": "સુરતના એક ગોડાઉનમાં, પંચોતેર પાર્સલ. અંદર શું હતું?",
+   "en": [
+    "75 parcels in a Surat godown.",
+    "What was inside?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પોલીસ કહે છે, પ્રતિબંધિત ચાઈનીઝ દોરી. કિંમત, લગભગ સાડા ચાર લાખ.",
+   "en": [
+    "Banned 'Chinese' kite string, police say.",
+    "Worth about ₹4.5 lakh."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ને એ ગુજરાતમાં નહીં, બીજાં રાજ્યોમાં જવાની હતી.",
+   "en": [
+    "And it wasn't staying in Gujarat:",
+    "it was headed to other states."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "એ જ અઠવાડિયે વડોદરામાં, ચારસો વીસ ફિરકી પકડાઈ!",
+   "en": [
+    "The same week in Vadodara:",
+    "420 reels seized."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "તો દુકાને ત્રણ સવાલ પૂછો. નાયલોનની છે? પ્લાસ્ટિકની છે? કાચ પાયેલી છે?",
+   "en": [
+    "So ask the shop three things.",
+    "Is it nylon? Is it plastic?",
+    "Is it glass-coated?"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ત્રણેયનો જવાબ ના હોય, તો જ લો. ફિરકી લેવા જનારને, આ મોકલો.",
+   "en": [
+    "Buy only if all three answers are no.",
+    "Send this to whoever is buying the firki."
+   ],
+   "tail": 2.3
+  }
  ],
  "images": [
-  {"id": "w1", "source": "commons", "query": "parcels warehouse", "min_width": 900},
-  {"id": "w2", "source": "commons", "query": "cardboard boxes stacked warehouse", "min_width": 900},
-  {"id": "w3", "source": "commons", "query": "godown India", "min_width": 900},
-  {"id": "w4", "source": "commons", "query": "goods carrier truck India highway", "min_width": 900},
-  {"id": "w5", "source": "commons", "query": "truck loading parcels India", "min_width": 900},
-  {"id": "k1", "source": "commons", "query": "kite shop Ahmedabad", "min_width": 900},
-  {"id": "k2", "source": "commons", "query": "kite market Uttarayan", "min_width": 900},
-  {"id": "k3", "source": "commons", "query": "kite seller India", "min_width": 900},
-  {"id": "k4", "source": "commons", "query": "firki manja", "min_width": 700},
-  {"id": "k5", "source": "commons", "query": "kite string spool India", "min_width": 700},
-  {"id": "n1", "source": "commons", "query": "nylon thread spool", "min_width": 700},
-  {"id": "n2", "source": "commons", "query": "cotton thread reel", "min_width": 700},
-  {"id": "n3", "source": "commons", "query": "broken glass shards", "min_width": 700},
-  {"id": "v1", "source": "commons", "query": "Vadodara city", "min_width": 900},
-  {"id": "v2", "source": "commons", "query": "Surat city", "min_width": 900}
+  {
+   "id": "n1",
+   "source": "commons",
+   "query": "nylon thread spool",
+   "min_width": 700
+  },
+  {
+   "id": "n3",
+   "source": "commons",
+   "query": "broken glass shards",
+   "min_width": 700
+  },
+  {
+   "id": "v1",
+   "source": "commons",
+   "query": "Vadodara city",
+   "min_width": 900
+  },
+  {
+   "id": "x1",
+   "source": "commons",
+   "query": "intitle:parcels",
+   "min_width": 700
+  },
+  {
+   "id": "x2",
+   "source": "commons",
+   "query": "intitle:warehouse intitle:boxes",
+   "min_width": 700
+  },
+  {
+   "id": "x3",
+   "source": "commons",
+   "query": "intitle:\"cardboard boxes\"",
+   "min_width": 700
+  },
+  {
+   "id": "x4",
+   "source": "commons",
+   "query": "intitle:godown",
+   "min_width": 700
+  },
+  {
+   "id": "x5",
+   "source": "commons",
+   "query": "intitle:truck intitle:India",
+   "min_width": 700
+  },
+  {
+   "id": "x6",
+   "source": "commons",
+   "query": "intitle:kite intitle:shop",
+   "min_width": 700
+  },
+  {
+   "id": "x7",
+   "source": "commons",
+   "query": "intitle:kites intitle:sale",
+   "min_width": 700
+  },
+  {
+   "id": "x8",
+   "source": "commons",
+   "query": "intitle:kite intitle:market",
+   "min_width": 700
+  },
+  {
+   "id": "x9",
+   "source": "commons",
+   "query": "intitle:Uttarayan intitle:market",
+   "min_width": 700
+  },
+  {
+   "id": "x10",
+   "source": "commons",
+   "query": "intitle:manjha",
+   "min_width": 700
+  },
+  {
+   "id": "x11",
+   "source": "commons",
+   "query": "intitle:\"kite string\"",
+   "min_width": 700
+  },
+  {
+   "id": "x12",
+   "source": "commons",
+   "query": "intitle:charkhi",
+   "min_width": 700
+  },
+  {
+   "id": "x13",
+   "source": "commons",
+   "query": "intitle:\"cotton thread\"",
+   "min_width": 700
+  },
+  {
+   "id": "x14",
+   "source": "commons",
+   "query": "intitle:firki",
+   "min_width": 700
+  },
+  {
+   "id": "x15",
+   "source": "commons",
+   "query": "intitle:\"kite seller\"",
+   "min_width": 700
+  },
+  {
+   "id": "x16",
+   "source": "commons",
+   "query": "intitle:transport intitle:Surat",
+   "min_width": 700
+  }
  ]
 }
