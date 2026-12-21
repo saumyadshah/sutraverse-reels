@@ -1,0 +1,184 @@
+{
+ "s1": {
+  "ai": {
+   "transcript": "સુરતના એક ગોડાઉનમાં 75 પાર્સલ. અંદર શું હતું?",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers a natural, conversational, and clear tone that perfectly fits the requirements for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.26,
+   "speech_rate_cps": 80.7,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 178.0,
+   "pitch_variety_semitones": 6.18
+  },
+  "cer": 0.87
+ },
+ "s2": {
+  "ai": {
+   "transcript": "પોલીસ કહે છે પ્રતિબંધિત ચાઈનીઝ દોરી કિંમત લગભગ સાડા ચાર લાખ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 7,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 8,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a clear, natural, and professional tone suitable for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 6.28,
+   "speech_rate_cps": 53.2,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 129.0,
+   "pitch_variety_semitones": 6.46
+  },
+  "cer": 0.813
+ },
+ "s3": {
+  "ai": {
+   "transcript": "ની ગુજરાતમાં નહીં બીજા રાજ્યોમાં જવાની હતી.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker has a natural, conversational tone that fits the brief perfectly for an explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 2.98,
+   "speech_rate_cps": 108.1,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.12,
+   "pitch_median_hz": 132.0,
+   "pitch_variety_semitones": 7.39
+  },
+  "cer": 0.863
+ },
+ "s4": {
+  "ai": {
+   "transcript": "ઈ જ અઠવાડિયે વડોદરામાં 420 ફિરકી પકડાઈ",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers the line with a natural, conversational tone that fits the requirements perfectly.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.02,
+   "speech_rate_cps": 78.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.16,
+   "pitch_median_hz": 133.0,
+   "pitch_variety_semitones": 6.21
+  },
+  "cer": 0.889
+ },
+ "s5": {
+  "ai": {
+   "transcript": "તો દુકાને ત્રણ સવાલ પૂછો. નાયલોનની છે, પ્લાસ્ટિકની છે, કાચ પાઈલી છે.",
+   "scores": {
+    "presenter_fit": 8,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 9,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [
+    "પાઈલી"
+   ],
+   "one_line_verdict": "The presenter has a natural, conversational tone that fits the brief well, though one word pronunciation is slightly unclear.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 5.08,
+   "speech_rate_cps": 73.9,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.32,
+   "pitch_median_hz": 119.0,
+   "pitch_variety_semitones": 7.08
+  },
+  "cer": 0.802
+ },
+ "s6": {
+  "ai": {
+   "transcript": "ત્રણેયનો જવાબ ના હોય તો જ લો. ફિરકી લેવા જનારને આ મોકલો.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 8,
+    "clarity": 9,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 9,
+    "engagement": 8
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker sounds natural, conversational, and fits the brief perfectly for a professional explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 4.68,
+   "speech_rate_cps": 72.4,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.24,
+   "pitch_median_hz": 112.0,
+   "pitch_variety_semitones": 6.22
+  },
+  "cer": 0.836
+ }
+}
