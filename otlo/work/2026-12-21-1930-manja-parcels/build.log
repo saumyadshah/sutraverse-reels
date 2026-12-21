@@ -1,27 +1,24 @@
-PAGE gs ok {'75 જેટલા પાર્સલ': [956, 400, 214, 54], '4.5 લાખ': [258, 178, 124, 54]} 
-PAGE gshead ok {'ચાઈનીઝ દોરીનો જથ્થો ઝડપાયો': [704, 280, 528, 66]} 
-PAGE gsst ok {'અન્ય રાજ્યોમાં': [218, 600, 206, 54]} 
-PAGE etv ok {'વિવિધ રાજ્યોમાં': [1542, 314, 212, 46], '75 પાર્સલ': [966, 1766, 132, 46]} 
-PAGE dg ok {'420 reels': [698, 401, 186, 66], '₹2.31 lakh': [344, 484, 216, 66]} 
-PAGE gsv ok {'૪૨૦ રીલ': [846, 280, 158, 66]} 
-PAGE ll ok {'coated with glass': [210, 511, 1380, 1397]} 
-w1 COMMONS: no freely licensed match
-w2 COMMONS: no freely licensed match
-w3 COMMONS: no freely licensed match
-w4 COMMONS: no freely licensed match
-w5 COMMONS: no freely licensed match
-k1 COMMONS: no freely licensed match
-k2 COMMONS: no freely licensed match
-k3 COMMONS: no freely licensed match
-k4 COMMONS: no freely licensed match
-k5 COMMONS: no freely licensed match
-n1 ok File:171-G-11-M-1 (20709387048).jpg Public domain
-n2 COMMONS: no freely licensed match
-n3 ok File:Glass Shards (54639748).jpeg CC BY-SA 3.0
-v1 ok File:Baroda City, 1911.jpg Public domain
-v2 COMMONS: no freely licensed match
+n1 exists
+n3 exists
+v1 exists
+x1 ok File:Delivery of parcels to an Allegro parcel locker AL005ETM. Tomaszów Mazowiecki, Poland.jpg Public domain
+x2 ok File:Warehouse, trade shop or box^ - geograph.org.uk - 5570688.jpg CC BY-SA 2.0
+x3 ok File:Homelessness cardboard boxes, Avenida Guerra Junqueiro, Lisbon, Portugal julesvernex2.jpg CC BY-SA 4.0
+x4 ok File:Bheramara High Road near Godown.jpg CC0
+x5 ok File:Air pollution truck Indian roads, Hyderabad, Telangana, India.jpg CC0
+x6 ok File:Kite shop in Lucknow.jpg Public domain
+x7 ok File:Kites for sale on Kuta beach.JPG CC0
+x8 ok File:Ornaments in the shape of 'wau' or Malaysian kites, decorate the streets at Central Market, Kuala Lumpur (2).jpg CC BY-SA 4.0
+x9 COMMONS: no freely licensed match
+x10 ok File:Manjha Official Poster.jpg CC BY-SA 4.0
+x11 ok File:Kite string.JPG CC BY-SA 3.0
+x12 ok File:Grand Commander Sri Guru Ajanubahu Rao Dhan singh ji Brahman Rao of Charkhi Dadri.jpj.jpg CC0
+x13 ok File:Cotton textile mill interior with machines producing cotton thread, probably in Tashkent LOC 9631428466.jpg Public domain
+x14 COMMONS: no freely licensed match
+x15 ok File:Kite seller at puran dhaka.jpg CC BY-SA 4.0
+x16 COMMONS: no freely licensed match
 take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 34.9 s, cuts [4.59, 11.22, 18.67, 23.32, 29.7]
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 29.0 s, cuts [4.78, 8.25, 14.77, 18.94, 24.12]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
