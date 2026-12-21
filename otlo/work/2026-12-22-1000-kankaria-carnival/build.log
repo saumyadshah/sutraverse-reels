@@ -1,0 +1,26 @@
+PAGE dg26 ok {'begin on December 25': [1340, 400, 122, 66], 'until December 31': [252, 1450, 396, 66]} 
+PAGE dg26b ok {'Kirtidan Gadhvi and his team on December 30': [1156, 800, 318, 54], 'Bhumi Trivedi': [388, 337, 286, 54]} 
+PAGE dg08 ok {'inaugurate newly developed Kankaria lake front': [708, 400, 644, 40], 'December 25, 2008': [192, 248, 262, 40]} 
+PAGE bs ok {'કીર્તિદાન ગઢવી': [718, 400, 254, 52], 'ભૂમિ ત્રિવેદી': [1001, 400, 192, 52]} 
+a1 COMMONS: no freely licensed match
+a2 COMMONS: no freely licensed match
+a3 COMMONS: no freely licensed match
+a4 COMMONS: no freely licensed match
+a5 COMMONS: no freely licensed match
+a6 COMMONS: no freely licensed match
+c1 COMMONS: no freely licensed match
+c2 COMMONS: no freely licensed match
+c3 ok File:MahaKumbh Special Drone Show.jpg CC BY-SA 4.0
+c4 COMMONS: no freely licensed match
+c5 COMMONS: no freely licensed match
+c6 COMMONS: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 31.0 s, cuts [5.46, 11.66, 16.3, 22.43, 28.05]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
