@@ -1,0 +1,55 @@
+{
+ "dir": "otlo/work/2026-12-22-1000-kankaria-carnival",
+ "time": "2026-12-22T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-22-1000-kankaria-carnival/caption.txt",
+ "title": "Kankaria Carnival 2026: why the city gathers at one lake, and the 7-night line-up",
+ "series": "Amdavad ma Aa Weekend",
+ "plan": "otlo/plans/2026-12-21.md Reserve A (APPROVED 19 Dec), in the free Tue 22 Dec 10:00 slot (#3 moved to 20 Dec)",
+ "row": 83,
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [
+  "@gujarattourism",
+  "@kirtidangadhviofficial"
+ ],
+ "change_from_plan": "Reserve A was blocked until AMC announced; the Mayor announced on 21 Dec, so it is built. It absorbs trend proposal P1221P-1 (one Kankaria Reel only): the plan's origin story plus a 7-night calendar. Hook A kept but re-worded to 'From Christmas to New Year, why does all of Ahmedabad gather at one lake?'. Commons had no freely licensed photos of any artist, so names appear as calendar cards, not faces. The 2008 AMC schedule page is damaged in the archive (broken-image overlays), so the line is quoted on a typeset clipping with its source, not shown as a screenshot. CTA: tag + which night.",
+ "why_send": "It's Ahmedabad's free year-end week; people tag the friend they're going with and pick their night.",
+ "facts_verified_21_dec": [
+  "25–31 Dec 2026, AMC, announced by Mayor Hitesh Barot: DeshGujarat 21 Dec 2026; Bombay Samachar 21 Dec 2026; dates also GSTV 10 Dec 2026",
+  "Nightly line-up 25 Bhumi Trivedi, 26 Hardik Dave, 27 Sanatan (Road/Rock) band, 28 Aishwarya Majmudar, 29 Jigardan Gadhvi, 30 Kirtidan Gadhvi, 31 Bhumik Shah: DeshGujarat + Bombay Samachar agree on every night",
+  "Drone show planned: DeshGujarat + Bombay Samachar (time on opening night only in DeshGujarat, so not on screen)",
+  "Riverfront: Sairam Dave 26 Dec, Parth Oza dayro 27 Dec: DeshGujarat + Bombay Samachar",
+  "2008: AMC schedule 25–31 Dec 2008, newly developed lakefront inaugurated 25 Dec 2008 (DeshGujarat 24 Dec 2008); carnival 'initiated in 2008 to coincide with the renovation' (Wikipedia)",
+  "Not stated anywhere on screen: entry price (sources disagree), Bhajan Jamming date (tentative), opening time (one source)"
+ ],
+ "quality_bar": {
+  "studio": "v6 shell + v7 proof (DeshGujarat 21 Dec page, window + zoom + 2 marks) + typeset 2008 AMC schedule clipping with marker + v8.1 3D (card3d of the carnival lakefront photo; reused OTLO 3D Kankaria model at night, lamps on)",
+  "matches Kankaria standard": "yes",
+  "topic_test": "6/6 (pillar 2 city; peg: announced 21 Dec, starts 25 Dec; named: Kankaria, Kirtidan Gadhvi; number: 7 nights, 2008; visual: real Kankaria photos + 3D lake; action: tag)",
+  "frame0": "designed cover on frame 1 only, then a real Kankaria night panorama already panning with 'આખું શહેર, એક તળાવે?'; spoken hook at 0 s; carnival photo rises in 3D at 2.2 s",
+  "visual_changes": "something new every ~1–2 s: panorama, chip, 3D card, '?', calendar stamp, photo, clipping + marker, seal, starlings photo, 3 snapshots, 2008→2026 count, marker, page + 2 marks + 2 date chips, ૭ stamp, 7 bulbs light, headline, drone chip, 7 rows, 3 highlights, 3D night lake, tag chip",
+  "hyperframes_check_errors": 0,
+  "layout_notes": "non-blocking check warnings remain (TikTok/Shorts safe-area notes, nested-structure notes, one 'multiple Three.js instances' console note because the reused lake model and card3d use separate Three builds), as in earlier Reels",
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "lufs": -14.1,
+  "true_peak_dbtp": -1.4,
+  "duration_s": 33.6,
+  "chars_per_sec": [
+   11.4,
+   12.7,
+   12.3,
+   11.1,
+   13.0,
+   12.5
+  ],
+  "voice_check": "chars/s 11.1–13.0 on every line (single take, cuts at real pauses); no Gemini transcript pass was run in this session",
+  "sfx_to_voice_peak": 0.49,
+  "flash_frames_repaired": [],
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2145,
+  "hashtags": 5,
+  "cover_in_first_frame": true
+ },
+ "review": "Weakest moments: (1) no artist faces: Commons has no freely licensed photo of any of the seven, so the line-up is a designed 7-night calendar with the three spoken names lit; (2) the 2008 proof is a typeset quote of the AMC schedule line, because the archived DeshGujarat page is covered by broken-image placeholders; (3) a ~0.3 s crossfade in line 4 between the page and the big ૭. Fixed in review: subtitle plates (a class clash), English labels that collided with long names and reached under the Instagram buttons, a credit running off the frame, the 2008 clipping narrowed out of the button zone, an empty beat in line 4, wire stubs showing early."
+}

@@ -1,0 +1,419 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO STUDIO v6 shell (v8, 17 Dec 2026: scene3d / reveal / pop / ticks / footage helpers; 3D module vendor/otlo-3d8.js) (HyperFrames). hfbuild.py fills the double-brace slots (duration, style, world, hud, subtitles, build) and writes timings.js. Brand stage = STUDIO v2 identity: ink stage, ivory type, one series accent, film grain, vignette, OTLA step, kicker, end ident with sonic logo. Layers: #bg > #cam (camera rig, world bigger than frame) > #fx (grain, vignette, light leak) > #hud (kicker, subtitles, overlays) > #end (ident). -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('fonts/anek.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO identity (STUDIO v2): ink stage, ivory type, muted labels, series accent (culture = haldi + kumkum) */
+:root{--ink:#0E0D12;--ink2:#17151D;--ivory:#F4EAD7;--mute:#A79F8F;--haldi:#E8A317;--kumkum:#C7362B;--accent:var(--haldi);--indigo:#1B2A4A;--teal:#2BB3A6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1A1720 0,var(--ink) 75%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.10;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(232,163,23,.75),rgba(232,163,23,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(199,54,43,.55),rgba(199,54,43,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:222px;display:flex;gap:16px;align-items:center;line-height:1;font:600 24px 'Fira Sans';letter-spacing:6px;text-transform:uppercase;color:var(--mute);opacity:0}
+.kick .tag{display:inline-block;line-height:1.25;font:800 30px 'Anek Gujarati';letter-spacing:0;text-transform:none;color:var(--ink);background:var(--accent);padding:4px 16px 2px;border-radius:6px}
+/* subtitles: own the band 1420-1640; Gujarati Baloo 52 + English Fira 30, on a soft ink plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:800 52px/1.28 'Baloo Bhai 2';color:#fff;padding:2px 18px 0;background:rgba(14,13,18,.62);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Fira Sans';color:#D9D1C1}
+.sub .e span{background:rgba(14,13,18,.55);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP: the signature two-tier bar */
+.step{position:absolute;height:26px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--accent);transform-origin:left center}
+.step b{position:absolute;left:0;top:0;height:12px;width:58%;background:var(--accent);opacity:.75;transform-origin:left center}
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:radial-gradient(90% 60% at 50% 46%,#1A1720 0,var(--ink) 75%)}
+#end .mark{position:absolute;left:0;right:0;top:760px;text-align:center;font:800 170px/1 'Anek Gujarati';color:var(--ivory)}
+#end .mark span{color:var(--accent)}
+#end .step{left:370px;top:960px}
+#end .tl{position:absolute;left:0;right:0;top:1030px;text-align:center;font:600 26px 'Fira Sans';letter-spacing:9px;color:var(--mute)}
+#end .cue{position:absolute;left:0;right:0;top:1130px;text-align:center;font:800 38px 'Anek Gujarati';color:var(--accent)}
+#end .cue small{font:600 28px 'Fira Sans';color:var(--mute)}
+
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.z{position:absolute;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(80% 50% at 50% 35%,#1C2340 0,#0F1222 60%,#0A0A12 100%)}
+.full{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0}
+.hl{position:absolute;left:84px;top:300px;font:800 132px/1.2 'Anek Gujarati','Fira Sans';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 24px rgba(0,0,0,.85)}
+.hl .ln{display:block;line-height:1.2}.hl .wd{line-height:1.15}
+.hl em{font-style:normal;color:#FFC53A}.hl u{text-decoration:none;color:#FF6A5C}
+.cr{position:absolute;left:84px;font:600 30px/1.3 'Fira Sans';color:#E4DAC6;opacity:0;white-space:nowrap;background:rgba(14,13,18,.66);padding:4px 14px;border-radius:8px}
+.num{position:absolute;font:800 250px/1.05 'Baloo Bhai 2';color:#FFC53A;opacity:0;white-space:nowrap;text-shadow:0 10px 30px rgba(0,0,0,.75)}
+.unit{position:absolute;font:800 88px/1.2 'Anek Gujarati','Fira Sans';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 8px 24px rgba(0,0,0,.85)}
+.unit small{display:block;font:600 30px/1.3 'Fira Sans';letter-spacing:5px;color:#D9CFBD}
+.seal{position:absolute;padding:14px 30px 4px;border:7px solid #C7362B;border-radius:16px;color:#FF6A5C;font:800 70px/1.2 'Anek Gujarati';background:rgba(14,13,18,.86);opacity:0;white-space:nowrap}
+.chip{position:absolute;font:800 58px/1.3 'Anek Gujarati','Fira Sans';color:#1A1410;background:#FFC53A;padding:6px 28px 2px;border-radius:40px;white-space:nowrap;opacity:0;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.chip small{font:600 28px/1.3 'Fira Sans';letter-spacing:3px;color:#5A3F14;margin-left:10px}
+.pc{position:absolute;overflow:hidden;border:12px solid var(--ivory);border-radius:12px;box-shadow:0 34px 70px rgba(0,0,0,.65);opacity:0}
+.pc img{position:absolute}
+.band{position:absolute;left:0;width:1080px;overflow:hidden;opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.band img{position:absolute;left:0;top:0;height:100%}
+.q{position:absolute;font:600 460px/1.1 'Fira Sans';color:#FFC53A;opacity:0;text-shadow:0 14px 40px rgba(0,0,0,.7)}
+/* B: a desk-calendar page, 25 Dec 2008 */
+.cal{position:absolute;width:380px;height:420px;border-radius:18px;background:#F4EAD7;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0;overflow:hidden}
+.cal .top{position:absolute;left:0;right:0;top:0;height:110px;background:#C7362B;color:#F4EAD7;font:700 44px/110px 'Fira Sans';letter-spacing:6px;text-align:center}
+.cal .d{position:absolute;left:0;right:0;top:118px;text-align:center;font:800 210px/1.1 'Baloo Bhai 2';color:#1A1410}
+.cal .w{position:absolute;left:0;right:0;top:350px;text-align:center;font:600 30px/1.3 'Fira Sans';letter-spacing:5px;color:#7A5638}
+.scl{position:absolute;width:840px;height:300px;background:#EFE6D2;box-shadow:0 26px 50px rgba(0,0,0,.6);opacity:0;color:#2A2118;font:600 36px/1.45 'Fira Sans';padding:30px 40px 0;box-sizing:border-box}
+.scl b{display:block;font:700 34px/1.3 'Fira Sans';letter-spacing:2px;color:#7A2A20;margin-bottom:10px}
+.scl i{font-style:normal;position:relative}
+.scl .hm{position:absolute;left:-4px;right:-4px;top:4px;bottom:0;background:rgba(232,163,23,.6);transform:scaleX(0);transform-origin:left center;z-index:-1}
+.scl .tp{position:absolute;top:-16px;width:150px;height:40px;background:rgba(240,225,180,.75)}
+.csrc{position:absolute;font:600 30px/1.3 'Fira Sans';color:#D9CFBD;opacity:0;white-space:nowrap}.csrc b{color:#FFC53A}
+/* C: year counter */
+.mk2{position:absolute;height:26px;border-radius:6px;background:rgba(232,163,23,.85);transform:scaleX(0);transform-origin:left center}
+/* D: seven bulbs */
+svg.wire{position:absolute;overflow:visible}
+svg.wire path{fill:none;stroke:#8C7B5E;stroke-width:5}
+svg.wire .bb{fill:#2A2A36;stroke:#4A4A5A;stroke-width:4}
+/* E: seven-night calendar */
+.nr{position:absolute;left:70px;width:820px;height:112px;opacity:0}
+.nr .dt{position:absolute;left:0;top:0;width:150px;height:112px;border-radius:16px;background:#F4EAD7;text-align:center;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.nr .dt b{display:block;font:800 64px/1.15 'Baloo Bhai 2';color:#C7362B;padding-top:6px}
+.nr .dt s{display:block;text-decoration:none;font:700 30px/1 'Anek Gujarati';color:#5A3F2A;margin-top:-10px}
+.nr .nm{position:absolute;left:176px;top:0;width:644px;height:112px;border-radius:16px;background:rgba(244,234,215,.10);border:2px solid rgba(244,234,215,.22);
+  font:800 60px/1.25 'Anek Gujarati';color:var(--ivory);padding:4px 0 0 30px;box-sizing:border-box;white-space:nowrap}
+.nr .nm small{position:absolute;right:26px;top:40px;font:600 26px/1.3 'Fira Sans';letter-spacing:3px;color:#BFB6A4}
+.nr .hi{position:absolute;left:176px;top:0;width:764px;height:112px;border-radius:16px;background:#FFC53A;opacity:0}
+canvas.lake{position:absolute;width:1080px;height:1300px;opacity:0;-webkit-mask-image:radial-gradient(closest-side,#000 74%,transparent 100%);mask-image:radial-gradient(closest-side,#000 74%,transparent 100%)}
+
+/* v7 PROOF PAGE (15 Dec 2026, from the Square Explainer kit): a real public page, captured clean, with haldi marker sweeps landing on the
+   exact words the voice says. Clean window (.proof) or torn ivory clipping (.proof.torn) with washi tape; site + date chip under it. */
+.proof{position:absolute;opacity:0}
+.proof .win{position:relative;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 0 0 2px rgba(244,234,215,.22),0 30px 70px rgba(0,0,0,.6)}
+.proof .bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#24212B}
+.proof .bar i{width:13px;height:13px;border-radius:50%;background:#5A5463}
+.proof .bar u{flex:1;margin-left:18px;height:28px;border-radius:8px;background:#34303C;color:#CFC7B8;font:600 19px/28px 'Fira Sans';text-decoration:none;text-align:center;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.proof .vp{position:relative;overflow:hidden}
+.proof .pg{position:absolute;left:0;top:0;transform-origin:0 0}
+.proof .pg img{display:block;position:absolute;left:0;top:0}
+.proof .mk{position:absolute;border-radius:5px;background:rgba(232,163,23,.62);mix-blend-mode:multiply;transform-origin:left center;transform:scaleX(0)}
+.proof .ul{position:absolute;height:7px;border-radius:4px;background:#C7362B;transform-origin:left center;transform:scaleX(0)}
+.proof svg.loop{position:absolute;left:0;top:0;overflow:visible}
+.proof svg.loop path{fill:none;stroke:#C7362B;stroke-width:7;stroke-linecap:round}
+.proof .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%)}
+.proof.torn .win{border-radius:0;background:#F4EAD7;padding:16px;box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.proof.torn .bar{display:none}
+.proof .tp{position:absolute;width:160px;height:44px;background:rgba(232,215,170,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:3}
+.proof .src{margin-top:16px;display:inline-flex;gap:12px;align-items:center;padding:8px 20px 6px;border-radius:30px;background:rgba(14,13,18,.72);
+  font:600 22px 'Fira Sans';letter-spacing:2px;color:#D9D1C1;white-space:nowrap}
+.proof .src b{color:var(--haldi);font-weight:600}
+/* v8 (17 Dec 2026): 3D hosts and footage frames */
+.s3d{position:absolute;opacity:0;pointer-events:none}
+.s3d canvas{-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.s3d.full canvas{-webkit-mask-image:none;mask-image:none}
+.foot{position:absolute;overflow:hidden;border-radius:18px;opacity:0;box-shadow:0 0 0 2px rgba(244,234,215,.18),0 28px 60px rgba(0,0,0,.55)}
+.foot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foot .src{position:absolute;right:14px;bottom:12px;font:600 18px 'Fira Sans';letter-spacing:1px;color:#D9D1C1;background:rgba(14,13,18,.6);padding:4px 12px;border-radius:14px}
+/* v9 (17 Dec 2026): map journey (otlo-map.js), time ribbon (otlo-time.js), characters (otlo-char.js: .st-char rigs, .st-pup image puppets) */
+.st-char,.st-pup{position:absolute;z-index:6}
+.st-pup img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.st-map{position:absolute;z-index:5}
+.st-map>.zoom,.st-map>.pin,.st-map>.route,.st-time>.ev{display:none}
+.mp-svg{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.mp-nb{fill:none;stroke:rgba(244,234,215,.18);stroke-width:1.2}
+.mp-fill{fill:rgba(232,163,23,.10)}
+.mp-dist{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1}
+.mp-line{fill:none;stroke:var(--accent,#E8A317);stroke-width:4;stroke-linejoin:round}
+.mp-route{fill:none;stroke:#F4EAD7;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mp-layer{position:absolute;inset:0;pointer-events:none}
+.mp-pin{position:absolute;width:0;height:0}
+.mp-pin b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 8px rgba(199,54,43,.25),0 6px 18px rgba(0,0,0,.5)}
+.mp-pin span{position:absolute;top:-30px;white-space:nowrap;font:800 46px/1.1 'Anek Gujarati';color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.8)}
+.mp-pin.r span{left:30px}.mp-pin.l span{right:30px;text-align:right}
+.mp-pin small{display:block;font:600 22px 'Fira Sans';letter-spacing:4px;color:#D9CFBD;text-transform:uppercase}
+.st-time{position:absolute;overflow:hidden;opacity:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.tm-axis{position:absolute;height:4px;margin-top:-2px;background:linear-gradient(90deg,rgba(244,234,215,.25),rgba(244,234,215,.6),rgba(244,234,215,.25));transform-origin:left center}
+.tm-tick{position:absolute;width:2px;height:22px;margin-left:-1px;background:rgba(244,234,215,.35)}
+.tm-tick.big{height:44px;background:rgba(244,234,215,.6)}
+.tm-yr{position:absolute;transform:translateX(-50%);font:600 24px 'Fira Sans';letter-spacing:2px;color:var(--mute)}
+.tm-ev{position:absolute;width:0;height:0}
+.tm-dot{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 7px rgba(199,54,43,.25)}
+.tm-stem{position:absolute;left:-1px;width:2px;height:70px;background:rgba(244,234,215,.55)}
+.tm-ev.up .tm-stem{top:-84px;transform-origin:50% 100%}.tm-ev.dn .tm-stem{top:14px;transform-origin:50% 0}
+.tm-card{position:absolute;left:-170px;width:340px;text-align:center}
+.tm-ev.up .tm-card{bottom:90px}.tm-ev.dn .tm-card{top:90px}
+.tm-card img{display:block;width:260px;height:170px;margin:0 auto 12px;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px rgba(244,234,215,.2),0 16px 34px rgba(0,0,0,.55)}
+.tm-card b{display:block;font:800 54px/1 'Anek Gujarati';color:var(--haldi)}
+.tm-card span{display:block;margin-top:6px;font:800 40px/1.15 'Anek Gujarati';color:var(--ivory)}
+.tm-card small{display:block;margin-top:4px;font:600 22px 'Fira Sans';letter-spacing:3px;text-transform:uppercase;color:#D9CFBD}
+.tm-head{position:absolute;width:0;height:0;z-index:3}
+.tm-head i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;background:var(--haldi);transform:rotate(45deg);box-shadow:0 0 30px rgba(232,163,23,.6)}
+.tm-now{position:absolute;left:0;right:0;top:0;text-align:center;font:800 96px/1 'Anek Gujarati';color:var(--ivory);text-shadow:0 4px 16px rgba(0,0,0,.7)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="33.6" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<script src="img/three.min.js"></script>
+<div id="world">
+ <!-- A · hook: the lake at night; why does the whole city come here? -->
+ <div class="z" style="left:0;top:0">
+  <div class="band" id="aP" style="top:640px;height:700px"><img id="aPi" src="img/k4.jpg"></div>
+  <div class="s3d" id="c3d" style="left:0;top:520px;width:1080px;height:860px"></div>
+  <div class="hl" id="hA" style="font-size:146px"><span class="ln">આખું શહેર,</span><span class="ln"><em>એક તળાવે</em>?</span></div>
+  <div class="cr" id="cA" style="top:1352px">Kankaria at night · Mahargh Shah, CC BY-SA 3.0</div>
+  <div class="cr" id="cA2" style="top:1352px">Kankaria Carnival · Mahargh Shah, CC BY-SA 3.0</div>
+  <div class="chip" id="kA" style="left:84px;top:1200px">નાતાલ → નવું વર્ષ<small>25–31 DEC</small></div>
+  <div class="q" id="qA" style="left:740px;top:560px">?</div>
+ </div>
+ <!-- B · Christmas 2008: the new lakefront opens, and a week-long festival with it -->
+ <div class="z" style="left:1080px;top:0">
+  <div class="hl" id="hB" style="font-size:124px"><span class="ln">નાતાલ, <em>૨૦૦૮</em></span></div>
+  <div class="cal" id="calB" style="left:84px;top:500px"><div class="top">DEC 2008</div><div class="d">૨૫</div><div class="w">THURSDAY</div></div>
+  <div class="pc" id="pcB" style="left:500px;top:520px;width:500px;height:400px"><img id="iB" src="img/k12.jpg" style="left:-80px;top:-20px;width:640px"></div>
+  <div class="cr" id="cB" style="top:946px;left:500px">Toy train · Gannu03, CC BY-SA 4.0</div>
+  <div class="scl" id="pB" style="left:60px;top:1000px"><div class="tp" style="left:50px;transform:rotate(-5deg)"></div><div class="tp" style="right:50px;transform:rotate(4deg)"></div><b>THURSDAY, DECEMBER 25, 2008</b>7:00 to 7:10 pm … Chief Minister will inaugurate <i><span class="hm" id="hmB"></span>newly developed Kankaria lake front</i></div>
+  <div class="csrc" id="srcB" style="left:66px;top:1318px">AMC schedule, via deshgujarat.com · <b>24 DEC 2008</b></div>
+  <div class="seal" id="sB" style="left:470px;top:800px">અઠવાડિયાનો ઉત્સવ</div>
+ </div>
+ <!-- C · the city loved it: back almost every year -->
+ <div class="z" style="left:0;top:1920px"><img class="full" id="cBg" src="img/k3.jpg" style="object-position:50% 50%"><div class="shade" style="background:linear-gradient(180deg,rgba(10,10,18,.92) 0,rgba(10,10,18,.6) 26%,rgba(10,10,18,.35) 46%,rgba(10,10,18,.5) 64%,rgba(10,10,18,.92) 82%)"></div>
+  <div class="cr" id="cC" style="top:1352px">Starlings over Kankaria · Vickey Chauhan, CC BY-SA 4.0</div>
+  <div class="hl" id="hC" style="font-size:132px"><span class="ln">શહેરને <em>મજા</em> પડી</span></div>
+  <div class="num" id="nC" style="left:84px;top:270px;font-size:230px">૨૦૦૮</div>
+  <div class="unit" id="uC" style="left:84px;top:540px">લગભગ <span style="color:#FFC53A">દર વર્ષે</span><small>ALMOST EVERY YEAR</small></div>
+  <div class="mk2" id="mC" style="left:300px;top:636px;width:330px"></div>
+  <div class="pc" id="p1" style="left:70px;top:760px;width:420px;height:320px"><img src="img/k5.jpg" style="left:-60px;top:-10px;width:520px"></div>
+  <div class="pc" id="p2" style="left:560px;top:720px;width:440px;height:330px"><img src="img/k6.jpg" style="left:-40px;top:-10px;width:540px"></div>
+  <div class="pc" id="p3" style="left:300px;top:1000px;width:460px;height:320px"><img src="img/k11.jpg" style="left:-30px;top:-10px;width:520px"></div>
+ </div>
+ <!-- D · this year: 25 to 31 December; seven nights = seven bulbs -->
+ <div class="z" style="left:1080px;top:1920px">
+  <div class="hl" id="hD" style="font-size:124px"><span class="ln">આ <em>વર્ષે</em></span></div>
+  <div class="proof" id="pD" style="left:90px;top:470px"></div>
+  <div class="chip" id="dD1" style="left:84px;top:1265px">૨૫ ડિસે.</div><div class="chip" id="dD2" style="left:400px;top:1265px">→ ૩૧ ડિસે.</div>
+  <div class="num" id="nD" style="left:84px;top:380px">૭</div><div class="unit" id="uD" style="left:290px;top:470px">રાત<small>SEVEN NIGHTS</small></div>
+  <svg class="wire" id="wD" opacity="0" width="1080" height="200" style="left:0;top:800px"><path id="wP" d="M40 40 Q540 150 1040 40"/><line x1="120" y1="56" x2="120" y2="78" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b1" cx="120" cy="112" r="34"/><line x1="260" y1="78" x2="260" y2="100" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b2" cx="260" cy="134" r="34"/><line x1="400" y1="91" x2="400" y2="113" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b3" cx="400" cy="147" r="34"/><line x1="540" y1="95" x2="540" y2="117" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b4" cx="540" cy="151" r="34"/><line x1="680" y1="91" x2="680" y2="113" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b5" cx="680" cy="147" r="34"/><line x1="820" y1="78" x2="820" y2="100" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b6" cx="820" cy="134" r="34"/><line x1="960" y1="56" x2="960" y2="78" stroke="#8C7B5E" stroke-width="5"/><circle class="bb" id="b7" cx="960" cy="112" r="34"/></svg>
+  <div class="unit" id="u2D" style="left:84px;top:1030px">દરેક રાતે, <span style="color:#FFC53A">એક કલાકાર</span><small>A HEADLINE ACT EVERY NIGHT</small></div>
+  <div class="chip" id="kD" style="left:84px;top:1240px">+ ડ્રોન શો<small>DRONE SHOW PLANNED</small></div>
+ </div>
+ <!-- E · the seven-night calendar -->
+ <div class="z" style="left:0;top:3840px">
+  <div class="nr" id="r1" style="top:330px"><div class="dt"><b>૨૫</b><s>ડિસે.</s></div><div class="nm">ભૂમિ ત્રિવેદી</div></div><div class="nr" id="r2" style="top:458px"><div class="dt"><b>૨૬</b><s>ડિસે.</s></div><div class="nm">હાર્દિક દવે</div></div><div class="nr" id="r3" style="top:586px"><div class="dt"><b>૨૭</b><s>ડિસે.</s></div><div class="nm">સનાતન બેન્ડ</div></div><div class="nr" id="r4" style="top:714px"><div class="dt"><b>૨૮</b><s>ડિસે.</s></div><div class="nm">ઐશ્વર્યા મજમુદાર</div></div><div class="nr" id="r5" style="top:842px"><div class="dt"><b>૨૯</b><s>ડિસે.</s></div><div class="nm">જીગરદાન ગઢવી</div></div><div class="nr" id="r6" style="top:970px"><div class="dt"><b>૩૦</b><s>ડિસે.</s></div><div class="nm">કીર્તિદાન ગઢવી</div></div><div class="nr" id="r7" style="top:1098px"><div class="dt"><b>૩૧</b><s>ડિસે.</s></div><div class="nm">ભૂમિક શાહ</div></div>
+  <div class="cr" id="cE" style="top:1240px">Line-up as announced, 21 Dec · may change</div>
+ </div>
+ <!-- F · the lake at night: which night? tag your person -->
+ <div class="z" style="left:1080px;top:3840px">
+  <canvas class="lake" id="lakeNight" width="1080" height="1300" style="left:0;top:420px"></canvas>
+  <div class="hl" id="hF" style="font-size:120px"><span class="ln">કઈ <em>રાતે</em> જશો?</span></div>
+  <div class="chip" id="kF" style="left:84px;top:1240px">@ ટેગ કરો<small>TAG YOUR PERSON</small></div>
+  <div class="cr" id="cF" style="top:1340px;left:600px">3D model · OTLO</div>
+ </div>
+</div>
+<script src="img/lake3d.js"></script>
+</div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><div id="subs"><div class="sub clip" id="sub0" data-start="0.0" data-duration="1.969" data-track-index="20"><div class="g">નાતાલથી નવા વર્ષ સુધી,</div><div class="e"><span>From Christmas to New Year,</span></div></div><div class="sub clip" id="sub1" data-start="1.969" data-duration="3.491" data-track-index="21"><div class="g">આખું અમદાવાદ એક તળાવે કેમ ભેગું થાય છે?</div><div class="e"><span>why does all of Ahmedabad gather at one lake?</span></div></div><div class="sub clip" id="sub2" data-start="5.46" data-duration="4.213" data-track-index="20"><div class="g">બે હજાર આઠની નાતાલે, કાંકરિયાનો નવો લેકફ્રન્ટ ખૂલ્યો,</div><div class="e"><span>On Christmas 2008, Kankaria&#x27;s new lakefront opened,</span></div></div><div class="sub clip" id="sub3" data-start="9.673" data-duration="1.987" data-track-index="21"><div class="g">ને સાથે અઠવાડિયાનો ઉત્સવ.</div><div class="e"><span>and with it, a week-long festival.</span></div></div><div class="sub clip" id="sub4" data-start="11.66" data-duration="1.574" data-track-index="20"><div class="g">શહેરને એવી મજા પડી,</div><div class="e"><span>The city loved it so much,</span></div></div><div class="sub clip" id="sub5" data-start="13.234" data-duration="3.066" data-track-index="21"><div class="g">કે કાર્નિવલ લગભગ દર વર્ષે પાછો આવ્યો.</div><div class="e"><span>the carnival came back almost every year.</span></div></div><div class="sub clip" id="sub6" data-start="16.3" data-duration="3.202" data-track-index="20"><div class="g">આ વર્ષે, પચ્ચીસથી એકત્રીસ ડિસેમ્બર.</div><div class="e"><span>This year: 25 to 31 December.</span></div></div><div class="sub clip" id="sub7" data-start="19.502" data-duration="2.928" data-track-index="21"><div class="g">સાત રાત, ને દરેક રાતે એક કલાકાર!</div><div class="e"><span>Seven nights, a headline act every night!</span></div></div><div class="sub clip" id="sub8" data-start="22.43" data-duration="1.741" data-track-index="20"><div class="g">શરૂઆત ભૂમિ ત્રિવેદીથી.</div><div class="e"><span>It opens with Bhumi Trivedi.</span></div></div><div class="sub clip" id="sub9" data-start="24.171" data-duration="1.9" data-track-index="21"><div class="g">ત્રીસમીએ કીર્તિદાન ગઢવી,</div><div class="e"><span>Kirtidan Gadhvi on the 30th,</span></div></div><div class="sub clip" id="sub10" data-start="26.071" data-duration="1.979" data-track-index="20"><div class="g">ને છેલ્લી રાતે ભૂમિક શાહ.</div><div class="e"><span>and Bhumik Shah on the last night.</span></div></div><div class="sub clip" id="sub11" data-start="28.05" data-duration="1.311" data-track-index="21"><div class="g">તમે કઈ રાતે જશો?</div><div class="e"><span>Which night will you go?</span></div></div><div class="sub clip" id="sub12" data-start="29.361" data-duration="1.639" data-track-index="20"><div class="g">સાથે જનારને ટેગ કરો.</div><div class="e"><span>Tag the one coming with you.</span></div></div></div>
+<div class="kick" style="left:84px;top:206px;text-shadow:0 2px 10px rgba(0,0,0,.9);color:#F4EAD7"><span class="tag" style="text-shadow:none">અમદાવાદ</span>Kankaria Carnival 2026</div>
+</div>
+ <div id="end"><div class="mark">ઓટ<span>લો</span></div><div class="step"><b></b><i></i></div><div class="tl">GUJARAT'S STORIES · @OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script><script src="vendor/otlo-map.js"></script><script src="vendor/otlo-time.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- v7 PROOF PAGE helper (15 Dec 2026). Markup in WORLD: <div class="proof [torn]" id="pf1" style="left:..;top:.."></div>
+// proof('#pf1', at, {page:'sacnilk', crop:[x,y,w,h] (still px), w:900 (on-screen width), site:'sacnilk.com', date:'15 DEC 2026',
+//   marks:[{p:'exact phrase', at:secs, style:'marker'|'underline'|'loop', rect:[x,y,w,h] (optional override, still px)}], zoom:true|false, tilt:-1.6,
+//   out: secs (optional fade-out time)}). Page stills + phrase boxes come from img/page_<name>.png/.json (capture_pages.py) via window.PAGES.
+const proof = (sel, at, o) => {
+  const box = document.querySelector(sel), P = (window.PAGES || {})[o.page];
+  if (!P) throw new Error('proof: no captured page ' + o.page);
+  const [cx, cy, cw, ch] = o.crop || [0, 0, P.size[0], Math.min(P.size[1], 1200)], W = o.w || 900, k = W / cw, H = ch * k;
+  const torn = box.classList.contains('torn');
+  box.innerHTML = `<div class="win"><div class="bar"><i></i><i></i><i></i><u>🔒 ${o.site || ''}</u></div><div class="vp" style="width:${W}px;height:${H}px">
+    <div class="pg"><img src="img/page_${o.page}.png" style="width:${P.size[0] * k}px;height:${P.size[1] * k}px;left:${-cx * k}px;top:${-cy * k}px"></div></div>
+    <div class="sweep"></div></div><div class="src">${o.site || ''}${o.date ? ' · <b>' + o.date + '</b>' : ''}</div>`;
+  const pg = box.querySelector('.pg');
+  if (torn) {
+    let r = 11, pts = []; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= 30; i++) pts.push(`${i / 30 * 100}% ${rnd() * 1.6}%`); for (let i = 0; i <= 30; i++) pts.push(`${100 - rnd() * 1}% ${i / 30 * 100}%`);
+    for (let i = 30; i >= 0; i--) pts.push(`${i / 30 * 100}% ${100 - rnd() * 1.8}%`); for (let i = 30; i >= 0; i--) pts.push(`${rnd() * 1}% ${i / 30 * 100}%`);
+    box.querySelector('.win').style.clipPath = `polygon(${pts.join(',')})`;
+    box.insertAdjacentHTML('afterbegin', `<div class="tp" style="left:40px;top:-18px;transform:rotate(-6deg)"></div><div class="tp" style="right:40px;top:-14px;transform:rotate(5deg)"></div>`);
+  }
+  const ms = (o.marks || []).map((m, i) => {
+    const rc = m.rect || P.rects[m.p]; if (!rc) throw new Error('proof: phrase not captured: ' + m.p);
+    const x = (rc[0] - cx) * k, y = (rc[1] - cy) * k, w = rc[2] * k, h = rc[3] * k, st = m.style || 'marker';
+    let el;
+    if (st === 'underline') { el = document.createElement('div'); el.className = 'ul'; Object.assign(el.style, {left: x + 'px', top: y + h + 2 + 'px', width: w + 'px'}); }
+    else if (st === 'loop') {
+      const rx = w / 2 + 24, ry = h / 2 + 20, c1 = x + w / 2, c2 = y + h / 2;
+      el = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); el.setAttribute('class', 'loop'); el.setAttribute('width', W); el.setAttribute('height', H);
+      el.innerHTML = `<path id="${box.id}_lp${i}" d="M ${c1 - rx * .2} ${c2 - ry} C ${c1 + rx * 1.1} ${c2 - ry * 1.15}, ${c1 + rx * 1.05} ${c2 + ry * 1.1}, ${c1} ${c2 + ry} S ${c1 - rx * 1.12} ${c2 + ry * .2}, ${c1 - rx * .95} ${c2 - ry * .35} S ${c1 + rx * .1} ${c2 - ry * 1.3}, ${c1 + rx * .45} ${c2 - ry * .98}"/>`;
+    } else { el = document.createElement('div'); el.className = 'mk'; Object.assign(el.style, {left: x - 4 + 'px', top: y - 2 + 'px', width: w + 8 + 'px', height: h + 4 + 'px'}); }
+    pg.appendChild(el); return {el, st, x, y, w, h, at: m.at, i};
+  });
+  // entrance: rise + settle (clipping lands with a small tilt); light sweep across the window
+  tl.fromTo(box, {opacity: 0, y: 70, rotation: torn ? (o.tilt ?? -1.6) + 3 : 0, scale: .96}, {opacity: 1, y: 0, rotation: torn ? (o.tilt ?? -1.6) : 0, scale: 1, duration: .55, ease: E}, at);
+  tl.fromTo(box.querySelector('.sweep'), {x: '-120%'}, {x: '120%', duration: .8, ease: 'power2.inOut'}, at + .25);
+  sfx(torn ? 'paper' : 'whoosh', at);
+  // marks land on their words (0-0.1 s before)
+  ms.forEach(m => {
+    if (m.st === 'loop') { const path = '#' + box.id + '_lp' + m.i; tl.fromTo(path, {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.out'}, m.at - .05); }
+    else tl.to(m.el, {scaleX: 1, duration: m.st === 'underline' ? .35 : .4, ease: 'expo.out'}, m.at - .05);
+    sfx('marker', m.at - .05);
+  });
+  // optional camera inside the page: one eased move per group of marks (within .7 s), capped 1.4x, never past the crop edge
+  if (o.zoom && ms.length) {
+    const groups = []; ms.slice().sort((a, b) => a.at - b.at).forEach(m => {
+      const g = groups[groups.length - 1];
+      if (g && m.at - g.last < .7) Object.assign(g, {x0: Math.min(g.x0, m.x), y0: Math.min(g.y0, m.y), x1: Math.max(g.x1, m.x + m.w), y1: Math.max(g.y1, m.y + m.h), last: m.at});
+      else groups.push({at: m.at, last: m.at, x0: m.x, y0: m.y, x1: m.x + m.w, y1: m.y + m.h}); });
+    groups.forEach(g => {
+      const z = Math.max(1.12, Math.min(1.4, (W * .78) / Math.max(1, g.x1 - g.x0)));
+      const fx = Math.min(Math.max((g.x0 + g.x1) / 2, W / (2 * z)), W - W / (2 * z)), fy = Math.min(Math.max((g.y0 + g.y1) / 2, H / (2 * z)), H - H / (2 * z));
+      tl.to(pg, {x: W / 2 - fx * z, y: H / 2 - fy * z, scale: z, duration: 1.1, ease: 'power3.inOut'}, g.at - .3);
+    });
+  } else tl.fromTo(pg, {scale: 1}, {scale: 1.035, duration: 4, ease: 'none', transformOrigin: '50% 30%'}, at);
+  if (o.out !== undefined) tl.to(box, {opacity: 0, y: -30, duration: .35, ease: I}, o.out);
+};
+// ---- v8 helpers (17 Dec 2026). All deterministic, all with a reason on screen.
+// reveal: a photo or panel uncovers along a direction (l, r, u, d) like a page turned over; the content holds still
+const reveal = (sel, at, dir = 'l', dur = .7) => { const from = {l: 'inset(0 100% 0 0)', r: 'inset(0 0 0 100%)', u: 'inset(100% 0 0 0)', d: 'inset(0 0 100% 0)'}[dir];
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel, {clipPath: from}, {clipPath: 'inset(0 0 0 0)', duration: dur, ease: 'power3.inOut'}, at); sfx('paper', at); };
+// pop: a small object (badge, icon, price tag) lands with a little overshoot and a pop sound
+const pop = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, scale: .4, rotation: o.r ?? 0}, {opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'back.out(2.2)', stagger: o.st ?? .12}, at);
+  const n = document.querySelectorAll(sel).length; for (let i = 0; i < n; i++) sfx('pop', at + i * (o.st ?? .12) + .05); };
+// ticks: a checklist where each item gets its tick on the word that names it (times = [secs per item])
+const ticks = (sel, times) => document.querySelectorAll(sel).forEach((el, i) => { const at = times[i]; if (at === undefined) return;
+  enter(el, at - .15, {y: 24, d: .4}); const t = el.querySelector('.tk'); if (t) { tl.fromTo(t, {scale: 0}, {scale: 1, duration: .35, ease: 'back.out(3)'}, at); sfx('tick', at); } });
+// footage: a framed, muted real clip (<div class="foot" id="f1"><video class="clip" muted playsinline data-start=".." data-duration=".." ...></video></div>)
+// rises into place; the video's own data-start/data-duration time it (never play/pause/seek it)
+const footage = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, y: 50, scale: .97}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: E}, at); sfx('shutter', at);
+  if (o.out !== undefined) tl.to(sel, {opacity: 0, duration: .3, ease: I}, o.out); };
+// scene3d: a Three.js shot inside a host div (<div class="s3d" id="m3" style="left:0;top:210px;width:1080px;height:1180px"></div>)
+// types: card3d {img}, diorama {layers}, map3d {to:[lon,lat]}, stack3d {n, kind, color}, petals {n}. See runtime/otlo-3d8.js.
+const scene3d = (sel, at, dur, o = {}) => {
+  if (!window.__otlo3dDone) { window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady.otlo3d = new Promise(r => window.__otlo3dDone = r); }
+  (window.OTLO_3D = window.OTLO_3D || []).push({...o, host: sel, start: at, dur});
+  tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: o.fade ?? .3, ease: 'power2.out'}, at);
+  if (o.out !== false) tl.to(sel, {opacity: 0, duration: .3, ease: I}, at + dur - .3);
+  const s = {card3d: 'whoosh', map3d: 'whoosh', stack3d: 'coin', diorama: 'whoosh'}[o.type]; if (s && o.sfx !== false) sfx(s, at); };
+// ---- the film
+
+const [s1, s2, s3, s4, s5, s6] = ['s1', 's2', 's3', 's4', 's5', 's6'].map(i => L[i].s);
+const W = (id, sub, off = 0) => { const l = L[id], i = l.gu.indexOf(sub); if (i < 0) throw new Error('word not in line: ' + sub); return l.s + (l.e - l.s) * i / l.gu.length + off; };
+const out = (sel, t, d = .22) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .3) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+const card = (sel, t, r = 0) => { tl.fromTo(sel, {opacity: 0, y: 70, rotation: r + 3, scale: .95}, {opacity: 1, y: 0, rotation: r, scale: 1, duration: .5, ease: E}, t); sfx('paper', t); };
+window.LAKE3D = {day: {a: -9, b: -8, count: [-9, -8]}, night: {a: s6 - .45, b: window.DUR + .2, lamps: [s6 + .05, s6 + 2.0]}};
+
+// s1 · frame 0: the real lake at night, already panning; the claim; the carnival lakefront rises in 3D; "why?"
+cut(0, 540, 960, 1); gsap.set(['#hA', '#aP'], {opacity: 1});
+tl.fromTo('#aPi', {x: 0}, {x: -(2636 - 1080), duration: W('s1', 'આખું', -.2) + .6, ease: 'none'}, 0);
+tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .5, stagger: .08, ease: E}, 0); kicker(.25); sfx('whoosh', .2); show('#cA', .35);
+show('#kA', W('s1', 'નવા', -.1), .35); sfx('pop', W('s1', 'નવા'));
+out(['#aP', '#cA'], W('s1', 'આખું', -.3), .3);
+scene3d('#c3d', W('s1', 'આખું', -.4), s2 - W('s1', 'આખું', -.4) + .1, {type: 'card3d', img: 'img/k2.jpg', tilt: 14});
+show('#cA2', W('s1', 'આખું', .1));
+tl.fromTo('#qA', {opacity: 0, scale: .3, rotation: 20}, {opacity: 1, scale: 1, rotation: 8, duration: .45, ease: 'back.out(1.8)'}, W('s1', 'કેમ')); sfx('pop', W('s1', 'કેમ') + .05);
+
+// s2 · Christmas 2008: the calendar page, the new lakefront, the AMC schedule clipped; a week-long festival
+out(['#hA', '#kA', '#qA', '#cA2'], s2 - .25); travel(s2 - .32, 1620, 960, 1, .75); leak(s2 - .3, .45, .9);
+stamp('#calB', s2 + .05, -4); words('#hB', s2 + .2, .12);
+card('#pcB', W('s2', 'કાંકરિયાનો', -.2), 3); tl.fromTo('#iB', {scale: 1.12}, {scale: 1.0, duration: 2.6, ease: 'sine.out'}, W('s2', 'કાંકરિયાનો', -.2)); show('#cB', W('s2', 'કાંકરિયાનો'));
+tl.fromTo('#pB', {opacity: 0, y: 70, rotation: 2}, {opacity: 1, y: 0, rotation: -1.2, duration: .55, ease: E}, W('s2', 'લેકફ્રન્ટ', -.4)); sfx('paper', W('s2', 'લેકફ્રન્ટ', -.4)); show('#srcB', W('s2', 'લેકફ્રન્ટ', -.1));
+tl.to('#hmB', {scaleX: 1, duration: .45, ease: 'expo.out'}, W('s2', 'ખૂલ્યો', -.1)); sfx('marker', W('s2', 'ખૂલ્યો', -.1));
+stamp('#sB', W('s2', 'અઠવાડિયાનો', -.05), -5);
+
+// s3 · the city loved it: the starlings photo, lakefront snapshots drop, 2008 rolls to 2026, "almost every year"
+out(['#hB', '#calB', '#pcB', '#cB', '#pB', '#srcB', '#sB'], s3 - .25); travel(s3 - .32, 540, 2880, 1, .8);
+tl.fromTo('#cBg', {scale: 1.22}, {scale: 1.04, duration: s4 - s3 + .4, ease: 'sine.out'}, s3 - .3); show('#cC', s3 + .2);
+words('#hC', s3 + .05, .12);
+card('#p1', W('s3', 'પડી', -.1), -3); card('#p2', W('s3', 'કાર્નિવલ', -.2), 2.5);
+out('#hC', W('s3', 'લગભગ', -.35), .2);
+tl.set('#nC', {opacity: 1}, W('s3', 'લગભગ', -.2));
+tl.fromTo('#nC', {innerText: 2008}, {innerText: 2026, duration: 1.3, ease: 'power2.out', snap: {innerText: 1}, modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr', {useGrouping: false}).format(Math.round(v))}}, W('s3', 'લગભગ', -.2));
+for (let k = 0; k < 6; k++) sfx('tick', W('s3', 'લગભગ', -.2) + k * .2);
+enter('#uC', W('s3', 'લગભગ'), {y: 24, d: .45}); tl.to('#mC', {scaleX: 1, duration: .4, ease: 'expo.out'}, W('s3', 'દર', .1)); sfx('marker', W('s3', 'દર', .1));
+card('#p3', W('s3', 'પાછો', -.2), -1.5);
+
+// s4 · this year: the DeshGujarat page, 25 and 31 marked; then seven nights = seven bulbs light; a headline act every night
+out(['#cBg', '#cC', '#nC', '#uC', '#mC', '#p1', '#p2', '#p3'], s4 - .25); travel(s4 - .32, 1620, 2880, 1, .75); leak(s4 - .3, .4, .9);
+words('#hD', s4 + .05, .12);
+proof('#pD', s4 + .1, {page: 'dg26', crop: [30, 380, 1480, 1140], w: 900, site: 'deshgujarat.com', date: '21 DEC 2026', zoom: true,
+  marks: [{p: 'on December 25', rect: [48, 478, 412, 66], at: W('s4', 'પચ્ચીસ')}, {p: 'until December 31', style: 'underline', rect: [252, 1450, 396, 66], at: W('s4', 'એકત્રીસ')}]});
+pop('#dD1', W('s4', 'પચ્ચીસ', .1)); pop('#dD2', W('s4', 'એકત્રીસ', .1));
+out(['#pD', '#hD', '#dD1', '#dD2'], W('s4', 'સાત', -.3), .2); tl.set('#wD', {opacity: 1}, W('s4', 'સાત', -.15));
+tl.fromTo('#nD', {scale: 1.6, opacity: 0}, {scale: 1, opacity: 1, duration: .3, ease: 'power4.in'}, W('s4', 'સાત', -.2)); sfx('stamp', W('s4', 'સાત', .15));
+show('#uD', W('s4', 'રાત', -.05), .3);
+draw('#wP', W('s4', 'સાત', -.1), .6);
+for (let i = 1; i <= 7; i++) { tl.fromTo('#b' + i, {opacity: 0, scale: .4, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)'}, W('s4', 'સાત', .1) + i * .09);
+  tl.to('#b' + i, {fill: '#FFC53A', stroke: '#FFE7A0', duration: .2}, W('s4', 'દરેક', -.2) + i * .12); }
+for (let k = 0; k < 7; k++) sfx('pop', W('s4', 'દરેક', -.2) + (k + 1) * .12);
+enter('#u2D', W('s4', 'દરેક', -.1), {y: 24, d: .45});
+pop('#kD', W('s4', 'કલાકાર', .1));
+
+// s5 · the seven-night calendar: all seven rows land, then the three names light up on their words
+out(['#nD', '#uD', '#wD', '#u2D', '#kD'], s5 - .25); travel(s5 - .32, 540, 4800, 1, .8);
+for (let i = 1; i <= 7; i++) { tl.fromTo('#r' + i, {opacity: 0, x: -120}, {opacity: 1, x: 0, duration: .4, ease: E}, s5 - .1 + i * .1); sfx('paper', s5 - .1 + i * .1); }
+show('#cE', s5 + .6);
+const lite = (r, t) => { tl.to(r + ' .nm', {backgroundColor: '#FFC53A', color: '#1A1410', borderColor: '#FFC53A', duration: .25}, t);
+  tl.to(r, {scale: 1.05, duration: .25, ease: E, transformOrigin: '0% 50%'}, t); tl.to(r, {scale: 1, duration: .3}, t + .9); sfx('chime', t); };
+lite('#r1', W('s5', 'ભૂમિ', -.08)); lite('#r6', W('s5', 'કીર્તિદાન', -.08)); lite('#r7', W('s5', 'ભૂમિક', -.08));
+
+// s6 · the same lake at night: its lamps come on; which night? tag the one coming with you
+out(['#r1', '#r2', '#r3', '#r4', '#r5', '#r6', '#r7', '#cE'], s6 - .3); travel(s6 - .32, 1620, 4800, 1, .8);
+tl.fromTo('#lakeNight', {opacity: 0}, {opacity: 1, duration: .6, ease: 'power2.out'}, s6 - .2); show('#cF', s6 + .4);
+words('#hF', s6 + .05, .1); sfx('chime', s6 + .5);
+pop('#kF', W('s6', 'ટેગ', -.1));
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters, puppets, maps, time ribbons (otlo-char/map/time.js)
+// ---- end ident: wordmark, OTLA step, tagline, caption cue, sonic logo
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .45, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .mark', {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .15);
+step('#end .step', window.END_AT + .45);
+tl.fromTo(['#end .tl', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .45, stagger: .25, ease: E}, window.END_AT + .7);
+sfx('sting', window.END_AT + .2);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script>
+<script type="module">if ((window.OTLO_3D || []).length) import('./vendor/otlo-3d8.js');</script></body></html>
