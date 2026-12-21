@@ -1,0 +1,40 @@
+{
+ "pages": [
+  {
+   "name": "dg26",
+   "url": "https://deshgujarat.com/2026/12/21/kankaria-carnival-2026-to-feature-bhajan-jamming-drone-shows-bhumi-trivedi-kirtidan-gadhvi-among-performers/",
+   "phrases": [
+    "begin on December 25",
+    "until December 31"
+   ],
+   "offset": 200
+  },
+  {
+   "name": "dg26b",
+   "url": "https://deshgujarat.com/2026/12/21/kankaria-carnival-2026-to-feature-bhajan-jamming-drone-shows-bhumi-trivedi-kirtidan-gadhvi-among-performers/",
+   "phrases": [
+    "Kirtidan Gadhvi and his team on December 30",
+    "Bhumi Trivedi"
+   ],
+   "offset": 400
+  },
+  {
+   "name": "dg08",
+   "url": "https://deshgujarat.com/2008/12/24/kankaria-carnival-2008-complete-schedule-of-week-long-events/",
+   "phrases": [
+    "inaugurate newly developed Kankaria lake front",
+    "December 25, 2008"
+   ],
+   "offset": 200
+  },
+  {
+   "name": "bs",
+   "url": "https://bombaysamachar.com/news/kankaria-carnival-2026-schedule-artist-list-bhajan-jamming",
+   "phrases": [
+    "કીર્તિદાન ગઢવી",
+    "ભૂમિ ત્રિવેદી"
+   ],
+   "offset": 200
+  }
+ ]
+}

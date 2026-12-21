@@ -1,0 +1,143 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-garba"
+ },
+ "max_duration": 36,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "નાતાલથી નવા વર્ષ સુધી, આખું અમદાવાદ એક તળાવે કેમ ભેગું થાય છે?",
+   "en": [
+    "From Christmas to New Year,",
+    "why does all of Ahmedabad gather at one lake?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "બે હજાર આઠની નાતાલે, કાંકરિયાનો નવો લેકફ્રન્ટ ખૂલ્યો, ને સાથે અઠવાડિયાનો ઉત્સવ.",
+   "en": [
+    "On Christmas 2008, Kankaria's new lakefront opened,",
+    "and with it, a week-long festival."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "શહેરને એવી મજા પડી, કે કાર્નિવલ લગભગ દર વર્ષે પાછો આવ્યો.",
+   "en": [
+    "The city loved it so much,",
+    "the carnival came back almost every year."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "આ વર્ષે, પચ્ચીસથી એકત્રીસ ડિસેમ્બર. સાત રાત, ને દરેક રાતે એક કલાકાર!",
+   "en": [
+    "This year: 25 to 31 December.",
+    "Seven nights, a headline act every night!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "શરૂઆત ભૂમિ ત્રિવેદીથી. ત્રીસમીએ કીર્તિદાન ગઢવી, ને છેલ્લી રાતે ભૂમિક શાહ.",
+   "en": [
+    "It opens with Bhumi Trivedi.",
+    "Kirtidan Gadhvi on the 30th,",
+    "and Bhumik Shah on the last night."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમે કઈ રાતે જશો? સાથે જનારને ટેગ કરો.",
+   "en": [
+    "Which night will you go?",
+    "Tag the one coming with you."
+   ],
+   "tail": 2.6
+  }
+ ],
+ "images": [
+  {
+   "id": "a1",
+   "source": "commons",
+   "query": "Kirtidan Gadhvi",
+   "min_width": 500
+  },
+  {
+   "id": "a2",
+   "source": "commons",
+   "query": "Aishwarya Majmudar",
+   "min_width": 500
+  },
+  {
+   "id": "a3",
+   "source": "commons",
+   "query": "Bhumi Trivedi",
+   "min_width": 500
+  },
+  {
+   "id": "a4",
+   "source": "commons",
+   "query": "Jigardan Gadhvi",
+   "min_width": 500
+  },
+  {
+   "id": "a5",
+   "source": "commons",
+   "query": "Bhumik Shah singer",
+   "min_width": 500
+  },
+  {
+   "id": "a6",
+   "source": "commons",
+   "query": "Hardik Dave singer",
+   "min_width": 500
+  },
+  {
+   "id": "c1",
+   "source": "commons",
+   "query": "Kankaria Carnival",
+   "min_width": 800
+  },
+  {
+   "id": "c2",
+   "source": "commons",
+   "query": "Kankaria Carnival Ahmedabad night",
+   "min_width": 800
+  },
+  {
+   "id": "c3",
+   "source": "commons",
+   "query": "drone light show India",
+   "min_width": 800
+  },
+  {
+   "id": "c4",
+   "source": "commons",
+   "query": "Kankaria lakefront gate",
+   "min_width": 800
+  },
+  {
+   "id": "c5",
+   "source": "commons",
+   "query": "Kankaria Ahmedabad crowd",
+   "min_width": 800
+  },
+  {
+   "id": "c6",
+   "source": "commons",
+   "query": "Ahmedabad fireworks",
+   "min_width": 800
+  }
+ ]
+}
