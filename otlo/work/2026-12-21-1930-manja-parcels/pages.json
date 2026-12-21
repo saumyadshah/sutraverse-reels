@@ -1,0 +1,18 @@
+{
+ "pages": [
+  {"name": "gs", "url": "https://www.gujaratsamachar.com/news/surat/surat-kadodara-gidc-police-seize-banned-chinese-manja-chalthan-transport-godown-73915056954",
+   "phrases": ["75 જેટલા પાર્સલ", "4.5 લાખ"], "offset": 200},
+  {"name": "gshead", "url": "https://www.gujaratsamachar.com/news/surat/surat-kadodara-gidc-police-seize-banned-chinese-manja-chalthan-transport-godown-73915056954",
+   "phrases": ["ચાઈનીઝ દોરીનો જથ્થો ઝડપાયો"]},
+  {"name": "gsst", "url": "https://www.gujaratsamachar.com/news/surat/surat-kadodara-gidc-police-seize-banned-chinese-manja-chalthan-transport-godown-73915056954",
+   "phrases": ["અન્ય રાજ્યોમાં"], "offset": 300},
+  {"name": "etv", "url": "https://www.etvbharat.com/gu/state/surat-police-raid-chinese-thread-vrl-transport-gjs26121203023",
+   "phrases": ["વિવિધ રાજ્યોમાં", "75 પાર્સલ"], "offset": 300},
+  {"name": "dg", "url": "https://deshgujarat.com/2026/12/11/banned-chinese-kite-string-stock-seized-in-vadodara-1-held/",
+   "phrases": ["420 reels", "₹2.31 lakh"], "offset": 200},
+  {"name": "gsv", "url": "https://www.gujaratsamachar.com/news/baroda/man-caught-with-420-reels-of-banned-chinese-rope-78019544879",
+   "phrases": ["૪૨૦ રીલ"]},
+  {"name": "ll", "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-order-chinese-manjha-ban-glass-coated-threads-uttarayan-festival-280623",
+   "phrases": ["coated with glass"], "offset": 300}
+ ]
+}
