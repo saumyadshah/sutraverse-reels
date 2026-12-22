@@ -1,8 +1,7 @@
 {
  "pages": [
-  {"name": "dg", "url": "https://deshgujarat.com/2026/12/11/gujarati-film-amba-hits-theatres-showcases-bond-between-gir-lions-and-maldharis/",
-   "phrases": ["composed by the celebrated duo", "Vijaygiri Bava"], "offset": 300},
-  {"name": "mn", "url": "https://metronewsgujarat.com/gujarati-film-hun-ane-anand-set-for-christmas-release-official-teaser-out-now/",
-   "phrases": ["મ્યુઝિક કેદાર", "જય ભટ્ટ"], "offset": 300}
+  {"name": "wa", "url": "https://en.wikipedia.org/wiki/Amba_(2026_film)", "phrases": ["Kedar Upadhyay", "Vijaygiri Bava"], "offset": 300},
+  {"name": "fb", "url": "https://filmibytes.com/gujarati-film-hun-ane-anand-set-for-christmas-release-official-teaser-out-monal-gajjar-begins-a-new-journey-as-producer-with-monal-gajjar-films", "phrases": ["composed by the duo", "Jay Bhatt"], "offset": 300},
+  {"name": "sb", "url": "https://sambodhanmagazine.com/index.php/2026/08/31/christmas-release-confirmed-for-gujarati-film-hun-ane-anand-as-official-teaser-released/", "phrases": ["કેદાર"], "offset": 300}
  ]
 }
