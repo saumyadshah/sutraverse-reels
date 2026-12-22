@@ -1,6 +1,6 @@
 {
  "dir": "otlo/work/2026-12-22-trend-ajay-brahmbhatt",
- "time": "2026-12-22T13:00+05:30",
+ "time": "2026-12-22T10:27+05:30",
  "caption_file": "otlo/work/2026-12-22-trend-ajay-brahmbhatt/caption.txt",
  "proposal_id": "P1222A-1",
  "title": "Ajay Brahmbhatt: from Nadiad councillor to Gujarat BJP state president",
@@ -41,6 +41,9 @@
  "review": "Strongest: his face in frame 0 with 'ઓળખો છો?', and the staircase that climbs one step per spoken role, ending on his photo. Weakest: line 4 runs at 15.1 chars/s (still above 14 after a rewrite); the s5 proof page is small text on a phone; the face photos come from news-outlet graphics (cut out, credited), so a cleaner official photo would be better if she has one.",
  "neutrality": "No praise, no nicknames, no party logo on screen (lotus removed from photo 1; the small lotus on his scarf in photo 2 is clothing), no slogans, no attacks, comments asked 'respectfully'.",
  "approved": "Saumya in chat, 22 Dec 2026 10:23 IST: 'Post it' (after seeing the Reel, cover and caption; slot 13:00 as offered)",
- "publish_plan": "publish from chat at 13:00 IST (vidIQ draft without publishAt, then publish), per 8-PUBLISH",
- "vidiq_upload": "30290fbf-1bc3-42a1-9a83-450ea28e16fd"
+ "publish_plan": "posted from chat ~10:27 IST on Saumya's 'Post now' (vidIQ pacing warned too close to the 10:00 post; she had been told 11:00 is clear)",
+ "vidiq_upload": "30290fbf-1bc3-42a1-9a83-450ea28e16fd",
+ "vidiq_post": "58ebe654-028c-473b-a07a-87bdcf570370",
+ "vidiq_revision": "8959d7b3",
+ "vidiq_publication": "832f85e1-317b-42d3-b30c-4215cba5199a"
 }
