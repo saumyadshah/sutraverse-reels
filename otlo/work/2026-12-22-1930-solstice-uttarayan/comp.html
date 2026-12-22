@@ -1,0 +1,205 @@
+<!-- OTLO STUDIO v6 + v7 + v8.1 · "The Sun turned today. So why kites on 14 January?" · plan 2026-12-21 #4 (Tue 22 Dec 19:30) · series: Ae Kem? (culture: haldi + kumkum)
+ Style: dawn sky and temple stone. Motif: the Sun disc. It reverses on the first word, sinks to its lowest arc and climbs again, sits on the temple,
+ shrinks into the spinning top's light, and ends over the Ahmedabad terrace where the SKY layer slides while the ROOFS stay still.
+ Path: A hook (540,960) → B sky + proof (1620,960) ↙ C temple + tiles (540,2880) → D top → Earth 3D (1620,2880) ↙ E 23 days + terrace (540,4800) → F share (1620,4800). -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(232,163,23,.18),transparent 70%),
+  radial-gradient(35% 14% at 78% 16%,rgba(199,54,43,.12),transparent 70%),radial-gradient(40% 14% at 25% 50%,rgba(232,163,23,.10),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(27,42,74,.45),transparent 70%),radial-gradient(40% 16% at 30% 83%,rgba(232,163,23,.12),transparent 70%),
+  radial-gradient(40% 14% at 75% 83%,rgba(199,54,43,.12),transparent 70%)}
+.jaali{position:absolute;inset:-1200px;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23E8A317' stroke-width='2'><circle cx='60' cy='60' r='34'/><path d='M60 10 L110 60 L60 110 L10 60Z'/></g></svg>")}
+.hl{position:absolute;font:800 112px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.7)}
+.hl em{font-style:normal;color:var(--haldi)}
+.hl .ln{display:block;line-height:1.22}
+.hl .wd{line-height:1.1}
+.en{position:absolute;font:600 34px/1.3 'Fira Sans';letter-spacing:3px;color:#E6DCC8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.8)}
+.lb{position:absolute;font:800 54px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.lb small{display:block;font:600 30px/1.4 'Fira Sans';letter-spacing:5px;color:#D3C9B6}
+.cr{position:absolute;font:600 30px/1.3 'Fira Sans';color:var(--mute);opacity:0;white-space:nowrap}
+.mkr{position:absolute;height:26px;border-radius:6px;background:rgba(232,163,23,.85);transform:scaleX(0);transform-origin:left center}
+.seal{position:absolute;padding:14px 30px 6px;border:6px solid var(--kumkum);border-radius:16px;color:var(--kumkum);font:800 56px/1.2 'Anek Gujarati';background:rgba(14,13,18,.7);opacity:0;white-space:nowrap}
+.seal small{font:600 26px 'Fira Sans';letter-spacing:4px}
+.chip{position:absolute;padding:10px 30px 4px;border-radius:40px;background:var(--haldi);color:#1A1410;font:800 52px/1.25 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.55)}
+.chip small{font:700 28px 'Fira Sans';letter-spacing:3px}
+.ph{position:absolute;overflow:hidden;border:8px solid var(--ivory);border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0}
+.ph img{position:absolute;left:0;top:0}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img{position:absolute;left:0;top:0}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,18,.92) 0,rgba(14,13,18,.35) 30%,rgba(14,13,18,.05) 55%,rgba(14,13,18,.6) 80%,rgba(14,13,18,.95) 100%)}
+.sun{position:absolute;width:150px;height:150px;opacity:0}
+.sun img{width:100%;height:100%;border-radius:50%;box-shadow:0 0 80px 30px rgba(255,170,60,.55)}
+.big{position:absolute;font:800 220px/1 'Baloo Bhai 2';color:var(--haldi);opacity:0;white-space:nowrap;text-shadow:0 8px 30px rgba(0,0,0,.7)}
+/* calendar tiles */
+.tile{position:absolute;width:330px;height:380px;border-radius:18px;background:#F4EAD7;color:#2A1A10;opacity:0;box-shadow:0 28px 50px rgba(0,0,0,.6);overflow:hidden}
+.tile .hd{height:84px;background:var(--kumkum);color:#F4EAD7;text-align:center;font:800 44px/92px 'Anek Gujarati'}
+.tile .hd.b{background:#1B2A4A}
+.tile .dn{text-align:center;font:800 150px/1.15 'Baloo Bhai 2';color:#2A1A10;margin-top:6px}
+.tile .tx{position:absolute;left:12px;right:12px;bottom:22px;text-align:center;font:800 40px/1.2 'Anek Gujarati'}
+.tile .tx small{display:block;font:600 24px/1.4 'Fira Sans';letter-spacing:2px;color:#6A4E33}
+.tile .ring{position:absolute;top:-14px;width:22px;height:46px;border-radius:11px;background:#3A3530}
+svg.dia{position:absolute;overflow:visible}
+svg.dia path{fill:none;stroke-linecap:round}
+canvas.tE{position:absolute;width:1080px;height:1300px;opacity:0;-webkit-mask-image:radial-gradient(closest-side,#000 78%,transparent 100%);mask-image:radial-gradient(closest-side,#000 78%,transparent 100%)}
+.eq{position:absolute;font:800 72px/1.25 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+.eq b{color:var(--haldi)}
+.eq .ln{display:block;line-height:1.25}
+.eq small{display:block;font:600 28px/1.4 'Fira Sans';letter-spacing:4px;color:#D3C9B6}
+.shr{display:inline-block;width:80px;height:80px;vertical-align:-4px;margin-left:14px}
+.sky{position:absolute;overflow:hidden;opacity:0;border-radius:14px}
+.sky img{position:absolute}
+<!--/STYLE-->
+<!--WORLD-->
+<script src="img/three.min.js"></script>
+<div id="world"><div class="wall"></div><div class="jaali"></div>
+ <!-- A · hook: Modhera at a winter sunrise, the Sun reverses on the first word -->
+ <div class="bleed" id="aBg" style="left:0;top:200px;width:1080px;height:1250px"><img id="aBgi" src="img/m1.jpg" style="height:1250px"><div class="shd"></div></div>
+ <div class="sun" id="aSun" style="left:690px;top:650px"><img src="img/sun_cut.png"></div>
+ <svg class="dia" width="1080" height="700" style="left:0;top:520px"><path id="aArc" d="M80 560 Q 540 40 1000 560" stroke="#F4EAD7" stroke-width="4" stroke-dasharray="3 16" opacity="0"/></svg>
+ <div class="hl" id="hA" style="left:80px;top:330px"><span class="ln">સૂરજ <em>આજે</em> વળ્યો!</span></div>
+ <div class="en" id="eA" style="left:86px;top:500px">THE SUN TURNED TODAY</div>
+ <div class="mkr" id="mA" style="left:296px;top:448px;width:200px"></div>
+ <div class="tile" id="aT" style="left:560px;top:980px;width:300px;height:340px;transform-origin:50% 0"><i class="ring" style="left:70px"></i><i class="ring" style="left:208px"></i>
+  <div class="hd">જાન્યુઆરી</div><div class="dn">૧૪</div><div class="tx" style="bottom:16px">પતંગ<small>KITES</small></div></div>
+ <div class="seal" id="aQ" style="left:150px;top:1080px;font:800 120px/1.1 'Baloo Bhai 2';padding:6px 34px 0">?</div>
+ <div class="cr" id="crA" style="left:86px;top:1360px">Photo: Durgeshvn · CC BY-SA 4.0</div>
+ <!-- B · the sky: lowest arc today, the climb begins; proof page; the word -->
+ <div class="bleed" id="bBg" style="left:1080px;top:200px;width:1080px;height:1250px"><img id="bBgi" src="img/sunset.jpg" style="height:1250px;left:-300px;opacity:.55"><div class="shd"></div></div>
+ <svg class="dia" width="960" height="600" style="left:1140px;top:330px">
+  <path id="bH" d="M20 520 L940 520" stroke="#F4EAD7" stroke-width="4" opacity="0"/>
+  <path id="bA1" d="M80 520 Q 480 -110 880 520" stroke="#A79F8F" stroke-width="5" stroke-dasharray="4 14" opacity="0"/>
+  <path id="bA2" d="M80 520 Q 480 110 880 520" stroke="#E8A317" stroke-width="7" opacity="0"/>
+  <path id="bUp" d="M560 250 C620 200 640 160 650 110" stroke="#F4EAD7" stroke-width="6" opacity="0"/>
+  <path id="bUpH" d="M630 128 L652 104 L668 134" stroke="#F4EAD7" stroke-width="6" opacity="0"/></svg>
+ <div class="sun" id="bSun" style="left:1545px;top:310px;width:110px;height:110px"><img src="img/sun_cut.png"></div>
+ <div class="lb" id="bL1" style="left:1430px;top:680px">સૌથી નીચો સૂરજ<small>LOWEST NOON SUN · 22 DEC</small></div>
+ <div class="lb" id="bL2" style="left:1800px;top:400px;font-size:50px">ઉત્તર તરફ<small>NORTH</small></div>
+ <div class="chip" id="bC" style="left:1170px;top:350px">૨૨ ડિસે. · ૨:૨૦ <small>AM IST</small></div>
+ <div class="proof" id="pB" style="left:1170px;top:860px"></div>
+ <div class="eq" id="bEq" style="left:1170px;top:560px"><span class="ln">ઉત્તર + અયન = <b>ઉત્તરાયણ</b></span><small>NORTH + JOURNEY</small></div>
+ <!-- C · the temple: one reckoning, 1,700 years ago, the two days were one -->
+ <div class="bleed" id="cBg" style="left:0;top:2120px;width:1080px;height:1250px"><img id="cBgi" src="img/m2.jpg" style="height:1250px;left:-260px"><div class="shd"></div></div>
+ <div class="seal" id="cS" style="left:80px;top:2240px">એક ગણતરી મુજબ <small>· BY ONE RECKONING</small></div>
+ <div class="big" id="cN" style="left:70px;top:2380px">૦</div>
+ <div class="lb" id="cNl" style="left:640px;top:2440px">વર્ષ પહેલાં<small>YEARS AGO</small></div>
+ <div class="tile" id="cT1" style="left:110px;top:2700px"><i class="ring" style="left:80px"></i><i class="ring" style="left:228px"></i>
+  <div class="hd">ઉત્તરાયણ</div><div class="dn" style="font-size:118px;line-height:1.5">☀</div><div class="tx">સૂરજ વળે<small>SOLSTICE</small></div></div>
+ <div class="tile" id="cT2" style="left:500px;top:2700px"><i class="ring" style="left:80px"></i><i class="ring" style="left:228px"></i>
+  <div class="hd b">મકર</div><div class="dn" style="font-size:118px;line-height:1.5">♑</div><div class="tx">સંક્રાંતિ<small>MAKAR SANKRANTI</small></div></div>
+ <div class="seal" id="cEq" style="left:250px;top:3150px;color:var(--haldi);border-color:var(--haldi)">= એક જ દિવસ <small>· SAME DAY</small></div>
+ <div class="cr" id="crC" style="left:86px;top:3285px">Photo: Santanu Sen · CC BY-SA 4.0</div>
+ <!-- D · then? a top, and the Earth that wobbles like one -->
+ <div class="big" id="dQ" style="left:1210px;top:2300px;font-size:180px;color:var(--ivory)">પછી?</div>
+ <div class="ph" id="dP" style="left:1640px;top:2200px;width:420px;height:520px;transform:rotate(3deg)"><img src="img/top2.jpg" style="width:520px;left:-50px;top:-30px"></div>
+ <div class="lb" id="dPl" style="left:1660px;top:2740px">ભમરડો<small>A SPINNING TOP</small></div>
+ <canvas class="tE" id="topEarth" width="1080" height="1300" style="left:1080px;top:2150px"></canvas>
+ <div class="lb" id="dL1" style="left:1150px;top:2240px">ધરી <em style="font-style:normal;color:var(--haldi)">ડોલે</em> છે<small>THE AXIS WOBBLES</small></div>
+ <div class="chip" id="dC" style="left:1170px;top:3000px">૧ દિવસ / ૭૦ વર્ષ <small>≈ 1 DAY · 70 YRS</small></div>
+ <div class="cr" id="crD" style="left:1166px;top:3190px">Earth: NASA Blue Marble · CC BY-SA 3.0</div>
+ <!-- E · 23 days; the sky slides, the terrace stays -->
+ <div class="tile" id="eT1" style="left:90px;top:4230px;width:300px;height:340px"><i class="ring" style="left:70px"></i><i class="ring" style="left:208px"></i>
+  <div class="hd">ડિસેમ્બર</div><div class="dn">૨૨</div><div class="tx" style="bottom:14px;font-size:34px">સૂરજ વળ્યો<small>SOLSTICE</small></div></div>
+ <div class="tile" id="eT2" style="left:690px;top:4230px;width:300px;height:340px"><i class="ring" style="left:70px"></i><i class="ring" style="left:208px"></i>
+  <div class="hd b">જાન્યુઆરી</div><div class="dn">૧૪</div><div class="tx" style="bottom:14px;font-size:34px">પતંગ<small>UTTARAYAN</small></div></div>
+ <div class="big" id="eN" style="left:430px;top:4280px;font-size:190px">૦</div>
+ <div class="lb" id="eNl" style="left:440px;top:4480px;font-size:50px">દિવસ<small>DAYS</small></div>
+ <div class="sky" id="eSky" style="left:60px;top:4620px;width:960px;height:720px"><img id="eSkyi" src="img/utt2.jpg" style="height:900px;left:0;top:-40px"></div>
+ <div class="sky" id="eRoof" style="left:60px;top:4620px;width:960px;height:720px;border-radius:14px"><img src="img/roof_cut.png" style="width:1300px;left:-170px;top:-30px"></div>
+ <div class="lb" id="eL1" style="left:640px;top:4660px;font-size:48px">આકાશ →<small>THE SKY MOVED</small></div>
+ <div class="lb" id="eL2" style="left:90px;top:5140px;font-size:48px">અગાસી ત્યાં જ<small>OUR TERRACE DIDN'T</small></div>
+ <div class="cr" id="crE" style="left:80px;top:5292px">Photos: Shailya · CC BY-SA 3.0 · Ninara · CC BY 2.0</div>
+ <!-- F · share -->
+ <div class="ph" id="fP" style="left:1150px;top:4560px;width:940px;height:560px"><img id="fPi" src="img/a4.jpg" style="height:1300px;left:-20px;top:-300px"></div>
+ <div class="hl" id="hF" style="left:1160px;top:4230px;font-size:100px"><span class="ln">દિવસ ગણતા</span><span class="ln">મિત્રને <em>મોકલો</em></span><svg class="shr" viewBox="0 0 24 24"><path d="M3 11 L21 3 L14 21 L11 13 Z" fill="none" stroke="#E8A317" stroke-width="2" stroke-linejoin="round"/><path d="M11 13 L21 3" stroke="#E8A317" stroke-width="2"/></svg></div>
+ <div class="chip" id="fC" style="left:1170px;top:5150px">🪁 ૨૩ દિવસ બાકી <small>· 23 DAYS TO GO</small></div>
+</div>
+<script src="img/earth3d.js"></script>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">એ કેમ?</span>Solstice · Uttarayan</div>
+<!--/HUD-->
+<!--BUILD-->
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), s = id => L[id].s;
+const out = (sel, t) => tl.to(sel, {opacity: 0, duration: .24}, t);
+const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+const drop = (sel, t, r = 0) => { tl.fromTo(sel, {opacity: 0, y: -80, rotation: r - 6}, {opacity: 1, y: 0, rotation: r, duration: .5, ease: 'back.out(1.6)'}, t); sfx('paper', t); };
+window.EARTH3D = {a: at('s4', .16), b: s('s5') + .1, morph: at('s4', .46), slow: 1.0};
+
+// s1 · frame 0: Modhera at a winter sunrise already drifting; the Sun climbs, stops and turns back on "પાછો વળ્યો"; the claim; then 14 Jan + "?"
+cut(0, 540, 960, 1.04);
+gsap.set(['#aBg', '#hA', '#aSun'], {opacity: 1});
+tl.fromTo('#aBgi', {x: 0}, {x: -620, duration: s('s2') + .3, ease: 'none'}, 0);
+tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .5, ease: E}, 0); kicker(.25); sfx('whoosh', .1);
+tl.to('#aArc', {opacity: .8, duration: .3}, .1);
+tl.fromTo('#aSun', {x: -470, y: 280, scale: .8}, {x: -140, y: -40, scale: 1, duration: at('s1', .3), ease: 'power1.out'}, 0);
+tl.to('#aSun', {x: -420, y: 230, scale: .85, duration: 1.1, ease: 'power2.inOut'}, at('s1', .3)); sfx('whoosh', at('s1', .3));
+show('#eA', .5, .35); tl.to('#mA', {scaleX: 1, duration: .4, ease: 'expo.out'}, at('s1', .28)); sfx('marker', at('s1', .28));
+look(at('s1', .3), 540, 990, 1, 1.4, 'power2.inOut');
+show('#crA', .6, .3);
+drop('#aT', at('s1', .62), 3);
+stamp('#aQ', at('s1', .86), -8);
+
+// s2 · the sky: the noon Sun sinks to its lowest arc today and starts to climb; proof page; the word itself
+out(['#hA', '#eA', '#mA', '#aT', '#aQ', '#crA', '#aArc', '#aSun'], s('s2') - .3); travel(s('s2') - .32, 1620, 960, 1.06, .9); leak(s('s2') - .3, .45, 1.0);
+show('#bBg', s('s2') - .2, .5); tl.fromTo('#bBgi', {x: 0}, {x: -220, duration: D('s2') + .6, ease: 'none'}, s('s2') - .2);
+proof('#pB', s('s2') + .02, {page: 'bt', crop: [900, 140, 900, 420], w: 880, site: 'businesstoday.in', date: '30 NOV 2026',
+  marks: [{p: '2:20 am on December 22', at: at('s2', .1)}], out: at('s2', .62)});
+stamp('#bC', at('s2', .14), -3);
+draw('#bH', at('s2', .3), .45); draw('#bA1', at('s2', .32), .6); draw('#bA2', at('s2', .36), .7);
+tl.fromTo('#bSun', {opacity: 0, y: 0}, {opacity: 1, y: 0, duration: .3}, at('s2', .32));
+tl.to('#bSun', {y: 150, duration: .8, ease: 'power2.inOut'}, at('s2', .34));
+enter('#bL1', at('s2', .4), {y: 24});
+tl.to('#bSun', {y: 80, x: 40, duration: .8, ease: 'power2.inOut'}, at('s2', .5)); draw('#bUp', at('s2', .5), .5); draw('#bUpH', at('s2', .5) + .4, .2);
+enter('#bL2', at('s2', .52), {y: 20}); sfx('chime', at('s2', .52));
+out(['#bL1', '#bL2', '#bA1', '#bA2', '#bUp', '#bUpH', '#bH', '#bSun'], at('s2', .7));
+look(at('s2', .66), 1620, 960, 1, .6, 'power2.inOut');
+words('#bEq', at('s2', .72), .1); sfx('chime', at('s2', .8));
+
+// s3 · the temple: by one reckoning, 1,700 years ago, the two tiles were one day (proof: Wikipedia clipping)
+out(['#bEq', '#bC', '#bBg'], s('s3') - .3); travel(s('s3') - .34, 540, 2880, 1.08, .95); leak(s('s3') - .3, .5, 1.0);
+show('#cBg', s('s3') - .25, .5); tl.fromTo('#cBgi', {x: 0, scale: 1.0}, {x: -120, scale: 1.06, duration: D('s3') + .6, ease: 'none'}, s('s3') - .25);
+show('#crC', s('s3') + .2, .3);
+stamp('#cS', s('s3') + .05, -3);
+tl.set('#cN', {opacity: 1}, at('s3', .16)); count('#cN', at('s3', .16), 1700, 1.2);
+for (let k = 0; k < 7; k++) sfx('tick', at('s3', .16) + k * .17);
+enter('#cNl', at('s3', .2), {y: 24});
+look(at('s3', .4), 540, 2920, 1, .8, 'power2.inOut');
+drop('#cT1', at('s3', .42), -4);
+tl.fromTo('#cT2', {opacity: 0, x: 120, y: -60, rotation: 10}, {opacity: 1, x: -280, y: 24, rotation: 4, duration: .6, ease: 'power3.out'}, at('s3', .62)); sfx('paper', at('s3', .62));
+stamp('#cEq', at('s3', .78), -4);
+out(['#cN', '#cNl'], at('s3', .9));
+
+// s4 · "then?": a real top, then the 3D top spins, leans, circles, and becomes the tilted Earth whose axis draws the same circle
+out(['#cS', '#cT1', '#cT2', '#cEq', '#cBg', '#crC'], s('s4') - .3); travel(s('s4') - .32, 1620, 2880, 1.05, .9);
+tl.fromTo('#dQ', {opacity: 0, scale: 1.4}, {opacity: 1, scale: 1, duration: .35, ease: 'power4.out'}, s('s4') - .05); sfx('pop', s('s4'));
+tl.fromTo('#dP', {opacity: 0, y: 60, rotation: 8}, {opacity: 1, y: 0, rotation: 3, duration: .5, ease: E}, at('s4', .06)); sfx('shutter', at('s4', .06));
+enter('#dPl', at('s4', .1), {y: 20});
+out(['#dQ', '#dP', '#dPl'], at('s4', .18));
+tl.fromTo('#topEarth', {opacity: 0, scale: .94}, {opacity: 1, scale: 1, duration: .5, ease: E}, at('s4', .16)); sfx('whoosh', at('s4', .16));
+look(at('s4', .18), 1620, 2800, 1, .6, 'power2.inOut');
+enter('#dL1', at('s4', .26), {y: 24});
+sfx('chime', at('s4', .46)); leak(at('s4', .44), .4, .8);
+show('#crD', at('s4', .5), .3);
+stamp('#dC', at('s4', .64), -3);
+tl.to('#topEarth', {opacity: 0, duration: .3}, s('s5') - .2);
+
+// s5 · 22 Dec and 14 Jan slide apart, 0 → 23; then the terrace: the sky layer slides, the roofs hold still
+out(['#dL1', '#dC', '#crD'], s('s5') - .3); travel(s('s5') - .34, 540, 4800, 1, .9); leak(s('s5') - .3, .45, 1.0);
+tl.fromTo('#eT1', {opacity: 0, x: 300}, {opacity: 1, x: 0, duration: .7, ease: 'power3.out'}, s('s5') - .1);
+tl.fromTo('#eT2', {opacity: 0, x: -300}, {opacity: 1, x: 0, duration: .7, ease: 'power3.out'}, s('s5') - .1); sfx('paper', s('s5'));
+tl.set('#eN', {opacity: 1}, s('s5') + .25); count('#eN', s('s5') + .25, 23, 1.4);
+for (let k = 0; k < 8; k++) sfx('tick', s('s5') + .25 + k * .17);
+enter('#eNl', s('s5') + .4, {y: 20});
+tl.fromTo('#eSky', {opacity: 0}, {opacity: 1, duration: .5}, at('s5', .4)); tl.fromTo('#eRoof', {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: .55, ease: E}, at('s5', .44));
+sfx('whoosh', at('s5', .44));
+out(['#eT1', '#eT2', '#eN', '#eNl'], at('s5', .38)); look(at('s5', .42), 540, 4900, 1, .8, 'power2.inOut');
+tl.fromTo('#eSkyi', {x: 0}, {x: -380, duration: D('s5') * .6 + .5, ease: 'power1.inOut'}, at('s5', .46));
+enter('#eL1', at('s5', .58), {x: -30, y: 0}); enter('#eL2', at('s5', .8), {y: 24}); sfx('pop', at('s5', .8));
+show('#crE', at('s5', .62), .3);
+
+// s6 · the share ask over real kite flyers; 23 days to go
+out(['#eSky', '#eRoof', '#eL1', '#eL2', '#crE'], s('s6') - .3); travel(s('s6') - .32, 1620, 4800, 1, .9);
+tl.fromTo('#fP', {opacity: 0, y: 50}, {opacity: 1, y: 0, duration: .5, ease: E}, s('s6') - .2); tl.fromTo('#fPi', {x: 0}, {x: -60, duration: 4.5, ease: 'none'}, s('s6') - .2);
+words('#hF', s('s6') + .05, .1); sfx('chime', s('s6') + .5);
+pop('#fC', at('s6', .55));
+<!--/BUILD-->

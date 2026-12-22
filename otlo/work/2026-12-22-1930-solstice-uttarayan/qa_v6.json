@@ -1,0 +1,146 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 37.54,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.863,
+   "gu": "સૂરજ તો આજે જ પાછો વળ્યો. તો પતંગ, ચૌદમી જાન્યુઆરીએ કેમ?",
+   "en": [
+    "The Sun turned back today.",
+    "So why do kites wait until 14 January?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.863,
+   "e": 11.29,
+   "gu": "આજે વહેલી સવારે, સૂરજની ઉત્તર તરફની સફર શરૂ થઈ. ઉત્તરાયણ શબ્દનો અર્થ જ એ.",
+   "en": [
+    "Early this morning, its journey north began.",
+    "That is what the word Uttarayan means."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 11.29,
+   "e": 17.626,
+   "gu": "એક ગણતરી મુજબ, સત્તરસો વર્ષ પહેલાં, આ દિવસ ને મકર સંક્રાંતિ સાથે જ આવતાં.",
+   "en": [
+    "By one reckoning, 1,700 years ago,",
+    "this day and Makar Sankranti fell together."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 17.626,
+   "e": 25.561,
+   "gu": "પછી? પૃથ્વીની ધરી, ભમરડાની જેમ ધીમે ધીમે ડોલે છે. દર સિત્તેર વર્ષે, આશરે એક દિવસનો ફરક.",
+   "en": [
+    "Then? Earth's axis wobbles slowly, like a top:",
+    "about one day every 70 years."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 25.561,
+   "e": 31.055,
+   "gu": "એમ કરતાં, ત્રેવીસ દિવસ થઈ ગયા. આકાશ ખસ્યું, પણ આપણી અગાસી નહીં!",
+   "en": [
+    "It has added up to 23 days.",
+    "The sky moved. Our terrace didn't!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 31.055,
+   "e": 34.937,
+   "gu": "ઉત્તરાયણના દિવસ ગણતા મિત્રને, આ વાર્તા મોકલો.",
+   "en": [
+    "Send this to the friend",
+    "counting the days to Uttarayan."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "container_overflow",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.5,
+  11.4,
+  11.5,
+  11.0,
+  11.5,
+  11.6
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "Music: Solyuga by KraftiM (CC BY, jamendo)",
+ "flash_frames_repaired": []
+}
