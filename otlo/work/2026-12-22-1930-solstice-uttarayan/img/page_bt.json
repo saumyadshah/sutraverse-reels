@@ -1,0 +1,26 @@
+{
+ "name": "bt",
+ "url": "https://www.businesstoday.in/latest/trends/photo/shortest-day-of-2026-sun-sets-at-420-pm-in-dibrugarh-and-605-pm-in-mumbai-on-dec-21-570315-2026-11-30",
+ "captured_at": "2026-12-22T09:04:50+00:00",
+ "size": [
+  1800,
+  2000
+ ],
+ "rects": {
+  "2:20 am on December 22": [
+   1592,
+   400,
+   122,
+   46
+  ],
+  "20:50 UTC on December 21": [
+   570,
+   400,
+   422,
+   46
+  ]
+ },
+ "blocked": false,
+ "notes": [],
+ "title": "Shortest day of 2026: Sun sets at 4:20 pm in Dibrugarh and 6:05 pm in Mumbai on Dec 21"
+}
