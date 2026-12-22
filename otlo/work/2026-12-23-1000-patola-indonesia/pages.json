@@ -1,0 +1,31 @@
+{
+ "pages": [
+  {
+   "name": "vam",
+   "url": "https://collections.vam.ac.uk/item/O25647/elephant-patolu-unknown",
+   "phrases": [
+    "revere them as sacred objects",
+    "exclusively for export to Indonesia"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "imp",
+   "url": "https://imp-art.org/articles/patan-patola/",
+   "phrases": [
+    "bride and groom on their wedding day",
+    "only the rulers, nobility"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "sk",
+   "url": "https://silverkris.singaporeair.com/inspiration/arts-culture/heritage/india-ahmedabad-sacred-weave-new-fashion-fame/",
+   "phrases": [
+    "draped on temple walls",
+    "revered as heirlooms"
+   ],
+   "offset": 300
+  }
+ ]
+}
