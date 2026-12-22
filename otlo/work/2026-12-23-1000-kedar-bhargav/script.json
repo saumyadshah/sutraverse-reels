@@ -1,0 +1,38 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-cinema-2"},
+ "max_duration": 36,
+ "lines": [
+  {"id": "s1", "gu": "એક ફિલ્મમાં સિંહ, બીજીમાં પ્રેમ. ને બંનેમાં, એક જ જોડી!",
+   "en": ["One film has a lion, the other has love.", "And one duo is in both!"]},
+  {"id": "s2", "gu": "અગિયારમી ડિસેમ્બરે આવી 'અંબા', ગીરના જંગલની વાર્તા.",
+   "en": ["On 11 December came Amba,", "a story from the Gir forest."]},
+  {"id": "s3", "gu": "ને ચૌદ જ દિવસ પછી, ક્રિસમસે આવે છે, 'હું અને આનંદ'.",
+   "en": ["Just 14 days later, at Christmas,", "comes Hun Ane Anand."]},
+  {"id": "s4", "gu": "ડિરેક્ટર અલગ. દુનિયા અલગ. તો સરખું શું?",
+   "en": ["A different director. A different world.", "So what's the same?"]},
+  {"id": "s5", "gu": "બંનેનું સંગીત! બંને ફિલ્મનું સંગીત, કેદાર અને ભાર્ગવની જોડીનું.",
+   "en": ["The music!", "Both films are scored by the duo Kedar and Bhargav."]},
+  {"id": "s6", "gu": "એક જ મહિનો, એક જ જોડી, ને બે સાવ જુદા સૂર.",
+   "en": ["One month, one duo,", "and two very different sounds."]},
+  {"id": "s7", "gu": "તમારો સૂર કયો? સિંહ માટે એક લખો, પ્રેમ માટે બે.",
+   "en": ["Which sound is yours?", "Write 1 for the lion, 2 for love."], "tail": 2.6}
+ ],
+ "thumb": {"gu": "૨ ફિલ્મ, ૧ રહસ્ય", "en": "Two films. One hidden link."},
+ "images": [
+  {"id": "amba", "source": "url", "url": "https://deshgujarat.com/2026/12/11/gujarati-film-amba-hits-theatres-showcases-bond-between-gir-lions-and-maldharis/", "credit": "Official poster, Amba (Neemtree Entertainment)"},
+  {"id": "haa_big", "source": "url", "url": "https://metronewsgujarat.com/wp-content/uploads/2026/08/Hu-NA-anand-poster-image.jpeg", "credit": "Official poster, Hun Ane Anand"},
+  {"id": "haa_ban", "source": "url", "url": "https://cdn.district.in/movies-assets/images/cinema/hun--339a7320-ab41-11f1-b54a-d997061313da.jpg", "credit": "Official banner, Hun Ane Anand (via District)"},
+  {"id": "lion", "source": "commons", "query": "Asiatic lion Gir forest male", "min_width": 1400},
+  {"id": "forest", "source": "commons", "query": "Gir forest Sasan", "min_width": 1400},
+  {"id": "desk", "source": "commons", "query": "recording studio mixing console", "min_width": 1400},
+  {"id": "clip1", "source": "commons_video", "query": "Asiatic lion Gir", "seconds": 6}
+ ]
+}
