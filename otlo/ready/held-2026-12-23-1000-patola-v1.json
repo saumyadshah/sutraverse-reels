@@ -5,7 +5,6 @@
  "title": "Six months for one saree: why Patan's patola costs lakhs",
  "series": "Ae Kem?",
  "plan": "Replacement for otlo/plans/2026-12-21.md #5 (Kedar–Bhargav skipped by Saumya in chat, 22 Dec 2026)",
- "approved": "Saumya in chat, 22 Dec 2026: asked for a replacement Reel for women (middle to upper-middle class) and picked 'Patola: why so costly'",
  "tags": [],
  "why_send": "A wedding-season story women forward to the friend or sister who loves sarees; it answers a question they have wondered about (why so costly) and leaves them with a saying their Ba used.",
  "facts_verified_22_dec": [
@@ -43,5 +42,6 @@
   "voice_check": "single take (Gemini 3.1 Flash TTS, Sadaltager), cut at real pauses, tightened + 1.04 tempo; no transcript pass (no listening tool here)"
  },
  "review": "Weakest moments: (1) the s5 line runs fast (14.5 chars/s) because the saying is short and punchy; (2) the proof-page text is small on a phone, carried by the marks; (3) no on-screen photo of the weavers themselves (no free licensed photo found), the Patan loom stands in. Fixed in review: the slipped thread was invisible, now 5 cells and red; the proverb starts on its words; the CTA headline no longer enters mid-camera move (was cut at the frame edge); follow button moved out of the subtitle band.",
- "row": 95
+ "row": 95,
+ "hold": "REJECTED by Saumya in chat 22 Dec: too fast; replace with a slower, more interesting Patola story. Never publish."
 }
