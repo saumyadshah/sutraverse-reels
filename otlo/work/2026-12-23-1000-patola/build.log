@@ -1,21 +1,12 @@
-PAGE tbi ok {'looks the same from both sides': [1215, 600, 170, 54]} phrase not in view: minimum of six months
-PAGE dh ok {} scroll_to phrase not found: Padi patole bhat; phrase not in view: Padi patole bhat; phrase not in view: 6-8 months
-PAGE fed ok {'six months to a year': [594, 100, 266, 36]} phrase not in view: no front or back
-pat1 ok File:Antique Patan Patola Double Ikat Trade Textile courtesy Wovensouls Collection, Singapore.jpg CC BY-SA 4.0
-pat2 COMMONS: no freely licensed match
-pat3 ok File:'Patola' (ritual heirloom cloth) from Gujarat, India, late 18th or early 19th century.jpg Public domain
-loom ok File:Loom to weave patola.jpg CC BY-SA 3.0
+PAGE tbi2 ok {'Padi Patole': [367, 601, 216, 54]} 
+pat1 exists
+pat3 exists
 loom exists
-tie COMMONS: no freely licensed match
+loom exists
 vav COMMONS: no freely licensed match
-clip1 COMMONS VIDEO: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 32.1 s, cuts [4.6, 11.38, 17.56, 21.85, 25.95]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+vav COMMONS: no freely licensed match
+tie COMMONS: no freely licensed match
+tie COMMONS: no freely licensed match
+pat2 COMMONS: no freely licensed match
+pat2 COMMONS: no freely licensed match
 ASSETS OK
