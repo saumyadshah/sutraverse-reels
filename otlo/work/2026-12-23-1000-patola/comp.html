@@ -54,29 +54,29 @@ svg.th path{fill:none;stroke-width:6;stroke-linecap:round}
  <!-- B · Patan: the pattern is dyed on the thread before weaving -->
  <div class="ph" id="bV" style="left:1140px;top:330px;width:960px;height:420px"><img id="bVi" src="img/vav.jpg"></div>
  <div class="lb" id="lB" style="left:1150px;top:770px">પાટણ<small>PATAN · NORTH GUJARAT</small></div>
- <div class="ph" id="bT" style="left:1200px;top:640px;width:840px;height:560px"><img id="bTi" src="img/tie.jpg"></div>
+ <div class="ph" id="bT" style="left:1200px;top:640px;width:840px;height:560px"><img id="bTi" src="img/loom.jpg"></div>
  <svg class="th" width="2160" height="5760"><path id="tB1" d="M1160 1250 C1400 1210 1600 1290 2080 1240" stroke="#B3122E"/><path id="tB2" d="M1160 1280 C1420 1320 1640 1240 2080 1290" stroke="#E8A317"/></svg>
  <div class="seal g" id="sB" style="left:1190px;top:1180px">વણતાં પહેલાં, રંગ!<small> · DYED FIRST</small></div>
  <div class="cr" id="crB" style="left:1146px;top:1340px">Photos: Wikimedia Commons · credits in caption</div>
  <!-- C · the 3D weave: warp, weft, one slipped thread; then the cloth turns over -->
  <canvas class="ik" id="ikat" width="1080" height="1180" style="left:0;top:2130px"></canvas>
- <div class="chip y" id="cW1" style="left:70px;top:2150px">ઊભા તાર<small>WARP</small></div>
- <div class="chip r" id="cW2" style="left:600px;top:2150px">આડા તાર<small>WEFT</small></div>
+ <div class="chip y" id="cW1" style="left:70px;top:2210px">ઊભા તાર<small>WARP</small></div>
+ <div class="chip r" id="cW2" style="left:600px;top:2210px">આડા તાર<small>WEFT</small></div>
  <div class="seal g" id="sC" style="left:300px;top:3170px">ડબલ ઇકત<small> · DOUBLE IKAT</small></div>
  <div class="seal" id="sX" style="left:330px;top:3170px">ભાત બગડી!</div>
- <div class="seal g" id="sF" style="left:250px;top:2150px">આગળ = પાછળ<small> · SAME BOTH SIDES</small></div>
- <div class="proof" id="pC" style="left:60px;top:2830px"></div>
+ <div class="seal g" id="sF" style="left:230px;top:2750px">આગળ = પાછળ<small> · SAME BOTH SIDES</small></div>
+ <div class="proof" id="pC" style="left:60px;top:2880px"></div>
  <!-- D · the elders' saying -->
- <div class="bd sh" id="dP" style="left:1080px;top:1920px;width:1080px;height:1920px"><img id="dPi" src="img/pat2.jpg"></div>
+ <div class="bd sh" id="dP" style="left:1080px;top:1920px;width:1080px;height:1920px"><img id="dPi" src="img/pat3.jpg"></div>
  <div class="qm" id="qD" style="left:1130px;top:2170px">“</div>
  <div class="prov" id="pv" style="left:1170px;top:2300px"><span class="ln">પડી પટોળે ભાત,</span><span class="ln">ફાટે પણ <em>ફીટે નહીં!</em></span></div>
  <div class="lb" id="lD" style="left:1176px;top:2600px"><small>OLD GUJARATI SAYING</small></div>
  <div class="proof torn" id="pD" style="left:1140px;top:2780px"></div>
  <div class="cr" id="crD" style="left:1146px;top:3250px">Photo: Wikimedia Commons · credit in caption</div>
  <!-- E · the ask: send it to her, follow Otlo -->
- <div class="ph" id="eP" style="left:90px;top:4160px;width:900px;height:640px"><img id="ePi" src="img/pat3.jpg"></div>
+ <div class="ph" id="eP" style="left:90px;top:4130px;width:900px;height:540px"><img id="ePi" src="img/pat1.jpg" style="object-position:50% 70%"></div>
  <div class="hl" id="hE" style="left:90px;top:3850px;font-size:100px"><span class="ln">પટોળાની શોખીન</span><span class="ln"><em>સખીને</em> મોકલો</span></div>
- <div class="fol" id="fE" style="left:90px;top:4850px">ઓટલો ફોલો કરો<small>@OTLO.GUJARAT</small></div>
+ <div class="fol" id="fE" style="left:90px;top:4710px">ઓટલો ફોલો કરો<small>@OTLO.GUJARAT</small></div>
 </div>
 <script src="img/ikat3d.js"></script>
 <!--/WORLD-->
@@ -89,6 +89,8 @@ const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id);
 const out = (sel, t, d = .24) => tl.to(sel, {opacity: 0, duration: d}, t);
 const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
 const chip = (sel, t, r = 0) => { tl.fromTo(sel, {opacity: 0, y: 30, scale: .7, rotation: r - 6}, {opacity: 1, y: 0, scale: 1, rotation: r, duration: .45, ease: 'back.out(2)'}, t); sfx('pop', t + .05); };
+const TBI2R = [365, 600, 800, 56];
+const PCROP = {tbi: [340, 595, 1110, 250], tbi2: [340, 595, 1110, 210]};
 window.IKAT3D = {a: s3 - .45, b: s5 + .1, weft: [at('s3', .02), at('s3', .42)], shift: [at('s3', .62), s4 - .15], flip: at('s4', .08)};
 
 // s1 · frame 0: a real patola already moving, the claim up; 0 -> 6 months, lakhs, why?
@@ -128,21 +130,21 @@ out('#sX', s4 - .15); sfx('whoosh', at('s4', .1));
 stamp('#sF', at('s4', .36), -2);
 tl.to('#ikat', {scale: .5, y: -300, duration: .7, ease: 'power2.inOut'}, at('s4', .42));
 proof('#pC', at('s4', .48), {page: 'tbi', crop: PCROP.tbi, w: 960, site: 'thebetterindia.com', date: 'PATAN PATOLA',
-  marks: [{p: 'looks the same from both sides', at: at('s4', .72)}], out: s5 - .3});
+  marks: [{p: 'reversible', rect: [728, 608, 205, 46], at: at('s4', .62)}, {p: 'same from both sides', rect: [352, 672, 478, 44], style: 'underline', at: at('s4', .80)}], out: s5 - .3});
 
 // s5 · the elders' saying (felt payoff), with the clipping that records it
 out(['#ikat', '#sF'], s5 - .3); travel(s5 - .34, 1620, 2880, 1.04, .9); leak(s5 - .3, .55, 1.1);
 show('#dP', s5 - .2, .5); tl.fromTo('#dPi', {scale: 1.12, y: 20}, {scale: 1.0, y: -20, duration: D('s5') + .6, ease: 'none'}, s5 - .2);
 tl.fromTo('#qD', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .5, ease: E}, s5); show('#crD', s5 + .1, .3);
-words('#pv', at('s5', .3), .12); sfx('chime', at('s5', .62));
-enter('#lD', at('s5', .4), {y: 16});
+words('#pv', at('s5', .1), .12); sfx('chime', at('s5', .62));
+enter('#lD', at('s5', .3), {y: 16});
 look(at('s5', .2), 1620, 2880, 1, .8, 'power2.inOut');
-proof('#pD', at('s5', .62), {page: 'dh', crop: PCROP.dh, w: 900, site: 'deccanherald.com', date: '2013', tilt: -1.4,
-  marks: [{p: 'Padi patole bhat', style: 'underline', at: at('s5', .76)}]});
+proof('#pD', at('s5', .62), {page: 'tbi2', crop: PCROP.tbi2, w: 900, site: 'thebetterindia.com', date: 'THE SAYING', tilt: -1.4,
+  marks: [{p: 'Padi Patole', rect: TBI2R, style: 'underline', at: at('s5', .76)}]});
 
 // s6 · the ask: send it to the friend who loves patola, follow Otlo
-out(['#dP', '#qD', '#pv', '#lD', '#pD', '#crD'], s6 - .3); travel(s6 - .34, 540, 4500, 1.04, .9);
-words('#hE', s6 + .02, .1);
+out(['#dP', '#qD', '#pv', '#lD', '#pD', '#crD'], s6 - .38); travel(s6 - .42, 540, 4500, 1.04, .72);
+words('#hE', s6 + .3, .1);
 reveal('#eP', at('s6', .18), 'l', .6); tl.fromTo('#ePi', {scale: 1.1}, {scale: 1.0, duration: 3.5, ease: 'none'}, at('s6', .18));
 look(at('s6', .3), 540, 4480, 1, .8, 'power2.inOut');
 tl.fromTo('#fE', {opacity: 0, y: 40, scale: .8}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.8)'}, at('s6', .62)); sfx('pop', at('s6', .65));

@@ -37,8 +37,8 @@
   function paint(broken) {
     for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
       const k = i * N + j;
-      let ci = i; if (j === SHIFT_J && broken > 0) ci = Math.min(N - 1, i + 3);   // the slipped thread shows the colours of two cells up
-      col.setHex(motif(ci, j)); if (j === SHIFT_J && broken > 0) col.lerp(new THREE.Color(0xFF3030), .45 * broken);
+      let ci = i; if (j === SHIFT_J && broken > 0) ci = Math.min(N - 1, i + 5);   // the slipped thread shows the colours of two cells up
+      col.setHex(motif(ci, j)); if (j === SHIFT_J && broken > 0) col.lerp(new THREE.Color(0xFF2020), .7 * broken);
       col.convertSRGBToLinear(); warp.setColorAt(k, col); col.setHex(motif(i, j)).convertSRGBToLinear(); weft.setColorAt(k, col); }
     warp.instanceColor.needsUpdate = true; weft.instanceColor.needsUpdate = true; }
   const ease = (x) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2, cl = (x) => Math.max(0, Math.min(1, x));
@@ -52,7 +52,7 @@
     for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
       const k = i * N + j, x = (j - c) * S, y = (i - c) * S;
       // warp: each column rises from the bottom edge in a quick stagger
-      const kr = cl(kw * 1.6 - j / N * .6), yy = y * kr + (-c * S) * (1 - kr) - (j === SHIFT_J ? sh * 3 * S : 0);
+      const kr = cl(kw * 1.6 - j / N * .6), yy = y * kr + (-c * S) * (1 - kr) - (j === SHIFT_J ? sh * 5 * S : 0);
       P.set(x, yy, zW(i, j)); SC.set(1, Math.max(.001, kr), 1); M.compose(P, Q, SC); warp.setMatrixAt(k, M);
       // weft: row i slides in from the left during [w0, w1]
       const ti = w0 + (w1 - w0) * (i / N), kf = ease(cl((t - ti) / .45));
