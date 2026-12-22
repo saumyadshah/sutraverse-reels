@@ -1,0 +1,20 @@
+PAGE vam ok {'revere them as sacred objects': [860, 601, 476, 42], 'exclusively for export to Indonesia': [1404, 489, 222, 42]} 
+PAGE imp ok {} scroll_to phrase not found: bride and groom on their wedding day; phrase not in view: bride and groom on their wedding day; phrase not in view: only the rulers, nobility
+PAGE sk ok {'draped on temple walls': [642, 601, 282, 44], 'revered as heirlooms': [766, 745, 162, 44]} 
+kraton ok File:Yogyakarta Indonesia Kraton-the-Sultans-Palace-02.jpg CC BY-SA 3.0
+kraton exists
+bali ok File:Besakih Bali Indonesia Pura-Besakih-02.jpg CC BY-SA 3.0
+bali exists
+ship ok File:Baghlah sailing ship.jpg CC0
+ship exists
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 41.6 s, cuts [5.86, 11.71, 17.8, 26.36, 29.96, 35.71]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK
