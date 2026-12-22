@@ -47,5 +47,26 @@
   "author": "Salil Kumar Mukherjee",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Lattu_(Spinning_top)_in_art.jpg"
+ },
+ {
+  "id": "m1",
+  "title": "Sun Temple, Modhera: Durgeshvn, CC BY-SA 4.0, Wikimedia Commons",
+  "author": "Sun Temple, Modhera: Durgeshvn, CC BY-SA 4.0, Wikimedia Commons",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/11th_c._temple_in_Modhera%2C_Gujarat_dedicated_to_the_Sun.jpg/1920px-11th_c._temple_in_Modhera%2C_Gujarat_dedicated_to_the_Sun.jpg"
+ },
+ {
+  "id": "m2",
+  "title": "Sabha Mandapa, Sun Temple, Modhera: Santanu Sen, CC BY-SA 4.0, Wikimedia Commons",
+  "author": "Sabha Mandapa, Sun Temple, Modhera: Santanu Sen, CC BY-SA 4.0, Wikimedia Commons",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Sun_Temple%2C_Modhera_-_the_Sabha_Mandapa_02.jpg/1920px-Sun_Temple%2C_Modhera_-_the_Sabha_Mandapa_02.jpg"
+ },
+ {
+  "id": "earth",
+  "title": "Blue Marble: NASA Goddard (Reto Stöckli, Robert Simmon), CC BY-SA 3.0, Wikimedia Commons",
+  "author": "Blue Marble: NASA Goddard (Reto Stöckli, Robert Simmon), CC BY-SA 3.0, Wikimedia Commons",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Land_ocean_ice_2048.jpg"
  }
 ]

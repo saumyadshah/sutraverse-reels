@@ -1,21 +1,7 @@
-PAGE bt ok {'2:20 am on December 22': [1592, 400, 122, 46], '20:50 UTC on December 21': [570, 400, 422, 46]} 
-PAGE wiki ok {} phrase not in view: 1,700 years ago; phrase not in view: one degree every 72 years
-m1 COMMONS: no freely licensed match
-m2 COMMONS: no freely licensed match
-m3 COMMONS: no freely licensed match
-m4 COMMONS: no freely licensed match
-m5 COMMONS: no freely licensed match
-top1 ok File:Spinning top.jpg Public domain
-top2 ok File:Lattu (Spinning top) in art.jpg CC BY-SA 4.0
-earth COMMONS: no freely licensed match
-dawn COMMONS: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 37.0 s, cuts [5.14, 11.94, 18.65, 27.05, 32.86]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+PAGE wiki ok {} phrase not in view: Makar Sankranti coincided; phrase not in view: 72 years
+top1 exists
+top2 exists
+m1 ok url https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/11th_c._temple_in_Modhera%2C_Guj
+m2 ok url https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Sun_Temple%2C_Modhera_-_the_Sabh
+earth ok url https://upload.wikimedia.org/wikipedia/commons/c/cd/Land_ocean_ice_2048.jpg
 ASSETS OK
