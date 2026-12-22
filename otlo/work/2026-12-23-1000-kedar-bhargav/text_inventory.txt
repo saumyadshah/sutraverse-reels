@@ -1,0 +1,71 @@
+== comp.html
+સિંહ ને પ્રેમ,
+એક જ
+જોડી!
+સિંહ
+THE LION
+પ્રેમ
+LOVE
+કોણ?
+Official posters: Amba · Hun Ane Anand
+Photo: Wikimedia Commons (credit in caption)
+૧૧ ડિસેમ્બર
+અંબા
+IN CINEMAS · 11 DEC
+ગીરનું જંગલ
+GIR FOREST
+ડિસેમ્બર
+૧૧
++૧૪ દિવસ
+ક્રિસમસ
+· 25 DEC
+Official banner, Hun Ane Anand (via District)
+≠
+વિજયગિરિ બાવા
+DIRECTOR
+જય ભટ્ટ
+DIRECTOR
+જંગલ
+WILD
+પ્રેમકથા
+સરખું
+શું?
+સંગીત!
+THE COMPOSER DUO
+કેદાર + ભાર્ગવ
+Photo: SSL console, Audio Mix House · Commons, CC BY 2.0
+SIDE A
+અંબા
+SIDE B
+હું અને આનંદ
+એક મહિનો
+એક જોડી
+બે સૂર
+તમારો
+સૂર
+કયો?
+૧
+સિંહ
+THE LION
+૨
+પ્રેમ
+LOVE
+ફ્રાઇડે ની ફિલ્મ
+Two films · one link
+== cover.html
+?
+ફ્રાઇડે ની ફિલ્મ
+૨ ફિલ્મ,
+૧ રહસ્ય
+અંબા · હું અને આનંદ
+let d='M 30 1130';for(let i=1;i
+== subtitles
+એક ફિલ્મમાં સિંહ, બીજીમાં પ્રેમ. ને બંનેમાં, એક જ જોડી! | One film has a lion, the other has love. And one duo is in both!
+અગિયારમી ડિસેમ્બરે આવી 'અંબા', ગીરના જંગલની વાર્તા. | On 11 December came Amba, a story from the Gir forest.
+ને ચૌદ જ દિવસ પછી, ક્રિસમસે આવે છે, 'હું અને આનંદ'. | Just 14 days later, at Christmas, comes Hun Ane Anand.
+ડિરેક્ટર અલગ. દુનિયા અલગ. તો સરખું શું? | A different director. A different world. So what's the same?
+બંનેનું સંગીત! બંને ફિલ્મનું સંગીત, કેદાર અને ભાર્ગવની જોડીનું. | The music! Both films are scored by the duo Kedar and Bhargav.
+એક જ મહિનો, એક જ જોડી, ને બે સાવ જુદા સૂર. | One month, one duo, and two very different sounds.
+તમારો સૂર કયો? સિંહ માટે એક લખો, પ્રેમ માટે બે. | Which sound is yours? Write 1 for the lion, 2 for love.
+== end card
+ઓટલો · GUJARAT'S STORIES · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption
