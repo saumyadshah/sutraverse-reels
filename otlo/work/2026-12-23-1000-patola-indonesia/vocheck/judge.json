@@ -1,0 +1,32 @@
+{
+ "sadaltager": {
+  "ai": {
+   "transcript": "દરિયા પાર આ ગુજરાતી કાપડ ફક્ત રાજવીઓ પહેરી શકતા. આ છે પાટણનું પટોળું. સદીઓ પહેલા એ વહાણમાં ઈન્ડોનેશિયા પહોંચતું. ત્યાં એ ખજાનો ગણાયું, પેઢી દર પેઢી સચવાયું, ને પવિત્ર મનાયું. બાલીના મંદિરોમાં એ લટકાવાતું, ને જાવાના દરબારમાં ફક્ત રાજવીઓ પહેરતા. પણ એક છૂટ હતી, લગ્નના દિવસે દુલ્હનને વરરાજાને. ડચ વેપારીઓએ છાપેલી નકલો પણ વેચી, પણ અસલ તો પાટણનું જ. તમારા ઘરમાં પટોળું છે? કોમેન્ટમાં કહો ને ઓટલો ફોલો કરો.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 9,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "An exceptional, warm, and engaging delivery with natural native pacing and storytelling flair that fits the brief perfectly.",
+   "model": "gemini-flash-latest"
+  },
+  "acoustics": {
+   "dur": 40.08,
+   "speech_rate_cps": 11.8,
+   "long_pauses_over_0.6s": 1,
+   "max_pause": 0.76,
+   "pitch_median_hz": 136.0,
+   "pitch_variety_semitones": 6.06
+  },
+  "cer": 0.009
+ }
+}
