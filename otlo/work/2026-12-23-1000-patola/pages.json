@@ -1,10 +1,12 @@
 {
  "pages": [
-  {"name": "tbi", "url": "https://www.thebetterindia.com/241046/gujarat-patan-patola-india-traditonal-sari-saree-how-to-buy-cost-make-handmade-history-lakhs-india-gop94/amp/",
-   "phrases": ["looks the same from both sides", "minimum of six months"], "offset": 300},
-  {"name": "dh", "url": "https://www.deccanherald.com/features/pride-patan-2272455",
-   "phrases": ["Padi patole bhat", "6-8 months"], "offset": 300},
-  {"name": "fed", "url": "https://thefederal.com/category/the-eighth-column/why-patan-patola-is-the-hermes-of-saris-133219",
-   "phrases": ["no front or back", "six months to a year"], "offset": 300}
+  {
+   "name": "tbi2",
+   "url": "https://www.thebetterindia.com/241046/gujarat-patan-patola-india-traditonal-sari-saree-how-to-buy-cost-make-handmade-history-lakhs-india-gop94/amp/",
+   "phrases": [
+    "Padi Patole"
+   ],
+   "offset": 300
+  }
  ]
 }
