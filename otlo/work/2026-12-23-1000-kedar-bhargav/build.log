@@ -1,0 +1,23 @@
+PAGE dg ok {} scroll_to phrase not found: composed by the celebrated duo; phrase not in view: composed by the celebrated duo; phrase not in view: Vijaygiri Bava
+PAGE mn BLOCKED {} load failed: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://metronewsgujarat.com/gujarati-film-hun-ane-anand-set-for-christmas-release-official-teaser-out-now/", waiting until "domcontentloaded"
+
+amba exists
+haa_big exists
+haa_ban exists
+lion ok File:Asiatic lion 03.jpg CC BY-SA 3.0
+forest ok File:Sasan Gir, Asiatic lioness (9721061956).jpg CC BY 2.0
+desk COMMONS: no freely licensed match
+clip1 COMMONS VIDEO: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 33.5 s, cuts [5.83, 10.22, 15.03, 18.66, 24.68, 28.88]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK
