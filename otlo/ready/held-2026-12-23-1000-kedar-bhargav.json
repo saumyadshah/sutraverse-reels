@@ -5,8 +5,13 @@
  "title": "A lion film and a love story, 14 days apart: one hidden link, Kedar–Bhargav",
  "series": "Friday ni Film (music)",
  "plan": "otlo/plans/2026-12-21.md #5 (APPROVED 19 Dec)",
- "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
- "tags": ["@dr.kedar", "@bhargav_purohit", "@vijaygiribava", "@monal_gajjar", "@neemtree_entertainment"],
+ "tags": [
+  "@dr.kedar",
+  "@bhargav_purohit",
+  "@vijaygiribava",
+  "@monal_gajjar",
+  "@neemtree_entertainment"
+ ],
  "why_send": "Two Gujarati films in theatres this month share a composer duo almost nobody noticed; a light 'did you know' that fans of either film forward, and the 1-or-2 comment is effortless.",
  "change_from_plan": "Plan's proof page (DeshGujarat) showed a bot check and Metro News timed out, so the proofs are Wikipedia's Amba infobox ('Music by Kedar Upadhyay, Bhargav Purohit') and the Filmi Bytes release ('music composed by the duo Kedar – Bhargav'). The two-mood score idea became a custom Three.js vinyl record (side A Amba, flips to side B Hun Ane Anand). Line 5 lost 'close your eyes and listen' (it fights a video). Maldhari herd photo dropped (a real herder in frame); Gir lion + lioness Commons photos instead. Voice tightened (pauses <= 0.35 s) and sped 5%: 30.7 s with the end card.",
  "facts_verified_22_dec": [
@@ -25,7 +30,15 @@
   "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track: subtitles are burned in)",
   "lufs": -14.2,
   "duration_s": 30.7,
-  "chars_per_sec": [11.0, 13.5, 12.9, 13.0, 12.5, 11.4, 12.9],
+  "chars_per_sec": [
+   11.0,
+   13.5,
+   12.9,
+   13.0,
+   12.5,
+   11.4,
+   12.9
+  ],
   "sfx_to_voice_peak": 0.49,
   "flash_frames_repaired": [],
   "cover_check": [],
@@ -37,5 +50,6 @@
   "voice_check": "single take (Gemini 3.1 Flash TTS, Sadaltager), cut at real pauses, tightened + 1.05 tempo; no transcript pass this run (no listening tool here)",
   "layout_notes": "non-blocking check warnings only (TikTok/Shorts safe-area notes, nested-structure notes), as in earlier Reels"
  },
- "review": "Weakest moments: (1) ~0.4 s travels at 12.5 s and 15.5 s show only the backdrop and subtitles; (2) the Wikipedia infobox text is small on a phone (marks carry it); (3) the 3D poster card exits a little late into the s2->s3 travel. Fixed in review: 'કોણ?' stamp moved earlier so it reads before the cut, console credit moved off the kicker, the big 'સંગીત!' moved below the kicker (check overlap), voice pauses tightened from 36 s to 30.7 s, herder photo replaced."
+ "review": "Weakest moments: (1) ~0.4 s travels at 12.5 s and 15.5 s show only the backdrop and subtitles; (2) the Wikipedia infobox text is small on a phone (marks carry it); (3) the 3D poster card exits a little late into the s2->s3 travel. Fixed in review: 'કોણ?' stamp moved earlier so it reads before the cut, console credit moved off the kicker, the big 'સંગીત!' moved below the kicker (check overlap), voice pauses tightened from 36 s to 30.7 s, herder photo replaced.",
+ "hold": "SKIPPED by Saumya in chat 22 Dec 2026: Hun Ane Anand date not confirmed. Never publish."
 }
