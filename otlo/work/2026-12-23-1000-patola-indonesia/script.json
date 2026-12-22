@@ -13,7 +13,7 @@
  "music": {
   "track": "otlo-culture-2"
  },
- "max_duration": 43,
+ "max_duration": 44,
  "lines": [
   {
    "id": "s1",
@@ -49,9 +49,9 @@
   },
   {
    "id": "s5",
-   "gu": "એક જ અપવાદ. લગ્નના દિવસે, દુલ્હન ને વરરાજા!",
+   "gu": "પણ એક છૂટ હતી. લગ્નના દિવસે, દુલ્હન ને વરરાજાને!",
    "en": [
-    "With one exception:",
+    "There was one exception:",
     "the bride and groom, on their wedding day!"
    ]
   },
