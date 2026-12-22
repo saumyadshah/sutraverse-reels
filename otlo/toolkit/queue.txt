@@ -1,4 +1,1 @@
-otlo/work/_tutorial-se/part1 assets
-otlo/work/_tutorial-se/part2 assets
 otlo/work/_tutorial-se/part3 assets
-otlo/work/_tutorial-se/demo assets
