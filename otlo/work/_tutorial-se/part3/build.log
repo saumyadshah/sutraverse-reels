@@ -1,0 +1,20 @@
+LEXICON WARN s1 Latin words still in the voice text: ['Part', 'four', 'From', 'your', 'voice', 'to', 'the', 'finished', 'video'] -> add to vo/lexicon.json
+LEXICON WARN s2 Latin words still in the voice text: ['Open', 'your', "phone's", 'voice', 'recorder', 'and', 'read', 'the', 'numbered', 'lines', 'in', 'order', 'with', 'one', 'second', 'pause', 'between', 'lines', 'not', 'inside', 'them', 'Then', 'upload', 'the', 'file', 'to', 'the', 'same', 'chat'] -> add to vo/lexicon.json
+LEXICON WARN s3 Latin words still in the voice text: ["Don't", 'want', 'to', 'record', 'Tell', 'Claude', 'captions', 'and', 'music', 'only', 'Each', 'scene', 'then', 'lasts', 'as', 'long', 'as', 'it', 'takes', 'to', 'read', 'and', 'the', 'captions', 'carry', 'the', 'story'] -> add to vo/lexicon.json
+LEXICON WARN s4 Latin words still in the voice text: ['Claude', 'finds', 'those', 'pauses', 'and', 'fits', 'every', 'scene', 'to', 'your', 'voice', 'so', 'each', 'picture', 'changes', 'exactly', 'when', 'your', 'line', 'does'] -> add to vo/lexicon.json
+LEXICON WARN s5 Latin words still in the voice text: ['Before', 'the', 'real', 'video', 'Claude', 'shows', 'you', 'preview', 'sheet', 'of', 'stills', 'This', 'is', 'the', 'easy', 'moment', 'to', 'fix', 'headline', 'swap', 'photo', 'or', 'reorder', 'scenes'] -> add to vo/lexicon.json
+LEXICON WARN s6 Latin words still in the voice text: ['Say', 'go', 'and', 'Claude', 'renders', 'the', 'video', 'about', 'minute', 'for', 'each', 'minute', 'of', 'video', 'checks', 'the', 'sound', 'and', 'every', 'scene', 'and', 'gives', 'you', 'the', 'file', 'to', 'download'] -> add to vo/lexicon.json
+LEXICON WARN s7 Latin words still in the voice text: ['Want', 'changes', 'Ask', 'in', 'plain', 'words', 'like', 'these', 'Claude', 'edits', 'the', 'plan', 'and', 'renders', 'again', 'in', 'about', 'minute'] -> add to vo/lexicon.json
+LEXICON WARN s8 Latin words still in the voice text: ['Download', 'the', 'video', 'paste', 'the', 'caption', 'Claude', 'writes', 'for', 'you', 'keep', 'the', 'photo', 'credits', 'and', 'post', 'it', 'as', 'Reel', 'Short', 'or', 'TikTok'] -> add to vo/lexicon.json
+LEXICON WARN s9 Latin words still in the voice text: ['If', 'setup', 'fails', 'turn', 'on', 'the', 'internet', 'switch', 'and', 'start', 'new', 'chat', 'If', 'line', 'lands', 'on', 'the', 'wrong', 'photo', 'record', 'again', 'with', 'clearer', 'pauses', 'If', 'text', 'covers', 'face', 'ask', 'for', 'card'] -> add to vo/lexicon.json
+LEXICON WARN s10 Latin words still in the voice text: ["That's", 'it', 'Your', 'story', 'your', 'voice', 'and', 'Claude', 'does', 'the', 'editing', 'The', 'full', 'written', 'guide', 'is', 'in', 'the', 'documentation', 'Now', 'go', 'and', 'make', 'your', 'first', 'one'] -> add to vo/lexicon.json
+take 0 gemini-3.1-flash-tts-preview 200
+Traceback (most recent call last):
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/vo/make_vo.py", line 116, in <module>
+    single_take(cfg, out, key)
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/vo/make_vo.py", line 63, in single_take
+    part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]; raw = base64.b64decode(part["data"])
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+VOICE FAILED OR TIMED OUT
+ASSETS OK

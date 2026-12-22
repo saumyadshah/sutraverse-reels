@@ -1,0 +1,24 @@
+LEXICON WARN s1 Latin words still in the voice text: ['Next', 'three', 'to', 'ten', 'photos', 'Phone', 'photos', 'are', 'fine', 'landscape', 'or', 'portrait', 'Use', 'your', 'own', 'pictures', 'or', 'ones', "you're", 'allowed', 'to', 'use', 'and', 'note', 'who', 'took', 'them', 'for', 'the', 'credits'] -> add to vo/lexicon.json
+LEXICON WARN s2 Latin words still in the voice text: ['When', 'photo', 'shows', 'person', 'or', 'detail', 'worth', 'studying', 'Claude', 'shows', 'the', 'whole', 'picture', 'as', 'floating', 'card', 'so', 'no', 'text', 'ever', 'covers', 'face'] -> add to vo/lexicon.json
+LEXICON WARN s3 Latin words still in the voice text: ['Part', 'three', 'One', 'prompt'] -> add to vo/lexicon.json
+LEXICON WARN s4 Latin words still in the voice text: ['Start', 'new', 'chat', 'Attach', 'your', 'story', 'and', 'your', 'photos', 'then', 'type', 'prompt', 'like', 'this', 'one', 'the', 'skill', 'the', 'length', 'the', 'language', 'your', 'label', 'and', 'handle', 'and', 'that', "you'll", 'record', 'the', 'voice'] -> add to vo/lexicon.json
+LEXICON WARN s5 Latin words still in the voice text: ['If', 'anything', 'is', 'missing', 'Claude', 'asks', 'first', 'will', 'you', 'record', 'voice', 'or', 'use', 'captions', 'and', 'music', 'only', 'Which', 'language', 'goes', 'on', 'screen', 'What', 'are', 'your', 'label', 'and', 'handle', 'And', 'who', 'took', 'each', 'photo'] -> add to vo/lexicon.json
+LEXICON WARN s6 Latin words still in the voice text: ['Claude', "doesn't", 'just', 'list', 'your', 'facts', 'It', 'builds', 'story', 'hook', 'in', 'the', 'very', 'first', 'second', 'beats', 'that', 'raise', 'the', 'stakes', 'payoff', 'that', 'answers', 'the', 'hook', 'and', 'one', 'call', 'to', 'action'] -> add to vo/lexicon.json
+LEXICON WARN s7 Latin words still in the voice text: ['The', 'hook', 'decides', 'if', 'people', 'keep', 'watching', 'Ask', 'for', 'question', 'people', 'want', 'answered', 'or', 'surprising', 'number', 'kept', 'short', 'on', 'screen', 'and', 'always', 'paid', 'off', 'before', 'the', 'end'] -> add to vo/lexicon.json
+LEXICON WARN s8 Latin words still in the voice text: ['Claude', 'mixes', 'scene', 'types', 'so', 'it', 'never', 'feels', 'like', 'slideshow', 'Picture', 'scenes', 'full', 'screen', 'photo', 'with', 'slow', 'camera', 'move', 'three-D', 'photo', 'card', 'or', 'two', 'photos', 'stacked', 'for', 'then', 'and', 'now'] -> add to vo/lexicon.json
+LEXICON WARN s9 Latin words still in the voice text: ['And', 'text', 'scenes', 'one', 'big', 'number', 'that', 'counts', 'up', 'quote', 'short', 'list', 'of', 'steps', 'and', 'the', 'end', 'card', 'with', 'your', 'call', 'to', 'action'] -> add to vo/lexicon.json
+LEXICON WARN s10 Latin words still in the voice text: ['It', 'shows', 'you', 'the', 'script', 'as', 'table', 'each', 'scene', 'its', 'photo', 'its', 'headline', 'and', 'the', 'line', "you'll", 'say', 'Change', 'anything', 'you', 'like', 'Nothing', 'is', 'made', 'until', 'you', 'say', 'yes'] -> add to vo/lexicon.json
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 100.6 s, cuts [12.0, 19.04, 21.67, 34.06, 47.88, 59.5, 70.01, 82.09, 89.93]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+s8 kept (existing clip)
+s9 kept (existing clip)
+s10 kept (existing clip)
+
+ASSETS OK

@@ -1,0 +1,26 @@
+LEXICON WARN s1 Latin words still in the voice text: ['You', 'have', 'story', 'and', 'few', 'photos', 'By', 'the', 'end', 'of', 'this', 'tutorial', 'Claude', 'will', 'turn', 'them', 'into', 'vertical', 'explainer', 'video', 'like', 'this', 'one', 'told', 'in', 'your', 'own', 'voice'] -> add to vo/lexicon.json
+LEXICON WARN s2 Latin words still in the voice text: ["We'll", 'set', 'up', 'Claude', 'once', 'prepare', 'your', 'material', 'write', 'one', 'prompt', 'and', 'then', 'record', 'preview', 'and', 'download', 'No', 'editing', 'software', 'and', 'no', 'code', 'to', 'write'] -> add to vo/lexicon.json
+LEXICON WARN s3 Latin words still in the voice text: ['Part', 'one', 'Setup', 'You', 'only', 'do', 'this', 'once'] -> add to vo/lexicon.json
+LEXICON WARN s4 Latin words still in the voice text: ['You', 'need', 'Claude', 'account', 'free', 'or', 'paid', 'the', 'story', 'explainer', 'skill', 'file', 'that', 'comes', 'with', 'this', 'tutorial', 'and', 'computer', 'browser', 'for', 'the', 'setup', 'steps'] -> add to vo/lexicon.json
+LEXICON WARN s5 Latin words still in the voice text: ['Step', 'one', 'Open', 'Settings', 'then', 'Capabilities', 'and', 'turn', 'on', 'Create', 'and', 'edit', 'files', 'In', 'some', 'versions', "it's", 'called', 'Code', 'execution', 'and', 'file', 'creation', 'Skills', 'only', 'work', 'with', 'this', 'on'] -> add to vo/lexicon.json
+LEXICON WARN s6 Latin words still in the voice text: ['On', 'the', 'same', 'page', 'check', 'that', 'Use', 'the', 'internet', 'while', 'making', 'files', 'is', 'on', "It's", 'usually', 'on', 'already', 'Claude', 'needs', 'it', 'to', 'install', 'its', 'free', 'video', 'tools'] -> add to vo/lexicon.json
+LEXICON WARN s7 Latin words still in the voice text: ['Step', 'two', 'Click', 'Plugins', 'in', 'the', 'sidebar', 'or', 'go', 'to', 'claude', 'dot', 'slash', 'plugins', 'Click', 'Add', 'then', 'choose', 'Upload', 'plugin'] -> add to vo/lexicon.json
+LEXICON WARN s8 Latin words still in the voice text: ['Choose', 'the', 'story', 'explainer', 'zip', 'file', 'you', 'downloaded', 'and', 'upload', 'it', 'as', 'it', 'is', "Don't", 'unzip', 'it', 'It', 'now', 'appears', 'under', 'Your', 'plugins', 'Make', 'sure', "it's", 'switched', 'on'] -> add to vo/lexicon.json
+LEXICON WARN s9 Latin words still in the voice text: ['If', 'your', 'sidebar', 'still', 'shows', 'Customize', 'instead', 'of', 'Plugins', 'go', 'to', 'Customize', 'Skills', 'the', 'plus', 'button', 'and', 'Upload', 'skill', "That's", 'the', 'whole', 'setup'] -> add to vo/lexicon.json
+LEXICON WARN s10 Latin words still in the voice text: ['Part', 'two', 'Your', 'material'] -> add to vo/lexicon.json
+LEXICON WARN s11 Latin words still in the voice text: ['Write', 'your', 'story', 'in', 'plain', 'words', 'about', 'one', 'hundred', 'and', 'fifty', 'to', 'three', 'hundred', 'Use', 'only', 'facts', "you've", 'checked', 'Claude', "won't", 'add', 'any', 'And', 'include', 'one', 'surprising', 'detail', 'That', 'becomes', 'your', 'hook'] -> add to vo/lexicon.json
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 91.4 s, cuts [10.11, 20.11, 21.83, 32.24, 41.78, 52.77, 59.11, 68.43, 78.63, 79.56]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+s8 kept (existing clip)
+s9 kept (existing clip)
+s10 kept (existing clip)
+s11 kept (existing clip)
+
+ASSETS OK

@@ -1,0 +1,18 @@
+LEXICON WARN s1 Latin words still in the voice text: ['One', 'tiny', 'pebble', 'gave', "Ahmedabad's", 'best-known', 'lake', 'its', 'name'] -> add to vo/lexicon.json
+LEXICON WARN s2 Latin words still in the voice text: ['Centuries', 'ago', 'Sultan', 'Qutb-ud-Din', 'wanted', 'great', 'lake', 'and', 'asked', 'the', 'saint', 'Shah', 'Alam', 'to', 'choose', 'the', 'spot'] -> add to vo/lexicon.json
+LEXICON WARN s3 Latin words still in the voice text: ['Walking', 'through', 'the', 'dig', 'the', 'saint', 'cut', 'his', 'foot', 'on', 'pebble', 'kankar', 'And', 'the', 'lake', 'got', 'its', 'name', 'Kankaria'] -> add to vo/lexicon.json
+LEXICON WARN s4 Latin words still in the voice text: ['But', 'the', "lake's", 'old', 'inscription', 'gives', 'another', 'name', 'Hauz-e-Qutb', 'the', 'Pond', 'of', 'Qutb'] -> add to vo/lexicon.json
+LEXICON WARN s5 Latin words still in the voice text: ['And', 'it', "isn't", 'even', 'round', 'Count', 'them', 'thirty-four', 'sides'] -> add to vo/lexicon.json
+LEXICON WARN s6 Latin words still in the voice text: ['Today', "it's", 'boats', 'by', 'day', 'and', 'every', 'December', 'carnival'] -> add to vo/lexicon.json
+LEXICON WARN s7 Latin words still in the voice text: ['Send', 'this', 'story', 'to', 'the', 'friend', 'heading', 'to', 'Kankaria'] -> add to vo/lexicon.json
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 38.1 s, cuts [5.21, 12.83, 19.99, 25.83, 30.22, 34.86]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK
