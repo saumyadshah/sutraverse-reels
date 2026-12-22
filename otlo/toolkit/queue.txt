@@ -1,1 +1,2 @@
-otlo/work/_tutorial-se/part3 assets
+otlo/work/_tutorial-se/part3a assets
+otlo/work/_tutorial-se/part3b assets
