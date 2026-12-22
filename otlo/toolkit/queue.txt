@@ -1,1 +1,4 @@
-otlo/work/2026-12-22-trend-ajay-brahmbhatt assets
+otlo/work/_tutorial-se/part1 assets
+otlo/work/_tutorial-se/part2 assets
+otlo/work/_tutorial-se/part3 assets
+otlo/work/_tutorial-se/demo assets

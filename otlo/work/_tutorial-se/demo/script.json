@@ -1,0 +1,64 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following English text as a warm storyteller telling a friend a surprising local story: conversational, clear, medium pace, natural Indian English accent, a light smile. No dramatic pauses, no whispering, no trailer voice.",
+ "studio": true,
+ "subs": "en",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "One tiny pebble gave Ahmedabad's best-known lake its name.",
+   "en": [
+    "One tiny pebble gave Ahmedabad's best-known lake its name."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "Centuries ago, Sultan Qutb-ud-Din wanted a great lake, and asked the saint Shah Alam to choose the spot.",
+   "en": [
+    "Centuries ago, Sultan Qutb-ud-Din wanted a great lake, and asked the saint Shah Alam to choose the spot."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "Walking through the dig, the saint cut his foot on a pebble, a kankar. And the lake got its name: Kankaria.",
+   "en": [
+    "Walking through the dig, the saint cut his foot on a pebble, a kankar. And the lake got its name: Kankaria."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "But the lake's old inscription gives another name: Hauz-e-Qutb, the Pond of Qutb.",
+   "en": [
+    "But the lake's old inscription gives another name: Hauz-e-Qutb, the Pond of Qutb."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "And it isn't even round. Count them: thirty-four sides.",
+   "en": [
+    "And it isn't even round. Count them: thirty-four sides."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "Today it's boats by day, and every December, a carnival.",
+   "en": [
+    "Today it's boats by day, and every December, a carnival."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "Send this story to the friend heading to Kankaria.",
+   "en": [
+    "Send this story to the friend heading to Kankaria."
+   ]
+  }
+ ]
+}

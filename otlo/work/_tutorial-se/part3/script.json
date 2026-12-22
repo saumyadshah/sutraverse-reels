@@ -1,0 +1,85 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following English text as a warm, friendly, professional tutorial presenter talking to a beginner: clear, natural, steady medium pace, a light smile in the voice, neutral Indian English accent. Short natural pauses at full stops. No dramatic pauses, no whispering, no suspense, no movie-trailer voice, no sales tone.",
+ "studio": true,
+ "subs": "en",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "Part four. From your voice to the finished video.",
+   "en": [
+    "Part four. From your voice to the finished video."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "Open your phone's voice recorder and read the numbered lines in order, with a one second pause between lines, not inside them. Then upload the file to the same chat.",
+   "en": [
+    "Open your phone's voice recorder and read the numbered lines in order, with a one second pause between lines, not inside them. Then upload the file to the same chat."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "Don't want to record? Tell Claude, captions and music only. Each scene then lasts as long as it takes to read, and the captions carry the story.",
+   "en": [
+    "Don't want to record? Tell Claude, captions and music only. Each scene then lasts as long as it takes to read, and the captions carry the story."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "Claude finds those pauses and fits every scene to your voice, so each picture changes exactly when your line does.",
+   "en": [
+    "Claude finds those pauses and fits every scene to your voice, so each picture changes exactly when your line does."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "Before the real video, Claude shows you a preview sheet of stills. This is the easy moment to fix a headline, swap a photo or reorder scenes.",
+   "en": [
+    "Before the real video, Claude shows you a preview sheet of stills. This is the easy moment to fix a headline, swap a photo or reorder scenes."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "Say go, and Claude renders the video, about a minute for each minute of video, checks the sound and every scene, and gives you the file to download.",
+   "en": [
+    "Say go, and Claude renders the video, about a minute for each minute of video, checks the sound and every scene, and gives you the file to download."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "Want changes? Ask in plain words, like these. Claude edits the plan and renders again in about a minute.",
+   "en": [
+    "Want changes? Ask in plain words, like these. Claude edits the plan and renders again in about a minute."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "Download the video, paste the caption Claude writes for you, keep the photo credits, and post it as a Reel, a Short, or a TikTok.",
+   "en": [
+    "Download the video, paste the caption Claude writes for you, keep the photo credits, and post it as a Reel, a Short, or a TikTok."
+   ]
+  },
+  {
+   "id": "s9",
+   "gu": "If setup fails, turn on the internet switch and start a new chat. If a line lands on the wrong photo, record again with clearer pauses. If text covers a face, ask for a card.",
+   "en": [
+    "If setup fails, turn on the internet switch and start a new chat. If a line lands on the wrong photo, record again with clearer pauses. If text covers a face, ask for a card."
+   ]
+  },
+  {
+   "id": "s10",
+   "gu": "That's it. Your story, your voice, and Claude does the editing. The full written guide is in the documentation. Now go and make your first one.",
+   "en": [
+    "That's it. Your story, your voice, and Claude does the editing. The full written guide is in the documentation. Now go and make your first one."
+   ]
+  }
+ ]
+}

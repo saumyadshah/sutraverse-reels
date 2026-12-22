@@ -1,0 +1,92 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "Read the following English text as a warm, friendly, professional tutorial presenter talking to a beginner: clear, natural, steady medium pace, a light smile in the voice, neutral Indian English accent. Short natural pauses at full stops. No dramatic pauses, no whispering, no suspense, no movie-trailer voice, no sales tone.",
+ "studio": true,
+ "subs": "en",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "You have a story and a few photos. By the end of this tutorial, Claude will turn them into a vertical explainer video like this one, told in your own voice.",
+   "en": [
+    "You have a story and a few photos. By the end of this tutorial, Claude will turn them into a vertical explainer video like this one, told in your own voice."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "We'll set up Claude once, prepare your material, write one prompt, and then record, preview and download. No editing software, and no code to write.",
+   "en": [
+    "We'll set up Claude once, prepare your material, write one prompt, and then record, preview and download. No editing software, and no code to write."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "Part one. Setup. You only do this once.",
+   "en": [
+    "Part one. Setup. You only do this once."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "You need a Claude account, free or paid, the story explainer skill file that comes with this tutorial, and a computer browser for the setup steps.",
+   "en": [
+    "You need a Claude account, free or paid, the story explainer skill file that comes with this tutorial, and a computer browser for the setup steps."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "Step one. Open Settings, then Capabilities, and turn on Create and edit files. In some versions it's called Code execution and file creation. Skills only work with this on.",
+   "en": [
+    "Step one. Open Settings, then Capabilities, and turn on Create and edit files. In some versions it's called Code execution and file creation. Skills only work with this on."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "On the same page, check that Use the internet while making files is on. It's usually on already. Claude needs it to install its free video tools.",
+   "en": [
+    "On the same page, check that Use the internet while making files is on. It's usually on already. Claude needs it to install its free video tools."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "Step two. Click Plugins in the sidebar, or go to claude dot A I slash plugins. Click Add, then choose Upload plugin.",
+   "en": [
+    "Click Plugins in the sidebar (claude.ai/plugins). Click Add, then choose Upload plugin."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "Choose the story explainer zip file you downloaded, and upload it as it is. Don't unzip it. It now appears under Your plugins. Make sure it's switched on.",
+   "en": [
+    "Choose the story explainer zip file you downloaded, and upload it as it is. Don't unzip it. It now appears under Your plugins. Make sure it's switched on."
+   ]
+  },
+  {
+   "id": "s9",
+   "gu": "If your sidebar still shows Customize instead of Plugins, go to Customize, Skills, the plus button, and Upload a skill. That's the whole setup.",
+   "en": [
+    "If your sidebar still shows Customize instead of Plugins, go to Customize, Skills, the plus button, and Upload a skill. That's the whole setup."
+   ]
+  },
+  {
+   "id": "s10",
+   "gu": "Part two. Your material.",
+   "en": [
+    "Part two. Your material."
+   ]
+  },
+  {
+   "id": "s11",
+   "gu": "Write your story in plain words, about one hundred and fifty to three hundred. Use only facts you've checked: Claude won't add any. And include one surprising detail. That becomes your hook.",
+   "en": [
+    "Write your story in plain words, about one hundred and fifty to three hundred. Use only facts you've checked: Claude won't add any. And include one surprising detail. That becomes your hook."
+   ]
+  }
+ ]
+}
