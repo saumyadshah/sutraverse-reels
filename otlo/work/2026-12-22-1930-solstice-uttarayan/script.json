@@ -70,14 +70,35 @@
   "en": "So why kites on 14 Jan?"
  },
  "images": [
-  {"id": "m1", "source": "commons", "query": "Modhera Sun Temple", "min_width": 1200},
-  {"id": "m2", "source": "commons", "query": "Modhera Sun Temple Surya Kund", "min_width": 1200},
-  {"id": "m3", "source": "commons", "query": "Modhera Sun Temple carvings pillars", "min_width": 1000},
-  {"id": "m4", "source": "commons", "query": "Modhera Sun Temple sabha mandapa", "min_width": 1000},
-  {"id": "m5", "source": "commons", "query": "Sun Temple Modhera Gujarat", "min_width": 1000},
-  {"id": "top1", "source": "commons", "query": "spinning top toy wooden", "min_width": 800},
-  {"id": "top2", "source": "commons", "query": "Lattu spinning top India", "min_width": 600},
-  {"id": "earth", "source": "commons", "query": "Blue Marble land ocean ice equirectangular", "min_width": 2000},
-  {"id": "dawn", "source": "commons", "query": "sunrise Ahmedabad", "min_width": 1200}
+  {
+   "id": "top1",
+   "source": "commons",
+   "query": "spinning top toy wooden",
+   "min_width": 800
+  },
+  {
+   "id": "top2",
+   "source": "commons",
+   "query": "Lattu spinning top India",
+   "min_width": 600
+  },
+  {
+   "id": "m1",
+   "source": "url",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/11th_c._temple_in_Modhera%2C_Gujarat_dedicated_to_the_Sun.jpg/1920px-11th_c._temple_in_Modhera%2C_Gujarat_dedicated_to_the_Sun.jpg",
+   "credit": "Sun Temple, Modhera: Durgeshvn, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "m2",
+   "source": "url",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Sun_Temple%2C_Modhera_-_the_Sabha_Mandapa_02.jpg/1920px-Sun_Temple%2C_Modhera_-_the_Sabha_Mandapa_02.jpg",
+   "credit": "Sabha Mandapa, Sun Temple, Modhera: Santanu Sen, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "earth",
+   "source": "url",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Land_ocean_ice_2048.jpg",
+   "credit": "Blue Marble: NASA Goddard (Reto Stöckli, Robert Simmon), CC BY-SA 3.0, Wikimedia Commons"
+  }
  ]
 }
