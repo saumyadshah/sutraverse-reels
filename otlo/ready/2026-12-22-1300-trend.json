@@ -1,0 +1,36 @@
+{
+ "dir": "otlo/work/2026-12-22-trend-ajay-brahmbhatt",
+ "time": "2026-12-22T13:00+05:30",
+ "caption_file": "otlo/work/2026-12-22-trend-ajay-brahmbhatt/caption.txt",
+ "proposal_id": "P1222A-1",
+ "title": "Ajay Brahmbhatt: from Nadiad councillor to Gujarat BJP state president",
+ "series": "OTLO Trend (news, neutral format)",
+ "needs_approval": true,
+ "approval_note": "Saumya asked for this Reel in chat on 22 Dec ('Make around Ajay Brahmbhatt') and supplied two photos. Political news: posts only after her 'Post it'. 13:00 is a suggestion (next window clear of the 10:00 post).",
+ "facts_verified_22_dec": [
+  "53, chemical engineer, Nadiad (Kheda): IANS via Punjab Kesari 21 Dec; ETV Bharat 21 Dec; Tribune 22 Dec (53, Kheda)",
+  "Councillor about 20 years (2001-2021): IANS; ETV ('over two decades'). Tribune says 'a decade', so the Reel says 'about twenty' with IANS's years",
+  "Executive committee chairman twice: Tribune; ETV",
+  "Kheda district president Feb 2023; state general secretary Dec 2025: IANS; ETV",
+  "Named 21 Dec by Nitin Nabin, replaces Jagdish Vishwakarma: IANS; ETV; Tribune; Sandesh",
+  "Vishwakarma Oct 2025 - Dec 2026: GSTV list; Tribune ('a year ago')",
+  "Kept off screen: 'Charotar's Chanakya' nickname (ETV only); Amul 11/13 (party claim); community"
+ ],
+ "tags": "none (political figure: no tags, per TRENDS §3)",
+ "quality_bar": {
+  "standard": "Kankaria (STUDIO top): real face cut-outs, map3d dive to Nadiad, proof page x2 with marks, staircase built on the words, calendar stamp, Commons Nadiad photo",
+  "story": "story.md",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings (no subtitle track; subtitles are burned in)",
+  "sfx_to_voice_peak": 0.49,
+  "flash_frames_repaired": [],
+  "duration_s": 38.42,
+  "chars_per_sec": [13.6, 11.6, 13.1, 15.1, 12.1, 14.1],
+  "music": "otlo-city-2 (Lofy, CC BY, credited)",
+  "cover": "cover.html -> thumb.png; previews.jpg checked (grid readable)",
+  "frames_reviewed": true,
+  "matches_kankaria_standard": "close: one 3D shot instead of two"
+ },
+ "review": "Strongest: his face in frame 0 with 'ઓળખો છો?', and the staircase that climbs one step per spoken role, ending on his photo. Weakest: line 4 runs at 15.1 chars/s (still above 14 after a rewrite); the s5 proof page is small text on a phone; the face photos come from news-outlet graphics (cut out, credited), so a cleaner official photo would be better if she has one.",
+ "neutrality": "No praise, no nicknames, no party logo on screen (lotus removed from photo 1; the small lotus on his scarf in photo 2 is clothing), no slogans, no attacks, comments asked 'respectfully'."
+}
