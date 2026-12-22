@@ -1,0 +1,14 @@
+LEXICON WARN s1 Latin words still in the voice text: ['Part', 'four', 'From', 'your', 'voice', 'to', 'the', 'finished', 'video'] -> add to vo/lexicon.json
+LEXICON WARN s2 Latin words still in the voice text: ['Open', 'your', "phone's", 'voice', 'recorder', 'and', 'read', 'the', 'numbered', 'lines', 'in', 'order', 'with', 'one', 'second', 'pause', 'between', 'lines', 'not', 'inside', 'them', 'Then', 'upload', 'the', 'file', 'to', 'the', 'same', 'chat'] -> add to vo/lexicon.json
+LEXICON WARN s3 Latin words still in the voice text: ["Don't", 'want', 'to', 'record', 'Tell', 'Claude', 'captions', 'and', 'music', 'only', 'Each', 'scene', 'then', 'lasts', 'as', 'long', 'as', 'it', 'takes', 'to', 'read', 'and', 'the', 'captions', 'carry', 'the', 'story'] -> add to vo/lexicon.json
+LEXICON WARN s4 Latin words still in the voice text: ['Claude', 'finds', 'those', 'pauses', 'and', 'fits', 'every', 'scene', 'to', 'your', 'voice', 'so', 'each', 'picture', 'changes', 'exactly', 'when', 'your', 'line', 'does'] -> add to vo/lexicon.json
+LEXICON WARN s5 Latin words still in the voice text: ['Before', 'the', 'real', 'video', 'Claude', 'shows', 'you', 'preview', 'sheet', 'of', 'stills', 'This', 'is', 'the', 'easy', 'moment', 'to', 'fix', 'headline', 'swap', 'photo', 'or', 'reorder', 'scenes'] -> add to vo/lexicon.json
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 44.6 s, cuts [4.41, 16.15, 26.47, 34.63]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+
+ASSETS OK
