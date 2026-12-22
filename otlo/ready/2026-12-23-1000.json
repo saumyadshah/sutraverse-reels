@@ -42,5 +42,6 @@
   "cover_in_first_frame": true,
   "voice_check": "single take (Gemini 3.1 Flash TTS, Sadaltager), cut at real pauses, tightened + 1.04 tempo; no transcript pass (no listening tool here)"
  },
- "review": "Weakest moments: (1) the s5 line runs fast (14.5 chars/s) because the saying is short and punchy; (2) the proof-page text is small on a phone, carried by the marks; (3) no on-screen photo of the weavers themselves (no free licensed photo found), the Patan loom stands in. Fixed in review: the slipped thread was invisible, now 5 cells and red; the proverb starts on its words; the CTA headline no longer enters mid-camera move (was cut at the frame edge); follow button moved out of the subtitle band."
+ "review": "Weakest moments: (1) the s5 line runs fast (14.5 chars/s) because the saying is short and punchy; (2) the proof-page text is small on a phone, carried by the marks; (3) no on-screen photo of the weavers themselves (no free licensed photo found), the Patan loom stands in. Fixed in review: the slipped thread was invisible, now 5 cells and red; the proverb starts on its words; the CTA headline no longer enters mid-camera move (was cut at the frame edge); follow button moved out of the subtitle band.",
+ "row": 95
 }
