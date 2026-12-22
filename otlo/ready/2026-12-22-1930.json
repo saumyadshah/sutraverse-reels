@@ -48,5 +48,9 @@
   "voice_check": "single take (Gemini 3.1 Flash TTS, Sadaltager), cuts at real pauses, chars/s 11.0-11.6 after 1.06 tempo; no transcript pass this run",
   "layout_notes": "non-blocking check warnings only (TikTok/Shorts safe-area notes, nested-structure notes), as in earlier Reels"
  },
- "review": "Weakest moments: (1) the s2->s3 camera travel has ~0.4 s with little on screen; (2) the proof page text is small on a phone (crop kept at 1:1 so the marked '2:20 am' stays left of the Instagram buttons); (3) the terrace payoff is a framed photo, not full-bleed. Fixed in review: the 'Uttarayan = north + journey' equation was not rendering (split bug), s2 beats re-timed so the proof lands on 'early this morning' and the arcs on 'journey north', labels and chips moved off the kicker and out of the subtitle band, credit corrected (Ninara), proof crop moved left of the button zone."
+ "review": "Weakest moments: (1) the s2->s3 camera travel has ~0.4 s with little on screen; (2) the proof page text is small on a phone (crop kept at 1:1 so the marked '2:20 am' stays left of the Instagram buttons); (3) the terrace payoff is a framed photo, not full-bleed. Fixed in review: the 'Uttarayan = north + journey' equation was not rendering (split bug), s2 beats re-timed so the proof lands on 'early this morning' and the arcs on 'journey north', labels and chips moved off the kicker and out of the subtitle band, credit corrected (Ninara), proof crop moved left of the button zone.",
+ "vidiq_upload": "724c7ccc-335d-4c6f-bf81-ed376ac1ea46",
+ "vidiq_post": "60c7c187-d89c-4e70-aa46-b405483ce411",
+ "vidiq_revision": "82826ce2",
+ "vidiq_publication": "131598f4-855a-4b2a-85dd-ad260d5304b3"
 }
