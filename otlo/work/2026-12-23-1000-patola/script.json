@@ -1,0 +1,37 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-culture-3"},
+ "max_duration": 38,
+ "lines": [
+  {"id": "s1", "gu": "એક સાડી બનતાં છ મહિના, ને કિંમત લાખોમાં. કેમ?",
+   "en": ["Six months to make one saree,", "and it costs lakhs. Why?"]},
+  {"id": "s2", "gu": "આ છે પાટણનું પટોળું. અહીં વણતાં પહેલાં જ, દરેક તાર પર ભાત રંગાય છે.",
+   "en": ["This is Patan's patola.", "The pattern is dyed onto every thread before weaving."]},
+  {"id": "s3", "gu": "ઊભા તાર પર પણ, ને આડા તાર પર પણ. એક તાર ખસે, તો આખી ભાત બગડે!",
+   "en": ["On the lengthwise threads and the crosswise ones.", "Shift one thread, and the pattern breaks!"]},
+  {"id": "s4", "gu": "એટલે જ પાટણનું પટોળું, બંને બાજુથી એકસરખું દેખાય.",
+   "en": ["That's why a Patan patola", "looks the same on both sides."]},
+  {"id": "s5", "gu": "એટલે તો વડીલો કહેતા, પડી પટોળે ભાત, ફાટે પણ ફીટે નહીં!",
+   "en": ["As our elders said: the patola's pattern", "may tear, but it never fades!"]},
+  {"id": "s6", "gu": "પટોળાની શોખીન સખીને આ મોકલો, ને આવી વાતો માટે ઓટલો ફોલો કરો.",
+   "en": ["Send this to a friend who loves patola,", "and follow Otlo for more stories like this."], "tail": 2.6}
+ ],
+ "thumb": {"gu": "પટોળું કેમ મોંઘું?", "en": "Six months, one saree"},
+ "images": [
+  {"id": "pat1", "source": "commons", "query": "Patola sari Patan", "min_width": 1000},
+  {"id": "pat2", "source": "commons", "query": "Patan Patola double ikat", "min_width": 1000},
+  {"id": "pat3", "source": "commons", "query": "Patola silk ikat textile Gujarat", "min_width": 900},
+  {"id": "loom", "source": "commons", "query": "Patola weaving loom Patan", "min_width": 900},
+  {"id": "loom", "source": "commons", "query": "ikat weaving loom India", "min_width": 900},
+  {"id": "tie", "source": "commons", "query": "ikat yarn tying resist dyeing", "min_width": 900},
+  {"id": "vav", "source": "commons", "query": "Rani ki vav Patan", "min_width": 1400},
+  {"id": "clip1", "source": "commons_video", "query": "Patola weaving", "seconds": 6}
+ ]
+}
