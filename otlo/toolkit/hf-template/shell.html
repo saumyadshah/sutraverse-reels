@@ -117,10 +117,28 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
 .tm-head{position:absolute;width:0;height:0;z-index:3}
 .tm-head i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;background:var(--haldi);transform:rotate(45deg);box-shadow:0 0 30px rgba(232,163,23,.6)}
 .tm-now{position:absolute;left:0;right:0;top:0;text-align:center;font:800 96px/1 'Anek Gujarati';color:var(--ivory);text-shadow:0 4px 16px rgba(0,0,0,.7)}
+/* ==== OTLO STUDIO 3.0 (23 Dec 2026): signature transitions, karaoke subtitles, speaker colours, archival look, lower thirds ==== */
+#xf{position:absolute;inset:0;z-index:45;pointer-events:none;opacity:0;overflow:hidden}
+#xf svg.arch{position:absolute;left:-660px;top:-840px;width:2400px;height:3600px;transform-origin:50% 50%;transform:scale(0)}
+#xf .bw{position:absolute;top:-400px;height:2720px;width:1900px;transform:skewX(-14deg) translateX(-2600px)}
+#xf .bw.b1{background:var(--brass)}#xf .bw.b2{background:var(--kesudo)}#xf .bw.b3{background:var(--indigo)}
+#xf .flash{position:absolute;inset:0;background:#fff;opacity:0}
+.sub .g .kw{display:inline;opacity:.5}
+.sub[data-who="M"] .g{box-shadow:inset 8px 0 0 var(--brass)}
+.sub[data-who="F"] .g{box-shadow:inset 8px 0 0 var(--kesudo)}
+.arch{filter:sepia(.55) contrast(1.08) brightness(.95)}
+.archfx{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.35;
+  background:repeating-linear-gradient(90deg,transparent 0 140px,rgba(255,255,255,.18) 140px 141px,transparent 141px 400px,rgba(255,255,255,.10) 400px 402px,transparent 402px 760px)}
+.lt3{position:absolute;opacity:0;white-space:nowrap;padding:14px 26px 8px 34px;background:rgba(15,23,51,.88);border-radius:0 12px 12px 0}
+.lt3::before{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--accent)}
+.lt3 b{display:block;font:700 50px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--sand)}
+.lt3 small{display:block;font:600 22px/1.5 'Inter';letter-spacing:5px;color:#D9D3C6;text-transform:uppercase}
+.slam{display:inline-block}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{{DUR}}" data-width="1080" data-height="1920">
  <div id="bg"></div>
  <div id="cam">{{WORLD}}</div>
+ <div id="xf"><svg class="arch" viewBox="0 0 2400 3600"><path d="M0 3600 L0 1500 C0 900 700 520 1200 160 C1700 520 2400 900 2400 1500 L2400 3600 Z" fill="#1B2F6B"/><path d="M120 3600 L120 1540 C120 1000 760 660 1200 330 C1640 660 2280 1000 2280 1540 L2280 3600" fill="none" stroke="#C8962E" stroke-width="40"/></svg><i class="bw b1"></i><i class="bw b2"></i><i class="bw b3"></i><div class="flash"></div></div>
  <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
  <div id="hud"><img class="cmark" src="brand/otlo-corner-mark.svg" alt=""><div id="subs">{{SUBS}}</div>{{HUD}}</div>
  <div id="end"><img class="sym" src="brand/otlo-symbol-indigo.svg" alt=""><div class="mark">ઓટલો</div><div class="step"><b></b><i></i></div>
@@ -241,6 +259,40 @@ const scene3d = (sel, at, dur, o = {}) => {
   tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: o.fade ?? .3, ease: 'power2.out'}, at);
   if (o.out !== false) tl.to(sel, {opacity: 0, duration: .3, ease: I}, at + dur - .3);
   const s = {card3d: 'whoosh', map3d: 'whoosh', stack3d: 'coin', diorama: 'whoosh'}[o.type]; if (s && o.sfx !== false) sfx(s, at); };
+// ==== OTLO STUDIO 3.0 helpers (23 Dec 2026). Transitions carry the story from one beat to the next; never decoration.
+// jwipe: the jharokha window (brand mark) rises to fill the frame, the camera cuts behind it, the window opens out. Use for chapter turns (max 2 a Reel).
+const jwipe = (at, x, y, z = 1, dur = .9) => { tl.set('#xf', {opacity: 1}, at);
+  tl.fromTo('#xf svg.arch', {scale: .04, opacity: 1}, {scale: 1.05, duration: dur * .5, ease: 'power3.in'}, at); cut(at + dur * .5, x, y, z);
+  tl.to('#xf svg.arch', {scale: 1.6, opacity: 0, duration: dur * .5, ease: 'power2.out'}, at + dur * .5); tl.set('#xf', {opacity: 0}, at + dur + .02);
+  sfx('whoosh', at + dur * .3); };
+// barwipe: the OTLA two-step (brass, kesudo, indigo) sweeps across, the camera cuts behind it. Use for a "but…" turn or a time jump.
+const barwipe = (at, x, y, z = 1, dur = .8) => { tl.set('#xf', {opacity: 1}, at);
+  ['.b1', '.b2', '.b3'].forEach((b, k) => { tl.fromTo('#xf ' + b, {x: -2600}, {x: -200, duration: dur * .45, ease: 'power3.in'}, at + k * .05);
+    tl.to('#xf ' + b, {x: 2200, duration: dur * .45, ease: 'power3.out'}, at + dur * .5 + k * .05); });
+  cut(at + dur * .5 + .1, x, y, z); tl.set('#xf', {opacity: 0}, at + dur + .2); sfx('whoosh', at + dur * .25); };
+// whip: fast camera move with motion blur (a whip pan) for quick "meanwhile" cuts inside one world.
+const whip = (at, x, y, z = 1, dur = .5) => { look(at, x, y, z, dur, 'expo.inOut');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(16px)', duration: dur * .5, ease: 'power2.in'}, at);
+  tl.to('#cam', {filter: 'blur(0px)', duration: dur * .5, ease: 'power2.out'}, at + dur * .5); sfx('whoosh', at + dur * .2); };
+// zoomthru: push the camera INTO a detail (a window, an eye, a photo) and come out in the next zone.
+const zoomthru = (at, fx, fy, x, y, z = 1, dur = .8) => { look(at, fx, fy, 3.2, dur * .55, 'power3.in');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(10px)', duration: dur * .25, ease: 'power2.in'}, at + dur * .3);
+  cut(at + dur * .55, x, y, z * 1.4); look(at + dur * .55, x, y, z, dur * .45, 'power3.out'); tl.to('#cam', {filter: 'blur(0px)', duration: dur * .3}, at + dur * .55);
+  sfx('whoosh', at + dur * .2); };
+// slam: a number or word hits the frame with a white flash and a low impact (the payoff beat only, once or twice a Reel).
+const slam = (sel, at) => { tl.fromTo(sel, {opacity: 0, scale: 2.3}, {opacity: 1, scale: 1, duration: .24, ease: 'power4.in'}, at);
+  tl.fromTo('#xf', {opacity: 0}, {opacity: 1, duration: .01}, at + .24); tl.fromTo('#xf .flash', {opacity: .22}, {opacity: 0, duration: .3}, at + .24); tl.set('#xf', {opacity: 0}, at + .56);
+  sfx('impact', at + .22); };
+// lt3: lower third (name + role) for a person or a place; slides in on the accent bar.
+const lt3 = (sel, at, out) => { tl.fromTo(sel, {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: .5, ease: E}, at); if (out !== undefined) tl.to(sel, {opacity: 0, x: -30, duration: .3, ease: I}, out); };
+// oldfilm: archival flicker on an element holding .arch photos + an .archfx overlay (history reconstructions), from a to b.
+const oldfilm = (sel, a, b) => { for (let t = a, k = 0; t < b; t += 1 / 12, k++) tl.set(sel + ' .archfx', {x: ((k * 53) % 90) - 45, opacity: .22 + ((k * 7) % 5) * .04}, t); };
+// karaoke subtitles: each word of the Gujarati line lights up as it is spoken (timed by character share inside the subtitle).
+const karaoke = () => document.querySelectorAll('#subs .sub').forEach(d => { const g = d.querySelector('.g'); if (!g || g.dataset.k) return; g.dataset.k = 1;
+  const ws = g.textContent.split(/\s+/).filter(Boolean); g.innerHTML = ws.map(w => `<span class="kw">${w}</span>`).join(' ');
+  const a = +d.dataset.start, D = +d.dataset.duration * .94, tot = ws.reduce((n, w) => n + w.length, 0); let t = a;
+  g.querySelectorAll('.kw').forEach((s, i) => { tl.set(s, {opacity: 1, color: '#FFC08F'}, t); tl.set(s, {color: '#FFFFFF'}, t + Math.max(.18, D * ws[i].length / tot)); t += D * ws[i].length / tot; }); });
+if (window.SUBSTYLE === 'karaoke') karaoke();
 // ---- the film
 {{BUILD}}
 (window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters, puppets, maps, time ribbons (otlo-char/map/time.js)

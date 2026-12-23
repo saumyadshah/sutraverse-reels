@@ -1,25 +1,262 @@
-{"about": "Real recorded sound effects for OTLO (17 Dec 2026). CC0 only (no credit needed), from Openverse (mostly Freesound). Each kind keeps up to 3 takes: <kind>.wav, <kind>_2.wav, <kind>_3.wav; repeated cues rotate through them. sting and chime stay synthesized: they are the OTLO sonic logo.",
+{
+ "about": "Real recorded sound effects for OTLO (17 Dec 2026). CC0 only (no credit needed), from Openverse (mostly Freesound). Each kind keeps up to 3 takes: <kind>.wav, <kind>_2.wav, <kind>_3.wav; repeated cues rotate through them. sting and chime stay synthesized: they are the OTLO sonic logo.",
  "kinds": {
-  "whoosh":  {"q": ["whoosh", "swoosh transition"], "min": 0.3, "max": 1.6},
-  "pop":     {"q": ["pop", "bubble pop"], "min": 0.04, "max": 0.6},
-  "paper":   {"q": ["paper rustle", "paper slide"], "min": 0.2, "max": 1.5},
-  "stamp":   {"q": ["rubber stamp", "stamp hit"], "min": 0.08, "max": 1.0},
-  "tick":    {"q": ["tick click", "mechanical click"], "min": 0.02, "max": 0.4},
-  "marker":  {"q": ["marker pen writing", "felt pen"], "min": 0.3, "max": 2.0},
-  "grain":   {"q": ["rice pouring", "grain pouring"], "min": 0.6, "max": 3.0},
-  "scratch": {"q": ["record scratch"], "min": 0.2, "max": 1.2},
-  "boing":   {"q": ["boing", "spring boing"], "min": 0.2, "max": 1.2},
-  "buzz":    {"q": ["phone vibrate"], "min": 0.3, "max": 2.0},
-  "page":    {"q": ["page turn", "book page flip"], "min": 0.3, "max": 1.5},
-  "shutter": {"q": ["camera shutter"], "min": 0.08, "max": 1.0},
-  "coin":    {"q": ["coins drop", "coin"], "min": 0.2, "max": 2.0},
-  "sizzle":  {"q": ["frying sizzle", "oil sizzle"], "min": 1.0, "max": 4.0},
-  "pour":    {"q": ["pouring tea", "pouring liquid cup"], "min": 1.0, "max": 4.0},
-  "bell":    {"q": ["temple bell", "bell ring"], "min": 0.8, "max": 4.0},
-  "crowd":   {"q": ["crowd market chatter", "fair crowd"], "min": 2.0, "max": 8.0},
-  "clap":    {"q": ["applause small crowd", "clapping"], "min": 1.0, "max": 5.0},
-  "firework":{"q": ["firework", "fireworks crackle"], "min": 0.8, "max": 4.0},
-  "dhol":    {"q": ["dhol drum", "indian drum hit"], "min": 0.2, "max": 3.0},
-  "rise":    {"q": ["riser swell", "reverse swell"], "min": 0.8, "max": 3.0},
-  "thud":    {"q": ["soft impact thud", "boom impact"], "min": 0.2, "max": 2.0}
- }}
+  "whoosh": {
+   "q": [
+    "whoosh",
+    "swoosh transition"
+   ],
+   "min": 0.3,
+   "max": 1.6
+  },
+  "pop": {
+   "q": [
+    "pop",
+    "bubble pop"
+   ],
+   "min": 0.04,
+   "max": 0.6
+  },
+  "paper": {
+   "q": [
+    "paper rustle",
+    "paper slide"
+   ],
+   "min": 0.2,
+   "max": 1.5
+  },
+  "stamp": {
+   "q": [
+    "rubber stamp",
+    "stamp hit"
+   ],
+   "min": 0.08,
+   "max": 1.0
+  },
+  "tick": {
+   "q": [
+    "tick click",
+    "mechanical click"
+   ],
+   "min": 0.02,
+   "max": 0.4
+  },
+  "marker": {
+   "q": [
+    "marker pen writing",
+    "felt pen"
+   ],
+   "min": 0.3,
+   "max": 2.0
+  },
+  "grain": {
+   "q": [
+    "rice pouring",
+    "grain pouring"
+   ],
+   "min": 0.6,
+   "max": 3.0
+  },
+  "scratch": {
+   "q": [
+    "record scratch"
+   ],
+   "min": 0.2,
+   "max": 1.2
+  },
+  "boing": {
+   "q": [
+    "boing",
+    "spring boing"
+   ],
+   "min": 0.2,
+   "max": 1.2
+  },
+  "buzz": {
+   "q": [
+    "phone vibrate"
+   ],
+   "min": 0.3,
+   "max": 2.0
+  },
+  "page": {
+   "q": [
+    "page turn",
+    "book page flip"
+   ],
+   "min": 0.3,
+   "max": 1.5
+  },
+  "shutter": {
+   "q": [
+    "camera shutter"
+   ],
+   "min": 0.08,
+   "max": 1.0
+  },
+  "coin": {
+   "q": [
+    "coins drop",
+    "coin"
+   ],
+   "min": 0.2,
+   "max": 2.0
+  },
+  "sizzle": {
+   "q": [
+    "frying sizzle",
+    "oil sizzle"
+   ],
+   "min": 1.0,
+   "max": 4.0
+  },
+  "pour": {
+   "q": [
+    "pouring tea",
+    "pouring liquid cup"
+   ],
+   "min": 1.0,
+   "max": 4.0
+  },
+  "bell": {
+   "q": [
+    "temple bell",
+    "bell ring"
+   ],
+   "min": 0.8,
+   "max": 4.0
+  },
+  "crowd": {
+   "q": [
+    "crowd market chatter",
+    "fair crowd"
+   ],
+   "min": 2.0,
+   "max": 8.0
+  },
+  "clap": {
+   "q": [
+    "applause small crowd",
+    "clapping"
+   ],
+   "min": 1.0,
+   "max": 5.0
+  },
+  "firework": {
+   "q": [
+    "firework",
+    "fireworks crackle"
+   ],
+   "min": 0.8,
+   "max": 4.0
+  },
+  "dhol": {
+   "q": [
+    "dhol drum",
+    "indian drum hit"
+   ],
+   "min": 0.2,
+   "max": 3.0
+  },
+  "rise": {
+   "q": [
+    "riser swell",
+    "reverse swell"
+   ],
+   "min": 0.8,
+   "max": 3.0
+  },
+  "thud": {
+   "q": [
+    "soft impact thud",
+    "boom impact"
+   ],
+   "min": 0.2,
+   "max": 2.0
+  },
+  "impact": {
+   "q": [
+    "cinematic impact",
+    "deep boom hit"
+   ],
+   "min": 0.4,
+   "max": 2.5
+  },
+  "swish": {
+   "q": [
+    "swish",
+    "fast whoosh"
+   ],
+   "min": 0.1,
+   "max": 0.7
+  },
+  "reverse": {
+   "q": [
+    "reverse cymbal",
+    "reverse swell"
+   ],
+   "min": 0.8,
+   "max": 2.5
+  },
+  "typewriter": {
+   "q": [
+    "typewriter typing"
+   ],
+   "min": 0.6,
+   "max": 3.0
+  },
+  "clock": {
+   "q": [
+    "clock ticking"
+   ],
+   "min": 1.0,
+   "max": 4.0
+  },
+  "amb_street": {
+   "q": [
+    "india street ambience",
+    "city street ambience traffic"
+   ],
+   "min": 10,
+   "max": 30
+  },
+  "amb_crowd": {
+   "q": [
+    "market crowd ambience",
+    "crowd murmur"
+   ],
+   "min": 10,
+   "max": 30
+  },
+  "amb_kitchen": {
+   "q": [
+    "kitchen ambience cooking"
+   ],
+   "min": 8,
+   "max": 30
+  },
+  "amb_night": {
+   "q": [
+    "night crickets ambience"
+   ],
+   "min": 10,
+   "max": 30
+  },
+  "amb_temple": {
+   "q": [
+    "temple bells ambience",
+    "temple ambience"
+   ],
+   "min": 8,
+   "max": 30
+  },
+  "amb_room": {
+   "q": [
+    "room tone",
+    "quiet room ambience"
+   ],
+   "min": 8,
+   "max": 30
+  }
+ }
+}

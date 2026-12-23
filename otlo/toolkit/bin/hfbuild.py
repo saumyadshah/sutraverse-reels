@@ -29,7 +29,7 @@ t = 0.0; lines = []
 for ln in S['lines']:
     p = d / 'vo' / f"{ln['id']}.wav"
     t += float(ln.get('pre', 0))   # comedy timing (15 Dec 2026): a held beat of silence before this line
-    n = dur(p); lines.append({'id': ln['id'], 's': round(t, 3), 'e': round(t + n, 3), 'gu': ln['gu'], 'en': ln['en'], 'who': ln.get('who', '')}); t += n
+    n = dur(p); lines.append({'id': ln['id'], 's': round(t, 3), 'e': round(t + n, 3), 'gu': ln['gu'], 'en': ln['en'], 'who': ln.get('who', '') or ln.get('speaker', '')}); t += n
 VO_END = t; TAIL = S['lines'][-1].get('tail', 2.4); DUR = round(VO_END + TAIL, 2)
 END_AT = round(VO_END + .2, 2)
 
@@ -48,14 +48,14 @@ for l in lines:
     gs = chunks(l['gu'], len(en)); en = en[:len(gs)] + [''] * (len(gs) - len(en))
     tot = sum(len(g) for g in gs); a = l['s']
     for g, e in zip(gs, en):
-        b = a + (l['e'] - l['s']) * len(g) / tot; subs.append({'s': round(a, 3), 'e': round(b, 3), 'g': g, 'e2': e}); a = b
+        b = a + (l['e'] - l['s']) * len(g) / tot; subs.append({'s': round(a, 3), 'e': round(b, 3), 'g': g, 'e2': e, 'who': (S.get('cast') or {}).get(l['who'], {}).get('gender', '') if l['who'] else ''}); a = b
 hf = d / 'hf'; hf.mkdir(exist_ok=True)
 import html as _h
-subs_html = ''.join(f'<div class="sub clip" id="sub{i}" data-start="{x["s"]}" data-duration="{round(x["e"] - x["s"], 3)}" data-track-index="{20 + i % 2}">'
+subs_html = ''.join(f'<div class="sub clip" id="sub{i}" data-who="{x.get("who", "")}" data-start="{x["s"]}" data-duration="{round(x["e"] - x["s"], 3)}" data-track-index="{20 + i % 2}">'
                     f'<div class="g">{_h.escape(x["g"])}</div><div class="e"><span>{_h.escape(x["e2"])}</span></div></div>' for i, x in enumerate(subs))
 (hf / 'timings.js').write_text('window.LINES=' + json.dumps(lines, ensure_ascii=False) + ';\nwindow.SUBS=' +
     json.dumps([{'s': x['s'], 'e': x['e'], 'g': x['g'], 'e': x['e2']} for x in subs], ensure_ascii=False) +
-    f';\nwindow.DUR={DUR};window.END_AT={END_AT};\n' +
+    f';\nwindow.SUBSTYLE={json.dumps(S.get("subs_style", "plate"))};window.DUR={DUR};window.END_AT={END_AT};\n' +
     # v7 proof pages: captured page metadata (size + phrase boxes) from img/page_*.json; a blocked page is never loaded
     'window.PAGES=' + json.dumps({pj.stem[5:]: json.load(open(pj)) for pj in sorted((d / 'img').glob('page_*.json'))
                                   if not json.load(open(pj)).get('blocked')} if (d / 'img').exists() else {}, ensure_ascii=False) + ';\n', encoding='utf-8')
@@ -170,8 +170,8 @@ ev = [e for e in ev if not str(e[0]).startswith('file:')]
 SFXLIB = ROOT.parent / 'work/_library/sfx'
 PEAK = {'whoosh': .30, 'pop': .28, 'paper': .20, 'stamp': .45, 'tick': .14, 'marker': .10, 'grain': .30, 'scratch': .20, 'boing': .22,
         'buzz': .16, 'page': .20, 'shutter': .22, 'coin': .22, 'sizzle': .16, 'pour': .16, 'bell': .20, 'crowd': .12, 'clap': .18,
-        'firework': .22, 'dhol': .34, 'rise': .20, 'thud': .40}
-LEAD = {'whoosh': .25, 'rise': None}           # seconds the cue starts before its moment (rise ends on it)
+        'firework': .22, 'dhol': .34, 'rise': .20, 'thud': .40, 'impact': .45, 'swish': .26, 'reverse': .22, 'typewriter': .16, 'clock': .14}
+LEAD = {'whoosh': .25, 'rise': None, 'reverse': None, 'swish': .12}           # seconds the cue starts before its moment (rise ends on it)
 _use = {}; _real = 0
 # 18 Dec 2026 gate: only takes checked for spoken words (sfx/vet_sfx.py -> vetted.json, matched by sha256) may play; others use the synth cue.
 import hashlib
@@ -225,6 +225,19 @@ for kind, at in ev:
     elif kind == 'marker':     # felt marker sweeping over a phrase (v7 proof pages)
         n = int(.42 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(14) / 14, 'same')
         add(at, .10 * nz * (.6 + .4 * np.sin(2 * np.pi * 38 * x) ** 2) * np.minimum(1, x / .01) * np.clip(1 - x / .42, 0, 1) ** 1.2)
+    elif kind == 'impact':     # STUDIO 3.0 payoff hit: low sub drop + short noise body
+        n = int(1.1 * SR); x = np.arange(n) / SR
+        add(at, .5 * np.sin(2 * np.pi * (70 - 30 * x) * x) * np.exp(-x * 4.5) + .12 * np.convolve(rng.standard_normal(n), np.ones(40) / 40, 'same') * np.exp(-x * 22))
+    elif kind == 'swish':      # STUDIO 3.0 quick air swish for whips
+        n = int(.3 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(10) / 10, 'same')
+        add(at - .12, .26 * nz * np.sin(np.pi * np.clip(x / .3, 0, 1)) ** 3)
+    elif kind == 'reverse':    # STUDIO 3.0 reverse swell that ends on the reveal
+        n = int(1.0 * SR); x = np.arange(n) / SR; nz = np.convolve(rng.standard_normal(n), np.ones(30) / 30, 'same')
+        add(at - 1.0, .22 * nz * (x / 1.0) ** 3)
+    elif kind == 'typewriter': # STUDIO 3.0 key clacks for typed dates and documents (8 keys)
+        for k_ in range(8):
+            n = int(.03 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(5) / 5, 'same')
+            add(at + k_ * .085, .16 * nz * np.exp(-x * 160))
     elif kind == 'tick':       # tiny counter tick
         n = int(.014 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(8) / 8, 'same')
         add(at, .16 * nz * np.exp(-x * 400))
@@ -244,7 +257,13 @@ fx_gain = 1.0
 if fpk > .7 * vpk:
     fx_gain = .7 * vpk / fpk; print(f'SFX bus pulled down {20 * np.log10(fx_gain):.1f} dB (SFX peak {fpk:.2f} > 70% of voice peak {vpk:.2f})')
 SFX_PEAK_RATIO = round(fpk * fx_gain / max(vpk, 1e-9), 2)
-out = v * .9 + music + fx * .8 * fx_gain; out /= np.abs(out).max() * 1.05
+amb = np.zeros(N, np.float32)
+_ak = S.get('ambience'); _af = SFXLIB / f'amb_{_ak}.wav' if _ak else None
+if _af and _af.exists() and vetted(_af):
+    _y = rd(_af); _y = _y / max(np.abs(_y).max(), 1e-6) * .06 * float(S.get('ambience_gain', 1)); _r = np.tile(_y, N // max(len(_y), 1) + 1)[:N]
+    amb = (_r * (1 - .5 * env)).astype(np.float32); print('AMBIENCE', _ak)
+elif _ak: print('AMBIENCE', _ak, 'not in the vetted library: skipped')
+out = v * .9 + music + fx * .8 * fx_gain + amb; out /= np.abs(out).max() * 1.05
 st = np.stack([out, np.roll(out, 90)], 1).reshape(-1)
 wr(d / 'mix.wav', st, 2)
 for p in (tmp, tmp2): p.unlink(missing_ok=True)
