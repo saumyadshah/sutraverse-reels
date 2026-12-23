@@ -1,0 +1,134 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, unhurried professional presenter telling a sweet story to a friend: conversational, clear, calm medium-slow pace, natural Gujarati pronunciation, a gentle smile in the voice, emphasis only on the key word.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture"
+ },
+ "max_duration": 44,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "લગ્નમાં સાત પગલાં પછી, વર-કન્યા એકબીજાને શું કહે છે?",
+   "en": [
+    "After seven steps at a wedding,",
+    "what do bride and groom call each other?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "આ છે સપ્તપદી. અગ્નિની સાક્ષીએ, બંને સાથે સાત પગલાં ચાલે.",
+   "en": [
+    "This is the saptapadi.",
+    "With the fire as witness, they walk seven steps together."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ને કાયદો પણ કહે છે, સપ્તપદીમાં સાતમું પગલું પૂરું થાય, ત્યારે જ લગ્ન પૂરાં.",
+   "en": [
+    "Even the law says: with saptapadi,",
+    "the marriage is complete only at the seventh step."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પરંપરા મુજબ, દરેક પગલે એક વચન. ભોજન, તંદુરસ્તી, પ્રેમ, ને સાથ.",
+   "en": [
+    "By tradition, each step is a promise:",
+    "food, health, love and companionship."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને સાત પગલાં પછી, વૈદિક મંત્ર કહે છે, સખા સપ્તપદી ભવ. એટલે, હવે તું મારો મિત્ર!",
+   "en": [
+    "And after the seven steps, the Vedic verse says:",
+    "sakha saptapadi bhava. Now, you are my friend!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પતિ કે પત્ની પહેલાં, મિત્ર. જીવનસાથીને આ મોકલો, ને ઓટલો ફોલો કરો.",
+   "en": [
+    "Before husband or wife: a friend.",
+    "Send this to your partner, and follow Otlo."
+   ],
+   "tail": 2.8
+  }
+ ],
+ "thumb": {
+  "gu": "સાતમું પગલું",
+  "en": "What the 7th step makes you"
+ },
+ "images": [
+  {
+   "id": "fire",
+   "source": "commons",
+   "query": "havan fire Hindu wedding",
+   "min_width": 1000
+  },
+  {
+   "id": "fire",
+   "source": "commons",
+   "query": "agni havan kund fire",
+   "min_width": 900
+  },
+  {
+   "id": "mandap",
+   "source": "commons",
+   "query": "Hindu wedding mandap decoration",
+   "min_width": 1000
+  },
+  {
+   "id": "mandap",
+   "source": "commons",
+   "query": "wedding mandap marigold",
+   "min_width": 900
+  },
+  {
+   "id": "mehndi",
+   "source": "commons",
+   "query": "bridal mehndi hands",
+   "min_width": 1000
+  },
+  {
+   "id": "mehndi",
+   "source": "commons",
+   "query": "mehndi henna hands India",
+   "min_width": 900
+  },
+  {
+   "id": "feet",
+   "source": "commons",
+   "query": "bride feet alta anklets",
+   "min_width": 900
+  },
+  {
+   "id": "feet",
+   "source": "commons",
+   "query": "bridal feet henna",
+   "min_width": 800
+  },
+  {
+   "id": "garland",
+   "source": "commons",
+   "query": "marigold garlands",
+   "min_width": 1000
+  },
+  {
+   "id": "thali",
+   "source": "commons",
+   "query": "Gujarati thali",
+   "min_width": 1000
+  }
+ ]
+}

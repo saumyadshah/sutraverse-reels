@@ -1,0 +1,31 @@
+{
+ "pages": [
+  {
+   "name": "sc",
+   "url": "https://www.barandbench.com/news/patna-high-court-annuls-marriage-man-threatened-gunpoint-saptapadi-not-performed",
+   "phrases": [
+    "seventh step",
+    "saptapadi"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "ip",
+   "url": "https://blog.ipleaders.in/section-7-of-hindu-marriage-act/",
+   "phrases": [
+    "seventh step is taken",
+    "binding"
+   ],
+   "offset": 300
+  },
+  {
+   "name": "scroll",
+   "url": "https://scroll.in/article/935580/friendship-not-love-is-the-basis-of-a-hindu-marriage-says-a-",
+   "phrases": [
+    "you have become my friend",
+    "sakha"
+   ],
+   "offset": 300
+  }
+ ]
+}
