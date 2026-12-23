@@ -51,5 +51,9 @@
   "voice_check": "single take (Gemini 3.1 Flash TTS, Sadaltager), cuts at real pauses, chars/s 10.6-12.0 after 1.05 tempo; no transcript pass this run",
   "layout_notes": "non-blocking check warnings only (TikTok/Shorts safe-area notes), as in earlier Reels"
  },
- "review": "Weakest moments: (1) no real photo of kite makers at work (none could be fetched; PARI's photos are not free to reuse), so the making is a drawn kite over a blurred kite-shop photo; (2) the coin stack is small in frame; (3) the proof pages are small text on a phone. Fixed in review: an 'as reported' seal cut at the right edge (replaced by the PARI 150-rupees clipping, which carries 'AS REPORTED'), a clipping that slid off during a camera move, two near-empty moments around '15 paise' and the start of the last line, headline overlaps with the kicker, an end-card overlap, and the share icon breaking the word animation."
+ "review": "Weakest moments: (1) no real photo of kite makers at work (none could be fetched; PARI's photos are not free to reuse), so the making is a drawn kite over a blurred kite-shop photo; (2) the coin stack is small in frame; (3) the proof pages are small text on a phone. Fixed in review: an 'as reported' seal cut at the right edge (replaced by the PARI 150-rupees clipping, which carries 'AS REPORTED'), a clipping that slid off during a camera move, two near-empty moments around '15 paise' and the start of the last line, headline overlaps with the kicker, an end-card overlap, and the share icon breaking the word animation.",
+ "vidiq_upload": "88e42bae-e180-48c0-9f67-83c4f89f50a9",
+ "vidiq_post": "bcc09e1b-6f6a-452b-a921-bcfd3d2956c3",
+ "vidiq_revision": "d1449ccb",
+ "vidiq_publication": "029cba84-5ca5-414a-948c-92177efac5b0"
 }
