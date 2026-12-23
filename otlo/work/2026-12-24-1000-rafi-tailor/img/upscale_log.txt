@@ -1,0 +1,2 @@
+UP gani.jpg 260x350 -> 1486x2000
+UP rafi.jpg 586x642 -> 1826x2000
