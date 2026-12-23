@@ -163,6 +163,13 @@ def add(at, y):
 for kind, at in [e for e in ev if str(e[0]).startswith('file:')]:   # recorded cues (e.g. crowd reactions): file:<path in reel dir>[@gain]
     nm, _, gn = kind[5:].partition('@'); y = rd(d / nm) * float(gn or 1); add(at, y)
 ev = [e for e in ev if not str(e[0]).startswith('file:')]
+# STUDIO 3.0 hush: the bed drops away for a beat just before a reveal (hush(at, dur) in the comp -> 'hush:<dur>' cues)
+for kind, at in [e for e in ev if str(e[0]).startswith('hush:')]:
+    hd = float(kind[5:]); i0 = max(0, int((at - .15) * SR)); i1 = min(N, int((at + hd) * SR)); r = int(.12 * SR)
+    g = np.ones(N, np.float32); g[i0:i1] = .12
+    g[max(0, i0 - r):i0] = np.linspace(1, .12, i0 - max(0, i0 - r)); g[i1:min(N, i1 + r)] = np.linspace(.12, 1, min(N, i1 + r) - i1)
+    music = music * g
+ev = [e for e in ev if not str(e[0]).startswith('hush:')]
 # 17 Dec 2026: REAL recorded cues (CC0, otlo/work/_library/sfx, fetched by sfx/fetch_sfx.py) replace the synthesized ones when present.
 # Repeated cues rotate through the takes (<kind>.wav, <kind>_2.wav, <kind>_3.wav) so no Reel hits the same whoosh ten times.
 # script.json "sfx": "synth" keeps the old synthesized set. sting + chime always stay synthesized (OTLO sonic logo).

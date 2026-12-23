@@ -287,6 +287,8 @@ const slam = (sel, at) => { tl.fromTo(sel, {opacity: 0, scale: 2.3}, {opacity: 1
 const lt3 = (sel, at, out) => { tl.fromTo(sel, {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: .5, ease: E}, at); if (out !== undefined) tl.to(sel, {opacity: 0, x: -30, duration: .3, ease: I}, out); };
 // oldfilm: archival flicker on an element holding .arch photos + an .archfx overlay (history reconstructions), from a to b.
 const oldfilm = (sel, a, b) => { for (let t = a, k = 0; t < b; t += 1 / 12, k++) tl.set(sel + ' .archfx', {x: ((k * 53) % 90) - 45, opacity: .22 + ((k * 7) % 5) * .04}, t); };
+// hush: the music bed drops away for a beat (0.3-0.5 s) right before a reveal; pair with slam() or a held image.
+const hush = (at, dur = .45) => sfx('hush:' + dur, at);
 // karaoke subtitles: each word of the Gujarati line lights up as it is spoken (timed by character share inside the subtitle).
 const karaoke = () => document.querySelectorAll('#subs .sub').forEach(d => { const g = d.querySelector('.g'); if (!g || g.dataset.k) return; g.dataset.k = 1;
   const ws = g.textContent.split(/\s+/).filter(Boolean); g.innerHTML = ws.map(w => `<span class="kw">${w}</span>`).join(' ');
