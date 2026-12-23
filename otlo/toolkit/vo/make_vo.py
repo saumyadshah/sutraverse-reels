@@ -3,6 +3,7 @@ Needs GEMINI_API_KEY or GOOGLE_API_KEY. Never prints the key."""
 import pathlib, base64, io, json, os, sys, wave, time, pathlib, requests
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 cfg = json.load(open(sys.argv[1])); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+if cfg.get("voice_hold"): print("VOICE HOLD: voice_hold is set in script.json; no voice made"); sys.exit(0)
 # STUDIO 3.0 (23 Dec 2026): "cast": {"M": {"voice": "<Gemini voice>", "gender": "M"}, "F": {...}}; each line names its "speaker".
 # One speaker used -> that voice for a single take; two -> per-host takes (dialogue_mode per_host), never a mixed multi-speaker take.
 if cfg.get("cast"):

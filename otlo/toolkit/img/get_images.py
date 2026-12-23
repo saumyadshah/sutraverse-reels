@@ -22,7 +22,7 @@ Commons: only CC0 / public domain / CC BY / CC BY-SA files; writes img/credits.j
 caption must carry the credit line. Gemini: illustrations only (never real people, actors, logos, posters or text).
 Existing files are kept (delete one to regenerate). Repeat an id with another source as a FALLBACK: the second entry
 only runs if the first produced nothing (e.g. wiki_poster first, then og from the District/BookMyShow page). Never prints the key."""
-import os, sys, json, base64, pathlib, re, requests
+import os, sys, json, base64, pathlib, re, requests, time
 d = pathlib.Path(sys.argv[1]); S = json.loads((d/'script.json').read_text()); out = d/'img'; out.mkdir(exist_ok=True)
 key = os.getenv('GEMINI_API_KEY') or os.getenv('GOOGLE_API_KEY')
 STYLE = ("Flat editorial illustration in a warm Indian heritage style; palette ivory #F3E9D6, indigo #1B2A4A, "
@@ -110,9 +110,16 @@ for im in S.get('images', []):
             else: print(iid, src, 'NO IMAGE FOUND')
         except Exception as e: print(iid, src, 'ERROR', type(e).__name__, str(e)[:120])
     elif src == 'commons':
-        q = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
-            "action": "query", "format": "json", "generator": "search", "gsrsearch": im['query'] + " filetype:bitmap",
-            "gsrnamespace": 6, "gsrlimit": 40, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600}).json()
+        # 23 Dec 2026: Commons often answered with a rate-limit or error body (empty result = "no match"); retry with backoff and say why
+        q = {}
+        for _try in range(4):
+            _r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
+                "action": "query", "format": "json", "generator": "search", "gsrsearch": im['query'] + " filetype:bitmap",
+                "gsrnamespace": 6, "gsrlimit": 40, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "maxlag": 5})
+            try: q = _r.json()
+            except Exception: q = {}
+            if _r.status_code == 200 and 'error' not in q: break
+            print(iid, 'COMMONS retry', _try + 1, 'HTTP', _r.status_code, str(q.get('error', ''))[:80]); time.sleep(8 * (_try + 1))
         pages = sorted(q.get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
         used = {c.get('title') for c in credits}
         pages = [p for p in pages if p['title'] not in used]

@@ -88,6 +88,24 @@
  "images": [
   {
    "id": "umb",
+   "source": "wiki_poster",
+   "page": "Umbadiyu",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "undh",
+   "source": "wiki_poster",
+   "page": "Undhiyu",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "matki",
+   "source": "wiki_poster",
+   "page": "Matki (earthen pot)",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "umb",
    "source": "commons",
    "query": "Umbadiyu",
    "min_width": 500
@@ -142,5 +160,6 @@
   "structure": "mystery",
   "hook_type": "question about your life",
   "metaphor": "the clay pot, flipped"
- }
+ },
+ "voice_hold": true
 }

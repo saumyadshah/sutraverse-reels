@@ -96,6 +96,18 @@
  ],
  "images": [
   {
+   "id": "kirti",
+   "source": "wiki_poster",
+   "page": "Kirtidan Gadhvi",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "harm2",
+   "source": "wiki_poster",
+   "page": "Harmonium",
+   "credit": "Wikipedia"
+  },
+  {
    "id": "harm",
    "source": "commons",
    "query": "harmonium India",
@@ -127,5 +139,6 @@
   "hook_type": "question",
   "metaphor": "one note that travels"
  },
- "dialogue_mode": "per_host"
+ "dialogue_mode": "per_host",
+ "voice_hold": true
 }
