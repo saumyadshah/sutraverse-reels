@@ -71,18 +71,6 @@
  },
  "images": [
   {
-   "id": "hansa",
-   "source": "commons",
-   "query": "Hansa Mehta",
-   "min_width": 300
-  },
-  {
-   "id": "hansa",
-   "source": "commons",
-   "query": "Hansa Jivraj Mehta",
-   "min_width": 300
-  },
-  {
    "id": "eleanor",
    "source": "commons",
    "query": "Eleanor Roosevelt Universal Declaration of Human Rights poster",
@@ -95,28 +83,16 @@
    "min_width": 600
   },
   {
-   "id": "chaillot",
-   "source": "commons",
-   "query": "Palais de Chaillot 1948 United Nations General Assembly",
-   "min_width": 800
-  },
-  {
-   "id": "chaillot",
-   "source": "commons",
-   "query": "Palais de Chaillot",
-   "min_width": 1200
-  },
-  {
-   "id": "udhr",
-   "source": "commons",
-   "query": "Universal Declaration of Human Rights document",
-   "min_width": 700
-  },
-  {
    "id": "baroda",
    "source": "commons",
    "query": "Maharaja Sayajirao University Baroda",
    "min_width": 1000
+  },
+  {
+   "id": "hansa",
+   "source": "wiki_poster",
+   "page": "Hansa Jivraj Mehta",
+   "credit": "Hansa Mehta, via Wikipedia/Wikimedia Commons"
   }
  ]
 }
