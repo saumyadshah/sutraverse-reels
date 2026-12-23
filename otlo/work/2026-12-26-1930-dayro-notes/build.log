@@ -1,50 +1,20 @@
 PAGE pti BLOCKED {} blocked words: access denied; scroll_to phrase not found: Rs 1.25 crore; phrase not in view: Rs 1.25 crore
 PAGE ians BLOCKED {} blocked words: access denied; scroll_to phrase not found: Rs. 4.45 crore; phrase not in view: Rs. 4.45 crore
-PAGE dave ok {'is not tradition': [554, 439, 284, 54]} 
+PAGE dave ok {} scroll_to phrase not found: is not tradition; phrase not in view: is not tradition
 PAGE hostel BLOCKED {} blocked words: access denied; scroll_to phrase not found: girls' hostel; phrase not in view: girls' hostel
-harm COMMONS: no freely licensed match
+kirti wiki page: Kirtidan Gadhvi | infobox image: Kirtidan Gadhavi.jpg
+kirti ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/0/04/Kirtidan_Gadhavi.jpg?utm_source=en.wik
+harm2 wiki page: Pump organ | infobox image: John Church and Co. reed organ.jpg
+harm2 ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/e/e8/John_Church_and_Co._reed_organ.jpg?utm
+harm COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+harm COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+harm ok File:Harmonium repair.jpg CC BY-SA 4.0
+notes COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 notes COMMONS: no freely licensed match
+stage COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 stage COMMONS: no freely licensed match
+crowd COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+crowd COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 crowd COMMONS: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 429
-take 0 gemini-2.5-flash-preview-tts 429
-take 1 gemini-3.1-flash-tts-preview 429
-take 1 gemini-2.5-flash-preview-tts 429
-take 2 gemini-3.1-flash-tts-preview 429
-take 2 gemini-2.5-flash-preview-tts 429
-take 3 gemini-3.1-flash-tts-preview 429
-take 3 gemini-2.5-flash-preview-tts 429
-take 4 gemini-3.1-flash-tts-preview 429
-take 4 gemini-2.5-flash-preview-tts 429
-SINGLE TAKE FAILED
-take 0 gemini-3.1-flash-tts-preview 429
-take 0 gemini-2.5-flash-preview-tts 429
-take 1 gemini-3.1-flash-tts-preview 429
-take 1 gemini-2.5-flash-preview-tts 429
-take 2 gemini-3.1-flash-tts-preview 429
-take 2 gemini-2.5-flash-preview-tts 429
-take 3 gemini-3.1-flash-tts-preview 429
-take 3 gemini-2.5-flash-preview-tts 429
-take 4 gemini-3.1-flash-tts-preview 429
-take 4 gemini-2.5-flash-preview-tts 429
-SINGLE TAKE FAILED
-s1 ok via gemini-3.8-flash-tts
-s2 ok via gemini-3.8-flash-tts
-s3 ok via gemini-3.8-flash-tts
-s4 ok via gemini-3.8-flash-tts
-s5 ok via gemini-3.8-flash-tts
-s6 ok via gemini-3.8-flash-tts
-s7 gemini-3.8-flash-tts HTTP 429
-s7 gemini-3.1-flash-tts-preview HTTP 429
-s7 gemini-2.5-flash-preview-tts HTTP 429
-s7 gemini-3.8-flash-tts HTTP 429
-s7 gemini-3.1-flash-tts-preview HTTP 429
-s7 gemini-2.5-flash-preview-tts HTTP 429
-s7 gemini-3.8-flash-tts HTTP 429
-s7 gemini-3.1-flash-tts-preview HTTP 429
-s7 gemini-2.5-flash-preview-tts HTTP 429
-s7 gemini-3.8-flash-tts HTTP 429
-s7 gemini-3.1-flash-tts-preview HTTP 429
-s7 gemini-2.5-flash-preview-tts HTTP 429
-s7 FAILED
+VOICE HOLD: voice_hold is set in script.json; no voice made
 ASSETS OK

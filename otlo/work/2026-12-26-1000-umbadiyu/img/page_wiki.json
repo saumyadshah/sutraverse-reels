@@ -1,20 +1,15 @@
 {
  "name": "wiki",
  "url": "https://en.wikipedia.org/wiki/Umbadiyu",
- "captured_at": "2026-12-23T17:43:04+00:00",
+ "captured_at": "2026-12-23T18:33:41+00:00",
  "size": [
   1800,
   2000
  ],
- "rects": {
-  "put upside down in fire": [
-   48,
-   916,
-   320,
-   34
-  ]
- },
+ "rects": {},
  "blocked": false,
- "notes": [],
+ "notes": [
+  "phrase not in view: put upside down in fire"
+ ],
  "title": "Umbadiyu - Wikipedia"
 }

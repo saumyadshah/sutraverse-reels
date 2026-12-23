@@ -1,0 +1,2 @@
+UP harm2.jpg 377x576 -> 1309x2000
+UP kirti.jpg 793x609 -> 2000x1536
