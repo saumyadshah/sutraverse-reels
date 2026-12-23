@@ -1,3 +1,24 @@
+# OTLO STUDIO 3.0 (PILOT, 23 Dec 2026; Saumya: "completely transform the way our reels are conceptualised ... produced"). NOT the standard until Saumya approves the three pilots.
+Playbook (the full method): https://claude.ai/artifact/C1rhZHUVJECFrJ1bN1msEg . Pilots: plan 2026-12-21 #10 (archive, male), #11 (sensory food, female), #12 (two-host).
+### 11.1 Start from a treatment card (before any script)
+Question · feeling · ONE metaphor object that runs first beat to last · share line naming a person · treatment · narrator · structure · hook type.
+Write the last five into script.json "experiment": {...} and the ready file; the weekly read compares them.
+### 11.2 Eight treatments (never the same twice running): documentary feature · archive reconstruction · sensory food film · data story ·
+two-host conversation · character story · map journey · myth-bust. Table with narrator, look, signature move and sound: playbook §Treatments.
+### 11.3 Voice cast (script.json "cast"): {"M": {"voice": <male>, "gender": "M"}, "F": {"voice": <female>, "gender": "F"}}; each line has "speaker".
+One speaker -> one single take in that voice. Two speakers -> "dialogue_mode": "per_host" (one take per host, lines played in script order).
+Subtitles colour the plate edge by speaker (brass = M, kesudo = F). Casting result and voice IDs: §11.7.
+### 11.4 New helpers in hf-template/shell.html (all deterministic)
+jwipe(at, x, y, z) jharokha window chapter wipe (max 2) · barwipe(at, x, y, z) two-step bar wipe for a turn (max 2) · whip(at, x, y, z) blur whip ·
+zoomthru(at, fx, fy, x, y, z) push into a detail and out in the next zone (1) · slam(sel, at) payoff hit with flash + impact (1-2) ·
+lt3(sel, at, out) lower third (.lt3 with <b> + <small>) · oldfilm(sel, a, b) + .arch/.archfx archive look · hush(at, dur) bed drops before a reveal ·
+karaoke subtitles: script.json "subs_style": "karaoke" (each Gujarati word lights as spoken).
+### 11.5 Sound: script.json "ambience": street|crowd|kitchen|night|temple|room (vetted CC0 bed at about -30 dB, ducked under the voice);
+new cues impact, swish, reverse, typewriter, clock (real vetted takes when present, synthesized otherwise); hush before the payoff.
+### 11.6 Gate additions: voice at 0.0 s; name/number/conflict by 1.5 s; metaphor object first to last; re-hook 8-12 s; ends on the payoff;
+experiment tags in the ready file. Everything in §10 and the Kankaria standard still applies.
+### 11.7 Voice casting (23 Dec 2026): see otlo/voicetest/2026-12-23-cast-male|female/judge.md.
+
 # OTLO 2.0 BRAND (approved by Saumya, 23 Dec 2026: "Make it the brand"). Overrides every older look rule below, including STUDIO v2's ink stage.
 Brand guide: OTLO 2.0 brand guide page (Saumya has the link); kit files: `toolkit/runtime/brand2/`; sources and scripts: Saumya's project folder `otlo/brand-2.0/`.
 ### 10.1 What every Reel carries (built into `hf-template/shell.html`)
