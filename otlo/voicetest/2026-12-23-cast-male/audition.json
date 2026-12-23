@@ -1,0 +1,20 @@
+{
+ "brief": "Read the following text as a top Gujarati documentary narrator for a premium Instagram explainer: natural, expressive and confident, conversational like telling a friend a surprising true story, clear diction, correct Gujarati pronunciation, the Hindi line in natural Hindi and 'H.M.V.' as English letters, light warmth, real variation in pace and pitch where the story turns, a genuine question at the end. No whispering, no movie-trailer voice, no exaggerated drama.",
+ "text": "સુરતના ગોપીપુરામાં, ઓગણીસો ત્રીસમાં, એક નાની દરજીની દુકાન ખૂલી. માલિક, ગની દહીંવાળા. હાથમાં કાતર, ને મનમાં ગઝલ. વર્ષો પછી, H.M.V.એ મોહમ્મદ રફી સાથે ગુજરાતી ગઝલોનું આલ્બમ બનાવ્યું. રફી સાહેબ કહેતા, 'મુઝે ઇસ ગઝલ કો ઠીક સે સમઝના હૈ.' ને ચાર દિવસ રિહર્સલ કર્યું! આજે પણ, અમદાવાદથી અમેરિકા સુધી, લોકો એ ગઝલ ગણગણે છે. તમારા ઘરમાં કોને આ ગઝલ મોઢે છે?",
+ "voices": [
+  "Sadaltager",
+  "Charon",
+  "Iapetus",
+  "Achird",
+  "Orus",
+  "Algieba",
+  "Alnilam",
+  "Rasalgethi",
+  "Schedar",
+  "Umbriel"
+ ],
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ]
+}
