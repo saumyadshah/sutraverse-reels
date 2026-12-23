@@ -17,7 +17,7 @@
  "lines": [
   {
    "id": "s1",
-   "gu": "દુનિયાના દસ્તાવેજમાં લખાયું, 'બધા પુરુષો'. ને એક ગુજરાતણે એ બદલાવ્યું!",
+   "gu": "દુનિયાના દસ્તાવેજમાં લખાયું, 'બધા પુરુષો'. ને એક ગુજરાતી સ્ત્રીએ એ બદલાવ્યું!",
    "en": [
     "A world document said 'all men'.",
     "And a Gujarati woman changed it!"
@@ -27,8 +27,9 @@
    "id": "s2",
    "gu": "વર્ષ ઓગણીસસો સુડતાળીસ. યુ.એન.ના માનવ અધિકાર પંચમાં, ફક્ત બે મહિલાઓ.",
    "en": [
-    "The year 1947. On the UN Commission",
-    "on Human Rights, only two women."
+    "The year 1947.",
+    "On the UN Commission on Human Rights,",
+    "only two women."
    ]
   },
   {
@@ -51,8 +52,10 @@
    "id": "s5",
    "gu": "ને આજે દુનિયા વાંચે છે, ઓલ હ્યુમન બીઈંગ્સ. એક શબ્દ, ને એમાં દરેક સ્ત્રી સમાઈ ગઈ!",
    "en": [
-    "Today the world reads 'All human beings'.",
-    "One word, and every woman was in it!"
+    "And today the world reads",
+    "'All human beings'.",
+    "One word,",
+    "and every woman was in it!"
    ]
   },
   {
@@ -87,12 +90,6 @@
    "source": "commons",
    "query": "Maharaja Sayajirao University Baroda",
    "min_width": 1000
-  },
-  {
-   "id": "hansa",
-   "source": "wiki_poster",
-   "page": "Hansa Jivraj Mehta",
-   "credit": "Hansa Mehta, via Wikipedia/Wikimedia Commons"
   }
  ]
 }
