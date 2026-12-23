@@ -1,3 +1,7 @@
+> **OTLO 2.0 (approved by Saumya, 23 Dec 2026) is the brand now: see `otlo/toolkit/STUDIO.md` §10 and `toolkit/runtime/brand2/`.**
+> Logo: the jharokha window (pointed arch, jaali crown, ઓ inside) on the two-step otla base, beside the wordmark ઓટલો (Anek Gujarati 760, condensed)
+> with a brass bar over a kesudo bar and OTLO · GUJARAT in Inter. Tagline: ગુજરાતની વાતો, ઓટલા પર. Everything below is history.
+
 > **Superseded for look and sound by `otlo/toolkit/STUDIO.md` (OTLO STUDIO v2, 6 Dec 2026).** Keep this file for history, caption rules and voice-of-brand notes only.
 
 # OTLO brand standard v1.1: "Kankotri Press" (approved by Saumya, 28 Nov 2026)

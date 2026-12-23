@@ -37,6 +37,10 @@ Time (IST) is the run's slot (`13:00` = midday run, `19:30` = evening run).
   `vo/lexicon.json`), Metricool as backup publisher (8-PUBLISH), and vidIQ AI b-roll for generic cinematic shots only
   (never real people, never presented as news footage; say "AI visual" in the caption credits; at most 1 clip per Reel).
 
+## OTLO 2.0 BRAND (Saumya, 23 Dec 2026: overrides every look rule in this file)
+New Reels use the 2.0 shell, colours, type, series looks, cover template (`toolkit/templates/cover-2.0.html`) and colour grades:
+`toolkit/STUDIO.md` §10. Footage first. Schedule, captions (formula v4), approvals and publishing below are unchanged.
+
 ## OTLO STUDIO v2 (Saumya, 6 Dec 2026: complete quality upgrade; overrides every older look rule, including the brand banner below)
 Every Reel is built on the studio system. Read `otlo/toolkit/STUDIO.md` in full before writing anything.
 - `reel.html`: `<body class="studio" data-series="culture|cinema|city|news">`, load `runtime/studio.css` after otlo.css and

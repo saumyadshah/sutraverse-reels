@@ -1,2 +1,3 @@
 # Otlo lab queue (see .github/workflows/otlo-lab.yml). One job per line: <dir> <mode>. Jobs skip what they already made (demo always rebuilds).
 otlo/work/_samples/v8-3d-demo demo
+otlo/work/_samples/v10-otlo2-kankaria demo

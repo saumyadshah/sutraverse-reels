@@ -1,3 +1,40 @@
+# OTLO 2.0 BRAND (approved by Saumya, 23 Dec 2026: "Make it the brand"). Overrides every older look rule below, including STUDIO v2's ink stage.
+Brand guide: OTLO 2.0 brand guide page (Saumya has the link); kit files: `toolkit/runtime/brand2/`; sources and scripts: Saumya's project folder `otlo/brand-2.0/`.
+### 10.1 What every Reel carries (built into `hf-template/shell.html`)
+- Real photos or footage lead every frame (her 23 Dec brief): animation, maps and 3D only support; an AI reconstruction is labelled on screen;
+  never a photo that only looks related; if nothing true fits, ask Saumya for footage. Credit every photo (caption, and on screen where shown).
+- Jharokha corner mark top right from 0.35 s to the end card (`.cmark`, automatic). Do not place anything under it (right 70-260 px, top 226-344 px).
+- Colours, one job each: indigo #1B2F6B (brand, news) · sandstone #F6EEDF (type on dark, end card) · kesudo #F26A21 (the one accent: asks,
+  highlights, food) · brass #C8962E (lines, step) · madder #A8322D (festivals) · teal #0F5C5F (history) · ink #1E1A17 (body on sandstone).
+  CSS vars: --indigo --kesudo --brass --madder --teal --sand --inkt; old names still work (--haldi = kesudo, --kumkum = madder, --ivory = sand).
+- Type: Anek Gujarati only for Gujarati, numerals and ₹ (headlines 760 weight at font-stretch 86%; body 600 at 100%); Inter 600/700 only for
+  English lines and tracked labels. Fira, Fraunces, Baloo are no longer used in new Reels (Baloo stays allowed by her 10 Dec rule but the 2.0
+  look does not need it). Subtitles: Anek 700 54 px + Inter 30 px on an indigo-night plate (automatic).
+- OTLA step = brass bar over a longer kesudo bar (`.step`, helper `step()`); it closes headlines and the end card.
+- End card: sandstone, the window logo rises, ઓટલો settles on the first note of the 2.0 sonic logo, step on the second, then
+  "ગુજરાતની વાતો, ઓટલા પર", @OTLO.GUJARAT and the caption cue. Automatic; give the last line `"tail": 2.8`.
+- Sound: `sfx('sting')` now plays `runtime/brand2/otlo-sonic-logo.wav` (knock + two santoor-like notes, made in-house). Music stays very mild.
+### 10.2 Series looks (set `--accent` in STYLE and use the element)
+| Series | --accent | Element | Kicker tag |
+|---|---|---|---|
+| Save lists (food, places, prices) | kesudo | numbered window tabs (pointed arch), brass price tags, summary card held 4 s | સેવ કરો લિસ્ટ · SAVE THE LIST |
+| Festivals | madder | toran line across the top | તહેવાર · FESTIVAL |
+| History | teal | vav (stepwell) stepped frame | ઇતિહાસ · HISTORY |
+| Guides ("what it costs") | indigo on sandstone | chhaap seal / "ચકાસેલું · CHECKED" stamp | ખરેખર કેટલો ખર્ચ? · WHAT IT COSTS |
+| Now (news, cinema today) | kesudo | round mudra badge, "OTLO હમણાં" label | OTLO હમણાં · NOW |
+Reference renders of each template (covers, title card, lower third, list item, summary, end card, 16:9 thumbnail, highlight covers) are in
+the brand guide; match them.
+### 10.3 Covers
+Copy `toolkit/templates/cover-2.0.html` to `<dir>/cover.html`, set `<body class="list|festival|history|guide|now">`, swap photo, kicker and
+the two headline lines. Readable content stays between y 300 and 1600 (grid 3:4 and feed 4:5 crops). Fonts via `runtime/otlo2.css`.
+### 10.4 Colour grades
+`runtime/brand2/grade/otlo-day.cube`, `otlo-night.cube`, `otlo-food.cube` (33-point). Grade every real clip or photo before it goes in:
+`ffmpeg -i in.jpg -vf lut3d=otlo/toolkit/runtime/brand2/grade/otlo-food.cube out.jpg` (same filter on video). Day for outdoor daylight,
+night for evening streets and lights, food for dishes; faces must stay natural.
+### 10.5 Old brand
+Kept, not deleted: `hf-template/shell-v8.html` (ink stage). Re-render an older Reel on it with `"shell": "shell-v8.html"` in its script.json.
+Test build of the 2.0 shell: `otlo/work/_samples/v10-otlo2-kankaria/` (lab demo).
+
 # REFERENCE STANDARD (Saumya, 17 Dec 23:35): `otlo/work/2026-12-17-1930-kankaria-story/` (posted https://www.instagram.com/reel/DhDXNLryrcT/).
 **Match it: a story told through real photos, a proof page, 3D scenes (Three.js, v8.1) and many visual changes.** Saumya called the v9 kit
 test videos "very bad": the flat 2D map, the time ribbon and the cartoon cast (otlo-char rigs) must NOT carry a Reel. Use them at most

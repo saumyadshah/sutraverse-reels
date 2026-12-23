@@ -63,7 +63,9 @@ subs_html = ''.join(f'<div class="sub clip" id="sub{i}" data-start="{x["s"]}" da
 # 2. compose index.html from the shell + comp.html
 comp = (d / 'comp.html').read_text(encoding='utf-8')
 part = lambda k: (re.search(rf'<!--{k}-->(.*?)<!--/{k}-->', comp, re.S) or [None, ''])[1]
-shell = (ROOT / 'hf-template/shell.html').read_text(encoding='utf-8')
+# OTLO 2.0 (approved by Saumya 23 Dec 2026): shell.html is the 2.0 brand. script.json "shell": "shell-v8.html" re-renders an older Reel on the old ink stage.
+SHELL = S.get('shell', 'shell.html'); BRAND2 = SHELL == 'shell.html'
+shell = (ROOT / 'hf-template' / SHELL).read_text(encoding='utf-8')
 html = shell.replace('{{DUR}}', str(DUR)).replace('{{STYLE}}', part('STYLE')).replace('{{WORLD}}', part('WORLD')) \
             .replace('{{HUD}}', part('HUD')).replace('{{SUBS}}', subs_html).replace('{{BUILD}}', part('BUILD'))
 (hf / 'index.html').write_text(html, encoding='utf-8')
@@ -80,6 +82,9 @@ fsrc = {'anek.woff2': ROOT / 'node_modules/@fontsource-variable/anek-gujarati/fi
         'fraunces.woff2': ROOT / 'node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2'}
 for k, v in fsrc.items():
     if v and v.exists(): shutil.copy(v, hf / 'fonts' / k)
+if BRAND2:   # OTLO 2.0 kit: logos, corner mark, Anek Gujarati (Gujarati + Latin + ₹ subsets) and Inter
+    if (hf / 'brand').exists(): shutil.rmtree(hf / 'brand')
+    shutil.copytree(ROOT / 'runtime/brand2', hf / 'brand', ignore=shutil.ignore_patterns('*.wav', 'grade'))
 if (d / 'img').exists():
     if (hf / 'img').exists(): shutil.rmtree(hf / 'img')
     shutil.copytree(d / 'img', hf / 'img')
@@ -223,6 +228,8 @@ for kind, at in ev:
     elif kind == 'tick':       # tiny counter tick
         n = int(.014 * SR); x = np.arange(n) / SR; nz = rng.standard_normal(n); nz = nz - np.convolve(nz, np.ones(8) / 8, 'same')
         add(at, .16 * nz * np.exp(-x * 400))
+    elif kind == 'sting' and BRAND2 and (ROOT / 'runtime/brand2/otlo-sonic-logo.wav').exists():
+        y = rd(ROOT / 'runtime/brand2/otlo-sonic-logo.wav'); add(at, y / max(np.abs(y).max(), 1e-6) * .42)   # OTLO 2.0 sonic logo: knock + two santoor-like notes
     elif kind == 'sting':      # OTLO sonic logo (same recipe as build.py): santoor S-G-P-S' + low dhum
         for k_, (f_, dt) in enumerate([(293.66, 0), (369.99, .11), (440.0, .22), (587.33, .36)]):
             n = int(1.8 * SR); x = np.arange(n) / SR
