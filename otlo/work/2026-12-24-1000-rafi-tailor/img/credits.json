@@ -1,16 +1,30 @@
 [
  {
   "id": "rafi",
-  "title": "Photo: Wikipedia",
-  "author": "Photo: Wikipedia",
-  "licence": "official promotional artwork, used with credit for news/commentary",
-  "url": "https://en.wikipedia.org/wiki/Mohammed_Rafi"
+  "title": "File:Mohammed Rafi 2016 postcard of India crop-flip.jpg",
+  "author": "India Post (2016 postcard)",
+  "licence": "GODL-India (Government Open Data Licence, India)",
+  "url": "https://commons.wikimedia.org/wiki/File:Mohammed_Rafi_2016_postcard_of_India_crop-flip.jpg"
  },
  {
   "id": "gani",
-  "title": "Photo: Wikipedia",
-  "author": "Photo: Wikipedia",
-  "licence": "official promotional artwork, used with credit for news/commentary",
+  "title": "AbdulganiDahiwalaPic.jpg (portrait on the English Wikipedia article)",
+  "author": "unknown (Wikipedia non-free portrait)",
+  "licence": "non-free portrait, used with credit for commentary",
   "url": "https://en.wikipedia.org/wiki/Abdulgani_Dahiwala"
+ },
+ {
+  "id": "surat",
+  "title": "File:Surat at night.JPG",
+  "author": "Hemant meena",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Surat_at_night.JPG"
+ },
+ {
+  "id": "spools",
+  "title": "File:Wooden spools of sewing thread in different colors 6.jpg",
+  "author": "W.carter",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Wooden_spools_of_sewing_thread_in_different_colors_6.jpg"
  }
 ]

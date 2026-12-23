@@ -1,0 +1,39 @@
+{
+ "dir": "otlo/work/2026-12-24-1000-rafi-tailor",
+ "time": "2026-12-24T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-24-1000-rafi-tailor/caption.txt",
+ "title": "A tailor wrote it. Rafi sang it: Gani Dahiwala's ghazal (Rafi's birthday)",
+ "series": "Ae Kem? (OTLO 2.0 History look)",
+ "plan": "otlo/plans/2026-12-21.md #7 (APPROVED 19 Dec; built in chat 23 Dec on Saumya's request)",
+ "row": "assumed (calendar not read)",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026); built in chat on her request 23 Dec 19:52",
+ "tags": [],
+ "why_send": "Rafi's birthday; a Surat tailor with Std 3 schooling wrote a ghazal Rafi sang. Easy to send to the elder in the family who knows it by heart.",
+ "change_from_plan": "Voice now follows Dilip Dholakia's own account (mohdrafi.com, from Mumbai Samachar): HMV wanted a Gujarati ghazal album with Rafi, Upadhyay set the tunes, Rafi rehearsed four days. The 'went to Rafi's home' line was dropped (one source only). No sewing-machine or record photo could be fetched (Commons search returned nothing in two passes; no Pexels key), so cloth/words is a labelled illustration over a licensed thread photo.",
+ "facts_verified_23_dec": [
+  "Rafi born 24 Dec 1924: Wikipedia + India Post/istampgallery",
+  "Dahiwala born Surat 17 Aug 1908, Std 3, tailor shop 1930, Mahagujarat Ghazal Mandal 1942: Wikipedia + Grokipedia",
+  "Ghazal 'Divaso judaina' sung by Rafi, lyrics Dahiwala, music Purushottam Upadhyay: mohdrafi.com, YouTube credits, Wikipedia/DeshGujarat (Upadhyay)",
+  "HMV album + four days of rehearsal: Dilip Dholakia's account on mohdrafi.com (attributed on screen and in voice)"
+ ],
+ "image_rights_note": "Rafi photo: India Post 2016, GODL-India. Dahiwala portrait: non-free image from his English Wikipedia article, used with credit for commentary (no free portrait exists). Flagged to Saumya.",
+ "quality_bar": {
+  "matches Kankaria standard": "yes: real faces lead, 3 proof pages with markers, one card3d, a drawn cloth-to-words set piece, visual change every 1-2 s",
+  "brand": "OTLO 2.0 shell: jharokha corner mark, indigo stage, sandstone type, Anek Gujarati + Inter, teal History accent with vav stepped frames, two-step bar, sandstone end card + 2.0 sonic logo; photos graded otlo-day/otlo-night; cover from cover-2.0 (history)",
+  "frame0": "both real faces already drifting, claim 'દરજી લખે, રફી ગાય' (4 words), voice at 0 s",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "lufs": -14.1,
+  "duration_s": 38.24,
+  "chars_per_sec": [
+   12.1,
+   11.3,
+   10.5,
+   14.4,
+   14.1,
+   12.2
+  ],
+  "cutcheck": "n/a on the HyperFrames shell (script needs window.render); covered by hyperframes check (0 errors) and a 0.5 s contact-sheet review"
+ },
+ "review": "Weakest moments: (1) no real footage of a tailor or a 78 rpm record could be fetched, so s3 is a labelled illustration (chalk line -> lines of writing) over a thread photo, and the record in s4 is designed; (2) proof pages are small text on a phone; (3) Rafi's single licensed photo carries s1, s4, s5 and s6. Fixed in review: wrong voice cut between lines 3 and 4 (re-cut at the real pause), headline under the kicker during a camera move, a share icon breaking the word animation, a chip flying across the portrait, seal and chip text cut at the right edge, record overlapping the kicker, credit line inside the subtitle band."
+}

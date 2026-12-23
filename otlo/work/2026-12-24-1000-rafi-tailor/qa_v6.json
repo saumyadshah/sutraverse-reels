@@ -1,0 +1,147 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 38.24,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.96,
+   "gu": "મોહમ્મદ રફીએ ગાયેલી એક ગુજરાતી ગઝલ, સુરતના એક દરજીએ લખી હતી!",
+   "en": [
+    "A Gujarati ghazal sung by Mohammed Rafi",
+    "was written by a tailor from Surat!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.96,
+   "e": 12.38,
+   "gu": "નામ, ગની દહીંવાળા. ભણતર, ફક્ત ત્રણ ધોરણ. ઓગણીસો ત્રીસમાં, સુરતમાં દરજીની દુકાન ખોલી.",
+   "en": [
+    "His name: Gani Dahiwala. Schooling: just Standard 3.",
+    "In 1930 he opened a tailor's shop in Surat."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 12.38,
+   "e": 15.7,
+   "gu": "હાથ, કાપડ માપે. ને મન, ગઝલના શબ્દો.",
+   "en": [
+    "His hands measured cloth.",
+    "His mind measured words."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 15.7,
+   "e": 22.66,
+   "gu": "પછી એચ.એમ.વી.ને, રફી સાહેબ સાથે ગુજરાતી ગઝલોનું આલ્બમ બનાવવું હતું. સૂર આપ્યા, પુરુષોત્તમ ઉપાધ્યાયે.",
+   "en": [
+    "Then HMV wanted an album of Gujarati ghazals with Rafi.",
+    "The tunes came from Purushottam Upadhyay."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 22.66,
+   "e": 29.96,
+   "gu": "ને દહીંવાળાની ગઝલ ગાતાં પહેલાં, રફી સાહેબે ચાર દિવસ રિહર્સલ કર્યું, એવું સંગીતકાર દિલીપ ધોળકિયા કહે છે!",
+   "en": [
+    "Before singing Dahiwala's ghazal, Rafi rehearsed for four days,",
+    "composer Dilip Dholakia recalled!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 29.96,
+   "e": 35.44,
+   "gu": "આજે રફી સાહેબનો જન્મદિવસ છે. જે વડીલને આ ગઝલ મોઢે છે, એમને આ મોકલો.",
+   "en": [
+    "Today is Rafi's birthday.",
+    "Send this to the elder who knows this ghazal by heart."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.1,
+  11.3,
+  10.5,
+  14.4,
+  14.1,
+  12.2
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "Music: Solyuga by KraftiM (CC BY, jamendo)",
+ "flash_frames_repaired": []
+}
