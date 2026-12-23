@@ -1,0 +1,31 @@
+PAGE wiki ok {'put upside down in fire': [48, 916, 320, 34]} 
+PAGE bruite ok {'The recipe needs no oil or water': [483, 441, 446, 46]} 
+umb COMMONS: no freely licensed match
+umb2 COMMONS: no freely licensed match
+embers COMMONS: no freely licensed match
+yam COMMONS: no freely licensed match
+papdi COMMONS: no freely licensed match
+sweetpot COMMONS: no freely licensed match
+nh48 COMMONS: no freely licensed match
+clipfire COMMONS VIDEO: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 429
+take 0 gemini-2.5-flash-preview-tts 429
+take 1 gemini-3.1-flash-tts-preview 429
+take 1 gemini-2.5-flash-preview-tts 429
+take 2 gemini-3.1-flash-tts-preview 429
+take 2 gemini-2.5-flash-preview-tts 429
+take 3 gemini-3.1-flash-tts-preview 429
+take 3 gemini-2.5-flash-preview-tts 429
+take 4 gemini-3.1-flash-tts-preview 429
+take 4 gemini-2.5-flash-preview-tts 429
+SINGLE TAKE FAILED
+s1 ok via gemini-3.8-flash-tts
+s2 ok via gemini-3.8-flash-tts
+s3 ok via gemini-3.8-flash-tts
+s4 ok via gemini-3.8-flash-tts
+s5 gemini-3.8-flash-tts HTTP 429
+s5 gemini-3.1-flash-tts-preview HTTP 429
+s5 gemini-2.5-flash-preview-tts HTTP 429
+s5 ok via gemini-3.8-flash-tts
+s6 ok via gemini-3.8-flash-tts
+ASSETS OK
