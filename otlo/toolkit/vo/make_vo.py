@@ -141,7 +141,8 @@ for ln in cfg["lines"]:
                   "{SCENE}", "The host is in a lively chat with the other OTLO host and says this one line in that conversation." if cfg.get("speakers") else "The host is telling friends something worth sharing.")
               txt = brief + ("\n## THIS EPISODE\n" + cfg["direction"] + "\n" if cfg.get("direction") else "") + "\n#### TRANSCRIPT (read only this line, in Gujarati)\n" + ln["gu"]
           else:
-              txt = ((cfg.get("direction") or "") + "\n\n" if cfg.get("direction") else "") + ln["gu"]
+              # 23 Dec 2026: a per-line fallback never carries the direction (gemini-3.8-flash-tts read the whole brief aloud: 20 s clips for 4 s lines)
+              txt = ln["gu"]
           body = {"contents": [{"parts": [{"text": txt}]}],
                   "generationConfig": {"responseModalities": ["AUDIO"],
                       "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": vname}}}}}
@@ -159,6 +160,10 @@ for ln in cfg["lines"]:
                   if tok.strip().startswith("rate="): rate = int(tok.split("=")[1])
               with wave.open(str(p), "wb") as w:
                   w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(raw)
+          # leak guard (23 Dec 2026): a clip far longer than its text means the model read instructions aloud: drop it and try the next model
+          with wave.open(str(p)) as _w: _d = _w.getnframes() / _w.getframerate()
+          if _d > len(ln["gu"]) / 7 + 2.5:
+              log.append(f"{ln['id']} {m} REJECTED: {_d:.1f} s for {len(ln['gu'])} chars (instructions read aloud?)"); p.unlink(); continue
           log.append(f"{ln['id']} ok via {m}"); ok = True; break
     if not ok: log.append(f"{ln['id']} FAILED")
     time.sleep(2)
