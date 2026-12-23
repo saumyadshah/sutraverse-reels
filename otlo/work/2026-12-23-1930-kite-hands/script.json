@@ -1,0 +1,88 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, lively medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture-3"
+ },
+ "max_duration": 40,
+ "upscale": true,
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "એક પતંગ તમારા હાથમાં આવે, એ પહેલાં સાત જણના હાથમાંથી પસાર થાય છે!",
+   "en": [
+    "Before a kite reaches you,",
+    "it passes through seven pairs of hands!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ખંભાતમાં, એક જણ કાગળ કાપે. બીજું, ભાત ચોંટાડે. ત્રીજું, કિનારીએ દોરી.",
+   "en": [
+    "In Khambhat, one person cuts the paper.",
+    "A second pastes the design. A third threads the edge."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ચોથું, વચ્ચેની સળી. પાંચમું, કમાન. છઠ્ઠું, પટ્ટીઓ. ને સાતમું, ફૂમતું!",
+   "en": [
+    "Fourth, the spine. Fifth, the bow.",
+    "Sixth, the patches. And seventh, the tail!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને આ હાથ કોના? આ ધંધામાં, દસમાંથી આશરે સાત, સ્ત્રીઓ.",
+   "en": [
+    "And whose hands are these?",
+    "In this trade, about seven in ten are women."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હજાર પતંગ જોડવાના મળે, આશરે દોઢસો રૂપિયા. એટલે એક પતંગના? પંદર પૈસા!",
+   "en": [
+    "For a thousand kites: about ₹150.",
+    "So for one kite? Fifteen paise!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આ વખતે પેચ લડાવો, તો એ સાત જણને યાદ કરજો. ને પતંગ લેવા જનારને, આ મોકલો.",
+   "en": [
+    "When you fight a kite this year, remember those seven.",
+    "And send this to whoever is buying the kites."
+   ],
+   "tail": 2.6
+  }
+ ],
+ "thumb": {
+  "gu": "૧ પતંગ, ૧૫ પૈસા",
+  "en": "Who really makes your kite?"
+ },
+ "images": [
+  {"id": "clip1", "source": "commons_video", "query": "kites Uttarayan", "seconds": 6},
+  {"id": "clip1", "source": "commons_video", "query": "kite making", "seconds": 6},
+  {"id": "k1", "source": "commons", "query": "kite making India", "min_width": 900},
+  {"id": "k2", "source": "commons", "query": "kites for sale Ahmedabad", "min_width": 900},
+  {"id": "k2", "source": "commons", "query": "Uttarayan kites market", "min_width": 900},
+  {"id": "k3", "source": "commons", "query": "kite maker workshop India", "min_width": 900},
+  {"id": "k4", "source": "commons", "query": "paper kites stack colourful India", "min_width": 900},
+  {"id": "k5", "source": "commons", "query": "kite shop Jamalpur Ahmedabad", "min_width": 800},
+  {"id": "k5", "source": "commons", "query": "patang", "min_width": 800},
+  {"id": "kh1", "source": "commons", "query": "Khambhat", "min_width": 1000},
+  {"id": "kh2", "source": "commons", "query": "Cambay Khambhat town", "min_width": 1000},
+  {"id": "w1", "source": "commons", "query": "women home-based workers India hands", "min_width": 900},
+  {"id": "c1", "source": "commons", "query": "Indian coins rupee", "min_width": 900}
+ ]
+}

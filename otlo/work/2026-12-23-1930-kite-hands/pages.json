@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "name": "pari7",
+   "url": "https://ruralindiaonline.org/article/kite-makers-craft-gujarats-sankranti-skies",
+   "phrases": ["seven pairs of hands"],
+   "offset": 220
+  },
+  {
+   "name": "pariw",
+   "url": "https://ruralindiaonline.org/article/kite-makers-craft-gujarats-sankranti-skies",
+   "phrases": ["Women account for 7 of every 10"],
+   "offset": 220
+  },
+  {
+   "name": "pari150",
+   "url": "https://ruralindiaonline.org/article/kite-makers-craft-gujarats-sankranti-skies",
+   "phrases": ["150 rupees for a thousand kites"],
+   "offset": 220
+  },
+  {
+   "name": "mp150",
+   "url": "https://missingperspectives.com/posts/indian-women-hustling-for-250-a-day-making-kites/",
+   "phrases": ["Rs 150"],
+   "offset": 260
+  }
+ ]
+}
