@@ -1,32 +1,18 @@
 PAGE four ok {'after four days': [1622, 440, 96, 54]} 
-PAGE hmv ok {'Guajarati ghazal album with Rafisaab': [1441, 440, 195, 54]} 
+PAGE hmv ok {'Guajarati ghazal album with Rafisaab': [1465, 440, 192, 56]} 
 PAGE tailor ok {'started a tailor shop': [961, 1910, 125, 34]} 
-PAGE born ok {} phrase not in view: 24 December 1924
-rafi COMMONS: no freely licensed match
-rafi wiki page: Mohammed Rafi | infobox image: Mohammed Rafi 2016 postcard of India crop-flip.jpg
-rafi ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/0/05/Mohammed_Rafi_2016_postcard_of_India_c
-rafistamp COMMONS: no freely licensed match
-gani COMMONS: no freely licensed match
-gani wiki page: Abdulgani Dahiwala | infobox image: AbdulganiDahiwalaPic.jpg
-gani ok wiki_poster https://upload.wikimedia.org/wikipedia/en/c/c7/AbdulganiDahiwalaPic.jpg?utm_source=en.wiki
-upadhyay COMMONS: no freely licensed match
-surat COMMONS: no freely licensed match
-surat COMMONS: no freely licensed match
-tailor COMMONS: no freely licensed match
-record COMMONS: no freely licensed match
+PAGE born ok {'24 December 1924': [1321, 1532, 240, 32]} 
+sew COMMONS: no freely licensed match
+sew COMMONS: no freely licensed match
+sew COMMONS: no freely licensed match
+tailor ok File:Bhura Singh, Tailor from Rampura Jawaharwala, Punjab, India 01.jpg CC BY-SA 4.0
+tailor exists
+gram COMMONS: no freely licensed match
+gram ok File:Sprechender Brief -- 2015 -- 6008.jpg CC BY-SA 4.0
+tape ok File:Tape Measure Tailor Tape Measure 387277 Edited 2020 (49917401241).jpg CC BY 2.0
+surat ok File:HeritageWeek2025 Forgotten Corners Rander-Old Surat City AditiChavda.jpg CC BY-SA 4.0
 clipsew COMMONS VIDEO: no freely licensed match
-clipsew PEXELS: no PEXELS_API_KEY secret, skipped
-clipcut PEXELS: no PEXELS_API_KEY secret, skipped
-cliprec COMMONS VIDEO: no freely licensed match
-cliprec PEXELS: no PEXELS_API_KEY secret, skipped
-clipsurat COMMONS VIDEO: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 39.1 s, cuts [5.59, 13.79, 15.4, 25.01, 32.9]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-
+clipsew COMMONS VIDEO: no freely licensed match
+cliprec ok commons_video File:TAX TAX TAX I Keir Starmer Boiler Room.webm
+cliprec exists
 ASSETS OK
