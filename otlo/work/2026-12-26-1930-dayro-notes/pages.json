@@ -1,0 +1,36 @@
+{
+ "pages": [
+  {
+   "name": "pti",
+   "url": "https://business-standard.com/amp/article/pti-stories/programme-on-cow-protection-in-guj-collects-rs-4-50cr-donation-115053100698_1.html",
+   "phrases": [
+    "Rs 1.25 crore"
+   ],
+   "offset": 220
+  },
+  {
+   "name": "ians",
+   "url": "https://www.business-standard.com/amp/article/news-ians/cow-protection-programme-raises-rs-4-5-crore-115060101422_1.html",
+   "phrases": [
+    "Rs. 4.45 crore"
+   ],
+   "offset": 220
+  },
+  {
+   "name": "dave",
+   "url": "https://deshgujarat.com/2015/10/07/dayro-not-mujro-artists-not-bar-girls-stop-showering-money-leading-folk-artists-raise-voice",
+   "phrases": [
+    "is not tradition"
+   ],
+   "offset": 220
+  },
+  {
+   "name": "hostel",
+   "url": "https://www.theweek.in/wire-updates/national/2026/05/15/gujarati-folk-singer-buried-under-heap-of-cash-at-performance-in-junagadh-video-goes-viral.html",
+   "phrases": [
+    "girls' hostel"
+   ],
+   "offset": 220
+  }
+ ]
+}

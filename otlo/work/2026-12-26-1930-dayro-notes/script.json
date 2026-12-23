@@ -1,0 +1,131 @@
+{
+ "cast": {
+  "M": {
+   "voice": "Charon",
+   "gender": "M"
+  },
+  "F": {
+   "voice": "Autonoe",
+   "gender": "F"
+  }
+ },
+ "single_take": true,
+ "persona": false,
+ "direction": "Two OTLO hosts, a man and a woman, talk through a surprising story with each other: natural Gujarati, warm and curious, quick back-and-forth, each line a reply to the other, light smiles, emphasis only on names and numbers. No whispering, no drama.",
+ "studio": true,
+ "studio3": true,
+ "subs": "bilingual",
+ "subs_style": "karaoke",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-garba",
+  "gain": 0.7
+ },
+ "ambience": "crowd",
+ "max_duration": 44,
+ "upscale": true,
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "F",
+   "gu": "ડાયરામાં નોટોનો વરસાદ! પણ આ પૈસા, જાય છે ક્યાં?",
+   "en": [
+    "It rains notes at a dayro!",
+    "But where does this money go?"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "M",
+   "gu": "મોટા ભાગે, દાનમાં. ઘણા ડાયરા, કોઈ કામ માટે ફાળો ભેગો કરવા જ થાય છે.",
+   "en": [
+    "Mostly, to charity. Many dayros are held",
+    "to raise funds for a cause."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "F",
+   "gu": "જેમ કે કાલાવડ, બે હજાર પંદર. આયોજકો કહે છે, એક રાતમાં, લગભગ સાડા ચાર કરોડ!",
+   "en": [
+    "Like Kalavad, 2015. Organisers said:",
+    "about ₹4.5 crore in one night!"
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "M",
+   "gu": "પણ એમાંથી ઉડાડેલી નોટો, આશરે સવા કરોડની. બાકીનું દાન, સીધું જમા થયું.",
+   "en": [
+    "But the notes thrown on stage: about ₹1.25 crore.",
+    "The rest was donated directly."
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "F",
+   "gu": "ને એ જ વર્ષે, લોકગાયક પ્રફુલ દવેએ કહ્યું, નોટો ઉડાડવી, એ પરંપરા નથી. માનથી આપો.",
+   "en": [
+    "That same year, folk singer Praful Dave said:",
+    "showering notes is not tradition. Give with respect."
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "M",
+   "gu": "તોય, આ વર્ષે મે મહિનામાં, ખંભાળિયામાં ફરી નોટો ઊડી. આયોજકો કહે છે, દીકરીઓની હોસ્ટેલ માટે.",
+   "en": [
+    "Still, this May in Khambhaliya, the notes flew again.",
+    "Organisers say: for a girls' hostel."
+   ]
+  },
+  {
+   "id": "s7",
+   "speaker": "F",
+   "gu": "તો તમે શું કહો? એક, ઉડાડો. બે, સીધું દાન આપો.",
+   "en": [
+    "So what do you say?",
+    "1: shower it. 2: donate it directly."
+   ],
+   "tail": 2.8
+  }
+ ],
+ "images": [
+  {
+   "id": "harm",
+   "source": "commons",
+   "query": "harmonium India",
+   "min_width": 900
+  },
+  {
+   "id": "notes",
+   "source": "commons",
+   "query": "Indian rupee banknotes Mahatma Gandhi new series",
+   "min_width": 900
+  },
+  {
+   "id": "stage",
+   "source": "commons",
+   "query": "Gujarati folk music stage dayro",
+   "min_width": 800
+  },
+  {
+   "id": "crowd",
+   "source": "commons",
+   "query": "Gujarat night cultural programme audience",
+   "min_width": 900
+  }
+ ],
+ "experiment": {
+  "treatment": "two-host",
+  "narrator": "MF",
+  "structure": "two voices",
+  "hook_type": "question",
+  "metaphor": "one note that travels"
+ },
+ "dialogue_mode": "per_host"
+}

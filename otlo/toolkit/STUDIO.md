@@ -17,7 +17,9 @@ karaoke subtitles: script.json "subs_style": "karaoke" (each Gujarati word light
 new cues impact, swish, reverse, typewriter, clock (real vetted takes when present, synthesized otherwise); hush before the payoff.
 ### 11.6 Gate additions: voice at 0.0 s; name/number/conflict by 1.5 s; metaphor object first to last; re-hook 8-12 s; ends on the payoff;
 experiment tags in the ready file. Everything in §10 and the Kankaria standard still applies.
-### 11.7 Voice casting (23 Dec 2026): see otlo/voicetest/2026-12-23-cast-male|female/judge.md.
+### 11.7 Voice casting (23 Dec 2026): male narrator **Charon**, female narrator **Autonoe** (Gemini TTS, 3.1 Flash first). Chosen from 16 auditions
+(otlo/voicetest/2026-12-23-cast-male|female) on pitch variety (Charon 7.2 st, the most expressive male; Autonoe 5.7 st, the most expressive female),
+smooth phrasing (no pause over 0.6 s for Autonoe) and the 10 Dec judge's 10/10 Gujarati pronunciation for both. Sadaltager stays the fallback male.
 
 # OTLO 2.0 BRAND (approved by Saumya, 23 Dec 2026: "Make it the brand"). Overrides every older look rule below, including STUDIO v2's ink stage.
 Brand guide: OTLO 2.0 brand guide page (Saumya has the link); kit files: `toolkit/runtime/brand2/`; sources and scripts: Saumya's project folder `otlo/brand-2.0/`.

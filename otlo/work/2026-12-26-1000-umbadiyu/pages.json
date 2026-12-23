@@ -1,0 +1,20 @@
+{
+ "pages": [
+  {
+   "name": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Umbadiyu",
+   "phrases": [
+    "put upside down in fire"
+   ],
+   "offset": 220
+  },
+  {
+   "name": "bruite",
+   "url": "https://www.bruitemagazine.com/?p=6281",
+   "phrases": [
+    "The recipe needs no oil or water"
+   ],
+   "offset": 220
+  }
+ ]
+}

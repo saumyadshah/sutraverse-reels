@@ -1,0 +1,146 @@
+{
+ "cast": {
+  "M": {
+   "voice": "Charon",
+   "gender": "M"
+  },
+  "F": {
+   "voice": "Autonoe",
+   "gender": "F"
+  }
+ },
+ "single_take": true,
+ "persona": false,
+ "direction": "A natural, expressive Gujarati documentary narrator telling a surprising true story to a friend: warm, confident, conversational, clear diction, real variation in pace where the story turns, emphasis only on the key name or number. No whispering, no movie-trailer voice.",
+ "studio": true,
+ "studio3": true,
+ "subs": "bilingual",
+ "subs_style": "karaoke",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.75
+ },
+ "ambience": "kitchen",
+ "max_duration": 44,
+ "upscale": true,
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "F",
+   "gu": "આ માટલું ઊંધું કેમ છે? ને અંદર, ન તેલ, ન પાણી!",
+   "en": [
+    "Why is this pot upside down?",
+    "And inside: no oil, no water!"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "F",
+   "gu": "શિયાળો આવે, ને વલસાડ પાસે, ડુંગરીના હાઈવે પર ધુમાડો ઊઠે.",
+   "en": [
+    "When winter comes, smoke rises",
+    "by the highway at Dungri, near Valsad."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "F",
+   "gu": "માટલામાં ભરાય, પાપડી, બટાકા, રતાળુ, શક્કરિયાં. ને મોઢે, કલાર ને કંબોઈનાં પાન.",
+   "en": [
+    "In go papdi, potatoes, purple yam, sweet potatoes.",
+    "At the mouth: kalar and kamboi leaves."
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "F",
+   "gu": "પછી માટલું ઊંધું, ને ચારે બાજુ અંગારા. શાક, પોતાની જ વરાળમાં રંધાય.",
+   "en": [
+    "Then the pot goes upside down, embers all around.",
+    "The vegetables cook in their own steam."
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "F",
+   "gu": "આ છે ઉંબાડિયું, ગુજરાતનું બાર્બેક્યૂ. ને ઊંધું શબ્દ પરથી જ, આ નામ આવ્યું, એમ કહેવાય છે.",
+   "en": [
+    "This is umbadiyu, Gujarat's barbecue.",
+    "Its name comes from undhu, upside down, they say."
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "F",
+   "gu": "આ રજામાં, મુંબઈ હાઈવે પર જનારને, આ મોકલો.",
+   "en": [
+    "Send this to whoever is driving",
+    "the Mumbai highway this holiday."
+   ],
+   "tail": 2.8
+  }
+ ],
+ "images": [
+  {
+   "id": "umb",
+   "source": "commons",
+   "query": "Umbadiyu",
+   "min_width": 500
+  },
+  {
+   "id": "umb2",
+   "source": "commons",
+   "query": "Ubadiyu clay pot",
+   "min_width": 500
+  },
+  {
+   "id": "embers",
+   "source": "commons",
+   "query": "embers glowing fire close",
+   "min_width": 900
+  },
+  {
+   "id": "yam",
+   "source": "commons",
+   "query": "purple yam Dioscorea alata tuber",
+   "min_width": 800
+  },
+  {
+   "id": "papdi",
+   "source": "commons",
+   "query": "surti papdi beans",
+   "min_width": 700
+  },
+  {
+   "id": "sweetpot",
+   "source": "commons",
+   "query": "sweet potatoes",
+   "min_width": 900
+  },
+  {
+   "id": "nh48",
+   "source": "commons",
+   "query": "National Highway 48 Valsad",
+   "min_width": 800
+  },
+  {
+   "id": "clipfire",
+   "source": "commons_video",
+   "query": "campfire embers",
+   "seconds": 6,
+   "start": 0
+  }
+ ],
+ "experiment": {
+  "treatment": "sensory food",
+  "narrator": "F",
+  "structure": "mystery",
+  "hook_type": "question about your life",
+  "metaphor": "the clay pot, flipped"
+ }
+}
