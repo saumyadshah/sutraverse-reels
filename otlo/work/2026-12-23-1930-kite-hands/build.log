@@ -1,0 +1,27 @@
+PAGE pari7 ok {'seven pairs of hands': [775, 440, 314, 48]} 
+PAGE pariw ok {'Women account for 7 of every 10': [1409, 440, 122, 48]} 
+PAGE pari150 ok {'150 rupees for a thousand kites': [273, 439, 490, 48]} 
+PAGE mp150 ok {} phrase not in view: Rs 150
+clip1 COMMONS VIDEO: no freely licensed match
+clip1 COMMONS VIDEO: no freely licensed match
+k1 ok File:Black-winged Kite in Baruipur November 2025 by Tisha Mukherjee 03.jpg CC BY-SA 4.0
+k2 COMMONS: no freely licensed match
+k2 COMMONS: no freely licensed match
+k3 COMMONS: no freely licensed match
+k4 COMMONS: no freely licensed match
+k5 COMMONS: no freely licensed match
+k5 COMMONS: no freely licensed match
+kh1 COMMONS: no freely licensed match
+kh2 ok File:Group of animals group of animals.jpg Public domain
+w1 COMMONS: no freely licensed match
+c1 ok File:Coins of the Indian rupee.png CC BY-SA 4.0
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 37.3 s, cuts [5.68, 12.4, 18.98, 24.13, 30.73]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
