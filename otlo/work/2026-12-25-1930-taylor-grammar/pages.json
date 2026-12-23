@@ -2,9 +2,9 @@
  "pages": [
   {
    "name": "father",
-   "url": "https://en.wikipedia.org/wiki/J._V._S._Taylor",
+   "url": "https://newington-cemetery.org.uk/notable-graves_joseph-van-someren-taylor.html",
    "phrases": [
-    "Father of Gujarati Grammar"
+    "Father of Gujarati grammar"
    ],
    "offset": 220
   },
@@ -17,10 +17,18 @@
    "offset": 220
   },
   {
+   "name": "v1867",
+   "url": "https://newington-cemetery.org.uk/notable-graves_joseph-van-someren-taylor.html",
+   "phrases": [
+    "produced his famous Gujarati Vyakaran"
+   ],
+   "offset": 220
+  },
+  {
    "name": "schools",
    "url": "https://en.wikipedia.org/wiki/J._V._S._Taylor",
    "phrases": [
-    "used in schools of the Bombay Presidency"
+    "Bombay Presidency"
    ],
    "offset": 220
   }

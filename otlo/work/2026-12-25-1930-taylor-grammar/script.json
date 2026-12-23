@@ -41,9 +41,9 @@
   {
    "id": "s2",
    "speaker": "M",
-   "gu": "જન્મ, દક્ષિણ ભારતના બેલ્લારીમાં. ભણતર, સ્કોટલેન્ડની ગ્લાસગો યુનિવર્સિટીમાં. ને કામ, ગુજરાતમાં.",
+   "gu": "જન્મ, દક્ષિણ ભારતમાં. ભણતર, સ્કોટલેન્ડની ગ્લાસગો યુનિવર્સિટીમાં. ને કામ, ગુજરાતમાં.",
    "en": [
-    "Born in Bellary, south India. Studied at Glasgow University.",
+    "Born in south India. Studied at Glasgow University.",
     "And worked in Gujarat."
    ]
   },
@@ -87,12 +87,6 @@
  ],
  "images": [
   {
-   "id": "taylor",
-   "source": "wiki_poster",
-   "page": "J. V. S. Taylor",
-   "credit": "Photo: Wikipedia"
-  },
-  {
    "id": "dalpat",
    "source": "commons",
    "query": "Dalpatram",
@@ -114,18 +108,6 @@
    "id": "glasgow",
    "source": "commons",
    "query": "Glasgow University 19th century",
-   "min_width": 800
-  },
-  {
-   "id": "bellary",
-   "source": "commons",
-   "query": "Bellary fort",
-   "min_width": 900
-  },
-  {
-   "id": "gujbook",
-   "source": "commons",
-   "query": "Gujarati book 19th century",
    "min_width": 800
   },
   {
