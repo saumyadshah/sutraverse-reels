@@ -1,0 +1,23 @@
+PAGE sc ok {} scroll_to phrase not found: seventh step; phrase not in view: seventh step; phrase not in view: saptapadi
+PAGE ip ok {} scroll_to phrase not found: seventh step is taken; phrase not in view: seventh step is taken; phrase not in view: binding
+PAGE scroll ok {} phrase not in view: you have become my friend; phrase not in view: sakha
+fire COMMONS: no freely licensed match
+fire COMMONS: no freely licensed match
+mandap COMMONS: no freely licensed match
+mandap COMMONS: no freely licensed match
+mehndi COMMONS: no freely licensed match
+mehndi COMMONS: no freely licensed match
+feet COMMONS: no freely licensed match
+feet COMMONS: no freely licensed match
+garland COMMONS: no freely licensed match
+thali ok File:Gujarati Thali - Ahmedabad.jpg CC BY-SA 4.0
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 38.1 s, cuts [5.25, 11.43, 17.48, 24.23, 32.15]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
