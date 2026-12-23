@@ -1,0 +1,32 @@
+{
+ "sadaltager": {
+  "ai": {
+   "transcript": "દુનિયાના દસ્તાવેજમાં લખાયું બધા પુરુષો ને એક ગુજરાતી સ્ત્રીએ એ બદલાવ્યું. વર્ષ 1947 યુએનના માનવ અધિકાર પંચમાં ફક્ત બે મહિલાઓ એક એલેનોર રૂઝવેલ્ટ અને બીજા વડોદરાના દીવાનના દીકરી હંસા મહેતા. પહેલો આર્ટિકલ કહેતો ઓલ મેન આર બોર્ન ફ્રી. હંસાબેને એ શબ્દ બદલવાનો આગ્રહ રાખ્યો ને આજે દુનિયા વાંચે છે ઓલ હ્યુમન બીઈંગ્સ. એક શબ્દ ને એમાં દરેક સ્ત્રી સમાઈ ગઈ. દરેક દીકરીને આ વાર્તા ખબર હોવી જોઈએ. એને મોકલો અને ઓટલો ફોલો કરો.",
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   },
+   "flags": {
+    "dramatic_or_suspense": false,
+    "robotic_or_flat": false,
+    "accent_not_gujarati": false
+   },
+   "mispronounced": [],
+   "one_line_verdict": "The speaker delivers a warm, professional, and engaging performance that perfectly fits the brief for a Gujarati explainer channel.",
+   "model": "gemini-3.1-flash-lite"
+  },
+  "acoustics": {
+   "dur": 38.3,
+   "speech_rate_cps": 12.4,
+   "long_pauses_over_0.6s": 0,
+   "max_pause": 0.44,
+   "pitch_median_hz": 121.0,
+   "pitch_variety_semitones": 7.02
+  },
+  "cer": 0.061
+ }
+}
