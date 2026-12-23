@@ -83,8 +83,8 @@ svg.thr path{fill:none;stroke:var(--brass);stroke-width:6;stroke-linecap:round}
  <svg class="thr" id="tA" width="1080" height="1500" style="left:0;top:0"><path id="tAp" d="M320 1210 C 330 1330, 520 1370, 600 1290 S 760 1250, 770 1345"/></svg>
  <div class="cr" id="crA" style="left:76px;top:1352px">Rafi: India Post 2016 · GODL-India · Dahiwala: Wikipedia</div>
  <!-- B · the tailor: name, Standard 3, Surat 1930, the page that says so -->
- <div class="bleed" id="bBg" style="left:1080px;top:200px;width:1080px;height:1260px"><img id="bBgi" src="img/surat.jpg" style="height:1260px"><div class="shd"></div></div>
- <div class="cr" id="crB" style="left:1156px;top:1352px">Surat · Photo: Hemant meena · CC BY-SA 3.0</div>
+ <div class="bleed" id="bBg" style="left:1080px;top:200px;width:1080px;height:1260px"><img id="bBgi" src="img/surat.jpg" style="height:1260px;left:-120px"><div class="shd"></div></div>
+ <div class="cr" id="crB" style="left:1156px;top:1352px">Old Surat (Rander) · Photo: Aditi Chavda · CC BY-SA 4.0</div>
  <div class="vav" id="bG" style="left:1150px;top:500px;width:430px;height:560px"><div class="in"><img src="img/gani.jpg" style="top:-24px"></div></div>
  <div class="lb" id="bN" style="left:1620px;top:520px;font-size:66px">ગની<br>દહીંવાળા<small>GANI DAHIWALA · 1908–1987</small></div>
  <div class="seal" id="bS" style="left:1620px;top:790px">ભણતર: ૩ ધોરણ<small>SCHOOLING: STD 3</small></div>
@@ -92,8 +92,8 @@ svg.thr path{fill:none;stroke:var(--brass);stroke-width:6;stroke-linecap:round}
  <div class="chip" id="bC2" style="left:1150px;top:860px;font-size:64px">✂ ૧૯૩૦ · સુરત<small> · A TAILOR'S SHOP</small></div>
  <div class="proof" id="pB" style="left:1150px;top:1080px"></div>
  <!-- C · hands measure cloth, the mind measures words -->
- <div class="bleed" id="cBg" style="left:0;top:2120px;width:1080px;height:1290px"><img id="cBgi" src="img/spools.jpg" style="width:1300px;top:-80px;filter:blur(4px)"><div class="dim"></div></div>
- <div class="cr" id="crC" style="left:76px;top:3292px">Thread: W.carter · CC BY-SA 4.0</div>
+ <div class="bleed" id="cBg" style="left:0;top:2120px;width:1080px;height:1290px"><img id="cBgi" src="img/tape.jpg" style="height:1290px;left:-300px;filter:blur(3px)"><div class="dim"></div></div>
+ <div class="cr" id="crC" style="left:76px;top:3292px">Tape: Tool Dude8mm · CC BY 2.0</div>
  <div class="pair" id="cP1" style="left:80px;top:2300px">હાથ → <b>કાપડ</b><small>HIS HANDS MEASURED CLOTH</small></div>
  <div class="cloth" id="cCl" style="left:80px;top:2500px;width:920px;height:560px"><svg width="920" height="560">
    <path id="cCh" class="chalk" d="M60 420 C 220 400, 420 360, 600 300 S 820 160, 870 120"/>
@@ -157,7 +157,7 @@ tl.fromTo('#aG', {scale: 1}, {scale: 1.04, duration: .35, yoyo: true, repeat: 1,
 // s2 · the tailor: his name, Standard 3, a shop in Surat in 1930 (the page says so)
 out(['#hA', '#eA', '#crA', '#tA'], s('s2') - .4); travel(s('s2') - .42, 1620, 960, 1, .85); leak(s('s2') - .36, .45, 1.0);
 out(['#aR', '#aG'], s('s2') + .15, .3);
-show('#bBg', s('s2') - .3, .5); tl.fromTo('#bBgi', {x: 0, scale: 1.08}, {x: -520, scale: 1, duration: D('s2') + 1, ease: 'none'}, s('s2') - .3);
+show('#bBg', s('s2') - .3, .5); tl.fromTo('#bBgi', {x: 0, scale: 1.08}, {x: -180, scale: 1, duration: D('s2') + 1, ease: 'none'}, s('s2') - .3);
 show('#crB', s('s2') + .3, .3);
 tl.fromTo('#bG', {opacity: 0, y: 60, rotation: 3}, {opacity: 1, y: 0, rotation: -1.5, duration: .55, ease: E}, s('s2') - .05); sfx('shutter', s('s2'));
 enter('#bN', at('s2', .1), {x: 40, y: 0});
