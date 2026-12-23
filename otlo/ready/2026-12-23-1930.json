@@ -1,0 +1,55 @@
+{
+ "dir": "otlo/work/2026-12-23-1930-kite-hands",
+ "time": "2026-12-23T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-23-1930-kite-hands/caption.txt",
+ "title": "Seven pairs of hands and 15 paise: who really makes your kite",
+ "series": "Ae Kem?",
+ "plan": "otlo/plans/2026-12-21.md #6 (APPROVED 19 Dec)",
+ "row": 86,
+ "row_note": "assumed (calendar not read this run)",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": [
+  "@gujarattourism"
+ ],
+ "why_send": "Everyone is about to buy kites for Uttarayan; this shows the seven people (mostly women) behind each one and the 15 paise they get. Easy to forward to whoever is doing the kite shopping.",
+ "change_from_plan": "No free photo of kite makers at work could be fetched today (Wikimedia search returned nothing usable), so the making is shown as one drawn kite that assembles step by step on the spoken word, over real kite photos; women's hands are counted with a 10-kite chart instead of portraits. Three PARI proof pages (seven pairs of hands, 7 of 10 women, 150 rupees for a thousand kites) instead of one. Voice sped 5% (atempo 1.05) for pace: 38.2 s with the end card.",
+ "facts_verified_23_dec": [
+  "Seven pairs of hands: PARI, 13 Jan 2022 (Sabin Abbas Malik, Khambhat) + 'seven processes': Business Standard 2004 and Missing Perspectives 2023",
+  "About 7 in 10 workers are women: PARI 2022 ('7 of every 10 of the 1.28 lakh') + Swarajya 2014 ('around 70 per cent or even more')",
+  "About Rs 150 per 1,000 kites (Rs 250 in Oct-Nov): PARI 2022 (Kausar Banu) + Missing Perspectives 2023 (Shahin Banu, Ahmedabad: Rs 150 for 1,000); 15 paise = 150/1000",
+  "Rs 600-650 crore trade; Ahmedabad, Khambhat, Nadiad: Gujarat Samachar English 31 Dec 2024 (+ Rs 625 crore in PARI/Missing Perspectives)",
+  "22 days to go: 23 Dec to 14 Jan"
+ ],
+ "quality_bar": {
+  "matches Kankaria standard": "yes",
+  "studio": "v6 shell + v7 proof pages (3 PARI captures: torn clipping with zoom + marker, clean window + marker, torn clipping + marker) + v8.1 map3d (dive to Khambhat) + stack3d (150 coins with Rs 0->150 count) + a custom built kite (SVG/DrawSVG) that is cut, designed, threaded, given spine, bow, patches and tail on each spoken step + real Commons photos (Uttarayan sky in Gujarat, kite shop, kite flyers, Ahmedabad kite festival)",
+  "topic_test": "6/6 (pillar culture; peg: kite season, 22 days to Uttarayan; named: Khambhat, PARI; number: 7 hands, 7 in 10, Rs 150, 15 paise; visual: kite assembling + coins; action: share)",
+  "frame0": "designed cover on frame 1 only, then a real Uttarayan kite sky in Gujarat already panning with the claim '૧ પતંગ, ૭ હાથ' at 0 s; voice at 0 s",
+  "visual_changes": "new element every ~0.5-1.5 s: pan, marker, 7 numbered discs, proof clipping + zoom + marker, map dive + pin, paper sheet, cut line, paper, top colour, paan, edge thread, spine, bow, patches, tail, 7 list rows, seal, photo, headline, 10 kites, 7 light up, 0->7 count, proof window + marker, 1,000-kite wall, coin stack + Rs count, proof clipping + marker, equation, coin drop, 15 paise, sky, kite rises, string draws, two headlines, chip",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "lufs": -14.0,
+  "duration_s": 38.17,
+  "bitrate": "12.2 Mb/s",
+  "chars_per_sec": [
+   12.0,
+   10.8,
+   11.0,
+   10.6,
+   10.8,
+   11.4
+  ],
+  "sfx_to_voice_peak": 0.49,
+  "flash_frames_repaired": [],
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2181,
+  "hashtags": 5,
+  "cover_in_first_frame": true,
+  "music_credit": "Music: kRaga3 by KraftiM (CC BY, jamendo)",
+  "voice_check": "single take (Gemini 3.1 Flash TTS, Sadaltager), cuts at real pauses, chars/s 10.6-12.0 after 1.05 tempo; no transcript pass this run",
+  "layout_notes": "non-blocking check warnings only (TikTok/Shorts safe-area notes), as in earlier Reels"
+ },
+ "review": "Weakest moments: (1) no real photo of kite makers at work (none could be fetched; PARI's photos are not free to reuse), so the making is a drawn kite over a blurred kite-shop photo; (2) the coin stack is small in frame; (3) the proof pages are small text on a phone. Fixed in review: an 'as reported' seal cut at the right edge (replaced by the PARI 150-rupees clipping, which carries 'AS REPORTED'), a clipping that slid off during a camera move, two near-empty moments around '15 paise' and the start of the last line, headline overlaps with the kicker, an end-card overlap, and the share icon breaking the word animation."
+}
