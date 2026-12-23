@@ -1,65 +1,54 @@
-whoosh: whoosh.wav <- Swosh swoosh whoosh air sound, free, high quality (freesound, cc0)
-whoosh: whoosh_2.wav <- Swipe Whoosh (freesound, cc0)
-whoosh: whoosh_3.wav <- Cartoony whooshes (freesound, cc0)
-pop: pop.wav <- Pop 2 (freesound, cc0)
-pop: pop_2.wav <- Pop 5 (freesound, cc0)
-pop: pop_3.wav <- Pop 4 (freesound, cc0)
-paper: paper.wav <- Paper Rustle (freesound, cc0)
-paper: paper_2.wav <- rustle.paper_Tear_9.aif (freesound, cc0)
-paper: paper_3.wav <- Paper slide (freesound, cc0)
-stamp: stamp.wav <- LL-Q1860 (eng)-Flame, not lame-rubber stamp (wikimedia_audio, cc0)
-stamp: stamp_2.wav <- Thump.mp3 (freesound, cc0)
-stamp: stamp_3.wav <- stomp2.WAV (freesound, cc0)
-tick: tick.wav <- Metronome 1kHz (weak pulse) (freesound, cc0)
-tick: tick_2.wav <- click.wav (freesound, cc0)
-tick: tick_3.wav <- Select (freesound, cc0)
-marker: marker.wav <- Sharpie marker drawing circle 01.wav (freesound, cc0)
-marker: marker_2.wav <- PEN SIGNATURE SIGNING 2.wav (freesound, cc0)
-marker: marker_3.wav <- Underlining Stroke on Paper (freesound, cc0)
-grain: grain.wav <- RATTLE 09.wav (freesound, cc0)
-grain: grain_2.wav <- Waterfall.wav (freesound, cc0)
-grain: grain_3.wav <- sandfall5.wav (freesound, cc0)
-scratch: scratch.wav <- Record Scratch #4 (freesound, cc0)
-scratch: scratch_2.wav <- Record Scratch #2 (freesound, cc0)
-scratch: scratch_3.wav <- Record Scratch #3 (freesound, cc0)
-boing: boing.wav <- Boing Spring Mouth harp downward 1.wav (freesound, cc0)
-boing: boing_2.wav <- Boing Spring Mouth harp 04-20-13 4.wav (freesound, cc0)
-boing: boing_3.wav <- Funny Boing (freesound, cc0)
-buzz: buzz.wav <- Phone vibration (freesound, cc0)
-buzz: buzz_2.wav <- cell phone vibrate in bag_loopable.wav (freesound, cc0)
-buzz: buzz_3.wav <- cell phone vibrate glass_loopable.wav (freesound, cc0)
-page: page.wav <- Page Turn (freesound, cc0)
-page: page_2.wav <- Page Turn 02.wav (freesound, cc0)
-page: page_3.wav <- Page Turn (2) (freesound, cc0)
-shutter: shutter.wav <- Camera Shutter (freesound, cc0)
-shutter: shutter_2.wav <- Camera Shutter Click (freesound, cc0)
-shutter: shutter_3.wav <- 1/100 second camera shutter (freesound, cc0)
-coin: coin.wav <- coin drop on concrete (freesound, cc0)
-coin: coin_2.wav <- Coin Dropped (freesound, cc0)
-coin: coin_3.wav <- coins dropping on ceramic plate.wav (freesound, cc0)
-sizzle: sizzle.wav <- Sizzle.wav (freesound, cc0)
-sizzle: sizzle_2.wav <- 8 Bit Sizzle (freesound, cc0)
-pour: pour.wav <- tea.wav (freesound, cc0)
-pour: pour_2.wav <- Pouring coffee (freesound, cc0)
-pour: pour_3.wav <- Pouring Water (freesound, cc0)
-bell: bell.wav <- BurmaBell.aif (freesound, cc0)
-bell: bell_2.wav <- 1ring (freesound, cc0)
-bell: bell_3.wav <- Traditional Asian Percussion 01.wav (freesound, cc0)
-crowd: crowd.wav <- Crowd Cheering and Applause (freesound, cc0)
-crowd: crowd_2.wav <- folla_fiera.wav (freesound, cc0)
-crowd: crowd_3.wav <- street fair background noise.wav (freesound, cc0)
-clap: clap.wav <- smallcrowd.wav (freesound, cc0)
-clap: clap_2.wav <- Cheer 2.wav (freesound, cc0)
-clap: clap_3.wav <- Crowd.Yay.Applause.25ppl.Short.wav (freesound, cc0)
-firework: firework.wav <- fireworks exploding 1.wav (freesound, cc0)
-firework: firework_2.wav <- Firework Cluster (freesound, cc0)
-firework: firework_3.wav <- FIREWORKS - 1 (freesound, cc0)
-dhol: dhol.wav <- Group drum hits 14.9.wav (freesound, cc0)
-dhol: dhol_2.wav <- DHOLAK (TREBLE SKIN) (freesound, cc0)
-dhol: dhol_3.wav <- DHOLAK (BASS SKIN) (freesound, cc0)
-rise: rise.wav <- reverse fx 9.wav (freesound, cc0)
-rise: rise_2.wav <- minecraft blaze swell.wav (freesound, cc0)
-rise: rise_3.wav <- reverse bass.wav (freesound, cc0)
-thud: thud.wav <- Boom_01.wav (freesound, cc0)
-thud: thud_2.wav <- LowThump_01.wav (freesound, cc0)
-thud: thud_3.wav <- Bag Drop Soft Surface 1 (freesound, cc0)
+whoosh: kept 3
+pop: kept 3
+paper: kept 3
+stamp: stamp.wav <- hits_bathroomStom3.wav (freesound, cc0)
+tick: kept 3
+marker: kept 3
+grain: kept 3
+scratch: kept 3
+boing: kept 3
+buzz: kept 3
+page: kept 3
+shutter: kept 3
+coin: kept 3
+pour: kept 3
+bell: kept 3
+crowd: kept 3
+clap: clap.wav <- Short Crowd Cheer.flac (freesound, cc0)
+clap: clap_2.wav <- Cheer 1 short.wav (freesound, cc0)
+clap: clap_3.wav <- Applause 1.wav (freesound, cc0)
+firework: kept 3
+dhol: kept 3
+rise: kept 3
+thud: kept 3
+impact: impact.wav <- Cinematic Impact (freesound, cc0)
+impact: impact_2.wav <- Bass Impact - Ki_01.mp3 (freesound, cc0)
+impact: impact_3.wav <- kick12 (freesound, cc0)
+swish: swish.wav <- Knife Swish 2.wav (freesound, cc0)
+swish: swish_2.wav <- swish Bamboo pole w insect net 12.wav (freesound, cc0)
+swish: swish_3.wav <- Funny Swish (freesound, cc0)
+reverse: reverse.wav <- cymbal-reversed-glassy-resonance.wav (freesound, cc0)
+reverse: reverse_2.wav <- reverse cymbal.wav (freesound, cc0)
+reverse: reverse_3.wav <- Rpeople_RevCrash2.wav (freesound, cc0)
+typewriter: typewriter.wav <- Typewriter bell & carriage reset (freesound, cc0)
+typewriter: typewriter_2.wav <- Typewriter snippet 03 (freesound, cc0)
+typewriter: typewriter_3.wav <- MECH-KEYBOARD-01.wav (freesound, cc0)
+clock: clock.wav <- Clock ticking (freesound, cc0)
+clock: clock_2.wav <- Clock Tick (Tik Tak) (freesound, cc0)
+clock: clock_3.wav <- Clock Ticking (freesound, cc0)
+amb_street: amb_street.wav <- Street Ambience India (freesound, cc0)
+amb_street: amb_street_2.wav <- City Noise Inside Apartment.wav (freesound, cc0)
+amb_street: amb_street_3.wav <- Walking Across London Bridge (freesound, cc0)
+amb_crowd "market crowd ambience": HTTP 429
+amb_crowd "crowd murmur": HTTP 429
+amb_crowd: NONE FOUND (synth fallback stays)
+amb_kitchen "kitchen ambience cooking": HTTP 429
+amb_kitchen: NONE FOUND (synth fallback stays)
+amb_night "night crickets ambience": HTTP 429
+amb_night: NONE FOUND (synth fallback stays)
+amb_temple "temple bells ambience": HTTP 429
+amb_temple "temple ambience": HTTP 429
+amb_temple: NONE FOUND (synth fallback stays)
+amb_room "quiet room ambience": HTTP 429
+amb_room: amb_room.wav <- Room Tone Apartment Small Bachelor (freesound, cc0)
+amb_room: amb_room_2.wav <- Office Room Tone (freesound, cc0)

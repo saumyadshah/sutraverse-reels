@@ -486,5 +486,197 @@
   "license": "cc0",
   "provider": "freesound",
   "page": "https://freesound.org/people/BenjaminNelan/sounds/584442"
+ },
+ "stamp.wav": {
+  "id": "8012aa76-5be2-4a3e-8325-ac7f1250dc40",
+  "title": "hits_bathroomStom3.wav",
+  "creator": "jasinski",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/jasinski/sounds/113150"
+ },
+ "clap.wav": {
+  "id": "349e08e6-1738-4477-97bb-555d9106c39f",
+  "title": "Short Crowd Cheer.flac",
+  "creator": "qubodup",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/qubodup/sounds/182571"
+ },
+ "clap_2.wav": {
+  "id": "f2da4457-1fa9-4f62-83f6-02e98825478a",
+  "title": "Cheer 1 short.wav",
+  "creator": "jayfrosting",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/jayfrosting/sounds/333405"
+ },
+ "clap_3.wav": {
+  "id": "4330e190-f873-475c-b781-eee7e4494169",
+  "title": "Applause 1.wav",
+  "creator": "jayfrosting",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/jayfrosting/sounds/333387"
+ },
+ "impact.wav": {
+  "id": "2e291c8c-cde5-4f35-bffe-1fc00c45e23d",
+  "title": "Cinematic Impact",
+  "creator": "Rizzard",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/Rizzard/sounds/559387"
+ },
+ "impact_2.wav": {
+  "id": "d946174b-650a-4ef5-ba65-2b11686aa732",
+  "title": "Bass Impact - Ki_01.mp3",
+  "creator": "Kievinay",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/Kievinay/sounds/512389"
+ },
+ "impact_3.wav": {
+  "id": "3c2b7cdb-03b3-4190-8eb9-be8200eb9e10",
+  "title": "kick12",
+  "creator": "soneproject",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/soneproject/sounds/332363"
+ },
+ "swish.wav": {
+  "id": "2aeffeb3-a80d-43a4-9e49-3360e75b8ab3",
+  "title": "Knife Swish 2.wav",
+  "creator": "jawbutch",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/jawbutch/sounds/344408"
+ },
+ "swish_2.wav": {
+  "id": "ca936844-d958-44fe-86ff-2f0d9f20019a",
+  "title": "swish Bamboo pole w insect net 12.wav",
+  "creator": "ra_gun",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/ra_gun/sounds/75544"
+ },
+ "swish_3.wav": {
+  "id": "19731735-db73-46ce-bbe6-2cc613a49132",
+  "title": "Funny Swish",
+  "creator": "deleted_user_6479820",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/deleted_user_6479820/sounds/388005"
+ },
+ "reverse.wav": {
+  "id": "1349736d-511d-4dfe-8caf-ccc8006725cf",
+  "title": "cymbal-reversed-glassy-resonance.wav",
+  "creator": "burnttoys",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/burnttoys/sounds/9523"
+ },
+ "reverse_2.wav": {
+  "id": "16cb6afc-853e-4546-a842-8e391ce56e1f",
+  "title": "reverse cymbal.wav",
+  "creator": "John Rayson",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/John%20Rayson/sounds/23127"
+ },
+ "reverse_3.wav": {
+  "id": "8ea16107-3dee-45ec-b716-75dcbc031001",
+  "title": "Rpeople_RevCrash2.wav",
+  "creator": "rhythmpeople",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/rhythmpeople/sounds/165154"
+ },
+ "typewriter.wav": {
+  "id": "b3b9eac2-5bda-4bc6-87b1-a94052ce967b",
+  "title": "Typewriter bell & carriage reset",
+  "creator": "knufds",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/knufds/sounds/345955"
+ },
+ "typewriter_2.wav": {
+  "id": "45e39673-e775-48d1-82e5-f5f0c5fdcf06",
+  "title": "Typewriter snippet 03",
+  "creator": "cabled_mess",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/cabled_mess/sounds/360601"
+ },
+ "typewriter_3.wav": {
+  "id": "617f5e28-0291-421e-a196-a4f00f84ce05",
+  "title": "MECH-KEYBOARD-01.wav",
+  "creator": "newagesoup",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/newagesoup/sounds/348239"
+ },
+ "clock.wav": {
+  "id": "d4ea3ac7-2c73-44eb-9d80-e04d050a5d46",
+  "title": "Clock ticking",
+  "creator": "olver",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/olver/sounds/130388"
+ },
+ "clock_2.wav": {
+  "id": "815ccec4-47ad-432a-bde7-791709e2e5de",
+  "title": "Clock Tick (Tik Tak)",
+  "creator": "KaosMakinesi",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/KaosMakinesi/sounds/403001"
+ },
+ "clock_3.wav": {
+  "id": "7a1bb8c4-4bb1-4edf-8abc-9b59920850ad",
+  "title": "Clock Ticking",
+  "creator": "BenjaminNelan",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/BenjaminNelan/sounds/321084"
+ },
+ "amb_street.wav": {
+  "id": "698841f8-d259-433f-84b6-c027de417625",
+  "title": "Street Ambience India",
+  "creator": "guidofm",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/guidofm/sounds/509181"
+ },
+ "amb_street_2.wav": {
+  "id": "65e7618a-0cef-4ae5-a936-e30714a404f9",
+  "title": "City Noise Inside Apartment.wav",
+  "creator": "Joao_Janz",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/Joao_Janz/sounds/473698"
+ },
+ "amb_street_3.wav": {
+  "id": "4a92229f-71cd-4ac1-91c1-003f3fb9785c",
+  "title": "Walking Across London Bridge",
+  "creator": "JoeDinesSound",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/JoeDinesSound/sounds/341272"
+ },
+ "amb_room.wav": {
+  "id": "63e63843-1c05-47b3-a270-6c21d6ff0135",
+  "title": "Room Tone Apartment Small Bachelor",
+  "creator": "leonelmail",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/leonelmail/sounds/329568"
+ },
+ "amb_room_2.wav": {
+  "id": "214e7b59-acbb-4ee1-9d28-7bf3180f8950",
+  "title": "Office Room Tone",
+  "creator": "holidayparade",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/holidayparade/sounds/278154"
  }
 }
