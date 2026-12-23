@@ -3,6 +3,15 @@ Needs GEMINI_API_KEY or GOOGLE_API_KEY. Never prints the key."""
 import pathlib, base64, io, json, os, sys, wave, time, pathlib, requests
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 cfg = json.load(open(sys.argv[1])); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+# STUDIO 3.0 (23 Dec 2026): "cast": {"M": {"voice": "<Gemini voice>", "gender": "M"}, "F": {...}}; each line names its "speaker".
+# One speaker used -> that voice for a single take; two -> per-host takes (dialogue_mode per_host), never a mixed multi-speaker take.
+if cfg.get("cast"):
+    _used = [k for k in cfg["cast"] if any(l.get("speaker") == k for l in cfg["lines"])] or [next(iter(cfg["cast"]))]
+    if len(_used) == 1:
+        cfg["voice"] = cfg["cast"][_used[0]]["voice"]; cfg.pop("speakers", None)
+    else:
+        cfg["speakers"] = {k: cfg["cast"][k]["voice"] for k in _used}
+        for l in cfg["lines"]: l.setdefault("speaker", _used[0])
 # 17 Dec 2026 (Saumya): every take is read in Gujarati words. lexicon.speak() turns digits/years/amounts and listed
 # names into Gujarati for the voice only (subtitles keep the script's text). Latin words left over are warned about.
 sys.path.insert(0, str(pathlib.Path(__file__).parent)); from lexicon import speak as _speak
