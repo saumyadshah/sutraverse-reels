@@ -1,0 +1,237 @@
+<!-- OTLO STUDIO v6 + v7 + v8.1 · "Seven pairs of hands and 15 paise: who really makes your kite" · plan 2026-12-21 #6 (Wed 23 Dec 19:30) · series: Ae Kem? (culture: haldi + kumkum)
+ Style: a kite-maker's work table under warm light. Motif: ONE kite. It is cut, pasted, threaded, given a spine, a bow, patches and a tail on the
+ spoken word (1-7 counter), its hands are counted (7 of 10), its pay is stacked and divided (coins -> 15 paise), and it finally flies over Ahmedabad.
+ Path: A market hook (540,960) → B map3d Khambhat (1620,960) ↙ C the table: kite assembles 1-7 (540,2880) → D whose hands + proof (1620,2880)
+ ↙ E 1,000 kites → ₹150 coins → 15 paise (540,4800) → F the kite flies; share (1620,4800). 3D: map3d + stack3d (max two). -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(232,163,23,.16),transparent 70%),
+  radial-gradient(35% 14% at 78% 16%,rgba(199,54,43,.12),transparent 70%),radial-gradient(40% 14% at 25% 50%,rgba(232,163,23,.12),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(199,54,43,.14),transparent 70%),radial-gradient(40% 16% at 30% 83%,rgba(232,163,23,.12),transparent 70%),
+  radial-gradient(40% 14% at 75% 83%,rgba(27,42,74,.4),transparent 70%)}
+.jaali{position:absolute;inset:-1200px;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23E8A317' stroke-width='2'><path d='M60 8 L104 60 L60 112 L16 60Z'/><path d='M60 8 L60 112 M16 60 Q60 30 104 60'/></g></svg>")}
+.hl{position:absolute;font:800 112px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:var(--haldi)}
+.hl .ln{display:block;line-height:1.22}
+.hl .wd{line-height:1.1}
+.en{position:absolute;font:600 34px/1.3 'Fira Sans';letter-spacing:3px;color:#E6DCC8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.85)}
+.lb{position:absolute;font:800 54px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.lb small{display:block;font:600 30px/1.4 'Fira Sans';letter-spacing:5px;color:#D3C9B6}
+.cr{position:absolute;font:600 30px/1.3 'Fira Sans';color:var(--mute);opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.mkr{position:absolute;height:24px;border-radius:6px;background:rgba(232,163,23,.85);transform:scaleX(0);transform-origin:left center}
+.seal{position:absolute;padding:14px 30px 6px;border:6px solid var(--kumkum);border-radius:16px;color:var(--kumkum);font:800 56px/1.2 'Anek Gujarati';background:rgba(14,13,18,.75);opacity:0;white-space:nowrap}
+.seal small{font:600 26px 'Fira Sans';letter-spacing:4px}
+.chip{position:absolute;padding:10px 30px 4px;border-radius:40px;background:var(--haldi);color:#1A1410;font:800 52px/1.25 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.55)}
+.chip small{font:700 28px 'Fira Sans';letter-spacing:3px}
+.ph{position:absolute;overflow:hidden;border:8px solid var(--ivory);border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0}
+.ph img{position:absolute;left:0;top:0}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img,.bleed video{position:absolute;left:0;top:0}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,18,.93) 0,rgba(14,13,18,.4) 28%,rgba(14,13,18,.08) 52%,rgba(14,13,18,.55) 80%,rgba(14,13,18,.96) 100%)}
+.bleed .dim{position:absolute;inset:0;background:rgba(14,13,18,.62)}
+.big{position:absolute;font:800 220px/1 'Baloo Bhai 2';color:var(--haldi);opacity:0;white-space:nowrap;text-shadow:0 8px 30px rgba(0,0,0,.7)}
+/* seven hands: numbered discs */
+.dot{position:absolute;width:104px;height:104px;border-radius:50%;background:var(--ivory);color:#1A1410;font:800 60px/112px 'Baloo Bhai 2';text-align:center;opacity:0;box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.dot.k{background:var(--kumkum);color:var(--ivory)}
+/* the kite and its step list */
+svg.kite{position:absolute;overflow:visible;opacity:0}
+.st7{position:absolute;opacity:0;white-space:nowrap;height:96px}
+.st7 b{display:inline-block;width:78px;height:78px;border-radius:50%;background:var(--haldi);color:#1A1410;font:800 48px/86px 'Baloo Bhai 2';text-align:center;vertical-align:middle;margin-right:18px}
+.st7 span{display:inline-block;vertical-align:middle;font:800 50px/1.15 'Anek Gujarati';color:var(--ivory);text-shadow:0 3px 12px rgba(0,0,0,.8)}
+.st7 span small{display:block;font:600 24px/1.3 'Fira Sans';letter-spacing:4px;color:#D3C9B6}
+.st7.on b{background:var(--kumkum);color:var(--ivory)}
+/* ten kites, seven light up */
+.k10{position:absolute;width:118px;height:150px;opacity:0}
+.k10 svg{width:100%;height:100%;overflow:visible}
+.k10 path.p{fill:rgba(244,234,215,.18);stroke:#F4EAD7;stroke-width:4}
+.k10.on path.p{fill:var(--kumkum);stroke:#FFD7A0}
+/* a thousand kites */
+.wall1k{position:absolute;opacity:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path d='M12 2 L21 11 L12 20 L3 11Z' fill='%23E8A317'/><path d='M12 2 L21 11 L3 11Z' fill='%23C7362B'/></svg>");background-size:24px 24px}
+.coin1{position:absolute;width:230px;height:230px;border-radius:50%;opacity:0;background:radial-gradient(circle at 35% 30%,#FFF2C2 0,#F2C35A 35%,#B57E1C 100%);box-shadow:0 0 0 10px #C99632 inset,0 26px 50px rgba(0,0,0,.6);text-align:center;font:800 64px/230px 'Baloo Bhai 2';color:#5A3A0A}
+.eq{position:absolute;font:800 80px/1.25 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.eq b{color:var(--haldi)}
+.eq small{display:block;font:600 28px/1.4 'Fira Sans';letter-spacing:4px;color:#D3C9B6}
+.s3d.bk{background:#0E0D12;border-radius:36px;overflow:hidden}
+#coin{filter:brightness(1.8) saturate(1.1)}
+.shr{display:inline-block;width:80px;height:80px;vertical-align:-4px;margin-left:14px}
+svg.str{position:absolute;overflow:visible}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div><div class="jaali"></div>
+ <!-- A · hook: real kites, the claim, seven numbered hands, PARI's line -->
+ <div class="bleed" id="aBg" style="left:0;top:200px;width:1080px;height:1250px"><img id="aBgi" src="img/k2.jpg" style="height:1250px"><div class="shd"></div></div>
+ <div class="hl" id="hA" style="left:80px;top:320px"><span class="ln">૧ પતંગ, <em>૭ હાથ</em></span></div>
+ <div class="en" id="eA" style="left:86px;top:490px">ONE KITE · SEVEN PAIRS OF HANDS</div>
+ <div class="mkr" id="mA" style="left:520px;top:440px;width:330px"></div>
+ <div class="dot" id="dA1" style="left:70px;top:620px">૧</div><div class="dot" id="dA2" style="left:200px;top:620px">૨</div>
+ <div class="dot" id="dA3" style="left:330px;top:620px">૩</div><div class="dot" id="dA4" style="left:460px;top:620px">૪</div>
+ <div class="dot" id="dA5" style="left:590px;top:620px">૫</div><div class="dot" id="dA6" style="left:720px;top:620px">૬</div>
+ <div class="dot k" id="dA7" style="left:850px;top:620px">૭</div>
+ <div class="proof torn" id="pA" style="left:90px;top:900px"></div>
+ <div class="cr" id="crA" style="left:86px;top:1370px">Photo: CREDIT_K2</div>
+ <!-- B · map3d: the camera dives into Khambhat -->
+ <div class="s3d bk" id="m3d" style="left:1115px;top:210px;width:1010px;height:1110px"></div>
+ <div class="lb" id="bL" style="left:1180px;top:300px;font-size:84px">ખંભાત<small>KHAMBHAT · ANAND DISTRICT</small></div>
+ <!-- C · the table: one kite, seven jobs, on the spoken word -->
+ <div class="bleed" id="cBg" style="left:0;top:2120px;width:1080px;height:1270px"><img id="cBgi" src="img/k1.jpg" style="height:1270px;filter:blur(3px)"><div class="dim"></div></div>
+ <div class="cr" id="crC" style="left:80px;top:3300px">Photo: CREDIT_K1</div>
+ <svg class="kite" id="kite" width="560" height="740" viewBox="0 0 600 790" style="left:470px;top:2230px">
+  <defs><linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D94A3A"/><stop offset="1" stop-color="#A8281F"/></linearGradient></defs>
+  <rect id="kSheet" x="20" y="20" width="560" height="560" rx="6" fill="#F4EAD7" opacity="0"/>
+  <path id="kCut" d="M300 20 L580 300 L300 580 L20 300 Z" fill="none" stroke="#1A1410" stroke-width="5" stroke-dasharray="14 12" opacity="0"/>
+  <path id="kPaper" d="M300 20 L580 300 L300 580 L20 300 Z" fill="url(#gP)" opacity="0"/>
+  <path id="kTop" d="M300 20 L580 300 L20 300 Z" fill="#E8A317" opacity="0"/>
+  <path id="kPaan" d="M300 250 C 240 190, 190 260, 300 360 C 410 260, 360 190, 300 250 Z" fill="#1B2A4A" stroke="#F4EAD7" stroke-width="6" opacity="0"/>
+  <path id="kEdge" d="M300 20 L580 300 L300 580 L20 300 Z" fill="none" stroke="#F4EAD7" stroke-width="6" opacity="0"/>
+  <path id="kSpine" d="M300 20 L300 580" stroke="#D9B47A" stroke-width="14" stroke-linecap="round" fill="none" opacity="0"/>
+  <path id="kBow" d="M22 300 Q 300 40 578 300" stroke="#D9B47A" stroke-width="11" stroke-linecap="round" fill="none" opacity="0"/>
+  <g id="kPatch" opacity="0"><path d="M300 20 L340 60 L260 60Z" fill="#F4EAD7"/><path d="M300 580 L345 535 L255 535Z" fill="#F4EAD7"/>
+   <circle cx="300" cy="172" r="22" fill="#F4EAD7"/><path d="M22 300 L66 278 L66 322Z" fill="#F4EAD7"/><path d="M578 300 L534 278 L534 322Z" fill="#F4EAD7"/></g>
+  <g id="kTail" opacity="0" style="transform-origin:300px 580px"><path d="M300 575 L360 690 L240 690 Z" fill="#E8A317" stroke="#F4EAD7" stroke-width="4"/>
+   <path d="M300 690 L300 780" stroke="#E8A317" stroke-width="8"/><path d="M272 700 L300 770 L328 700" fill="none" stroke="#C7362B" stroke-width="7"/></g>
+ </svg>
+ <div class="st7" id="t1" style="left:50px;top:2240px"><b>૧</b><span>કાગળ કાપે<small>CUT</small></span></div>
+ <div class="st7" id="t2" style="left:50px;top:2350px"><b>૨</b><span>ભાત<small>DESIGN</small></span></div>
+ <div class="st7" id="t3" style="left:50px;top:2460px"><b>૩</b><span>દોરી<small>EDGE THREAD</small></span></div>
+ <div class="st7" id="t4" style="left:50px;top:2570px"><b>૪</b><span>સળી<small>SPINE</small></span></div>
+ <div class="st7" id="t5" style="left:50px;top:2680px"><b>૫</b><span>કમાન<small>BOW</small></span></div>
+ <div class="st7" id="t6" style="left:50px;top:2790px"><b>૬</b><span>પટ્ટીઓ<small>PATCHES</small></span></div>
+ <div class="st7" id="t7" style="left:50px;top:2900px"><b>૭</b><span>ફૂમતું<small>TAIL</small></span></div>
+ <div class="seal" id="cS" style="left:470px;top:3080px;color:var(--haldi);border-color:var(--haldi)">૭ હાથ = ૧ પતંગ</div>
+ <!-- D · whose hands? 10 kites, 7 light up; proof: PARI -->
+ <div class="bleed" id="dBg" style="left:1080px;top:2120px;width:1080px;height:1270px"><img id="dBgi" src="img/k3.jpg" style="height:1270px"><div class="dim"></div></div>
+ <div class="hl" id="hD" style="left:1160px;top:2230px"><span class="ln">આ હાથ <em>કોના?</em></span></div>
+ <div class="en" id="eD" style="left:1166px;top:2380px">WHOSE HANDS?</div>
+ <div class="k10" id="q1" style="left:1150px;top:2470px"></div><div class="k10" id="q2" style="left:1330px;top:2470px"></div>
+ <div class="k10" id="q3" style="left:1510px;top:2470px"></div><div class="k10" id="q4" style="left:1690px;top:2470px"></div>
+ <div class="k10" id="q5" style="left:1870px;top:2470px"></div><div class="k10" id="q6" style="left:1150px;top:2650px"></div>
+ <div class="k10" id="q7" style="left:1330px;top:2650px"></div><div class="k10" id="q8" style="left:1510px;top:2650px"></div>
+ <div class="k10" id="q9" style="left:1690px;top:2650px"></div><div class="k10" id="q10" style="left:1870px;top:2650px"></div>
+ <div class="big" id="dN" style="left:1160px;top:2830px;font-size:170px">૦</div>
+ <div class="lb" id="dNl" style="left:1420px;top:2870px">/ ૧૦ સ્ત્રીઓ<small>ABOUT 7 IN 10 ARE WOMEN</small></div>
+ <div class="proof" id="pD" style="left:1170px;top:2900px"></div>
+ <div class="cr" id="crD" style="left:1166px;top:3300px">Photo: CREDIT_K3</div>
+ <!-- E · a thousand kites -> ₹150 -> 15 paise -->
+ <div class="lb" id="eL" style="left:80px;top:4060px;font-size:80px">૧,૦૦૦ પતંગ<small>A THOUSAND KITES, JOINED</small></div>
+ <div class="wall1k" id="eW" style="left:60px;top:4260px;width:960px;height:600px"></div>
+ <div class="s3d" id="coin" style="left:0;top:4250px;width:1080px;height:900px"></div>
+ <div class="big" id="eN" style="left:80px;top:4040px;font-size:190px">₹<span id="eNv">૦</span></div>
+ <div class="seal" id="eS" style="left:560px;top:4080px;font-size:44px;padding:10px 24px 4px;border-color:var(--haldi);color:var(--haldi)">આશરે <small>· AS REPORTED, 2022</small></div>
+ <div class="eq" id="eEq" style="left:80px;top:4300px">₹૧૫૦ ÷ ૧,૦૦૦ =<small>₹150 FOR 1,000 KITES</small></div>
+ <div class="coin1" id="eC" style="left:425px;top:4560px">૧૫</div>
+ <div class="hl" id="eP" style="left:250px;top:4860px;font-size:150px"><span class="ln"><em>૧૫ પૈસા</em></span></div>
+ <div class="en" id="eE" style="left:300px;top:5060px">15 PAISE A KITE</div>
+ <div class="proof torn" id="pE" style="left:90px;top:4560px"></div>
+ <!-- F · the kite flies over a real Uttarayan sky; share -->
+ <div class="bleed" id="fSky" style="left:1080px;top:4040px;width:1080px;height:1350px"><img id="fSkyi" src="img/utt2.jpg" style="height:1350px"><div class="shd"></div></div>
+ <svg class="str" id="fStr" width="1080" height="1300" style="left:1080px;top:4040px"><path id="fLine" d="M60 1300 C 300 1000, 420 800, 760 470" stroke="#F4EAD7" stroke-width="3" fill="none" opacity="0"/></svg>
+ <svg class="kite" id="fK" width="250" height="330" viewBox="0 0 600 790" style="left:1720px;top:4330px">
+  <path d="M300 20 L580 300 L300 580 L20 300 Z" fill="url(#gP)"/><path d="M300 20 L580 300 L20 300 Z" fill="#E8A317"/>
+  <path d="M300 250 C 240 190, 190 260, 300 360 C 410 260, 360 190, 300 250 Z" fill="#1B2A4A" stroke="#F4EAD7" stroke-width="6"/>
+  <path d="M300 20 L580 300 L300 580 L20 300 Z" fill="none" stroke="#F4EAD7" stroke-width="6"/><path d="M300 20 L300 580" stroke="#D9B47A" stroke-width="14"/>
+  <path d="M22 300 Q 300 40 578 300" stroke="#D9B47A" stroke-width="11" fill="none"/><path d="M300 575 L360 690 L240 690 Z" fill="#E8A317"/><path d="M300 690 L300 780" stroke="#E8A317" stroke-width="8"/></svg>
+ <div class="hl" id="hF1" style="left:1160px;top:4230px;font-size:96px"><span class="ln">એ <em>સાત જણને</em></span><span class="ln">યાદ કરજો</span></div>
+ <div class="hl" id="hF2" style="left:1160px;top:4230px;font-size:96px"><span class="ln">પતંગ લેનારને</span><span class="ln"><em>મોકલો</em><svg class="shr" viewBox="0 0 24 24"><path d="M3 11 L21 3 L14 21 L11 13 Z" fill="none" stroke="#E8A317" stroke-width="2" stroke-linejoin="round"/><path d="M11 13 L21 3" stroke="#E8A317" stroke-width="2"/></svg></span></div>
+ <div class="chip" id="fC" style="left:1170px;top:5150px">🪁 ૨૨ દિવસ બાકી <small>· 22 DAYS TO GO</small></div>
+ <div class="cr" id="crF" style="left:1166px;top:5300px">Photo: Shailya · CC BY-SA 3.0</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">એ કેમ?</span>Kite makers · Khambhat</div>
+<!--/HUD-->
+<!--BUILD-->
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), s = id => L[id].s;
+const out = (sel, t, d = .24) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+const kite10 = '<svg viewBox="0 0 100 130"><path class="p" d="M50 4 L94 50 L50 96 L6 50Z"/><path d="M50 4 L50 96 M7 50 Q50 18 93 50" stroke="#F4EAD7" stroke-width="3" fill="none" opacity=".8"/><path d="M50 96 L60 116 L40 116Z" fill="#E8A317"/></svg>';
+document.querySelectorAll('.k10').forEach(e => e.innerHTML = kite10);
+
+// s1 · frame 0: real kites already drifting; the claim; seven numbered hands pop one by one; PARI's own line
+cut(0, 540, 960, 1.04);
+gsap.set(['#aBg', '#hA'], {opacity: 1});
+tl.fromTo('#aBgi', {x: 0, scale: 1.06}, {x: -360, scale: 1, duration: s('s2') + .3, ease: 'none'}, 0);
+tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .5, ease: E}, 0); kicker(.25); sfx('whoosh', .1);
+show('#eA', .45, .35); tl.to('#mA', {scaleX: 1, duration: .4, ease: 'expo.out'}, .9); sfx('marker', .9);
+look(.3, 540, 990, 1, 1.4, 'power2.inOut');
+show('#crA', .6, .3);
+['#dA1', '#dA2', '#dA3', '#dA4', '#dA5', '#dA6', '#dA7'].forEach((e, k) => { tl.fromTo(e, {opacity: 0, scale: .3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: .4, ease: 'back.out(2)'}, at('s1', .3) + k * .16); sfx(k === 6 ? 'pop' : 'tick', at('s1', .3) + k * .16); });
+proof('#pA', at('s1', .56), {page: 'pari7', crop: PCROP.pari7, w: 900, site: 'ruralindiaonline.org', date: 'PARI · 13 JAN 2022', tilt: -1.4,
+  marks: [{p: 'seven pairs of hands', at: at('s1', .7)}]});
+
+// s2 · map3d dives to Khambhat; then the table: 1 cut, 2 design, 3 thread on the edge
+out(['#hA', '#eA', '#mA', '#crA', '#pA', '#dA1', '#dA2', '#dA3', '#dA4', '#dA5', '#dA6', '#dA7'], s('s2') - .55);
+travel(s('s2') - .6, 1620, 960, 1, .7); out('#aBg', s('s2') - .2, .3);
+scene3d('#m3d', s('s2') - .5, at('s2', .2) - s('s2') + .75, {type: 'map3d', to: [72.62, 22.32]});
+enter('#bL', s('s2') + .1, {y: 24});
+out('#bL', at('s2', .21));
+travel(at('s2', .2), 540, 2880, 1.06, .75); leak(at('s2', .2), .45, 1.0);
+show('#cBg', at('s2', .2), .5); tl.fromTo('#cBgi', {x: 0, scale: 1.05}, {x: -200, scale: 1, duration: D('s2') + D('s3') + 1, ease: 'none'}, at('s2', .2));
+show('#crC', at('s2', .3), .3);
+tl.set('#kite', {opacity: 1}, at('s2', .24));
+tl.fromTo('#kSheet', {opacity: 0, rotation: -12, y: 40, transformOrigin: '50% 50%'}, {opacity: 1, rotation: 0, y: 0, duration: .45, ease: E}, at('s2', .24)); sfx('paper', at('s2', .25));
+draw('#kCut', at('s2', .3), .7); sfx('paper', at('s2', .32));
+tl.to('#kSheet', {opacity: 0, duration: .3}, at('s2', .4)); tl.to('#kPaper', {opacity: 1, duration: .3}, at('s2', .4)); tl.to('#kCut', {opacity: 0, duration: .2}, at('s2', .44));
+enter('#t1', at('s2', .3), {x: -40, y: 0});
+tl.fromTo('#kTop', {opacity: 0, y: -40}, {opacity: 1, y: 0, duration: .4, ease: E}, at('s2', .5));
+tl.fromTo('#kPaan', {opacity: 0, scale: .2, transformOrigin: '300px 300px'}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)'}, at('s2', .56)); sfx('pop', at('s2', .56));
+enter('#t2', at('s2', .5), {x: -40, y: 0});
+draw('#kEdge', at('s2', .76), .8); sfx('paper', at('s2', .76));
+enter('#t3', at('s2', .74), {x: -40, y: 0});
+
+// s3 · 4 spine, 5 bow, 6 patches, 7 tail: the kite is finished; seven jobs = one kite
+draw('#kSpine', at('s3', .04), .5); sfx('tick', at('s3', .05)); enter('#t4', at('s3', .02), {x: -40, y: 0});
+draw('#kBow', at('s3', .3), .55); sfx('tick', at('s3', .3)); enter('#t5', at('s3', .28), {x: -40, y: 0});
+tl.fromTo('#kPatch', {opacity: 0, scale: 1.15, transformOrigin: '300px 300px'}, {opacity: 1, scale: 1, duration: .35, ease: E}, at('s3', .5)); sfx('paper', at('s3', .5)); enter('#t6', at('s3', .48), {x: -40, y: 0});
+tl.fromTo('#kTail', {opacity: 0, y: -60}, {opacity: 1, y: 0, duration: .45, ease: 'back.out(1.8)'}, at('s3', .74)); sfx('pop', at('s3', .76)); enter('#t7', at('s3', .72), {x: -40, y: 0});
+tl.fromTo('#kTail', {rotation: -7}, {rotation: 7, duration: .5, ease: 'sine.inOut', yoyo: true, repeat: 3}, at('s3', .8));
+look(at('s3', .1), 560, 2860, 1.03, 2.2, 'power1.inOut');
+tl.fromTo('#kite', {rotation: 0}, {rotation: -3, duration: 2, ease: 'sine.inOut', transformOrigin: '50% 40%'}, at('s3', .78));
+stamp('#cS', at('s3', .86), -3);
+
+// s4 · whose hands? ten kites, seven light up on "seven"; the proof page with the marker on PARI's line
+out(['#kite', '#t1', '#t2', '#t3', '#t4', '#t5', '#t6', '#t7', '#cS', '#crC'], s('s4') - .3); travel(s('s4') - .34, 1620, 2880, 1.05, .9); leak(s('s4') - .3, .45, 1.0);
+out('#cBg', s('s4') + .2, .3);
+show('#dBg', s('s4') - .25, .5); tl.fromTo('#dBgi', {x: 0, scale: 1.08}, {x: -150, scale: 1, duration: D('s4') + 1, ease: 'none'}, s('s4') - .25);
+show('#crD', s('s4') + .2, .3);
+words('#hD', s('s4') - .02, .1); show('#eD', s('s4') + .2, .3);
+['#q1', '#q2', '#q3', '#q4', '#q5', '#q6', '#q7', '#q8', '#q9', '#q10'].forEach((e, k) => tl.fromTo(e, {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .3, ease: E}, at('s4', .26) + k * .04));
+sfx('paper', at('s4', .26));
+const lit = at('s4', .55);
+['#q1', '#q2', '#q3', '#q4', '#q5', '#q6', '#q7'].forEach((e, k) => { tl.to(e + ' path.p', {fill: '#C7362B', stroke: '#FFD7A0', duration: .15}, lit + k * .11); tl.fromTo(e, {scale: 1.25}, {scale: 1, duration: .3, ease: E}, lit + k * .11); sfx('tick', lit + k * .11); });
+tl.set('#dN', {opacity: 1}, lit); count('#dN', lit, 7, .77); enter('#dNl', lit + .1, {y: 20});
+look(at('s4', .4), 1620, 2960, 1, .8, 'power2.inOut');
+out(['#dN', '#dNl'], s('s5') - .9);
+proof('#pD', s('s5') - .85, {page: 'pariw', crop: PCROP.pariw, w: 880, site: 'ruralindiaonline.org', date: 'PARI · 2022',
+  marks: [{p: 'Women account for 7 of every 10', at: s('s5') - .55}], out: s('s5') + .35});
+
+// s5 · a thousand kites; the coins stack to ₹150; ÷ 1,000; one coin: 15 paise
+out(['#hD', '#eD', '#q1', '#q2', '#q3', '#q4', '#q5', '#q6', '#q7', '#q8', '#q9', '#q10', '#crD'], s('s5') - .1);
+travel(s('s5') + .05, 540, 4800, 1.04, .85); out('#dBg', s('s5') + .6, .3);
+enter('#eL', s('s5') + .25, {y: 24});
+reveal('#eW', s('s5') + .3, 'd', 1.0); sfx('paper', s('s5') + .3);
+out(['#eL', '#eW'], at('s5', .3));
+scene3d('#coin', at('s5', .3), at('s5', .58) - at('s5', .3), {type: 'stack3d', n: 150, kind: 'coin', cols: 6, color: 0xFFD98A});
+for (let k = 0; k < 4; k++) sfx('coin', at('s5', .32) + k * .3);
+tl.set('#eN', {opacity: 1}, at('s5', .3)); count('#eNv', at('s5', .3), 150, 1.3);
+stamp('#eS', at('s5', .4), -4);
+out(['#eN', '#eS'], at('s5', .56));
+words('#eEq', at('s5', .58), .1);
+look(at('s5', .56), 540, 4840, 1, .7, 'power2.inOut');
+tl.fromTo('#eC', {opacity: 0, y: -260, rotation: -200}, {opacity: 1, y: 0, rotation: 0, duration: .55, ease: 'bounce.out'}, at('s5', .76)); sfx('coin', at('s5', .78));
+words('#eP', at('s5', .8), .1); show('#eE', at('s5', .86), .3);
+proof('#pE', L.s5.e + .05, {page: 'pari150', crop: PCROP.pari150, w: 900, site: 'ruralindiaonline.org', date: 'PARI · 2022 · AS REPORTED', tilt: -1.2,
+  marks: [{p: '150 rupees for a thousand kites', at: L.s5.e + .4}], out: s('s6') + .5});
+out(['#eEq', '#eC', '#eP', '#eE'], L.s5.e);
+
+// s6 · the finished kite rises over a real Uttarayan sky in Ahmedabad; remember the seven; share
+travel(s('s6') + .35, 1620, 4800, 1, .9);
+tl.fromTo('#fSky', {opacity: 0}, {opacity: 1, duration: .5}, s('s6') + .3); tl.fromTo('#fSkyi', {x: 0}, {x: -420, duration: D('s6') + 3, ease: 'none'}, s('s6') + .3);
+show('#crF', s('s6') + .8, .3);
+tl.fromTo('#fK', {opacity: 0, x: -560, y: 760, rotation: -30, scale: .6}, {opacity: 1, x: 0, y: 0, rotation: 8, scale: 1, duration: 1.8, ease: 'power2.out'}, s('s6') + .5); sfx('whoosh', s('s6') + .6);
+tl.to('#fK', {rotation: -6, y: -30, duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: 5}, s('s6') + 2.3);
+draw('#fLine', s('s6') + .9, 1.4);
+words('#hF1', s('s6') + .5, .1); sfx('chime', at('s6', .4));
+out('#hF1', at('s6', .52));
+words('#hF2', at('s6', .56), .1);
+pop('#fC', at('s6', .78));
+<!--/BUILD-->

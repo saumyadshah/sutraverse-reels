@@ -71,18 +71,51 @@
   "en": "Who really makes your kite?"
  },
  "images": [
-  {"id": "clip1", "source": "commons_video", "query": "kites Uttarayan", "seconds": 6},
-  {"id": "clip1", "source": "commons_video", "query": "kite making", "seconds": 6},
-  {"id": "k1", "source": "commons", "query": "kite making India", "min_width": 900},
-  {"id": "k2", "source": "commons", "query": "kites for sale Ahmedabad", "min_width": 900},
-  {"id": "k2", "source": "commons", "query": "Uttarayan kites market", "min_width": 900},
-  {"id": "k3", "source": "commons", "query": "kite maker workshop India", "min_width": 900},
-  {"id": "k4", "source": "commons", "query": "paper kites stack colourful India", "min_width": 900},
-  {"id": "k5", "source": "commons", "query": "kite shop Jamalpur Ahmedabad", "min_width": 800},
-  {"id": "k5", "source": "commons", "query": "patang", "min_width": 800},
-  {"id": "kh1", "source": "commons", "query": "Khambhat", "min_width": 1000},
-  {"id": "kh2", "source": "commons", "query": "Cambay Khambhat town", "min_width": 1000},
-  {"id": "w1", "source": "commons", "query": "women home-based workers India hands", "min_width": 900},
-  {"id": "c1", "source": "commons", "query": "Indian coins rupee", "min_width": 900}
+  {
+   "id": "k3",
+   "source": "commons",
+   "query": "kite making",
+   "min_width": 800
+  },
+  {
+   "id": "k3",
+   "source": "commons",
+   "query": "kite maker",
+   "min_width": 800
+  },
+  {
+   "id": "k3",
+   "source": "commons",
+   "query": "making kites",
+   "min_width": 800
+  },
+  {
+   "id": "h1",
+   "source": "commons",
+   "query": "kite maker hands",
+   "min_width": 800
+  },
+  {
+   "id": "h1",
+   "source": "ai",
+   "style": "photo",
+   "prompt": "close-up of a woman's hands pasting a thin bamboo stick onto a bright red and yellow paper kite on a wooden floor at home in Gujarat, soft window light, no face visible, documentary photo",
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  {
+   "id": "kh1",
+   "source": "commons",
+   "query": "Jama Masjid Khambhat",
+   "min_width": 800
+  },
+  {
+   "id": "kh1",
+   "source": "commons",
+   "query": "Khambhat",
+   "min_width": 800
+  }
  ]
 }
