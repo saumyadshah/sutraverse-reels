@@ -1,0 +1,57 @@
+{
+ "dir": "otlo/work/2026-12-23-trial-hansa-mehta",
+ "time": "TBD (Saumya posts it herself as an Instagram Trial Reel)",
+ "caption_file": "otlo/work/2026-12-23-trial-hansa-mehta/caption.txt",
+ "title": "TRIAL: One word, one Gujarati woman: Hansa Mehta changed 'all men' to 'all human beings'",
+ "series": "Ae Kem? (trial)",
+ "trial_reel": {
+  "graduationStrategy": "MANUAL"
+ },
+ "hold": "Trial Reel: Saumya posts it manually. Scheduled runs must never publish this file.",
+ "audience": "modern women (Saumya, 23 Dec)",
+ "tags": [],
+ "facts_verified_23_dec": [
+  "Only other woman besides Eleanor Roosevelt on the UN Commission on Human Rights 1947-48; credited with Article 1 'All human beings': un.org (Women Who Shaped the Universal Declaration) + Wikipedia + LSE South Asia blog + The Better India (Ban Ki-moon, 2015)",
+  "Father Manubhai Mehta, Dewan of Baroda: Wikipedia + The Better India",
+  "Flag on behalf of the women of India, 14-15 Aug 1947: The Better India + Deccan Herald",
+  "MSU Baroda VC 1949-58, first woman VC of a co-ed Indian university: Wikipedia + LSE",
+  "15 women in the Constituent Assembly: Wikipedia + LSE",
+  "Padma Bhushan 1959: Wikipedia + The Better India"
+ ],
+ "quality_bar": {
+  "matches Kankaria standard": "yes",
+  "motion": "slow by design: entries 0.8-1.2 s, rings and strikes 1.0-1.2 s, every beat holds >= 2.5 s",
+  "studio": "v6 shell + v7 three proof pages (The Better India portrait, un.org UN Photo 1946 with Hansa Mehta's name marked, Ban Ki-moon quote marked) + v8.1 card3d (Eleanor Roosevelt holding the Declaration, FDR Library CC BY 2.0) + designed Article 1 document where 'men' is ringed, struck and rewritten 'human beings'",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 41.1,
+  "chars_per_sec": [
+   11.7,
+   11.0,
+   11.4,
+   11.4,
+   11.3,
+   11.5
+  ],
+  "sfx_to_voice_peak": 0.51,
+  "voice_listening_check": {
+   "cer": 0.061,
+   "note": "every word heard correctly; the CER is only '1947' written in digits by the transcriber",
+   "mispronounced": [],
+   "scores": {
+    "presenter_fit": 9,
+    "warmth": 9,
+    "clarity": 10,
+    "natural_gujarati_pronunciation": 10,
+    "consistency": 10,
+    "engagement": 9
+   }
+  },
+  "cover_check": [],
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2064,
+  "hashtags": 5
+ },
+ "review": "Weakest: (1) four ~0.5 s chapter travels show only the light leak; (2) Hansa Mehta's portrait is shown inside source-page windows (no free-licence portrait exists on Commons), credited to the pages; (3) proof-page text is small, carried by the marks."
+}

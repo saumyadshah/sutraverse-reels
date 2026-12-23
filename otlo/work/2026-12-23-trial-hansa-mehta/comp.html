@@ -1,0 +1,139 @@
+<!-- OTLO STUDIO v6 + v7 + v8.1 · TRIAL REEL · "One word, one Gujarati woman: Hansa Mehta and 'all human beings'"
+ Audience (Saumya): modern women. Series: Ae Kem? (culture). Style: a document desk: ivory paper, ink, kumkum edits and a gold rewrite on deep ink.
+ Motion rule (Saumya 23 Dec): text highlights and graphics move slowly: entries 0.8-1.2 s, marks 0.9-1.2 s, each beat holds >= 2.5 s, <= 3 new elements per beat.
+ Story: 'all men' in a world document, a Gujarati woman changed it > 1947: only two women on the UN commission > Eleanor Roosevelt and Hansa Mehta >
+ Article 1 said 'All men are born free' (3D card of the real photo, then the document) > today: 'All human beings' (struck and rewritten; UN page) > send it, follow.
+ Path: A (540,960) > B (1620,960) / C (540,2880) > D (1620,2880) / E (540,4800) -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 16% at 28% 16%,rgba(232,163,23,.16),transparent 70%),
+  radial-gradient(35% 14% at 78% 16%,rgba(27,60,110,.32),transparent 70%),radial-gradient(40% 14% at 25% 50%,rgba(199,54,43,.14),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(232,163,23,.12),transparent 70%),radial-gradient(40% 16% at 30% 83%,rgba(224,33,90,.16),transparent 70%)}
+.lines{position:absolute;inset:-1200px;opacity:.04;background-image:repeating-linear-gradient(0deg,rgba(244,234,215,.9) 0 2px,transparent 2px 60px)}
+.hl{position:absolute;font:800 118px/1.06 'Anek Gujarati';font-stretch:80%;color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 6px 24px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:var(--haldi)}
+.hl .ln{display:block;line-height:1.22}
+.hl .wd{line-height:1.1}
+.lb{position:absolute;font:800 56px/1.3 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap;text-shadow:0 4px 18px rgba(0,0,0,.8)}
+.lb small{display:block;font:600 30px/1.4 'Fira Sans';letter-spacing:6px;color:#D3C9B6}
+.cr{position:absolute;font:600 30px/1.3 'Fira Sans';color:var(--mute);opacity:0;white-space:nowrap}
+.seal{position:absolute;padding:14px 30px 6px;border:6px solid var(--kumkum);border-radius:16px;color:var(--kumkum);font:800 58px/1.2 'Anek Gujarati';background:rgba(14,13,18,.75);opacity:0;white-space:nowrap}
+.seal.g{border-color:var(--haldi);color:var(--haldi)}
+.seal small{font:600 28px 'Fira Sans';letter-spacing:4px}
+.ph{position:absolute;overflow:hidden;border:8px solid var(--ivory);border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.6);opacity:0;background:#2a2530}
+.ph img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;padding:10px 26px 2px;border-radius:12px;background:var(--ivory);color:#2A1A10;font:800 54px/1.25 'Anek Gujarati';white-space:nowrap;opacity:0;box-shadow:0 14px 28px rgba(0,0,0,.5)}
+.chip small{font:600 26px 'Fira Sans';letter-spacing:4px;color:#6A4E33;margin-left:10px}
+.chip.r{background:#C7362B;color:#fff}.chip.r small{color:#FFD6E2}
+.chip.y{background:var(--haldi);color:#1A1208}.chip.y small{color:#4A3410}
+.nm{position:absolute;width:440px;text-align:center;font:800 54px/1.25 'Anek Gujarati';color:var(--ivory);opacity:0;white-space:nowrap}
+.nm small{display:block;font:600 28px/1.4 'Fira Sans';letter-spacing:5px;color:#D3C9B6}
+/* the document: Article 1 on ivory paper */
+.doc{position:absolute;width:960px;border-radius:8px;background:linear-gradient(180deg,#F7EEDC,#EADCC0);color:#2A1A10;opacity:0;padding:46px 56px 50px;box-sizing:border-box;
+  box-shadow:inset 0 0 0 2px rgba(120,90,50,.25),0 30px 60px rgba(0,0,0,.6)}
+.doc .k{font:700 28px 'Fira Sans';letter-spacing:8px;color:#7A5A30}
+.doc .t{position:relative;margin-top:96px;font:600 66px/1.32 'Fira Sans';letter-spacing:-.5px}
+.doc .w{position:relative;display:inline-block}
+.doc .x{position:absolute;left:-6px;right:-6px;top:52%;height:12px;border-radius:6px;background:#C7362B;transform:scaleX(0);transform-origin:left center}
+.doc .ins{position:absolute;left:-10px;top:-82px;font:700 58px 'Fira Sans';color:#B8860B;white-space:nowrap;opacity:0}
+.ring{position:absolute;left:-20px;right:-20px;top:-8px;bottom:-8px;border:7px solid #C7362B;border-radius:50%;opacity:0;transform:scale(.4)}
+.doc .care{position:absolute;left:30%;top:52px;font:700 54px 'Fira Sans';color:#B8860B;opacity:0}
+svg.loop{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+svg.loop path{fill:none;stroke:#C7362B;stroke-width:9;stroke-linecap:round}
+.mini{position:absolute;padding:12px 26px 6px;border-radius:10px;background:#F7EEDC;color:#2A1A10;font:600 44px/1.3 'Fira Sans';opacity:0;box-shadow:0 18px 34px rgba(0,0,0,.55);white-space:nowrap}
+.mini b{color:#C7362B}
+.fol{position:absolute;padding:16px 34px 10px;border-radius:18px;background:var(--haldi);color:#1A1208;font:800 56px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 18px 34px rgba(0,0,0,.55)}
+.fol small{display:block;font:700 28px 'Fira Sans';letter-spacing:3px;color:#3A2808}
+<!--/STYLE-->
+<!--WORLD-->
+<script src="img/three.min.js"></script>
+<div id="world"><div class="wall"></div><div class="lines"></div>
+ <!-- A · hook: 'all men' in a world document, a Gujarati woman changed it -->
+ <div class="proof" id="aH" style="left:310px;top:610px"></div>
+ <div class="hl" id="hA" style="left:84px;top:300px"><span class="ln">એક શબ્દ,</span><span class="ln"><em>એક ગુજરાતણ!</em></span></div>
+ <div class="mini" id="mA" style="left:150px;top:1290px">All <b id="mAw" style="position:relative;display:inline-block">men<i class="ring" id="rA"></i></b> are born free…</div>
+ <!-- B · 1947: the UN commission, only two women -->
+ <div class="proof" id="pB" style="left:1140px;top:430px"></div>
+ <div class="seal g" id="sB" style="left:1170px;top:300px;font:800 80px/1.2 'Baloo Bhai 2'">૧૯૪૭</div>
+  <div class="chip r" id="cB" style="left:1560px;top:1150px">ફક્ત ૨ મહિલાઓ</div>
+ <!-- C · Eleanor Roosevelt and Hansa Mehta -->
+ <div class="ph" id="cE" style="left:70px;top:2240px;width:440px;height:560px"><img id="cEi" src="img/eleanor.jpg" style="object-position:50% 20%"></div>
+ <div class="proof" id="cH" style="left:560px;top:2200px"></div>
+ <div class="nm" id="nE" style="left:70px;top:2830px">એલેનોર રૂઝવેલ્ટ<small>USA</small></div>
+ <div class="nm" id="nH" style="left:570px;top:2830px">હંસા મહેતા<small>INDIA · BARODA</small></div>
+ <div class="chip y" id="cC" style="left:560px;top:3000px">વડોદરાના દીવાનનાં દીકરી</div>
+ <div class="cr" id="crC" style="left:86px;top:2752px;color:#F4EAD7;text-shadow:0 2px 8px #000;z-index:3">FDR Library · CC BY 2.0</div>
+ <!-- D · Article 1: 'All men' becomes 'All human beings' -->
+ <div class="s3d" id="dC" style="left:1080px;top:2130px;width:1080px;height:1000px"></div>
+ <div class="doc" id="dD" style="left:1140px;top:2260px"><div class="k">ARTICLE 1 · DRAFT, 1947</div>
+  <div class="t">All <span class="w" id="dW">men<i class="ring" id="rD"></i><i class="x" id="dX"></i><span class="ins" id="dI">human beings</span></span> are born free and equal in dignity and rights.</div></div>
+ <div class="seal g" id="sD" style="left:1520px;top:2780px">૧૦ ડિસે. ૧૯૪૮<small> · ADOPTED</small></div>
+ <div class="proof" id="pD" style="left:1140px;top:2930px"></div>
+ <!-- E · the ask -->
+ <div class="hl" id="hE" style="left:90px;top:4170px;font-size:100px"><span class="ln">દરેક દીકરીને</span><span class="ln"><em>આ ખબર હોવી જોઈએ</em></span></div>
+ <div class="proof" id="eH" style="left:90px;top:4400px"></div>
+ <div class="fol" id="fE" style="left:90px;top:4990px">ઓટલો ફોલો કરો<small>@OTLO.GUJARAT</small></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">એ કેમ?</span>Hansa Mehta · 1948</div>
+<!--/HUD-->
+<!--BUILD-->
+const [s1, s2, s3, s4, s5, s6] = ['s1', 's2', 's3', 's4', 's5', 's6'].map(i => L[i].s);
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id);
+const SL = .9;                                                     // slow entry duration (Saumya: graphics not fast)
+const out = (sel, t, d = .45) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = SL) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d, ease: 'power1.out'}, t);
+const rise = (sel, t, o = {}) => tl.fromTo(sel, {opacity: 0, y: o.y ?? 40, rotation: o.r0 ?? 0}, {opacity: 1, y: 0, rotation: o.r ?? 0, duration: o.d ?? SL, ease: 'power2.out'}, t);
+const chip = (sel, t, r = 0) => { tl.fromTo(sel, {opacity: 0, y: 30, scale: .85, rotation: r - 3}, {opacity: 1, y: 0, scale: 1, rotation: r, duration: SL, ease: 'back.out(1.4)'}, t); sfx('pop', t + .1); };
+const slowWords = (sel, t) => words(sel, t, .22);
+const PCROP = {un: [170, 540, 1460, 720], tbi: [150, 420, 1500, 180], face: [700, 880, 620, 740], face2: [560, 880, 900, 1000], group: [170, 545, 1460, 540]};
+
+// s1 · frame 0: Hansa Mehta's photo already moving, the claim up; a slip of the old Article 1 with 'men' circled
+cut(0, 540, 960, 1.04);
+gsap.set(['#hA'], {opacity: 1});
+proof('#aH', 0, {page: 'tbi', crop: PCROP.face, w: 460, site: 'thebetterindia.com', date: 'HANSA MEHTA'});
+tl.set('#aH', {opacity: 1, y: 0, scale: 1, rotation: 0}, 0);
+tl.fromTo('#hA .ln', {y: 16}, {y: 0, duration: .8, stagger: .15, ease: E}, 0); kicker(.4); sfx('whoosh', .12);
+look(.2, 540, 960, 1, 1.8, 'power2.inOut');
+rise('#mA', at('s1', .28), {r0: -4, r: -2});
+tl.to('#rA', {opacity: 1, scale: 1, duration: 1.0, ease: 'power2.out'}, at('s1', .52)); sfx('marker', at('s1', .52));
+
+// s2 · 1947, the UN commission on human rights: only two women
+out(['#hA', '#aH', '#mA'], s2 - .5); travel(s2 - .5, 1620, 960, 1.04, 1.2); leak(s2 - .45, .4, 1.3);
+proof('#pB', s2 - .2, {page: 'un', crop: PCROP.un, w: 960, site: 'un.org', date: 'UN PHOTO, 1946', marks: [{p: 'Hansa Mehta', rect: [1428, 1188, 300, 34], at: at('s2', .55)}], out: s3 - .5});
+stamp('#sB', at('s2', .12), -4);
+look(at('s2', .2), 1620, 960, 1, 1.2, 'power2.inOut');
+chip('#cB', at('s2', .66), -2);
+
+// s3 · Eleanor Roosevelt, and Hansa Mehta, daughter of Baroda's Dewan
+out(['#sB', '#cB'], s3 - .5); travel(s3 - .5, 540, 2880, 1.04, 1.2); leak(s3 - .45, .4, 1.3);
+rise('#cE', s3 - .15, {r0: -4, r: -2}); tl.fromTo('#cEi', {scale: 1.1}, {scale: 1.0, duration: D('s3') + .8, ease: 'none'}, s3 - .15);
+rise('#nE', s3 + .3, {y: 20}); show('#crC', s3 + .3);
+look(at('s3', .2), 540, 2880, 1, 1.2, 'power2.inOut');
+proof('#cH', at('s3', .36), {page: 'tbi', crop: PCROP.face2, w: 450, site: 'thebetterindia.com', date: 'HANSA MEHTA'});
+rise('#nH', at('s3', .48), {y: 20});
+chip('#cC', at('s3', .64), -1);
+
+// s4 · Article 1 said 'All men are born free'; Hansaben pushed to change the word
+out(['#cE', '#cH', '#nE', '#nH', '#cC', '#crC'], s4 - .5); travel(s4 - .5, 1620, 2880, 1.04, 1.2); leak(s4 - .45, .4, 1.3);
+scene3d('#dC', s4 - .3, D('s4') * .42 + .3, {type: 'card3d', img: 'img/eleanor.jpg'});
+look(at('s4', .2), 1620, 2880, 1, 1.2, 'power2.inOut');
+rise('#dD', at('s4', .42), {y: 50, r0: -2, r: -1});
+tl.to('#rD', {opacity: 1, scale: 1, duration: 1.0, ease: 'power2.out'}, at('s4', .66)); sfx('marker', at('s4', .66));
+
+// s5 · today the world reads 'All human beings' (struck, rewritten, proved on the UN's page)
+out('#rD', s5 - .1);
+tl.to('#dX', {scaleX: 1, duration: 1.0, ease: 'power2.inOut'}, s5 + .05); sfx('marker', s5 + .05);
+tl.fromTo('#dI', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 1.2, ease: 'power2.out'}, at('s5', .22)); sfx('chime', at('s5', .26));
+stamp('#sD', at('s5', .42), -3);
+proof('#pD', at('s5', .58), {page: 'tbi', crop: PCROP.tbi, w: 900, site: 'thebetterindia.com', date: 'BAN KI-MOON, 2015', marks: [{p: 'daughter of India', at: at('s5', .74)}], out: s6 - .4});
+
+// s6 · every daughter should know this: send it, follow Otlo
+out(['#dD', '#sD'], s6 - .5); travel(s6 - .5, 540, 4800, 1.04, 1.2); leak(s6 - .45, .4, 1.3);
+slowWords('#hE', s6 + .3);
+proof('#eH', at('s6', .25), {page: 'un', crop: PCROP.group, w: 900, site: 'un.org', date: 'UN PHOTO · WOMEN DELEGATES, 1946'});
+look(at('s6', .25), 540, 4800, 1, 1.2, 'power2.inOut');
+chip('#fE', at('s6', .62));
+out(['#hE', '#eH', '#fE'], window.END_AT - .1);
+<!--/BUILD-->

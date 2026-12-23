@@ -1,0 +1,146 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 41.1,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 6.56,
+   "gu": "દુનિયાના દસ્તાવેજમાં લખાયું, 'બધા પુરુષો'. ને એક ગુજરાતી સ્ત્રીએ એ બદલાવ્યું!",
+   "en": [
+    "A world document said 'all men'.",
+    "And a Gujarati woman changed it!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 6.56,
+   "e": 12.66,
+   "gu": "વર્ષ ઓગણીસસો સુડતાળીસ. યુ.એન.ના માનવ અધિકાર પંચમાં, ફક્ત બે મહિલાઓ.",
+   "en": [
+    "The year 1947.",
+    "On the UN Commission on Human Rights,",
+    "only two women."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 12.66,
+   "e": 18.56,
+   "gu": "એક, એલેનોર રૂઝવેલ્ટ. ને બીજાં, વડોદરાના દીવાનનાં દીકરી, હંસા મહેતા.",
+   "en": [
+    "One, Eleanor Roosevelt. The other,",
+    "the daughter of Baroda's Dewan: Hansa Mehta."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 18.56,
+   "e": 25.56,
+   "gu": "પહેલો આર્ટિકલ કહેતો, ઓલ મેન આર બોર્ન ફ્રી. હંસાબેને એ શબ્દ બદલવાનો આગ્રહ રાખ્યો.",
+   "en": [
+    "Article 1 said 'All men are born free'.",
+    "Hansaben pushed to change that word."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 25.56,
+   "e": 32.64,
+   "gu": "ને આજે દુનિયા વાંચે છે, ઓલ હ્યુમન બીઈંગ્સ. એક શબ્દ, ને એમાં દરેક સ્ત્રી સમાઈ ગઈ!",
+   "en": [
+    "And today the world reads",
+    "'All human beings'.",
+    "One word,",
+    "and every woman was in it!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 32.64,
+   "e": 38.3,
+   "gu": "દરેક દીકરીને આ વાર્તા ખબર હોવી જોઈએ. એને મોકલો, ને ઓટલો ફોલો કરો.",
+   "en": [
+    "Every daughter should know this story.",
+    "Send it to her, and follow Otlo."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "console_warning",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.7,
+  11.0,
+  11.4,
+  11.4,
+  11.3,
+  11.5
+ ],
+ "sfx_to_voice_peak": 0.51,
+ "music_credit": "Music: kRaga3 by KraftiM (CC BY, jamendo)",
+ "flash_frames_repaired": []
+}
