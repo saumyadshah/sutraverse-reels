@@ -1,0 +1,154 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 37.82,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 3.697,
+   "gu": "ડાયરામાં નોટોનો વરસાદ! પણ આ પૈસા, જાય છે ક્યાં?",
+   "en": [
+    "It rains notes at a dayro!",
+    "But where does this money go?"
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s2",
+   "s": 3.697,
+   "e": 8.374,
+   "gu": "મોટા ભાગે, દાનમાં. ઘણા ડાયરા, કોઈ કામ માટે ફાળો ભેગો કરવા જ થાય છે.",
+   "en": [
+    "Mostly, to charity. Many dayros are held",
+    "to raise funds for a cause."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s3",
+   "s": 8.374,
+   "e": 14.345,
+   "gu": "જેમ કે કાલાવડ, બે હજાર પંદર. આયોજકો કહે છે, એક રાતમાં, લગભગ સાડા ચાર કરોડ!",
+   "en": [
+    "Like Kalavad, 2015. Organisers said:",
+    "about ₹4.5 crore in one night!"
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s4",
+   "s": 14.345,
+   "e": 19.234,
+   "gu": "પણ એમાંથી ઉડાડેલી નોટો, આશરે સવા કરોડની. બાકીનું દાન, સીધું જમા થયું.",
+   "en": [
+    "But the notes thrown on stage: about ₹1.25 crore.",
+    "The rest was donated directly."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s5",
+   "s": 19.234,
+   "e": 24.554,
+   "gu": "ને એ જ વર્ષે, લોકગાયક પ્રફુલ દવેએ કહ્યું, નોટો ઉડાડવી, એ પરંપરા નથી.",
+   "en": [
+    "That same year, folk singer Praful Dave said:",
+    "showering notes is not tradition."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s6",
+   "s": 24.554,
+   "e": 30.691,
+   "gu": "તોય, આ વર્ષે મે મહિનામાં, ખંભાળિયામાં ફરી નોટો ઊડી. આયોજકો કહે છે, દીકરીઓની હોસ્ટેલ માટે.",
+   "en": [
+    "Still, this May in Khambhaliya, the notes flew again.",
+    "Organisers say: for a girls' hostel."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s7",
+   "s": 30.691,
+   "e": 34.817,
+   "gu": "તો તમે શું કહો? એક, ઉડાડો. બે, સીધું દાન આપો.",
+   "en": [
+    "So what do you say?",
+    "1: shower it. 2: donate it directly."
+   ],
+   "who": "F"
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "gsap_callback_dom_measurement",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.7,
+  14.3,
+  12.4,
+  14.1,
+  12.8,
+  14.5,
+  10.9
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

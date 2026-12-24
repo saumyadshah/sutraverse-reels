@@ -160,5 +160,7 @@
   "structure": "mystery",
   "hook_type": "question about your life",
   "metaphor": "the clay pot, flipped"
- }
+ },
+ "pace_per_line": true,
+ "pace_target": 9.9
 }

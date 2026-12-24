@@ -68,11 +68,12 @@
   {
    "id": "s5",
    "speaker": "F",
-   "gu": "ને એ જ વર્ષે, લોકગાયક પ્રફુલ દવેએ કહ્યું, નોટો ઉડાડવી, એ પરંપરા નથી. માનથી આપો.",
+   "gu": "ને એ જ વર્ષે, લોકગાયક પ્રફુલ દવેએ કહ્યું, નોટો ઉડાડવી, એ પરંપરા નથી.",
    "en": [
     "That same year, folk singer Praful Dave said:",
-    "showering notes is not tradition. Give with respect."
-   ]
+    "showering notes is not tradition."
+   ],
+   "note": "\"માનથી આપો\" trimmed from the audio 24 Dec: not in the DeshGujarat quote (his words: \"not tradition but an insult\")"
   },
   {
    "id": "s6",
@@ -91,7 +92,7 @@
     "So what do you say?",
     "1: shower it. 2: donate it directly."
    ],
-   "tail": 2.8
+   "tail": 3.0
   }
  ],
  "images": [
@@ -139,5 +140,7 @@
   "hook_type": "question",
   "metaphor": "one note that travels"
  },
- "dialogue_mode": "per_host"
+ "dialogue_mode": "per_host",
+ "pace_per_line": true,
+ "pace_target": 9.9
 }

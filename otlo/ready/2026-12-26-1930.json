@@ -1,0 +1,30 @@
+{
+  "dir": "otlo/work/2026-12-26-1930-dayro-notes",
+  "time": "2026-12-26T19:30+05:30",
+  "title": "It rains notes at a dayro: where does the money go? (Studio 3.0 pilot 3)",
+  "series": "Studio 3.0 pilot · Festival look",
+  "plan": "otlo/plans/2026-12-21.md #12",
+  "experiment": {
+    "treatment": "two-host conversation",
+    "narrator": "F (Autonoe) + M (Charon)",
+    "structure": "question → follow the note → numbers → voice → today → vote",
+    "hook_type": "question over a spectacle",
+    "metaphor": "follow the note",
+    "length_s": 37.82
+  },
+  "facts_verified": [
+    "Kalavad 2015, ~Rs 4.5 cr announced, Rs 1.25 cr showered on Kirtidan and Maya Gadhvi, rest deposited: PTI via Business Standard 31 May 2015; IANS 1 Jun 2015",
+    "Praful Dave 'not tradition but an insult': DeshGujarat 7 Oct 2015 (page capture)",
+    "Khambhaliya May 2026, girls' hostel per organisers: Daily Pioneer, NewsX (district reported as Dwarka or Junagadh, so the Reel names only the place)",
+    "'માનથી આપો' trimmed from line s5: not in Dave's quote"
+  ],
+  "quality_bar": {
+    "hyperframes_check_errors": 0,
+    "reels_check": "13 checks, 0 failed, 1 warnings",
+    "lufs": -14.2
+  },
+  "review": "24 Dec: AI dayro stage (labelled) with stylised notes raining from frame 0; hero note travels stage → donation → cause; counter to ₹4.5 crore + Kirtidan polaroid; split bar 1.25 vs rest (PTI); torn proof page with Dave's words marked; notes rain into a drawn hostel; comment 1 or 2.",
+  "caption_file": "otlo/work/2026-12-26-1930-dayro-notes/caption.txt",
+  "show_me_first": true,
+  "approval_note": "PILOT: post only after Saumya says yes in chat (Studio 3.0). If not approved by the slot, skip the slot."
+}

@@ -1,0 +1,150 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 33.58,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.593,
+   "gu": "આ માટલું ઊંધું કેમ છે? ને અંદર, ન તેલ, ન પાણી!",
+   "en": [
+    "Why is this pot upside down?",
+    "And inside: no oil, no water!"
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s2",
+   "s": 4.593,
+   "e": 9.129,
+   "gu": "શિયાળો આવે, ને વલસાડ પાસે, ડુંગરીના હાઈવે પર ધુમાડો ઊઠે.",
+   "en": [
+    "When winter comes, smoke rises",
+    "by the highway at Dungri, near Valsad."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s3",
+   "s": 9.129,
+   "e": 14.868,
+   "gu": "માટલામાં ભરાય, પાપડી, બટાકા, રતાળુ, શક્કરિયાં. ને મોઢે, કલાર ને કંબોઈનાં પાન.",
+   "en": [
+    "In go papdi, potatoes, purple yam, sweet potatoes.",
+    "At the mouth: kalar and kamboi leaves."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s4",
+   "s": 14.868,
+   "e": 21.18,
+   "gu": "પછી માટલું ઊંધું, ને ચારે બાજુ અંગારા. શાક, પોતાની જ વરાળમાં રંધાય.",
+   "en": [
+    "Then the pot goes upside down, embers all around.",
+    "The vegetables cook in their own steam."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s5",
+   "s": 21.18,
+   "e": 27.647,
+   "gu": "આ છે ઉંબાડિયું, ગુજરાતનું બાર્બેક્યૂ. ને ઊંધું શબ્દ પરથી જ, આ નામ આવ્યું, એમ કહેવાય છે.",
+   "en": [
+    "This is umbadiyu, Gujarat's barbecue.",
+    "Its name comes from undhu, upside down, they say."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s6",
+   "s": 27.647,
+   "e": 30.782,
+   "gu": "આ રજામાં, મુંબઈ હાઈવે પર જનારને, આ મોકલો.",
+   "en": [
+    "Send this to whoever is driving",
+    "the Mumbai highway this holiday."
+   ],
+   "who": "F"
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "gsap_repeated_fromto_without_baseline",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.0,
+  12.3,
+  13.4,
+  10.6,
+  13.5,
+  13.1
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

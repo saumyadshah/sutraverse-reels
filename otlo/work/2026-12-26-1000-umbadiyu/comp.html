@@ -1,0 +1,196 @@
+<!-- OTLO STUDIO 3.0 PILOT 2 · umbadiyu (24 Dec, built to Saumya's v3 notes: neutral pace, scenes never leave before their line ends,
+ more drawings, explainer, cut-outs, a hook, one metaphor, a share trigger)
+ Treatment: SENSORY FOOD MYSTERY · single F voice (Autonoe), paced per line to ~9.9 letters/s
+ Hook: frame 0 = real embers already glowing + a hand-drawn UPSIDE-DOWN pot with smoke curling and a giant "?" (recognisable, moving, odd);
+ "no oil, no water" lands as two crossed badges before the line ends.
+ Metaphor/explainer: the pot is its own oven: ingredients drop into a drawn pot, leaves seal it, our (AI, labelled) pot flips into the embers,
+ steam circles inside. Name origin ઊંધું → ઉંબાડિયું drawn as a word arrow ("it's said"). Share: a road-trip group chat.
+ TIMING RULE: every exit / camera move starts at the NEXT line's start, never earlier.
+ Path: A (540,960) s1 → B (1620,960) s2 ⇢jwipe C (540,2880) s3 → D (1620,2880) s4 ⇢barwipe E (540,4800) s5 → F (1620,4800) s6 -->
+<!--STYLE-->
+:root{--accent:var(--kesudo)}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(242,106,33,.22),transparent 70%),radial-gradient(35% 14% at 78% 16%,rgba(15,92,95,.22),transparent 70%),
+  radial-gradient(40% 14% at 25% 50%,rgba(200,150,46,.12),transparent 70%),radial-gradient(40% 14% at 75% 50%,rgba(242,106,33,.20),transparent 70%),
+  radial-gradient(40% 16% at 30% 83%,rgba(242,106,33,.18),transparent 70%),radial-gradient(40% 14% at 75% 83%,rgba(15,92,95,.18),transparent 70%)}
+.zone{position:absolute;overflow:hidden}
+.kick{background:rgba(27,47,107,.9);padding:6px 16px 6px 6px;border-radius:12px}
+.hl{position:absolute;font:760 100px/1.06 'Anek Gujarati';font-stretch:86%;color:var(--sand);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:var(--kesudo);line-height:1.1}
+.hl .ln{display:block;line-height:1.22}
+.hl .wd{line-height:1.1}
+.hl.ink{color:var(--indigo);text-shadow:none}
+.en{position:absolute;font:700 26px/1.3 'Inter';letter-spacing:5px;color:#E6E2D8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.85)}
+.en.ink{color:rgba(27,47,107,.8);text-shadow:none}
+.cr{position:absolute;font:600 22px/1.3 'Inter';color:#C9C4D6;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.cr.ink{color:rgba(30,26,23,.6);text-shadow:none}
+.lbl{position:absolute;opacity:0;white-space:nowrap;font:700 50px/1.15 'Anek Gujarati';font-stretch:100%;color:var(--indigo);text-align:center}
+.lbl small{display:block;font:700 19px/1.6 'Inter';letter-spacing:4px;color:rgba(27,47,107,.75)}
+.lbl.lt{color:var(--sand)} .lbl.lt small{color:#D9D3C6}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img{position:absolute;left:0;top:0}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.9) 0,rgba(15,23,51,.35) 28%,rgba(15,23,51,.25) 50%,rgba(15,23,51,.8) 78%,rgba(15,23,51,.97) 100%)}
+.flip180{transform:rotate(180deg)}
+.badge{position:absolute;opacity:0;width:220px;height:220px;border-radius:50%;background:rgba(251,244,228,.95);box-shadow:0 18px 36px rgba(0,0,0,.5);text-align:center}
+.badge i{display:block;font-style:normal;font-size:84px;line-height:1;margin-top:34px}
+.badge b{display:block;font:760 50px/1.2 'Anek Gujarati';color:var(--indigo)}
+.badge .x{position:absolute;inset:-10px;opacity:0}
+.ing{position:absolute;opacity:0;width:170px;height:170px;border-radius:50%;overflow:hidden;border:6px solid #FBF4E4;box-shadow:0 14px 28px rgba(0,0,0,.35);background:#F3E8D2;text-align:center}
+.ing img{width:100%;height:100%;object-fit:cover}
+.ing i{font-style:normal;font-size:96px;line-height:170px}
+.il{position:absolute;opacity:0;white-space:nowrap;font:700 44px/1.1 'Anek Gujarati';color:var(--indigo);text-align:center;width:220px}
+.seal{position:absolute;padding:12px 28px 6px;border:5px solid var(--brass);border-radius:14px;color:var(--sand);font:700 58px/1.2 'Anek Gujarati';font-stretch:100%;background:rgba(15,92,95,.94);opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.4)}
+.seal small{display:block;font:600 22px/1.5 'Inter';letter-spacing:4px;color:#E6E2D8}
+.tagai{position:absolute;opacity:0;padding:6px 16px;border-radius:8px;background:rgba(15,23,51,.85);font:700 20px 'Inter';letter-spacing:3px;color:#E9C46A;white-space:nowrap}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:var(--kesudo);color:#fff;font:700 46px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.45)}
+.wcard{position:absolute;opacity:0;background:#FBF4E4;border-radius:12px;box-shadow:0 24px 48px rgba(0,0,0,.5);background-image:repeating-linear-gradient(180deg,transparent 0 55px,rgba(15,92,95,.22) 55px 57px)}
+.glow{position:absolute;opacity:0;border-radius:50%;background:radial-gradient(closest-side,rgba(255,140,40,.75),rgba(242,106,33,.25) 60%,transparent)}
+.wa{position:absolute;opacity:0;background:#DCF8C6;border-radius:28px 28px 28px 6px;padding:26px 36px 18px;box-shadow:0 20px 40px rgba(0,0,0,.45);white-space:nowrap}
+.wa .who{font:700 24px 'Inter';color:#0F5C5F;letter-spacing:1px}
+.wa .msg{font:700 62px/1.25 'Anek Gujarati';font-stretch:96%;color:#1E1A17}
+.wa .msg span{opacity:0}
+.wa .tm{font:600 20px 'Inter';color:rgba(30,26,23,.5);text-align:right}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <!-- A · hook: real embers, a drawn pot UPSIDE DOWN, smoke, "?"; no oil ✗ no water ✗ -->
+ <div class="bleed" id="aF" style="left:0;top:0;width:1080px;height:1920px"><img id="aFi" src="img/embers.jpg" style="height:1920px;left:-900px;top:0"><div class="shd" style="background:linear-gradient(180deg,rgba(15,23,51,.92) 0,rgba(15,23,51,.55) 26%,rgba(15,23,51,.35) 55%,rgba(15,23,51,.85) 80%,rgba(15,23,51,.97) 100%)"></div></div>
+ <div class="hl" id="hA" style="left:80px;top:360px;font-size:120px"><span class="ln">ઊંધું <em>કેમ?</em></span></div>
+ <div class="en" id="eA" style="left:86px;top:500px">WHY IS THIS POT UPSIDE DOWN?</div>
+ <div class="glow" id="aG" style="left:160px;top:820px;width:760px;height:620px"></div>
+ <div class="flip180" id="aPotW" style="position:absolute;left:250px;top:720px;width:520px;height:400px"><div id="aPot" style="position:absolute;inset:0;opacity:0"></div></div>
+ <div id="aSm" style="position:absolute;left:400px;top:560px;width:240px;height:170px;opacity:0"></div>
+ <div id="aQ" style="position:absolute;left:800px;top:600px;width:180px;height:250px;opacity:0"></div>
+ <div class="badge" id="aB1" style="left:130px;top:1120px"><i>🛢️</i><b>ન તેલ</b></div>
+ <div class="badge" id="aB2" style="left:620px;top:1120px"><i>💧</i><b>ન પાણી</b></div>
+ <div id="aX1" style="position:absolute;left:140px;top:1130px;width:200px;height:200px;opacity:0"></div><div id="aX2" style="position:absolute;left:630px;top:1130px;width:200px;height:200px;opacity:0"></div>
+ <div class="cr" id="crA" style="left:76px;top:1372px">Embers: Andreas Fink, CC BY-SA 2.5</div>
+ <!-- B · where: winter, Dungri near Valsad, the highway, smoke rising from roadside pots -->
+ <div class="chip" id="bC" style="left:1150px;top:370px">❄️ શિયાળો</div>
+ <svg id="bRoad" style="position:absolute;left:1080px;top:0" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <path class="sk" d="M560 1420 C 600 1150, 700 900, 760 470" stroke="#E6E2D8" stroke-width="7" fill="none" stroke-linecap="round" opacity="0"/>
+  <path class="sk" d="M860 1420 C 880 1150, 900 900, 900 470" stroke="#E6E2D8" stroke-width="7" fill="none" stroke-linecap="round" opacity="0"/>
+  <path class="sk" d="M710 1420 C 740 1150, 800 900, 830 470" stroke="#E9C46A" stroke-width="6" stroke-dasharray="28 26" fill="none" opacity="0"/></svg>
+ <div class="lbl lt" id="bUp" style="left:1820px;top:400px;text-align:left">↑ અમદાવાદ</div>
+ <div class="lbl lt" id="bDn" style="left:1810px;top:1300px;text-align:left">મુંબઈ ↓</div>
+ <div class="lbl lt" id="bNh" style="left:1900px;top:860px;font-size:34px;text-align:left">NH 48</div>
+ <div id="bPin" style="position:absolute;left:1240px;top:640px;width:90px;height:120px;opacity:0"></div>
+ <div class="lbl lt" id="bL" style="left:1130px;top:780px;text-align:left">ડુંગરી<small>NEAR VALSAD</small></div>
+ <div class="flip180" style="position:absolute;left:1440px;top:1040px;width:130px;height:100px"><div id="bP1" style="position:absolute;inset:0;opacity:0"></div></div>
+ <div class="flip180" style="position:absolute;left:1500px;top:760px;width:110px;height:84px"><div id="bP2" style="position:absolute;inset:0;opacity:0"></div></div>
+ <div id="bS1" style="position:absolute;left:1450px;top:900px;width:120px;height:130px;opacity:0"></div>
+ <div id="bS2" style="position:absolute;left:1505px;top:640px;width:100px;height:110px;opacity:0"></div>
+ <!-- C · the recipe (notebook): a drawn pot, mouth up; ingredients drop in; leaves seal the mouth -->
+ <div class="zone" style="left:0;top:1920px;width:1080px;height:1920px"><div class="paper" id="cPa"></div></div>
+ <div class="hl ink" id="hC" style="left:80px;top:2260px;font-size:80px"><span class="ln">અંદર <em>શું?</em></span></div>
+ <div id="cPot" style="position:absolute;left:300px;top:2830px;width:480px;height:380px;opacity:0"></div>
+ <div class="ing" id="cI1" style="left:70px;top:2420px"><i>🫛</i></div><div class="il" id="cL1" style="left:45px;top:2600px">પાપડી</div>
+ <div class="ing" id="cI2" style="left:310px;top:2400px"><i>🥔</i></div><div class="il" id="cL2" style="left:285px;top:2580px">બટાકા</div>
+ <div class="ing" id="cI3" style="left:560px;top:2420px"><img src="img/yam.jpg"></div><div class="il" id="cL3" style="left:535px;top:2600px">રતાળુ</div>
+ <div class="ing" id="cI4" style="left:810px;top:2400px"><img src="img/sweetpot.jpg"></div><div class="il" id="cL4" style="left:785px;top:2580px">શક્કરિયાં</div>
+ <div id="cLf1" style="position:absolute;left:330px;top:2760px;width:220px;height:140px;opacity:0"></div>
+ <div id="cLf2" style="position:absolute;left:520px;top:2760px;width:220px;height:140px;opacity:0;transform:scaleX(-1)"></div>
+ <svg class="hw" id="cW" width="560" height="110" style="left:80px;top:3200px"><text x="0" y="84" font-size="76">કલાર · કંબોઈ</text></svg>
+ <div class="en ink" id="cE" style="left:86px;top:3310px">KALAR + KAMBOI LEAVES SEAL THE MOUTH</div>
+ <div class="cr ink" id="crC" style="left:80px;top:2680px">Yam: Obsidian Soul · Sweet potato: Llez · CC BY-SA 3.0</div>
+ <!-- D · the flip: the sealed pot (AI illustration, labelled) turns upside down into the embers; steam circles inside -->
+ <div class="bleed" id="dF" style="left:1080px;top:2880px;width:1080px;height:960px"><img src="img/embers.jpg" style="height:960px;left:-200px;top:0;filter:brightness(.8)"><div class="shd" style="background:linear-gradient(180deg,rgba(15,23,51,1) 0,rgba(15,23,51,.2) 40%,rgba(15,23,51,.6) 80%,rgba(15,23,51,.97) 100%)"></div></div>
+ <div class="hl" id="hD" style="left:1160px;top:2260px;font-size:96px"><span class="ln">પછી, <em>ઊંધું!</em></span></div>
+ <div class="glow" id="dG" style="left:1300px;top:2700px;width:720px;height:640px"></div>
+ <div class="cut" id="dP" style="left:1390px;top:2440px;width:540px"><img src="img/aipot_cut.png"></div>
+ <div class="tagai" id="dAi" style="left:1160px;top:2400px">AI ચિત્ર · AI ILLUSTRATION</div>
+ <div id="dS1" style="position:absolute;left:1500px;top:2560px;width:140px;height:220px;opacity:0"></div>
+ <div id="dS2" style="position:absolute;left:1700px;top:2560px;width:140px;height:220px;opacity:0"></div>
+ <div class="seal" id="dT" style="left:1160px;top:3070px">પોતાની જ વરાળમાં<small>COOKED IN ITS OWN STEAM</small></div>
+ <div class="lbl lt" id="dE" style="left:1140px;top:2900px;font-size:40px;text-align:left">🔥 અંગારા<small>EMBERS</small></div>
+ <!-- E · the reveal: real umbadiyu; Gujarat's barbecue; the name, drawn: ઊંધું → ઉંબાડિયું -->
+ <div class="bleed" id="eF" style="left:0;top:3840px;width:1080px;height:1920px"><img id="eFi" src="img/umb.jpg" style="height:1180px;left:-560px;top:300px"><div class="shd"></div></div>
+ <div class="hl" id="hE" style="left:80px;top:4190px;font-size:130px"><span class="ln"><em>ઉંબાડિયું</em></span></div>
+ <div class="chip" id="eC" style="left:86px;top:4370px">ગુજરાતનું BBQ 🔥</div>
+ <div class="wcard" id="eW" style="left:60px;top:4870px;width:960px;height:330px"></div>
+ <svg class="hw" id="eW1" width="320" height="130" style="left:100px;top:4930px"><text x="0" y="100" font-size="96">ઊંધું</text></svg>
+ <div id="eAr" style="position:absolute;left:390px;top:4950px;width:190px;height:90px;opacity:0"></div>
+ <svg class="hw" id="eW2" width="420" height="130" style="left:590px;top:4930px"><text x="0" y="100" font-size="88">ઉંબાડિયું</text></svg>
+ <div class="en ink" id="eS" style="left:106px;top:5100px">THE NAME COMES FROM "UPSIDE DOWN", IT'S SAID</div>
+ <div class="cr" id="crE" style="left:76px;top:5230px">Umbadiyu: WikiEdits2003, CC BY-SA 4.0</div>
+ <!-- F · share: holiday, the Mumbai highway, a road-trip group chat -->
+ <div class="chip" id="fC" style="left:1190px;top:4220px">🚗 આ રજામાં</div>
+ <div class="hl" id="hF" style="left:1190px;top:4350px;font-size:92px"><span class="ln">મુંબઈ હાઈવે પર</span><span class="ln">જનારને <em>મોકલો</em></span></div>
+ <div id="fCar" style="position:absolute;left:1700px;top:4700px;width:300px;height:170px;opacity:0"></div>
+ <div class="wa" id="fW" style="left:1190px;top:4900px"><div class="who">🚗 મુંબઈ ટ્રિપ ગ્રુપ</div><div class="msg" id="fWm"></div><div class="tm">26 Dec · 10:00 ✓✓</div></div>
+ <div class="step stp" id="fSt" style="left:1196px;top:5180px;opacity:0"><b></b><i></i></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">ખાણીપીણી</span>Winter food · Valsad</div>
+<!--/HUD-->
+<!--BUILD-->
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), s = id => L[id].s;
+const out = (sel, t, d = .3) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+const type = (sel, t0, step = .05) => document.querySelectorAll(sel + ' span').forEach((sp, i) => tl.set(sp, {opacity: 1}, t0 + i * step));
+document.querySelector('#fWm').innerHTML = [...new Intl.Segmenter('gu', {granularity: 'grapheme'}).segment('ડુંગરી પાસે ઊભા રહેજો! 🔥')].map(g => `<span>${g.segment === ' ' ? '&nbsp;' : g.segment}</span>`).join('');
+const smoke = (sel, t, n = 4) => tl.to(sel, {y: -22, opacity: .55, duration: 1.1, yoyo: true, repeat: n, ease: 'sine.inOut'}, t);
+
+// s1 · frame 0 already moving: real embers drifting, a drawn upside-down pot, smoke, "?"; then no oil ✗ no water ✗
+cut(0, 540, 960, 1.03);
+tl.set('#aF', {opacity: 1}, 0); tl.fromTo('#aFi', {x: 0, scale: 1.1}, {x: 120, scale: 1, duration: D('s1') + 1, ease: 'none'}, 0);
+tl.fromTo('#aG', {opacity: .4, scale: .9}, {opacity: .9, scale: 1.05, duration: .9, yoyo: true, repeat: 5, ease: 'sine.inOut'}, 0);
+sketch('#aPot', 'pot', 0, {dur: .6, col: '#FBF4E4', w: 11, sfx: false}); sfx('sizzle', .05); kicker(.1);
+sketch('#aSm', 'steam', .5, {dur: .7, col: '#E6E2D8', w: 6, sfx: false}); smoke('#aSm', 1.2, 6);
+words('#hA', .05, .12); show('#eA', .5, .4);
+sketch('#aQ', 'question', 1.1, {dur: .6, col: '#F26A21', w: 15});
+pop('#aB1', at('s1', .55)); sketch('#aX1', 'cross', at('s1', .62), {dur: .35, col: '#D7263D', w: 12});
+pop('#aB2', at('s1', .72)); sketch('#aX2', 'cross', at('s1', .8), {dur: .35, col: '#D7263D', w: 12}); show('#crA', at('s1', .6), .3);
+
+// s2 · winter, Dungri near Valsad: the highway draws itself, a pin, roadside pots smoking
+out(['#hA', '#eA', '#aPot', '#aSm', '#aQ', '#aB1', '#aB2', '#aX1', '#aX2', '#crA', '#aG'], s('s2')); out('#aF', s('s2') + .3, .3);
+travel(s('s2'), 1620, 960, 1, .8); leak(s('s2') + .1, .4, .9);
+pop('#bC', s('s2') + .3); draw('#bRoad path', s('s2') + .35, 1.2);
+show('#bUp', at('s2', .2), .4); show('#bDn', at('s2', .25), .4); show('#bNh', at('s2', .3), .4);
+sketch('#bPin', 'pin', at('s2', .3), {dur: .5, col: '#F26A21', w: 7}); enter('#bL', at('s2', .36), {y: 16});
+sketch('#bP1', 'pot', at('s2', .55), {dur: .5, col: '#E9C46A', w: 6, sfx: false}); sketch('#bP2', 'pot', at('s2', .6), {dur: .5, col: '#E9C46A', w: 6, sfx: false});
+sketch('#bS1', 'steam', at('s2', .7), {dur: .5, col: '#E6E2D8', w: 5, sfx: false}); sketch('#bS2', 'steam', at('s2', .74), {dur: .5, col: '#E6E2D8', w: 5});
+smoke('#bS1', at('s2', .8), 2); smoke('#bS2', at('s2', .82), 2);
+
+// s3 · what goes in: ingredient circles drop into a drawn pot; leaves seal the mouth (kalar, kamboi)
+out(['#bC', '#bRoad path', '#bUp', '#bDn', '#bNh', '#bPin', '#bL', '#bP1', '#bP2', '#bS1', '#bS2'], s('s3'));
+jwipe(s('s3'), 540, 2880, 1, .9); tl.set('#cPa', {opacity: 1}, s('s3') + .35);
+words('#hC', s('s3') + .4, .12);
+sketch('#cPot', 'pot', s('s3') + .45, {dur: .7, col: '#1B2F6B', w: 9, sfx: false});
+[['#cI1', '#cL1', .08], ['#cI2', '#cL2', .2], ['#cI3', '#cL3', .32], ['#cI4', '#cL4', .44]].forEach(([c, l, f]) => {
+  tl.fromTo(c, {opacity: 0, y: -120, rotation: -20}, {opacity: 1, y: 0, rotation: 0, duration: .45, ease: 'back.out(1.8)'}, at('s3', f)); show(l, at('s3', f) + .15, .3); sfx('pop', at('s3', f) + .1);
+});
+sketch('#cLf1', 'leaf', at('s3', .64), {dur: .5, col: '#2E7D32', w: 8, sfx: false}); sketch('#cLf2', 'leaf', at('s3', .72), {dur: .5, col: '#2E7D32', w: 8});
+handwrite('#cW', at('s3', .66), .9, '#2E7D32'); show('#cE', at('s3', .8), .4); show('#crC', at('s3', .5), .3);
+
+// s4 · then: upside down into the embers; it cooks in its own steam (AI illustration, labelled)
+out(['#hC', '#cPot', '#cI1', '#cI2', '#cI3', '#cI4', '#cL1', '#cL2', '#cL3', '#cL4', '#cLf1', '#cLf2', '#cW', '#cE', '#crC'], s('s4'));
+travel(s('s4'), 1620, 2880, 1, .8);
+words('#hD', s('s4') + .3, .14);
+cutin('#dP', s('s4') + .25, {y: 100}); show('#dAi', s('s4') + .4, .3);
+tl.to('#dP', {rotation: 180, y: 260, duration: .8, ease: 'back.inOut(1.4)'}, at('s4', .18)); sfx('whoosh', at('s4', .18)); sfx('impact', at('s4', .18) + .7);
+tl.fromTo('#dF', {opacity: 0}, {opacity: 1, duration: .5}, at('s4', .38)); tl.fromTo('#dG', {opacity: 0}, {opacity: .9, duration: .5}, at('s4', .4));
+tl.to('#dG', {opacity: .5, scale: 1.06, duration: .8, yoyo: true, repeat: 3, ease: 'sine.inOut'}, at('s4', .5)); enter('#dE', at('s4', .45), {y: 16}); sfx('sizzle', at('s4', .42));
+sketch('#dS1', 'steam', at('s4', .6), {dur: .5, col: '#FBF4E4', w: 6, sfx: false}); sketch('#dS2', 'steam', at('s4', .66), {dur: .5, col: '#FBF4E4', w: 6, sfx: false});
+smoke('#dS1', at('s4', .7), 2); smoke('#dS2', at('s4', .72), 2);
+stamp('#dT', at('s4', .72), -3);
+
+// s5 · the reveal: real umbadiyu; Gujarat's barbecue; the name, drawn: ઊંધું → ઉંબાડિયું ("it's said")
+out(['#hD', '#dP', '#dAi', '#dF', '#dG', '#dS1', '#dS2', '#dT', '#dE'], s('s5'));
+barwipe(s('s5'), 540, 4800, 1, .8);
+tl.fromTo('#eF', {opacity: 0}, {opacity: 1, duration: .45}, s('s5') + .3); tl.fromTo('#eFi', {x: 0, scale: 1.1}, {x: -120, scale: 1, duration: D('s5') + 1, ease: 'none'}, s('s5') + .3);
+slam('#hE', at('s5', .08)); pop('#eC', at('s5', .26)); sfx('bell', at('s5', .28)); show('#crE', at('s5', .2), .3);
+tl.fromTo('#eW', {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: .45, ease: E}, at('s5', .5));
+handwrite('#eW1', at('s5', .54), .7, '#1B2F6B'); sketch('#eAr', 'arrow', at('s5', .66), {dur: .4, col: '#F26A21', w: 8, sfx: false});
+handwrite('#eW2', at('s5', .72), .8, '#F26A21'); show('#eS', at('s5', .84), .4);
+
+// s6 · share: the Mumbai highway road-trip group
+out(['#hE', '#eC', '#eW', '#eW1', '#eAr', '#eW2', '#eS', '#crE'], s('s6')); out('#eF', s('s6') + .3, .3);
+travel(s('s6'), 1620, 4800, 1, .8);
+pop('#fC', s('s6') + .3); words('#hF', s('s6') + .4, .12);
+sketch('#fCar', 'car', at('s6', .35), {dur: .5, col: '#E9C46A', w: 7, sfx: false}); tl.to('#fCar', {x: 30, duration: .5, yoyo: true, repeat: 3, ease: 'sine.inOut'}, at('s6', .5));
+tl.fromTo('#fW', {opacity: 0, y: 40, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .4, ease: 'back.out(1.6)'}, at('s6', .5)); sfx('pop', at('s6', .5));
+type('#fWm', at('s6', .55), .05); step('#fSt', at('s6', .85));
+out(['#fC', '#hF', '#fCar', '#fW', '#fSt'], L.s6.e + .05, .3);
+<!--/BUILD-->
