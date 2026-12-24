@@ -89,7 +89,8 @@
    "gu": "જમી કે નહીં? એટલે, આઈ લવ યુ.",
    "en": [
     "'Have you eaten?' means: I love you."
-   ]
+   ],
+   "pre": 0.3
   },
   {
    "id": "s4",
@@ -98,7 +99,8 @@
    "en": [
     "'Call me when you reach' means:",
     "I can't do without you."
-   ]
+   ],
+   "pre": 0.9
   },
   {
    "id": "s5",
@@ -106,7 +108,8 @@
    "gu": "ચા મૂકું? એટલે, ઝઘડો પૂરો, સૉરી.",
    "en": [
     "'Shall I make tea?' means: the fight's over, sorry."
-   ]
+   ],
+   "pre": 0.3
   },
   {
    "id": "s6",
@@ -115,7 +118,8 @@
    "en": [
     "And when the last fafda quietly slides to your side of the plate,",
     "that's true romance!"
-   ]
+   ],
+   "pre": 0.9
   },
   {
    "id": "s7",
@@ -125,7 +129,8 @@
     "How do you say 'I love you' at home?",
     "Write it in the comments and tag your partner!"
    ],
-   "tail": 3.0
+   "tail": 3.0,
+   "pre": 0.3
   }
  ]
 }
