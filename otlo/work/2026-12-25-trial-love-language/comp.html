@@ -1,0 +1,172 @@
+<!-- OTLO TRIAL REEL · "the Gujarati love dictionary" (24 Dec 19:35: Saumya asked for a trial Reel on romance / intimacy that suits Otlo)
+ Treatment: COUPLE BANTER + DECODER · F (Autonoe) and M (Charon) tease each other; Studio 3.0 rules (neutral pace, scenes hold till the line ends)
+ Hook: frame 0 = "I LOVE YOU" typing itself in red on a cream page with hearts beating; a red pen strikes it out before 2 s; claim builds word by word.
+ Metaphor: a Gujarati → love dictionary, four entries with a visible counter (1/4 … 4/4), each escalating: food → worry → tea after a fight → the last fafda.
+ Share: comment your family's version + tag your partner. Brighter, cream-paper look (OTLO 2.0). Real food photos (Commons), drawn hearts, phone, steam, arrow.
+ TIMING RULE: every exit / camera move starts at the NEXT line's start.
+ Path: A (540,960) s1-s2 → B (1620,960) s3 ⇢jwipe C (540,2880) s4 → D (1620,2880) s5 ⇢barwipe E (540,4800) s6 → F (1620,4800) s7 -->
+<!--STYLE-->
+:root{--accent:var(--kesudo)}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:#F3E8D2}
+.zone{position:absolute;overflow:hidden}
+.kick{background:rgba(27,47,107,.92);padding:6px 16px 6px 6px;border-radius:12px}
+.hl{position:absolute;font:760 100px/1.06 'Anek Gujarati';font-stretch:86%;color:var(--indigo);opacity:0;white-space:nowrap}
+.hl em{font-style:normal;color:#D7263D;line-height:1.1}
+.hl .ln{display:block;line-height:1.22}
+.hl .wd{line-height:1.1}
+.en{position:absolute;font:700 26px/1.3 'Inter';letter-spacing:5px;color:rgba(27,47,107,.8);opacity:0;white-space:nowrap}
+.cr{position:absolute;font:600 22px/1.3 'Inter';color:rgba(30,26,23,.6);opacity:0;white-space:nowrap}
+.ily{position:absolute;opacity:0;white-space:nowrap;font:italic 700 150px/1 Georgia,'Times New Roman',serif;color:#D7263D;letter-spacing:4px}
+.ily span{opacity:0}
+.cnt{position:absolute;opacity:0;padding:8px 22px 4px;border-radius:30px;background:var(--indigo);color:#FBF4E4;font:700 34px/1.3 'Anek Gujarati';white-space:nowrap}
+.dict{position:absolute;opacity:0;width:620px;height:420px;border-radius:10px 22px 22px 10px;background:linear-gradient(135deg,#A8322D,#7E1F1C);box-shadow:0 30px 60px rgba(0,0,0,.35);border-left:22px solid #5E1512}
+.dict b{position:absolute;left:44px;top:70px;font:760 76px/1.15 'Anek Gujarati';color:#FBE7C6;white-space:nowrap}
+.dict small{position:absolute;left:48px;top:270px;font:700 24px/1.5 'Inter';letter-spacing:6px;color:#F3C9A8}
+.dict i{position:absolute;right:40px;bottom:30px;font-style:normal;font-size:70px}
+.entry{position:absolute;opacity:0;white-space:nowrap}
+.entry .w{display:block;font:760 104px/1.15 'Anek Gujarati';font-stretch:88%;color:var(--indigo)}
+.entry .pos{display:block;font:italic 600 30px/1.4 Georgia,serif;color:rgba(30,26,23,.55)}
+.mean{position:absolute;opacity:0;white-space:nowrap;padding:14px 30px 8px;border-radius:16px;background:#D7263D;color:#fff;font:760 72px/1.2 'Anek Gujarati';font-stretch:92%;box-shadow:0 18px 36px rgba(215,38,61,.3)}
+.mean small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#FFE1E4}
+.phone{position:absolute;opacity:0;width:330px;height:600px;border-radius:48px;background:#1E1A17;box-shadow:0 30px 60px rgba(0,0,0,.35);padding:22px}
+.phone .scr{position:absolute;inset:22px;border-radius:30px;background:#ECE5DD;overflow:hidden}
+.phone .top{position:absolute;left:0;right:0;top:0;height:86px;background:#0F5C5F;color:#fff;font:700 30px/86px 'Anek Gujarati';padding-left:26px}
+.bub{position:absolute;opacity:0;max-width:250px;padding:14px 18px 8px;border-radius:18px;font:700 32px/1.25 'Anek Gujarati';color:#1E1A17;box-shadow:0 4px 8px rgba(0,0,0,.12)}
+.bub.me{right:16px;background:#DCF8C6;border-radius:18px 18px 4px 18px}
+.bub.her{left:16px;background:#fff;border-radius:18px 18px 18px 4px}
+.bub small{display:block;text-align:right;font:600 16px 'Inter';color:rgba(30,26,23,.5)}
+.seal{position:absolute;padding:12px 28px 6px;border:5px solid #D7263D;border-radius:14px;color:#D7263D;font:760 66px/1.2 'Anek Gujarati';font-stretch:90%;background:rgba(251,244,228,.95);opacity:0;white-space:nowrap}
+.seal small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:rgba(215,38,61,.8)}
+.plate{position:absolute;opacity:0;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);border:14px solid #fff}
+.plate img{width:100%;height:100%;object-fit:cover}
+.piece{position:absolute;opacity:0;width:200px;height:200px;border-radius:50%;overflow:hidden;border:8px solid #fff;box-shadow:0 18px 30px rgba(0,0,0,.35)}
+.piece img{width:100%;height:100%;object-fit:cover}
+.side{position:absolute;opacity:0;font:700 30px/1.3 'Inter';letter-spacing:4px;color:rgba(27,47,107,.7);white-space:nowrap}
+.cmt{position:absolute;opacity:0;width:900px;background:#fff;border-radius:24px;box-shadow:0 24px 48px rgba(0,0,0,.2);padding:26px 30px}
+.cmt .u{font:700 26px 'Inter';color:#1E1A17}
+.cmt .u span{color:rgba(30,26,23,.5);font-weight:600}
+.cmt .t{font:700 54px/1.3 'Anek Gujarati';color:#1E1A17;margin-top:6px}
+.cmt .t span{opacity:0}
+.cmt .t b{color:#0F5C5F}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:#D7263D;color:#fff;font:700 46px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(215,38,61,.3)}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <div class="zone" style="left:0;top:0;width:2160px;height:5760px"><div class="paper" id="pa" style="opacity:1"></div></div>
+ <!-- A · hook: I LOVE YOU types itself, hearts beat, a red pen strikes it out; then the dictionary -->
+ <div id="aH1" style="position:absolute;left:770px;top:420px;width:200px;height:180px;opacity:0"></div>
+ <div id="aH2" style="position:absolute;left:90px;top:1040px;width:130px;height:120px;opacity:0"></div>
+ <div class="ily" id="aI" style="left:90px;top:640px"></div>
+ <div id="aX" style="position:absolute;left:70px;top:600px;width:940px;height:240px;opacity:0"></div>
+ <div class="hl" id="hA" style="left:90px;top:900px;font-size:92px"><span class="ln">ગુજરાતીઓ <em>બોલતા જ નથી!</em></span></div>
+ <div class="en" id="eA" style="left:96px;top:1010px">GUJARATIS NEVER SAY IT</div>
+ <div class="dict" id="aD" style="left:230px;top:640px"><b>ગુજરાતી → પ્રેમ</b><small>A GUJARATI–LOVE DICTIONARY</small><i>❤️</i></div>
+ <div class="hl" id="hA2" style="left:90px;top:400px;font-size:86px"><span class="ln">અમારી ભાષા <em>જુદી છે</em></span></div>
+ <!-- B · entry 1: jami? = I love you (thali) -->
+ <div class="cnt" id="bK" style="left:1170px;top:400px">શબ્દ ૧ / ૪</div>
+ <div class="entry" id="bE" style="left:1170px;top:480px"><span class="w">“જમી કે નહીં?”</span><span class="pos">(પ્રશ્ન) · rough translation:</span></div>
+ <div class="mean" id="bM" style="left:1170px;top:720px">આઈ લવ યુ ❤️<small>I LOVE YOU</small></div>
+ <div class="plate" id="bP" style="left:1540px;top:900px;width:500px;height:500px"><img src="img/thali.jpg"></div>
+ <div id="bHe" style="position:absolute;left:1380px;top:960px;width:160px;height:140px;opacity:0"></div>
+ <!-- C · entry 2: call when you reach = can't do without you (phone chat) -->
+ <div class="cnt" id="cK" style="left:90px;top:2320px">શબ્દ ૨ / ૪</div>
+ <div class="entry" id="cE" style="left:90px;top:2400px"><span class="w" style="font-size:90px">“પહોંચીને ફોન કરજે”</span><span class="pos">(હુકમ) · rough translation:</span></div>
+ <div class="phone" id="cP" style="left:640px;top:2640px"><div class="scr"><div class="top">❤️ એ</div>
+   <div class="bub her" id="cB1" style="top:110px">પહોંચીને ફોન કરજે<small>21:02</small></div>
+   <div class="bub her" id="cB2" style="top:220px">પહોંચ્યો?<small>21:40</small></div>
+   <div class="bub her" id="cB3" style="top:310px">???<small>21:41</small></div>
+   <div class="bub me" id="cB4" style="top:400px">હા, પહોંચી ગયો 🙂<small>21:42 ✓✓</small></div></div></div>
+ <div class="mean" id="cM" style="left:90px;top:2700px;font-size:60px">તારા વગર<br>નહીં ચાલે<small>CAN'T DO WITHOUT YOU</small></div>
+ <!-- D · entry 3: shall I make tea? = the fight's over, sorry (chai, steam, mended heart) -->
+ <div class="cnt" id="dK" style="left:1170px;top:2320px">શબ્દ ૩ / ૪</div>
+ <div class="entry" id="dE" style="left:1170px;top:2400px"><span class="w">“ચા મૂકું?”</span><span class="pos">(પ્રસ્તાવ) · after a fight:</span></div>
+ <div class="plate" id="dP" style="left:1560px;top:2650px;width:440px;height:440px"><img src="img/chai.jpg"></div>
+ <div id="dS" style="position:absolute;left:1680px;top:2500px;width:200px;height:160px;opacity:0"></div>
+ <div class="mean" id="dM" style="left:1170px;top:2700px;font-size:62px">ઝઘડો પૂરો,<br>સૉરી 🙏<small>FIGHT'S OVER. SORRY.</small></div>
+ <div id="dHe" style="position:absolute;left:1260px;top:3010px;width:150px;height:130px;opacity:0"></div>
+ <!-- E · entry 4: the last fafda slides to your side = true romance -->
+ <div class="cnt" id="eK" style="left:90px;top:4240px">શબ્દ ૪ / ૪ · સૌથી મોટો</div>
+ <div class="plate" id="eP" style="left:240px;top:4400px;width:600px;height:600px"><img src="img/fafda.jpg"></div>
+ <div class="side" id="eS1" style="left:110px;top:5030px">HIS SIDE</div><div class="side" id="eS2" style="left:820px;top:5030px">HER SIDE</div>
+ <div class="piece" id="eF" style="left:160px;top:4560px"><img src="img/fafda.jpg" style="object-position:30% 50%"></div>
+ <div id="eA" style="position:absolute;left:380px;top:4500px;width:400px;height:150px;opacity:0"></div>
+ <div class="seal" id="eR" style="left:110px;top:5080px">સાચો રોમાન્સ ❤️<small>TRUE ROMANCE</small></div>
+ <!-- F · CTA: comment your version, tag your partner -->
+ <div class="hl" id="hF" style="left:1170px;top:400px;font-size:90px"><span class="ln">તમારા ઘરમાં</span><span class="ln"><em>આઈ લવ યુ</em> એટલે…?</span></div>
+ <div class="cmt" id="fC" style="left:1170px;top:720px"><div class="u">you <span>· just now</span></div><div class="t" id="fCt"></div></div>
+ <div class="chip" id="fT" style="left:1170px;top:1000px">👇 પાર્ટનરને ટેગ કરો</div>
+ <div id="fHe" style="position:absolute;left:1820px;top:960px;width:180px;height:160px;opacity:0"></div>
+ <div class="cr" id="crF" style="left:1170px;top:1340px">Photos: Wikimedia Commons (credits in caption)</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">સંસ્કૃતિ</span>Gujarati love language</div>
+<!--/HUD-->
+<!--BUILD-->
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), s = id => L[id].s;
+const out = (sel, t, d = .3) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+const gseg = (sel, txt) => { document.querySelector(sel).innerHTML = [...new Intl.Segmenter('gu', {granularity: 'grapheme'}).segment(txt)].map(g => `<span>${g.segment === ' ' ? '&nbsp;' : g.segment}</span>`).join(''); };
+const type = (sel, t0, step = .05) => document.querySelectorAll(sel + ' span').forEach((sp, i) => tl.set(sp, {opacity: 1}, t0 + i * step));
+const beat = (sel, t, n = 4) => tl.to(sel, {scale: 1.12, duration: .22, yoyo: true, repeat: n * 2 - 1, ease: 'sine.inOut'}, t);
+gseg('#aI', 'I LOVE YOU'); document.querySelector('#fCt').innerHTML = [...new Intl.Segmenter('gu', {granularity: 'grapheme'}).segment('“શાક બરાબર થયું?” ')].map(g => `<span>${g.segment === ' ' ? '&nbsp;' : g.segment}</span>`).join('') + '<b style="opacity:0" id="fCb">❤️ @partner</b>';
+
+// s1 (F) · frame 0: I LOVE YOU types itself, hearts beat; a red pen strikes it out; claim builds
+cut(0, 540, 960, 1.03);
+tl.set('#aI', {opacity: 1}, 0); type('#aI', 0, .07); sfx('typewriter', 0); kicker(.1);
+sketch('#aH1', 'heart', 0, {dur: .5, col: '#D7263D', w: 9, sfx: false}); beat('#aH1', .5, 4);
+sketch('#aH2', 'heart', .25, {dur: .4, col: '#F26A21', w: 7, sfx: false});
+sketch('#aX', 'cross', at('s1', .45), {dur: .45, col: '#D7263D', w: 16}); hush(at('s1', .42), .25);
+tl.to('#aI', {opacity: .35, duration: .4}, at('s1', .6));
+words('#hA', at('s1', .3), .14); show('#eA', at('s1', .7), .4);
+
+// s2 (M) · "Of course we do! Our language is just different. Listen." — the love dictionary slams onto the page
+out(['#aI', '#aX', '#hA', '#eA', '#aH2'], s('s2'));
+words('#hA2', s('s2') + .15, .14);
+tl.fromTo('#aD', {opacity: 0, y: -160, rotation: -10}, {opacity: 1, y: 0, rotation: -3, duration: .6, ease: 'back.out(1.6)'}, at('s2', .3)); sfx('impact', at('s2', .3) + .45);
+tl.to('#aD', {rotation: 0, scale: 1.04, duration: .4, yoyo: true, repeat: 1, ease: 'sine.inOut'}, at('s2', .75)); sfx('paper', at('s2', .75));
+
+// s3 (F) · entry 1: "jami ke nahi?" = I love you (thali)
+out(['#aD', '#hA2', '#aH1'], s('s3'));
+travel(s('s3'), 1620, 960, 1, .8);
+pop('#bK', s('s3') + .3); enter('#bE', s('s3') + .35, {y: 20});
+tl.fromTo('#bP', {opacity: 0, scale: .6, rotation: -40}, {opacity: 1, scale: 1, rotation: 0, duration: .6, ease: 'back.out(1.4)'}, at('s3', .3)); sfx('swish', at('s3', .3));
+stamp('#bM', at('s3', .6), -2); sketch('#bHe', 'heart', at('s3', .68), {dur: .4, col: '#D7263D', w: 8}); beat('#bHe', at('s3', .8), 2);
+
+// s4 (M) · entry 2: "call when you reach" = can't do without you (a phone chat)
+out(['#bK', '#bE', '#bP', '#bM', '#bHe'], s('s4'));
+jwipe(s('s4'), 540, 2880, 1, .9);
+pop('#cK', s('s4') + .4); enter('#cE', s('s4') + .45, {y: 20});
+tl.fromTo('#cP', {opacity: 0, y: 120, rotation: 6}, {opacity: 1, y: 0, rotation: 3, duration: .55, ease: E}, at('s4', .2));
+['#cB1', '#cB2', '#cB3', '#cB4'].forEach((b, i) => { tl.fromTo(b, {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .25, ease: 'back.out(2)'}, at('s4', .3) + i * .28); sfx('pop', at('s4', .3) + i * .28); });
+stamp('#cM', at('s4', .62), -3);
+
+// s5 (F) · entry 3: "shall I make tea?" = fight's over, sorry (chai, steam, a heart)
+out(['#cK', '#cE', '#cP', '#cM'], s('s5'));
+travel(s('s5'), 1620, 2880, 1, .8);
+pop('#dK', s('s5') + .3); enter('#dE', s('s5') + .35, {y: 20});
+tl.fromTo('#dP', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .5, ease: 'back.out(1.4)'}, at('s5', .3));
+sketch('#dS', 'steam', at('s5', .4), {dur: .5, col: '#1B2F6B', w: 6, sfx: false}); tl.to('#dS', {y: -16, duration: .9, yoyo: true, repeat: 3, ease: 'sine.inOut'}, at('s5', .5));
+stamp('#dM', at('s5', .62), -3); sketch('#dHe', 'heart', at('s5', .74), {dur: .4, col: '#D7263D', w: 8});
+
+// s6 (M) · entry 4: the last fafda slides quietly to your side = true romance
+out(['#dK', '#dE', '#dP', '#dS', '#dM', '#dHe'], s('s6'));
+barwipe(s('s6'), 540, 4800, 1, .8);
+pop('#eK', s('s6') + .35);
+tl.fromTo('#eP', {opacity: 0, scale: .8}, {opacity: 1, scale: 1, duration: .5, ease: E}, s('s6') + .4);
+show('#eS1', at('s6', .2), .3); show('#eS2', at('s6', .22), .3);
+tl.fromTo('#eF', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, at('s6', .25));
+sketch('#eA', 'arrow', at('s6', .32), {dur: .45, col: '#D7263D', w: 9, sfx: false});
+tl.to('#eF', {x: 470, rotation: 25, duration: 1.4, ease: 'power1.inOut'}, at('s6', .36)); sfx('swish', at('s6', .4));
+stamp('#eR', at('s6', .74), -3); sfx('bell', at('s6', .76));
+
+// s7 (F) · CTA: write your family's version, tag your partner
+out(['#eK', '#eP', '#eS1', '#eS2', '#eF', '#eA', '#eR'], s('s7'));
+travel(s('s7'), 1620, 960, 1, .8);
+words('#hF', s('s7') + .3, .14);
+tl.fromTo('#fC', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .4, ease: E}, at('s7', .3)); type('#fCt', at('s7', .34), .06);
+tl.to('#fCb', {opacity: 1, duration: .3}, at('s7', .66));
+pop('#fT', at('s7', .72)); sketch('#fHe', 'heart', at('s7', .8), {dur: .4, col: '#D7263D', w: 8}); beat('#fHe', at('s7', .9), 3); show('#crF', at('s7', .5), .3);
+out(['#hF', '#fC', '#fT', '#fHe', '#crF'], L.s7.e + .05, .3);
+<!--/BUILD-->

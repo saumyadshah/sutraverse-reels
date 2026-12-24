@@ -54,9 +54,15 @@
   },
   {
    "id": "fafda",
+   "source": "wiki_poster",
+   "page": "Fafda",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "fafda",
    "source": "commons",
-   "query": "fafda jalebi",
-   "min_width": 700
+   "query": "fafda Gujarati snack",
+   "min_width": 500
   }
  ],
  "lines": [
