@@ -1,0 +1,125 @@
+{
+ "cast": {
+  "M": {
+   "voice": "Charon",
+   "gender": "M"
+  },
+  "F": {
+   "voice": "Autonoe",
+   "gender": "F"
+  }
+ },
+ "single_take": true,
+ "persona": false,
+ "direction": "A Gujarati husband and wife teasing each other playfully about how Gujaratis say I love you: natural everyday Gujarati, normal conversational pace (not slow, not rushed), warm, smiling, affectionate, light comic timing, a fond laugh in the voice on the punchlines. No whispering, no drama.",
+ "studio": true,
+ "studio3": true,
+ "subs": "bilingual",
+ "subs_style": "karaoke",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.6
+ },
+ "ambience": "room",
+ "max_duration": 44,
+ "upscale": true,
+ "dialogue_mode": "per_host",
+ "pace_per_line": true,
+ "pace_target": 9.9,
+ "experiment": {
+  "treatment": "two-host couple banter",
+  "narrator": "MF",
+  "structure": "myth → decoder dictionary (4 entries, escalating) → comment + tag",
+  "hook_type": "contrarian claim",
+  "metaphor": "a Gujarati-to-love dictionary",
+  "trial_reel": true
+ },
+ "images": [
+  {
+   "id": "thali",
+   "source": "commons",
+   "query": "Gujarati thali",
+   "min_width": 900
+  },
+  {
+   "id": "chai",
+   "source": "commons",
+   "query": "masala chai cup India",
+   "min_width": 800
+  },
+  {
+   "id": "fafda",
+   "source": "commons",
+   "query": "fafda jalebi",
+   "min_width": 700
+  }
+ ],
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "F",
+   "gu": "ગુજરાતીઓ, આઈ લવ યુ, બોલતા જ નથી!",
+   "en": [
+    "Gujaratis never say 'I love you'!"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "M",
+   "gu": "બોલીએ છીએ ને! બસ, અમારી ભાષા જરા જુદી છે. સાંભળો.",
+   "en": [
+    "Of course we do! Our language is just a little different.",
+    "Listen."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "F",
+   "gu": "જમી કે નહીં? એટલે, આઈ લવ યુ.",
+   "en": [
+    "'Have you eaten?' means: I love you."
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "M",
+   "gu": "પહોંચીને ફોન કરજે. એટલે, તારા વગર નહીં ચાલે.",
+   "en": [
+    "'Call me when you reach' means:",
+    "I can't do without you."
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "F",
+   "gu": "ચા મૂકું? એટલે, ઝઘડો પૂરો, સૉરી.",
+   "en": [
+    "'Shall I make tea?' means: the fight's over, sorry."
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "M",
+   "gu": "ને થાળીનું છેલ્લું ફાફડું, ચૂપચાપ તમારી તરફ ખસે, એ છે સાચો રોમાન્સ!",
+   "en": [
+    "And when the last fafda quietly slides to your side of the plate,",
+    "that's true romance!"
+   ]
+  },
+  {
+   "id": "s7",
+   "speaker": "F",
+   "gu": "તમારા ઘરમાં, આઈ લવ યુ, કેવી રીતે કહેવાય? કૉમેન્ટમાં લખો, ને પાર્ટનરને ટેગ કરો!",
+   "en": [
+    "How do you say 'I love you' at home?",
+    "Write it in the comments and tag your partner!"
+   ],
+   "tail": 3.0
+  }
+ ]
+}
