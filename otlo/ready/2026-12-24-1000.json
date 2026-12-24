@@ -39,5 +39,7 @@
  "prep_recheck_23_dec_2125": "PREP run re-check: Instagram connected (canPublish true). Caption was 2,552 characters (over the 2,200 limit), trimmed to 2,077 with every section, source and credit kept; original saved in this commit's parent. Reel unchanged. Note: img/credits.json and img/surat.jpg were overwritten by the 15:12 Actions build (Aditi Chavda photo); the rendered reel.mp4 (15:04) shows Hemant meena's Surat-at-night photo, which matches the on-screen and caption credit. Platform check still shows 1 warning and the HyperFrames lint lists outside_safe_zone/nesting warnings (0 errors); not rebuilt because the ready file already existed.",
  "vidiq_upload": "c968e4cd-9c60-4be5-8a09-dd9671aaf9fe",
  "vidiq_post": "d1c38055-462f-4d82-8d39-4011a1658829",
- "vidiq_revision": "e52cc146"
+ "vidiq_revision": "e52cc146",
+ "permalink": "https://www.instagram.com/reel/DhUWk11BNrh/",
+ "hold": "POSTED. Never publish again."
 }
