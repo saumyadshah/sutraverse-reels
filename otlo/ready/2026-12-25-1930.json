@@ -6,7 +6,6 @@
  "series": "Studio 3.0 pilot · History look",
  "plan": "otlo/plans/2026-12-21.md #10 (approved 19 Dec as a topic; built as a Studio 3.0 pilot)",
  "show_me_first": true,
- "approved": null,
  "approval_note": "PILOT: post only after Saumya says yes in chat (Studio 3.0, 23 Dec). If not approved by the slot, skip the slot.",
  "experiment": {
   "treatment": "archive reconstruction",
