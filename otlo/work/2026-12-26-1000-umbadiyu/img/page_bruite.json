@@ -1,16 +1,20 @@
 {
  "name": "bruite",
  "url": "https://www.bruitemagazine.com/?p=6281",
- "captured_at": "2026-12-23T18:33:46+00:00",
+ "captured_at": "2026-12-24T01:00:22+00:00",
  "size": [
   1800,
   2000
  ],
- "rects": {},
+ "rects": {
+  "The recipe needs no oil or water": [
+   483,
+   441,
+   446,
+   46
+  ]
+ },
  "blocked": false,
- "notes": [
-  "scroll_to phrase not found: The recipe needs no oil or water",
-  "phrase not in view: The recipe needs no oil or water"
- ],
- "title": "One moment, please..."
+ "notes": [],
+ "title": "Umbadiyu | Usha Bhalla - Bruite Magazine"
 }

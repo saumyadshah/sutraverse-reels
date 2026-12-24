@@ -1,30 +1,36 @@
-PAGE wiki ok {} phrase not in view: put upside down in fire
-PAGE bruite ok {} scroll_to phrase not found: The recipe needs no oil or water; phrase not in view: The recipe needs no oil or water
-umb wiki page: Umbadiyu | infobox image: None
-umb wiki_poster NO IMAGE FOUND
-undh wiki page: Undhiyu | infobox image: Undhiyu.jpg
-undh ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/5/5e/Undhiyu.jpg?utm_source=en.wikipedia.or
-matki wiki page: Matki (earthen pot) | infobox image: Hanging clay pot.jpg
-matki ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/2/2c/Hanging_clay_pot.jpg?utm_source=en.wik
-umb ok File:Umbadiyu at home.jpg CC BY-SA 4.0
+PAGE wiki ok {'put upside down in fire': [48, 916, 320, 34]} 
+PAGE bruite ok {'The recipe needs no oil or water': [483, 441, 446, 46]} 
+umb exists
+undh exists
+matki exists
+umb exists
 umb2 COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 umb2 COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 umb2 COMMONS: no freely licensed match
-embers COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-embers COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-embers COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-embers ok File:Gluehende Kohle (CloseUp) 001.JPG CC BY-SA 2.5
-yam COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-yam COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-yam COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-yam COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-yam COMMONS: no freely licensed match
+embers exists
+yam ok File:Dioscorea alata - Purple yam tuber - Mindanao, Philippines.jpg CC BY-SA 3.0
 papdi COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 papdi COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+papdi COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+papdi COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 papdi COMMONS: no freely licensed match
-sweetpot ok File:Ipomoea batatas 006.JPG CC BY-SA 3.0
-nh48 COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+sweetpot exists
 nh48 COMMONS: no freely licensed match
 clipfire COMMONS VIDEO: no freely licensed match
-VOICE HOLD: voice_hold is set in script.json; no voice made
+take 0 gemini-3.1-flash-tts-preview 429
+take 0 gemini-2.5-flash-preview-tts 429
+take 1 gemini-3.1-flash-tts-preview 429
+take 1 gemini-2.5-flash-preview-tts 429
+take 2 gemini-3.1-flash-tts-preview 429
+take 2 gemini-2.5-flash-preview-tts 429
+take 3 gemini-3.1-flash-tts-preview 429
+take 3 gemini-2.5-flash-preview-tts 200
+SINGLE TAKE OK gemini-2.5-flash-preview-tts 37.8 s, cuts [5.74, 11.39, 18.29, 26.17, 33.89]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
 ASSETS OK
