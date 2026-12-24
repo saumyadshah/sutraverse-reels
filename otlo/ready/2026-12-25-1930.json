@@ -34,5 +34,7 @@
     ],
     "studio3": "voice at 0.0 s; name by 5 s with typed card + slam; jwipe chapter turn; barwipe turn; hush before two reveals; karaoke subs; ambience room; one 3D map"
   },
-  "review": "v3 (24 Dec): new story (myth-bust hook, mystery silhouette, Bellary + Kannada/Marathi/Tamil, recipe metaphor, 1867 card flip with karta-karma-kriya, Livingstone + Dalpatram, WhatsApp share CTA); M/F conversation; voice paced to 9.9 letters/s per line; every scene holds until its line is spoken. 48.3 s, -14.2 LUFS, 0 check errors. Lines s5 and s9 came from a backup TTS model (quota). Awaiting Saumya."
+  "review": "v3 (24 Dec): new story (myth-bust hook, mystery silhouette, Bellary + Kannada/Marathi/Tamil, recipe metaphor, 1867 card flip with karta-karma-kriya, Livingstone + Dalpatram, WhatsApp share CTA); M/F conversation; voice paced to 9.9 letters/s per line; every scene holds until its line is spoken. 48.3 s, -14.2 LUFS, 0 check errors. Lines s5 and s9 came from a backup TTS model (quota). Awaiting Saumya.",
+  "approved": "Saumya, in chat 24 Dec 09:14 IST (\"it's good\") after reviewing v3",
+  "tags": []
 }
