@@ -1,0 +1,2 @@
+UP bajra.jpg 1024x768 -> 2000x1500
+UP kodo.jpg 900x928 -> 1940x2000
