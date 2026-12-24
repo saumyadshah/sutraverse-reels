@@ -1,0 +1,137 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 41.94,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.48,
+   "gu": "ગુજરાતી વ્યાકરણના પિતા કહેવાય છે, એમનું નામ હતું, જોસેફ ટેલર!",
+   "en": [
+    "The man called the father of Gujarati grammar",
+    "was named Joseph Taylor!"
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s2",
+   "s": 5.48,
+   "e": 13.28,
+   "gu": "જન્મ, દક્ષિણ ભારતમાં. ભણતર, સ્કોટલેન્ડની ગ્લાસગો યુનિવર્સિટીમાં. ને કામ, ગુજરાતમાં.",
+   "en": [
+    "Born in south India. Studied at Glasgow University.",
+    "And worked in Gujarat."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s3",
+   "s": 13.28,
+   "e": 19.76,
+   "gu": "લોકો સાથે વાત કરવા, પહેલાં એમણે ગુજરાતી શીખી. ને મિત્રો બન્યા, કવિ દલપતરામ.",
+   "en": [
+    "To talk with people, he first learnt Gujarati.",
+    "Among his friends: the poet Dalpatram."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s4",
+   "s": 19.76,
+   "e": 26.42,
+   "gu": "પછી, અઢારસો સડસઠમાં, એમણે ગુજરાતી ભાષાનું વ્યાકરણ લખ્યું. ને એ પણ, ગુજરાતીમાં!",
+   "en": [
+    "Then, in 1867, he wrote a grammar of Gujarati.",
+    "And he wrote it in Gujarati!"
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s5",
+   "s": 26.42,
+   "e": 33.68,
+   "gu": "એ ચોપડી, મુંબઈ ઇલાકાની શાળાઓમાં ભણાવાઈ, ને ઓગણીસો ત્રણ સુધી, નવી આવૃત્તિઓ છપાતી રહી.",
+   "en": [
+    "The book was taught in schools of the Bombay Presidency,",
+    "with new editions until 1903."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s6",
+   "s": 33.68,
+   "e": 39.14,
+   "gu": "જેનું ગુજરાતી સૌથી પાકું છે, એ મિત્રને, આ ક્રિસમસે આ મોકલો.",
+   "en": [
+    "This Christmas, send this",
+    "to the friend with the best Gujarati."
+   ],
+   "who": "M"
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "escaped_container",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.1,
+  10.6,
+  11.6,
+  11.7,
+  11.6,
+  10.8
+ ],
+ "sfx_to_voice_peak": 0.44,
+ "music_credit": "Music: kRaga3 by KraftiM (CC BY, jamendo)",
+ "flash_frames_repaired": []
+}

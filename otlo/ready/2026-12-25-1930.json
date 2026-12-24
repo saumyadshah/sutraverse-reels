@@ -1,0 +1,39 @@
+{
+ "dir": "otlo/work/2026-12-25-1930-taylor-grammar",
+ "time": "2026-12-25T19:30+05:30",
+ "caption_file": "otlo/work/2026-12-25-1930-taylor-grammar/caption.txt",
+ "title": "The father of Gujarati grammar was named Joseph Taylor (Studio 3.0 pilot 1)",
+ "series": "Studio 3.0 pilot · History look",
+ "plan": "otlo/plans/2026-12-21.md #10 (approved 19 Dec as a topic; built as a Studio 3.0 pilot)",
+ "show_me_first": true,
+ "approved": null,
+ "approval_note": "PILOT: post only after Saumya says yes in chat (Studio 3.0, 23 Dec). If not approved by the slot, skip the slot.",
+ "experiment": {
+  "treatment": "archive reconstruction",
+  "narrator": "male (Charon)",
+  "structure": "hero's turn",
+  "hook_type": "unlikely pair",
+  "metaphor": "the typed index card and the 1867 book",
+  "length_s": 41.94
+ },
+ "facts_verified": [
+  "Title 'Father of Gujarati Grammar', 1867 grammar in Gujarati, Bombay Presidency schools, editions to 1903: Wikipedia J. V. S. Taylor",
+  "Father of Gujarati grammar, Glasgow University, friend of Kavi Dalpatram, 1867 Gujarati Vyakaran: Newington Cemetery Edinburgh",
+  "Birthplace given as Bellary OR Belgaon on Wikipedia, so the Reel says only 'south India'"
+ ],
+ "quality_bar": {
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "lufs": -14.2,
+  "chars_per_sec": [
+   11.1,
+   10.6,
+   11.6,
+   11.7,
+   11.6,
+   10.8
+  ],
+  "studio3": "voice at 0.0 s; name by 5 s with typed card + slam; jwipe chapter turn; barwipe turn; hush before two reveals; karaoke subs; ambience room; one 3D map"
+ },
+ "review": "Strong: his real face at frame 0 under the question; the typed name and slam; the archive look; the map dive; the book with 'written in Gujarati'. Weak: the hook names him only at 4.7 s (the question carries the first seconds); the jharokha wipe reads as a flat slab for a few frames; proof pages are small on a phone; the 1867 book is a labelled illustration (no free scan of the real title page found)."
+}
