@@ -34,5 +34,5 @@
     ],
     "studio3": "voice at 0.0 s; name by 5 s with typed card + slam; jwipe chapter turn; barwipe turn; hush before two reveals; karaoke subs; ambience room; one 3D map"
   },
-  "review": "v2 (24 Dec): voice paced to normal neutral (1.2x, ~10.8 letters/s); notebook-paper look, cut-outs instead of frames, hand-drawn circles/arrows/route/doodles, grammar explainer (karta-karma-kriya). 35.2s, -14.1 LUFS, 0 check errors, Reels check 0 failed. Awaiting Saumya's review."
+  "review": "v3 (24 Dec): new story (myth-bust hook, mystery silhouette, Bellary + Kannada/Marathi/Tamil, recipe metaphor, 1867 card flip with karta-karma-kriya, Livingstone + Dalpatram, WhatsApp share CTA); M/F conversation; voice paced to 9.9 letters/s per line; every scene holds until its line is spoken. 48.3 s, -14.2 LUFS, 0 check errors. Lines s5 and s9 came from a backup TTS model (quota). Awaiting Saumya."
 }

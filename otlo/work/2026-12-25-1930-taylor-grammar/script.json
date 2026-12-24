@@ -161,5 +161,6 @@
   "metaphor": "an 1867 printed page"
  },
  "dialogue_mode": "per_host",
- "pace_target": 9.9
+ "pace_target": 9.9,
+ "pace_per_line": true
 }

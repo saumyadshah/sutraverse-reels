@@ -46,7 +46,7 @@
 .rc{position:absolute;inset:0;transform-style:preserve-3d;opacity:0}
 .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:10px;background:#FBF4E4;box-shadow:0 30px 60px rgba(0,0,0,.4);
   background-image:repeating-linear-gradient(180deg,transparent 0 63px,rgba(15,92,95,.22) 63px 65px);overflow:hidden}
-.face.bk{transform:rotateY(180deg)}
+.face.bk{opacity:0}
 .face .hd{position:absolute;left:44px;top:34px;font:700 24px 'Inter';letter-spacing:7px;color:rgba(30,26,23,.55)}
 .face .tt{position:absolute;left:44px;white-space:nowrap;font:600 46px/1.25 'Courier New',monospace;color:#1E1A17}
 .face .gt{position:absolute;left:44px;white-space:nowrap;font:760 64px/1.15 'Anek Gujarati';font-stretch:90%;color:var(--indigo)}
@@ -84,9 +84,9 @@
  <div id="bPin" style="position:absolute;left:1130px;top:380px;width:84px;height:112px;opacity:0"></div>
  <div class="lbl lt" id="bL" style="left:1236px;top:384px">બેલ્લારી · ૧૮૨૦<small>BORN · BELLARY, SOUTH INDIA</small></div>
  <div class="cut fadeb sil" id="bT" style="left:1560px;top:560px;width:540px"><img src="img/taylor_cut.png"></div>
- <div class="bub" id="bb1" style="left:1120px;top:560px;width:380px;height:220px"><b style="font-family:'NKan'">ಕನ್ನಡ</b><small>KANNADA</small></div>
- <div class="bub" id="bb2" style="left:1190px;top:800px;width:380px;height:220px"><b style="font-family:'NDev'">मराठी</b><small>MARATHI</small></div>
- <div class="bub" id="bb3" style="left:1120px;top:1040px;width:380px;height:220px"><b style="font-family:'NTam';font-size:58px">தமிழ்</b><small>TAMIL</small></div>
+ <div id="bs1" style="position:absolute;left:1120px;top:560px;width:380px;height:220px;opacity:0"></div><div class="bub" id="bb1" style="left:1120px;top:560px;width:380px;height:220px;opacity:1"><b style="font-family:'NKan'">ಕನ್ನಡ</b><small>KANNADA</small></div>
+ <div id="bs2" style="position:absolute;left:1190px;top:800px;width:380px;height:220px;opacity:0"></div><div class="bub" id="bb2" style="left:1190px;top:800px;width:380px;height:220px;opacity:1"><b style="font-family:'NDev'">मराठी</b><small>MARATHI</small></div>
+ <div id="bs3" style="position:absolute;left:1120px;top:1040px;width:380px;height:220px;opacity:0"></div><div class="bub" id="bb3" style="left:1120px;top:1040px;width:380px;height:220px;opacity:1"><b style="font-family:'NTam';font-size:58px">தமிழ்</b><small>TAMIL</small></div>
  <div class="card" id="bC" style="left:1110px;top:1000px;width:580px;height:320px"><div class="k" style="left:30px;top:16px">SCOTTISH · 1820–1881</div><div class="v" id="bN" style="left:30px;top:84px"></div>
   <div class="g" id="bG" style="left:30px;top:168px">જોસેફ ટેલર</div></div>
  <div class="cr" id="crB" style="left:1600px;top:1350px">J. V. S. Taylor · photo via Wikipedia</div>
@@ -129,18 +129,18 @@
  <div id="eM" style="position:absolute;left:420px;top:4560px;width:150px;height:220px;opacity:0"></div>
  <div class="seal" id="eS" style="left:70px;top:4990px">ગુજરાતી વ્યાકરણના પિતા<small>FATHER OF GUJARATI GRAMMAR</small></div>
  <!-- F · his friends (Dalpatram cut-out, Livingstone polaroid); then the share: a WhatsApp bubble from "that friend" -->
- <div class="hl" id="hF8" style="left:1160px;top:4230px;font-size:90px"><span class="ln">એમના <em>મિત્રો</em></span></div>
- <div class="cut fadeb" id="fD" style="left:1110px;top:4400px;width:460px"><img src="img/dalpat_cut.png"></div>
- <div class="polar" id="fL" style="left:1640px;top:4420px;width:400px;height:470px;transform:rotate(3deg)"><i></i><img src="img/livingstone.jpg" style="object-position:50% 25%"><b>લિવિંગસ્ટન</b></div>
- <div id="fHe" style="position:absolute;left:1540px;top:4560px;width:110px;height:100px;opacity:0"></div>
- <div class="lbl lt" id="fL1" style="left:1130px;top:5040px">કવિ દલપતરામ<small>POET</small></div>
- <div class="lbl lt" id="fL2" style="left:1650px;top:5040px">ડેવિડ લિવિંગસ્ટન<small>EXPLORER</small></div>
- <div class="cr" id="crF" style="left:1130px;top:5170px">Dalpatram: public domain · Livingstone: via Wikimedia Commons</div>
- <div class="chip" id="fC" style="left:1160px;top:4220px">🎄 આ ક્રિસમસે</div>
- <div class="hl" id="hF" style="left:1160px;top:4350px;font-size:100px"><span class="ln">એ મિત્રને <em>મોકલો</em>,</span><span class="ln" style="font-size:66px">જે કહે છે…</span></div>
- <div class="wa" id="fW" style="left:1150px;top:4720px"><div class="who">પેલો મિત્ર 😏</div><div class="msg" id="fWm"></div><div class="tm">25 Dec · 19:30 ✓✓</div></div>
- <div class="cut fadeb" id="fT" style="left:1700px;top:4900px;width:380px"><img src="img/taylor_cut.png"></div>
- <div id="fA" style="position:absolute;left:1560px;top:5000px;width:150px;height:110px;opacity:0"></div>
+ <div class="hl" id="hF8" style="left:1190px;top:4230px;font-size:90px"><span class="ln">એમના <em>મિત્રો</em></span></div>
+ <div class="cut fadeb" id="fD" style="left:1110px;top:4310px;width:460px"><img src="img/dalpat_cut.png"></div>
+ <div class="polar" id="fL" style="left:1640px;top:4330px;width:400px;height:470px;transform:rotate(3deg)"><i></i><img src="img/livingstone.jpg" style="object-position:50% 25%"><b>લિવિંગસ્ટન</b></div>
+ <div id="fHe" style="position:absolute;left:1540px;top:4470px;width:110px;height:100px;opacity:0"></div>
+ <div class="lbl lt" id="fL1" style="left:1130px;top:4950px">કવિ દલપતરામ<small>POET</small></div>
+ <div class="lbl lt" id="fL2" style="left:1650px;top:4950px">ડેવિડ લિવિંગસ્ટન<small>EXPLORER</small></div>
+ <div class="cr" id="crF" style="left:1130px;top:5080px">Dalpatram: public domain · Livingstone: via Wikimedia Commons</div>
+ <div class="chip" id="fC" style="left:1190px;top:4220px">🎄 આ ક્રિસમસે</div>
+ <div class="hl" id="hF" style="left:1190px;top:4350px;font-size:100px"><span class="ln">એ મિત્રને <em>મોકલો</em>,</span><span class="ln" style="font-size:66px">જે કહે છે…</span></div>
+ <div class="wa" id="fW" style="left:1190px;top:4720px"><div class="who">પેલો મિત્ર 😏</div><div class="msg" id="fWm"></div><div class="tm">25 Dec · 19:30 ✓✓</div></div>
+ <div class="cut fadeb" id="fT" style="left:1740px;top:4830px;width:330px"><img src="img/taylor_cut.png"></div>
+ <div id="fA" style="position:absolute;left:1580px;top:4950px;width:150px;height:110px;opacity:0"></div>
  <div class="step stp" id="fSt" style="left:1166px;top:5180px;opacity:0"><b></b><i></i></div>
 </div>
 <!--/WORLD-->
@@ -176,8 +176,8 @@ out(['#aW', '#hA', '#eA', '#aB', '#aQ', '#aQ2', '#aQ3', '#aX', '#eX', '#aT'], s(
 travel(s('s3'), 1620, 960, 1, .8); leak(s('s3') + .1, .4, 1.0);
 cutin('#bT', s('s3') + .3, {x: 140});
 sketch('#bPin', 'pin', s('s3') + .45, {dur: .5, col: '#F26A21', w: 7}); enter('#bL', s('s3') + .55, {y: 20});
-[['#bb1', .3], ['#bb2', .42], ['#bb3', .54]].forEach(([b, f], i) => { sketch(b, 'bubble', at('s3', f), {dur: .45, col: '#E9C46A', w: 6, sfx: false}); tl.fromTo(b + ' b, ' + b + ' small', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, at('s3', f) + .2); sfx('pop', at('s3', f) + .2); });
-out(['#bb1', '#bb2', '#bb3'], at('s3', .76));
+[['#bb1', .3], ['#bb2', .42], ['#bb3', .54]].forEach(([b, f], i) => { gsap.set(b + ' b, ' + b + ' small', {opacity: 0}); sketch(b.replace('bb', 'bs'), 'bubble', at('s3', f), {dur: .45, col: '#E9C46A', w: 6, sfx: false}); tl.fromTo(b + ' b, ' + b + ' small', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, at('s3', f) + .2); sfx('pop', at('s3', f) + .2); });
+out(['#bb1', '#bb2', '#bb3', '#bs1', '#bs2', '#bs3'], at('s3', .76));
 tl.to('#bT img', {filter: 'brightness(1) saturate(1)', duration: .6, ease: 'power2.out'}, at('s3', .76)); sfx('rise', at('s3', .76));
 tl.fromTo('#bC', {opacity: 0, x: -60, rotation: -4}, {opacity: 1, x: 0, rotation: -2, duration: .45, ease: E}, at('s3', .78)); type('#bN', at('s3', .8), .045);
 slam('#bG', at('s3', .9)); show('#crB', at('s3', .8), .3);
@@ -203,7 +203,9 @@ sketch('#dShip', 'ship', at('s5', .4), {dur: .6, col: '#1B2F6B', w: 6, sfx: fals
 hush(at('s5', .66), .26); stamp('#dX', at('s5', .7), -7);
 
 // s6 (F) · 1867: the card flips to Gujarati; ingredients કર્તા + કર્મ + ક્રિયા = રામ કેરી ખાય છે.; "in Gujarati, for us!" + heart
-out('#dX', s('s6')); tl.to('#dCard', {rotationY: 180, duration: .75, ease: 'power2.inOut'}, s('s6') + .05); sfx('swish', s('s6') + .05);
+out('#dX', s('s6')); tl.to('#dCard', {rotationY: 90, duration: .38, ease: 'power2.in'}, s('s6') + .05); sfx('swish', s('s6') + .05);
+tl.set('#dCard .face:not(.bk)', {opacity: 0}, s('s6') + .43); tl.set('#dCard .face.bk', {opacity: 1}, s('s6') + .43);
+tl.fromTo('#dCard', {rotationY: -90}, {rotationY: 0, duration: .4, ease: 'power2.out', immediateRender: false}, s('s6') + .43);
 ['#dI1', '#dI2', '#dI3'].forEach((x, i) => { enter(x, at('s6', .28) + i * .32, {x: -30, y: 0}); sfx('pop', at('s6', .28) + i * .32); });
 tl.fromTo('#dR', {opacity: 0, scale: .9}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(1.6)'}, at('s6', .62));
 stamp('#dG', at('s6', .76), -3); sketch('#dH', 'heart', at('s6', .82), {dur: .45, col: '#F26A21', w: 8});

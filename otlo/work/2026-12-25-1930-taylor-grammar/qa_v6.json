@@ -1,70 +1,100 @@
 {
  "engine": "hyperframes 0.10.33 + ffmpeg-skill",
- "duration": 35.19,
+ "duration": 48.26,
  "lines": [
   {
    "id": "s1",
    "s": 0.0,
-   "e": 4.543,
-   "gu": "ગુજરાતી વ્યાકરણના પિતા કહેવાય છે, એમનું નામ હતું, જોસેફ ટેલર!",
+   "e": 4.808,
+   "gu": "તમે શાળામાં જે ગુજરાતી વ્યાકરણ ભણ્યા, એનો પાયો નાખનાર, ગુજરાતી નહોતા!",
    "en": [
-    "The man called the father of Gujarati grammar",
-    "was named Joseph Taylor!"
+    "The Gujarati grammar you learnt at school?",
+    "The man who laid its foundation wasn't Gujarati!"
    ],
    "who": "M"
   },
   {
    "id": "s2",
-   "s": 4.543,
-   "e": 10.988,
-   "gu": "જન્મ, દક્ષિણ ભારતમાં. ભણતર, સ્કોટલેન્ડની ગ્લાસગો યુનિવર્સિટીમાં. ને કામ, ગુજરાતમાં.",
+   "s": 4.808,
+   "e": 6.842,
+   "gu": "શું વાત કરો છો! તો પછી કોણ?",
    "en": [
-    "Born in south India. Studied at Glasgow University.",
-    "And worked in Gujarat."
+    "No way! Then who?"
    ],
-   "who": "M"
+   "who": "F"
   },
   {
    "id": "s3",
-   "s": 10.988,
-   "e": 16.351,
-   "gu": "લોકો સાથે વાત કરવા, પહેલાં એમણે ગુજરાતી શીખી. ને મિત્રો બન્યા, કવિ દલપતરામ.",
+   "s": 6.842,
+   "e": 14.119,
+   "gu": "બેલ્લારીમાં જન્મેલો એક સ્કોટિશ છોકરો, જે કન્નડ, મરાઠી ને તમિળ બોલતો મોટો થયો. નામ, જોસેફ ટેલર.",
    "en": [
-    "To talk with people, he first learnt Gujarati.",
-    "Among his friends: the poet Dalpatram."
+    "A Scottish boy born in Bellary, who grew up speaking",
+    "Kannada, Marathi and Tamil. His name: Joseph Taylor."
    ],
    "who": "M"
   },
   {
    "id": "s4",
-   "s": 16.351,
-   "e": 21.861,
-   "gu": "પછી, અઢારસો સડસઠમાં, એમણે ગુજરાતી ભાષાનું વ્યાકરણ લખ્યું. ને એ પણ, ગુજરાતીમાં!",
+   "s": 14.119,
+   "e": 20.641,
+   "gu": "જુઓ, ભાષા એટલે રસોઈ, ને વ્યાકરણ એટલે એની રેસીપી. ગુજરાતી રસોઈ તો સદીઓથી બનતી હતી.",
    "en": [
-    "Then, in 1867, he wrote a grammar of Gujarati.",
-    "And he wrote it in Gujarati!"
+    "Look: a language is the cooking, grammar is its recipe.",
+    "Gujarati cooking had gone on for centuries."
    ],
-   "who": "M"
+   "who": "F"
   },
   {
    "id": "s5",
-   "s": 21.861,
-   "e": 27.872,
-   "gu": "એ ચોપડી, મુંબઈ ઇલાકાની શાળાઓમાં ભણાવાઈ, ને ઓગણીસો ત્રણ સુધી, નવી આવૃત્તિઓ છપાતી રહી.",
+   "s": 20.641,
+   "e": 24.854,
+   "gu": "પણ એની રેસીપી? અંગ્રેજીમાં, ને એ પણ પરદેશીઓ માટે.",
    "en": [
-    "The book was taught in schools of the Bombay Presidency,",
-    "with new editions until 1903."
+    "But its recipe? In English, and only for foreigners."
    ],
    "who": "M"
   },
   {
    "id": "s6",
-   "s": 27.872,
-   "e": 32.386,
-   "gu": "જેનું ગુજરાતી સૌથી પાકું છે, એ મિત્રને, આ ક્રિસમસે આ મોકલો.",
+   "s": 24.854,
+   "e": 30.031,
+   "gu": "અઢારસો સડસઠમાં ટેલરે એ રેસીપી લખી, ગુજરાતીમાં, ને આપણા માટે!",
    "en": [
-    "This Christmas, send this",
-    "to the friend with the best Gujarati."
+    "In 1867 Taylor wrote that recipe:",
+    "in Gujarati, and for us!"
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s7",
+   "s": 30.031,
+   "e": 36.251,
+   "gu": "એ ચોપડી મુંબઈ ઇલાકાની શાળાઓમાં ભણાવાઈ, ને એમને નામ મળ્યું, ગુજરાતી વ્યાકરણના પિતા.",
+   "en": [
+    "The book was taught in Bombay Presidency schools,",
+    "and he was called the father of Gujarati grammar."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s8",
+   "s": 36.251,
+   "e": 40.203,
+   "gu": "ને એમના મિત્રો? કવિ દલપતરામ, ને ડેવિડ લિવિંગસ્ટન!",
+   "en": [
+    "And his friends? The poet Dalpatram, and David Livingstone!"
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s9",
+   "s": 40.203,
+   "e": 45.458,
+   "gu": "આ ક્રિસમસે, એ મિત્રને મોકલો, જે કહે છે, ગુજરાતીમાં વળી વ્યાકરણ શું?",
+   "en": [
+    "This Christmas, send this to the friend who says:",
+    "'Gujarati has grammar?'"
    ],
    "who": "M"
   }
@@ -74,6 +104,9 @@
   "duplicate_media_discovery_risk",
   "composition_file_too_large",
   "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
   "nested_structure_needs_subcomposition",
   "nested_structure_needs_subcomposition",
   "nested_structure_needs_subcomposition",
@@ -124,19 +157,42 @@
   "outside_safe_zone",
   "outside_safe_zone",
   "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
   "outside_safe_zone"
  ],
  "platform_check": true,
  "platform_report": "  13 checks, 0 failed, 1 warnings",
  "chars_per_sec": [
-  13.4,
+  14.4,
+  13.3,
   12.9,
-  14.0,
-  14.2,
-  14.0,
-  13.1
+  12.4,
+  11.6,
+  11.6,
+  13.2,
+  12.4,
+  12.7
  ],
- "sfx_to_voice_peak": 0.46,
+ "sfx_to_voice_peak": 0.41,
  "music_credit": "Music: kRaga3 by KraftiM (CC BY, jamendo)",
  "flash_frames_repaired": []
 }

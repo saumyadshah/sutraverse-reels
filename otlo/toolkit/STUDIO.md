@@ -143,6 +143,12 @@ camera moves only with a reason, no cut-off text. Test video of every new shot: 
 Built after Saumya's 11 Dec brief (audit of 10 tools, professional motion design, one explainer identity).
 **Approved standard (Saumya, 11 Dec 2026 12:54, "Perfect and approved"): `otlo/work/_samples/v6b-sattvik/`** (comp.html + reel.mp4 + qa_v6.json). Match it. Build: `python3 otlo/toolkit/bin/hfbuild.py <dir>`.
 
+### 11.8 Pace and timing (24 Dec, Saumya: 1.2x was "too fast", slides changed before the voice finished)
+- Pace target 9.9 letters/s (pace.py default; `"pace_per_line": true` when a take is stitched from several TTS models).
+- A scene NEVER leaves before its line is spoken: every exit, wipe and camera move starts at the NEXT line's start `s(next)`, never `s(next) - x`.
+- Hook: frame 0 already moving and recognisable, claim builds by 1.5 s, an on-screen event (stamp, reveal) before 3 s, about the viewer ("you").
+- Each Reel gets one metaphor drawn on screen (e.g. language = cooking, grammar = recipe) and one share trigger (a chat bubble from "that friend").
+
 ## v7 PROOF PAGES + PACE (15 Dec 2026, Saumya: "integrate this kit in Otlo"). Adds to v6; nothing in v6 changes.
 Source: the Square Explainer (fast cut) kit Saumya sent (Remotion + Claude Code). Talking-head parts (face track, punch-ins, HDR) do not
 apply to a faceless page and were left out; its glitch cuts and Anton X-ray words clash with OTLO's warm brand and Gujarati font rule.
