@@ -1,0 +1,603 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO 2.0 shell (approved by Saumya, 23 Dec 2026; STUDIO.md §10). Same helpers and slots as the v8 shell (scene3d / reveal / pop / ticks / footage / proof / maps). Brand: indigo night stage behind real footage, sandstone type, Anek Gujarati + Inter only, jharokha corner mark top right, two-step bar (brass over kesudo orange), series accent via --accent, sandstone end card with the window logo and the 2.0 sonic logo. The old ink-stage shell is kept as shell-v8.html. Layers: #bg > #cam > #fx > #hud (corner mark, kicker, subtitles, overlays) > #end. -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-gujarati.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0951-0952,U+0964-0965,U+0A80-0AFF,U+200C-200D,U+20B9,U+25CC,U+A830-A839}
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-latin.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-latext.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0100-02AF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';src:url('brand/fonts/inter600.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Inter';src:url('brand/fonts/inter700.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO 2.0 colours (one job each). Old names kept as aliases so v8 comps still render: haldi -> kesudo, kumkum -> madder, ivory -> sandstone, ink -> indigo night.
+   Series accent (--accent): lists/food kesudo · festivals madder · history teal · guides indigo-on-sandstone · now kesudo */
+:root{--indigo:#1B2F6B;--kesudo:#F26A21;--brass:#C8962E;--madder:#A8322D;--teal:#0F5C5F;--sand:#F6EEDF;--inkt:#1E1A17;
+  --ink:#0F1733;--ink2:#16204A;--ivory:var(--sand);--mute:#B9B4C8;--haldi:var(--kesudo);--kumkum:var(--madder);--accent:var(--kesudo)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';font-stretch:86%;color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1D2A5C 0,var(--ink) 78%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.06;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(242,106,33,.6),rgba(242,106,33,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(200,150,46,.5),rgba(200,150,46,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:240px;display:flex;gap:16px;align-items:center;line-height:1;font:700 24px 'Inter';letter-spacing:5px;text-transform:uppercase;color:var(--sand);opacity:0;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.kick .tag{display:inline-block;line-height:1.25;font:700 32px 'Anek Gujarati';font-stretch:100%;letter-spacing:0;text-transform:none;color:#fff;background:var(--accent);padding:6px 18px 3px;border-radius:8px;text-shadow:none}
+/* OTLO 2.0 corner mark: the jharokha window, top right, on every frame until the end card */
+.cmark{position:absolute;right:70px;top:226px;height:118px;width:auto;opacity:0;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+/* subtitles: own the band 1420-1640; Gujarati Anek 700 54 + English Inter 30, on a soft indigo-night plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:700 54px/1.3 'Anek Gujarati';font-stretch:100%;color:#fff;padding:4px 20px 0;background:rgba(15,23,51,.66);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Inter';color:#E6E2D8}
+.sub .e span{background:rgba(15,23,51,.58);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP (2.0): brass bar over a longer kesudo bar, the base of the logo */
+.step{position:absolute;height:28px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--kesudo);border-radius:2px;transform-origin:left center}
+.step b{position:absolute;left:4%;top:0;height:12px;width:84%;background:var(--brass);border-radius:2px;transform-origin:left center}
+/* OTLO 2.0 end card: sandstone, window logo rises, wordmark, two-step bar, tagline, handle, caption cue (timed to the sonic logo) */
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:var(--sand)}
+#end .sym{position:absolute;left:350px;top:372px;width:380px;height:auto}
+#end .mark{position:absolute;left:0;right:0;top:830px;text-align:center;font:760 208px/1 'Anek Gujarati';font-stretch:86%;color:var(--indigo)}
+#end .step{left:345px;top:1062px;width:390px}
+#end .tl{position:absolute;left:0;right:0;top:1140px;text-align:center;font:600 58px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--madder)}
+#end .hd{position:absolute;left:0;right:0;top:1236px;text-align:center;font:700 38px 'Inter';letter-spacing:6px;color:var(--indigo)}
+#end .cue{position:absolute;left:0;right:0;top:1360px;text-align:center;font:600 40px 'Anek Gujarati';font-stretch:100%;color:var(--indigo)}
+#end .cue small{font:600 30px 'Inter';color:#6B5E50}
+
+:root{--accent:var(--kesudo)}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(242,106,33,.20),transparent 70%),
+  radial-gradient(35% 14% at 78% 16%,rgba(200,150,46,.16),transparent 70%),radial-gradient(40% 14% at 25% 50%,rgba(200,150,46,.12),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(242,106,33,.14),transparent 70%),radial-gradient(40% 16% at 30% 83%,rgba(242,106,33,.12),transparent 70%),
+  radial-gradient(40% 14% at 75% 83%,rgba(200,150,46,.18),transparent 70%)}
+.hl{position:absolute;font:760 112px/1.06 'Anek Gujarati';font-stretch:86%;color:var(--sand);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.7)}
+.hl em{font-style:normal;color:var(--kesudo);line-height:1.1}
+.hl .ln{display:block;line-height:1.22}
+.hl .wd{line-height:1.1}
+.en{position:absolute;font:700 30px/1.3 'Inter';letter-spacing:5px;color:#E6E2D8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.85)}
+.lb{position:absolute;font:700 56px/1.25 'Anek Gujarati';font-stretch:100%;color:var(--sand);opacity:0;white-space:nowrap;text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.lb small{display:block;font:600 26px/1.5 'Inter';letter-spacing:5px;color:#D9D3C6}
+.cr{position:absolute;font:600 22px/1.3 'Inter';color:#C9C4D6;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.ai{position:absolute;padding:6px 14px 4px;border-radius:6px;background:rgba(15,23,51,.82);border:2px solid var(--brass);font:700 20px 'Inter';letter-spacing:4px;color:var(--sand);opacity:0;white-space:nowrap}
+.seal{position:absolute;padding:12px 30px 6px;border:5px solid var(--brass);border-radius:14px;color:#fff;font:760 84px/1.15 'Anek Gujarati';font-stretch:86%;background:rgba(242,106,33,.94);opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.5)}
+.seal small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#FFF3E6}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:var(--kesudo);color:#fff;font:700 48px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.55)}
+.chip small{font:700 22px 'Inter';letter-spacing:3px}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img,.bleed video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.94) 0,rgba(15,23,51,.45) 28%,rgba(15,23,51,.15) 52%,rgba(15,23,51,.6) 80%,rgba(15,23,51,.97) 100%)}
+.bleed .dim{position:absolute;inset:0;background:rgba(15,23,51,.66)}
+/* A: the jar shelf (AI visual) and one designed glass jar that empties */
+.shelf{position:absolute;opacity:0}
+.shelf img{position:absolute;left:0;top:0;width:100%}
+.jar{position:absolute;width:300px;height:400px;opacity:0}
+.jar .gl{position:absolute;left:0;top:60px;width:300px;height:340px;border-radius:40px 40px 54px 54px;border:6px solid rgba(246,238,223,.85);
+  background:linear-gradient(90deg,rgba(255,255,255,.18),rgba(255,255,255,.03) 30%,rgba(255,255,255,.12) 70%,rgba(255,255,255,.04));overflow:hidden;box-shadow:0 26px 50px rgba(0,0,0,.55)}
+.jar .lid{position:absolute;left:40px;top:14px;width:220px;height:58px;border-radius:12px;background:linear-gradient(180deg,#D9A845,#9A6E1E);box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.jar .fill{position:absolute;left:0;right:0;bottom:0;height:86%;transform-origin:50% 100%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.35) 0 2px,transparent 3px) 0 0/16px 14px,radial-gradient(circle at 60% 60%,rgba(90,60,20,.35) 0 2px,transparent 3px) 7px 5px/18px 15px,linear-gradient(180deg,#D8B56A,#A9823A)}
+.jar .q{position:absolute;left:0;right:0;top:170px;text-align:center;font:760 150px/1 'Anek Gujarati';font-stretch:86%;color:var(--kesudo);opacity:0;text-shadow:0 6px 20px rgba(0,0,0,.6)}
+/* numbered window tabs (pointed arch), the Save-list element */
+.tab{position:absolute;width:210px;height:330px;opacity:0;filter:drop-shadow(0 20px 30px rgba(0,0,0,.55))}
+.tab .fr{position:absolute;inset:0;background:var(--brass);clip-path:polygon(0 100%,0 26%,14% 11%,50% 0,86% 11%,100% 26%,100% 100%)}
+.tab .in{position:absolute;left:10px;top:10px;right:10px;bottom:10px;overflow:hidden;background:#0F1733;clip-path:polygon(0 100%,0 26%,14% 11%,50% 0,86% 11%,100% 26%,100% 100%)}
+.tab .in img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.tab .n{position:absolute;left:50%;top:-30px;margin-left:-30px;width:60px;height:60px;border-radius:50%;background:var(--kesudo);color:#fff;text-align:center;font:760 40px/64px 'Anek Gujarati';font-stretch:86%;box-shadow:0 6px 14px rgba(0,0,0,.45)}
+.tab .nm{position:absolute;left:10px;right:10px;bottom:10px;padding:16px 0 8px;text-align:center;background:linear-gradient(0deg,rgba(15,23,51,.95),rgba(15,23,51,0));font:700 44px/1.1 'Anek Gujarati';font-stretch:100%;color:var(--sand)}
+.tab .nm small{display:block;font:700 17px/1.6 'Inter';letter-spacing:3px;color:#E9C46A}
+/* framed photo (brass frame) */
+.ph{position:absolute;opacity:0;padding:12px;background:var(--brass);border-radius:18px;box-shadow:0 26px 44px rgba(0,0,0,.6)}
+.ph .in{position:relative;width:100%;height:100%;overflow:hidden;border-radius:10px;background:#0F1733}
+.ph .in img,.ph .in video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.ph .nm{position:absolute;left:12px;right:12px;bottom:12px;padding:20px 22px 10px;background:linear-gradient(0deg,rgba(15,23,51,.95),rgba(15,23,51,0));border-radius:0 0 10px 10px;font:700 46px/1.15 'Anek Gujarati';font-stretch:100%;color:var(--sand)}
+.ph .nm small{display:block;font:700 20px/1.6 'Inter';letter-spacing:4px;color:#E9C46A}
+/* speech plates */
+.say{position:absolute;opacity:0;white-space:nowrap;padding:16px 30px 10px;border-radius:22px;background:var(--sand);color:var(--inkt);font:760 58px/1.15 'Anek Gujarati';font-stretch:90%;box-shadow:0 18px 34px rgba(0,0,0,.55)}
+.say small{display:block;font:700 20px/1.6 'Inter';letter-spacing:3px;color:#6B5E4E}
+.say:after{content:'';position:absolute;bottom:-22px;width:0;height:0;border-left:20px solid transparent;border-right:20px solid transparent;border-top:24px solid var(--sand)}
+.say.l:after{left:60px} .say.r:after{right:60px}
+/* the loop */
+svg.loop{position:absolute;overflow:visible;opacity:0}
+svg.loop path{fill:none;stroke:var(--kesudo);stroke-width:14;stroke-linecap:round}
+svg.loop .hd{fill:var(--kesudo);stroke:none}
+svg.loop.br path{stroke:var(--brass)} svg.loop.br .hd{fill:var(--brass)}
+.s3d{position:absolute}
+/* D: taste → ask → sow */
+.flow{position:absolute;opacity:0;width:860px;padding:22px 26px 10px;border-radius:24px;background:rgba(15,23,51,.88);border:3px solid var(--brass);box-shadow:0 20px 40px rgba(0,0,0,.55)}
+.it{display:flex;align-items:center;gap:22px;height:96px;opacity:0;font:760 64px/1 'Anek Gujarati';font-stretch:90%;color:var(--sand);white-space:nowrap}
+.it .tk{display:inline-block;width:64px;height:64px;border-radius:50%;background:var(--kesudo);color:#fff;text-align:center;font:760 40px/68px 'Anek Gujarati';font-stretch:86%;flex:none}
+.it small{font:700 22px 'Inter';letter-spacing:4px;color:#E9C46A;margin-left:auto}
+/* E: brass price tags */
+.btag{position:absolute;opacity:0;white-space:nowrap;padding:14px 34px 8px 58px;background:linear-gradient(180deg,#E2B651,#B4852A);color:#2A1D08;font:760 56px/1.15 'Anek Gujarati';font-stretch:90%;
+  clip-path:polygon(34px 0,100% 0,100% 100%,34px 100%,0 50%);box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.btag:before{content:'';position:absolute;left:20px;top:50%;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:#1B2F6B}
+.btag small{display:block;font:700 20px/1.5 'Inter';letter-spacing:4px;color:#4A3510}
+/* F: the summary card (held to the end) */
+.sum{position:absolute;opacity:0;width:900px;padding:34px 40px 26px;border-radius:26px;background:var(--sand);box-shadow:0 30px 60px rgba(0,0,0,.6);border-top:16px solid var(--kesudo)}
+.sum h3{margin:0 0 6px;font:760 92px/1.05 'Anek Gujarati';font-stretch:86%;color:var(--indigo)}
+.sum h3 small{font:700 24px 'Inter';letter-spacing:5px;color:var(--kesudo);margin-left:14px}
+.sum .r{display:flex;align-items:baseline;gap:18px;padding:12px 0 8px;border-top:2px solid rgba(30,26,23,.12);font:700 48px/1.2 'Anek Gujarati';color:var(--inkt);white-space:nowrap}
+.sum .r b{font:700 20px 'Inter';letter-spacing:4px;color:#8A6A2A;width:118px;flex:none}
+.sum .r em{font-style:normal;color:var(--kesudo)}
+.stp{position:absolute;opacity:0}
+
+/* v7 PROOF PAGE (15 Dec 2026, from the Square Explainer kit): a real public page, captured clean, with haldi marker sweeps landing on the
+   exact words the voice says. Clean window (.proof) or torn ivory clipping (.proof.torn) with washi tape; site + date chip under it. */
+.proof{position:absolute;opacity:0}
+.proof .win{position:relative;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 0 0 2px rgba(244,234,215,.22),0 30px 70px rgba(0,0,0,.6)}
+.proof .bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#24212B}
+.proof .bar i{width:13px;height:13px;border-radius:50%;background:#5A5463}
+.proof .bar u{flex:1;margin-left:18px;height:28px;border-radius:8px;background:#34303C;color:#CFC7B8;font:600 19px/28px 'Fira Sans';text-decoration:none;text-align:center;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.proof .vp{position:relative;overflow:hidden}
+.proof .pg{position:absolute;left:0;top:0;transform-origin:0 0}
+.proof .pg img{display:block;position:absolute;left:0;top:0}
+.proof .mk{position:absolute;border-radius:5px;background:rgba(242,106,33,.40);mix-blend-mode:multiply;transform-origin:left center;transform:scaleX(0)}
+.proof .ul{position:absolute;height:7px;border-radius:4px;background:#C7362B;transform-origin:left center;transform:scaleX(0)}
+.proof svg.loop{position:absolute;left:0;top:0;overflow:visible}
+.proof svg.loop path{fill:none;stroke:#C7362B;stroke-width:7;stroke-linecap:round}
+.proof .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%)}
+.proof.torn .win{border-radius:0;background:#F4EAD7;padding:16px;box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.proof.torn .bar{display:none}
+.proof .tp{position:absolute;width:160px;height:44px;background:rgba(232,215,170,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:3}
+.proof .src{margin-top:16px;display:inline-flex;gap:12px;align-items:center;padding:8px 20px 6px;border-radius:30px;background:rgba(14,13,18,.72);
+  font:600 22px 'Fira Sans';letter-spacing:2px;color:#D9D1C1;white-space:nowrap}
+.proof .src b{color:var(--haldi);font-weight:600}
+/* v8 (17 Dec 2026): 3D hosts and footage frames */
+.s3d{position:absolute;opacity:0;pointer-events:none}
+.s3d canvas{-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.s3d.full canvas{-webkit-mask-image:none;mask-image:none}
+.foot{position:absolute;overflow:hidden;border-radius:18px;opacity:0;box-shadow:0 0 0 2px rgba(244,234,215,.18),0 28px 60px rgba(0,0,0,.55)}
+.foot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foot .src{position:absolute;right:14px;bottom:12px;font:600 18px 'Fira Sans';letter-spacing:1px;color:#D9D1C1;background:rgba(14,13,18,.6);padding:4px 12px;border-radius:14px}
+/* v9 (17 Dec 2026): map journey (otlo-map.js), time ribbon (otlo-time.js), characters (otlo-char.js: .st-char rigs, .st-pup image puppets) */
+.st-char,.st-pup{position:absolute;z-index:6}
+.st-pup img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.st-map{position:absolute;z-index:5}
+.st-map>.zoom,.st-map>.pin,.st-map>.route,.st-time>.ev{display:none}
+.mp-svg{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.mp-nb{fill:none;stroke:rgba(244,234,215,.18);stroke-width:1.2}
+.mp-fill{fill:rgba(232,163,23,.10)}
+.mp-dist{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1}
+.mp-line{fill:none;stroke:var(--accent,#E8A317);stroke-width:4;stroke-linejoin:round}
+.mp-route{fill:none;stroke:#F4EAD7;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mp-layer{position:absolute;inset:0;pointer-events:none}
+.mp-pin{position:absolute;width:0;height:0}
+.mp-pin b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 8px rgba(199,54,43,.25),0 6px 18px rgba(0,0,0,.5)}
+.mp-pin span{position:absolute;top:-30px;white-space:nowrap;font:800 46px/1.1 'Anek Gujarati';color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.8)}
+.mp-pin.r span{left:30px}.mp-pin.l span{right:30px;text-align:right}
+.mp-pin small{display:block;font:600 22px 'Fira Sans';letter-spacing:4px;color:#D9CFBD;text-transform:uppercase}
+.st-time{position:absolute;overflow:hidden;opacity:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.tm-axis{position:absolute;height:4px;margin-top:-2px;background:linear-gradient(90deg,rgba(244,234,215,.25),rgba(244,234,215,.6),rgba(244,234,215,.25));transform-origin:left center}
+.tm-tick{position:absolute;width:2px;height:22px;margin-left:-1px;background:rgba(244,234,215,.35)}
+.tm-tick.big{height:44px;background:rgba(244,234,215,.6)}
+.tm-yr{position:absolute;transform:translateX(-50%);font:600 24px 'Fira Sans';letter-spacing:2px;color:var(--mute)}
+.tm-ev{position:absolute;width:0;height:0}
+.tm-dot{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 7px rgba(199,54,43,.25)}
+.tm-stem{position:absolute;left:-1px;width:2px;height:70px;background:rgba(244,234,215,.55)}
+.tm-ev.up .tm-stem{top:-84px;transform-origin:50% 100%}.tm-ev.dn .tm-stem{top:14px;transform-origin:50% 0}
+.tm-card{position:absolute;left:-170px;width:340px;text-align:center}
+.tm-ev.up .tm-card{bottom:90px}.tm-ev.dn .tm-card{top:90px}
+.tm-card img{display:block;width:260px;height:170px;margin:0 auto 12px;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px rgba(244,234,215,.2),0 16px 34px rgba(0,0,0,.55)}
+.tm-card b{display:block;font:800 54px/1 'Anek Gujarati';color:var(--haldi)}
+.tm-card span{display:block;margin-top:6px;font:800 40px/1.15 'Anek Gujarati';color:var(--ivory)}
+.tm-card small{display:block;margin-top:4px;font:600 22px 'Fira Sans';letter-spacing:3px;text-transform:uppercase;color:#D9CFBD}
+.tm-head{position:absolute;width:0;height:0;z-index:3}
+.tm-head i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;background:var(--haldi);transform:rotate(45deg);box-shadow:0 0 30px rgba(232,163,23,.6)}
+.tm-now{position:absolute;left:0;right:0;top:0;text-align:center;font:800 96px/1 'Anek Gujarati';color:var(--ivory);text-shadow:0 4px 16px rgba(0,0,0,.7)}
+/* ==== OTLO STUDIO 3.0 (23 Dec 2026): signature transitions, karaoke subtitles, speaker colours, archival look, lower thirds ==== */
+#xf{position:absolute;inset:0;z-index:45;pointer-events:none;opacity:0;overflow:hidden}
+#xf svg.arch{position:absolute;left:-660px;top:-840px;width:2400px;height:3600px;transform-origin:50% 50%;transform:scale(0)}
+#xf .bw{position:absolute;top:-400px;height:2720px;width:1900px;transform:skewX(-14deg) translateX(-2600px)}
+#xf .bw.b1{background:var(--brass)}#xf .bw.b2{background:var(--kesudo)}#xf .bw.b3{background:var(--indigo)}
+#xf .flash{position:absolute;inset:0;background:#fff;opacity:0}
+.sub .g .kw{display:inline;opacity:.5}
+.sub[data-who="M"] .g{box-shadow:inset 8px 0 0 var(--brass)}
+.sub[data-who="F"] .g{box-shadow:inset 8px 0 0 var(--kesudo)}
+.arch{filter:sepia(.55) contrast(1.08) brightness(.95)}
+.archfx{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.35;
+  background:repeating-linear-gradient(90deg,transparent 0 140px,rgba(255,255,255,.18) 140px 141px,transparent 141px 400px,rgba(255,255,255,.10) 400px 402px,transparent 402px 760px)}
+.lt3{position:absolute;opacity:0;white-space:nowrap;padding:14px 26px 8px 34px;background:rgba(15,23,51,.88);border-radius:0 12px 12px 0}
+.lt3::before{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--accent)}
+.lt3 b{display:block;font:700 50px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--sand)}
+.lt3 small{display:block;font:600 22px/1.5 'Inter';letter-spacing:5px;color:#D9D3C6;text-transform:uppercase}
+.slam{display:inline-block}
+/* STUDIO 3.0 drawings (24 Dec 2026, Saumya: "more drawings, animations, explainer stuff; images not always in frames, cut-outs when required") */
+.sk{position:absolute;pointer-events:none;overflow:visible}
+.sk path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hw{position:absolute;overflow:visible}
+.hw text{font-family:'Anek Gujarati';font-weight:760;font-stretch:86%;fill-opacity:0;stroke-linejoin:round}
+.cut{position:absolute;opacity:0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.cut img{display:block;width:100%}
+.cut.fadeb img{-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.polar{position:absolute;opacity:0;background:#F3E8D2;padding:18px 18px 64px;box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.polar img{display:block;width:100%;height:100%;object-fit:cover}
+.polar i{position:absolute;left:50%;top:-22px;width:150px;height:44px;margin-left:-75px;background:rgba(233,196,106,.75);transform:rotate(-4deg)}
+.polar b{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 34px 'Anek Gujarati';font-stretch:100%;color:#1E1A17}
+.paper{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#F3E8D2 0,#E5D4B4 70%,#CDB68E 100%);opacity:0}
+.paper::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(15,92,95,.10) 0 2px,transparent 2px 64px),repeating-linear-gradient(90deg,rgba(15,92,95,.10) 0 2px,transparent 2px 64px)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="34.98" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world"><div class="wall"></div>
+ <!-- A · frame 0: Dadi's jar shelf (AI visual, approved), the question, one jar empties, then the four grains on Sattvik's 2026 list -->
+ <div class="shelf" id="aS" style="left:-210px;top:520px;width:1500px;height:1000px;overflow:hidden;border-radius:30px"><img id="aSi" src="img/jars.png" style="width:1640px;left:-80px;top:-50px"></div>
+ <div class="ai" id="aAI" style="left:80px;top:1440px">AI VISUAL</div>
+ <div class="hl" id="hA" style="left:80px;top:330px"><span class="ln">આ અનાજ</span><span class="ln">ગયું <em>ક્યાં?</em></span></div>
+ <div class="en" id="eA" style="left:86px;top:612px">WHERE DID DADI'S GRAIN GO?</div>
+ <div class="jar" id="aJ" style="left:700px;top:700px"><div class="lid"></div><div class="gl"><div class="fill" id="aJf"></div></div><div class="q" id="aJq">?</div></div>
+ <div class="lb" id="aL" style="left:80px;top:690px;font-size:60px">સાત્વિક ૨૦૨૬ની યાદીમાં<small>ON SATTVIK'S 2026 LIST</small></div>
+ <div class="tab" id="t1" style="left:86px;top:880px"><div class="fr"></div><div class="in"><img src="img/kodo.jpg"></div><div class="nm">કોદરા<small>KODRA</small></div><div class="n">૧</div></div>
+ <div class="tab" id="t2" style="left:314px;top:880px"><div class="fr"></div><div class="in"><img src="img/samo.jpg"></div><div class="nm">સામો<small>SAMO</small></div><div class="n">૨</div></div>
+ <div class="tab" id="t3" style="left:542px;top:880px"><div class="fr"></div><div class="in"><img src="img/nagli.jpg"></div><div class="nm">નાગલી<small>NAGLI</small></div><div class="n">૩</div></div>
+ <div class="tab" id="t4" style="left:770px;top:880px"><div class="fr"></div><div class="in"><img src="img/bajra.jpg"></div><div class="nm">બાજરી<small>BAJRI</small></div><div class="n">૪</div></div>
+ <div class="cr" id="crA" style="left:76px;top:1250px">Kodra: Sannidhishetty · Samo, Nagli: Roger Culos · CC BY-SA 4.0 · Bajri: public domain</div>
+ <!-- B · the farmer says nobody buys it; we say nobody sells it; the loop spins between them -->
+ <div class="ph" id="bF" style="left:1120px;top:360px;width:620px;height:430px"><div class="in"><img id="bFi" src="img/field.jpg"></div><div class="nm">ખેડૂત<small>THE FARMER</small></div></div>
+ <div class="ph" id="bM" style="left:1460px;top:830px;width:620px;height:470px"><div class="in"><img id="bMi" src="img/market.jpg"></div><div class="nm" style="text-align:right">આપણે<small>US, THE BUYERS</small></div></div>
+ <div class="say l" id="bS1" style="left:1150px;top:860px">કોઈ ખરીદતું નથી<small>"NO ONE BUYS IT"</small></div>
+ <div class="say r" id="bS2" style="left:1150px;top:1060px">ક્યાંય મળતું નથી<small>"NO ONE SELLS IT"</small></div>
+ <svg class="loop" id="bL" width="1080" height="1920" style="left:1080px;top:0"><g id="bLg" style="transform-origin:540px 890px">
+   <path id="bLa" d="M 300 640 A 340 340 0 0 1 840 760"/><path class="hd" d="M 870 820 L 812 742 L 880 720 Z"/>
+   <path id="bLb" d="M 780 1140 A 340 340 0 0 1 240 1020"/><path class="hd" d="M 210 960 L 268 1038 L 200 1060 Z"/></g></svg>
+ <div class="cr" id="crB" style="left:1156px;top:1385px">Millet field: Herovaclicks · CC BY 4.0 · Grain market, Moga: Stalinjeet Brar · CC BY-SA 4.0</div>
+ <!-- C · both are right; to break the loop, a food festival began at IIM Ahmedabad (card3d of the campus, then the page that says so) -->
+ <div class="bleed" id="cB0" style="left:0;top:2120px;width:1080px;height:1300px"><img id="cB0i" src="img/field.jpg" style="filter:blur(2px)"><div class="dim" style="background:rgba(15,23,51,.6)"></div></div>
+ <div class="seal" id="cS" style="left:290px;top:2300px">બંને સાચા!<small>BOTH ARE RIGHT</small></div>
+ <svg class="loop" id="cL" width="1080" height="1920" style="left:0;top:1920px">
+   <g id="cLa"><path d="M 200 760 A 340 340 0 0 1 740 640"/></g>
+   <g id="cLb"><path d="M 880 960 A 340 340 0 0 1 340 1080"/></g></svg>
+ <div class="s3d" id="c3" style="left:0;top:2200px;width:1080px;height:1140px"></div>
+ <div class="lb" id="cN" style="left:80px;top:2210px;font-size:66px">આઈઆઈએમ અમદાવાદ<small>IIM AHMEDABAD · WHERE IT BEGAN</small></div>
+ <div class="bleed" id="cBg" style="left:0;top:2120px;width:1080px;height:1300px"><img id="cBgi" src="img/iim.jpg" style="filter:blur(6px)"><div class="dim" style="background:rgba(15,23,51,.78)"></div></div>
+ <div class="proof" id="pC" style="left:90px;top:2480px"></div>
+ <div class="chip" id="cC" style="left:90px;top:2980px;font-size:56px">એક ખોરાકનો મેળો<small> · A FOOD FESTIVAL</small></div>
+ <div class="cr" id="crC" style="left:76px;top:3300px">IIM-A: Perspectives, IIM Ahmedabad · CC BY-SA 4.0</div>
+ <!-- D · the idea: taste → ask → the farmer sows again (diorama: the field behind, a real millet dish in front) -->
+ <div class="s3d" id="d3" style="left:1080px;top:2120px;width:1080px;height:1300px"></div>
+ <div class="hl" id="hD" style="left:1160px;top:2250px;font-size:100px"><span class="ln">વિચાર <em>સીધો</em></span></div>
+ <div class="flow" id="dF" style="left:1160px;top:2930px">
+   <div class="it" id="d1"><span class="tk">૧</span>ચાખો<small>TASTE IT</small></div>
+   <div class="it" id="d2"><span class="tk">૨</span>માગો<small>ASK FOR IT</small></div>
+   <div class="it" id="d3i"><span class="tk">૩</span>ખેડૂત ફરી વાવે<small>FARMERS SOW</small></div></div>
+ <svg class="loop br" id="dL" width="240" height="240" viewBox="0 0 1080 1920" style="left:1830px;top:2720px;width:180px;height:180px">
+   <g id="dLg" style="transform-origin:540px 890px"><path d="M 840 760 A 340 340 0 0 0 300 640"/><path class="hd" d="M 270 580 L 250 700 L 340 690 Z"/>
+   <path d="M 240 1020 A 340 340 0 0 0 780 1140"/><path class="hd" d="M 810 1200 L 830 1080 L 740 1090 Z"/></g></svg>
+ <div class="cr" id="crD" style="left:1156px;top:3300px">Bajri na rotla: Zeel Patel · Field: Herovaclicks · CC BY-SA 4.0 · CC BY 4.0</div>
+ <!-- E · that festival is Sattvik: the official page with the dates, then date, place and time as brass tags -->
+ <div class="bleed" id="eBg" style="left:0;top:4040px;width:1080px;height:1370px"><img id="eBgi" src="img/kodo.jpg" style="filter:blur(2px)"><div class="dim" style="background:rgba(15,23,51,.62)"></div></div>
+ <div class="hl" id="hE" style="left:80px;top:4180px;font-size:150px"><span class="ln"><em>સાત્વિક</em></span></div>
+ <div class="en" id="eE" style="left:86px;top:4370px">SATTVIK · TRADITIONAL FOOD FESTIVAL</div>
+ <div class="proof" id="pE" style="left:90px;top:4440px"></div>
+ <div class="btag" id="g1" style="left:80px;top:4790px">આજથી ૨૯ ડિસેમ્બર<small>25–29 DECEMBER 2026</small></div>
+ <div class="btag" id="g2" style="left:80px;top:4930px">સોલા ભાગવત વિદ્યાપીઠ<small>SOLA, S.G. ROAD, AHMEDABAD</small></div>
+ <div class="btag" id="g3" style="left:80px;top:5070px">સવારે ૧૧ – રાતે ૯<small>11 AM TO 9 PM</small></div>
+ <div class="cr" id="crE" style="left:76px;top:5225px">Kodra: Sannidhishetty · CC BY-SA 4.0 · Page: sristi.org</div>
+ <!-- F · the summary card (save it), take Dadi along, tag who you'll go with -->
+ <div class="bleed" id="fBg" style="left:1080px;top:4040px;width:1080px;height:1370px"><img id="fBgi" src="img/rotla.jpg"><div class="shd"></div></div>
+ <div class="sum" id="fC" style="left:1170px;top:4180px">
+   <h3>સાત્વિક ૨૦૨૬<small>SAVE THIS</small></h3>
+   <div class="r"><b>WHEN</b>૨૫–૨૯ ડિસેમ્બર</div>
+   <div class="r"><b>WHERE</b>સોલા ભાગવત વિદ્યાપીઠ</div>
+   <div class="r"><b>TIME</b>સવારે ૧૧ – રાતે ૯</div>
+   <div class="r"><b>ENTRY</b><em>બધા માટે ખુલ્લું</em></div></div>
+ <div class="hl" id="hF" style="left:1170px;top:4930px;font-size:92px"><span class="ln">દાદીને <em>સાથે</em> લઈ જાઓ</span></div>
+ <div class="chip" id="fT" style="left:1170px;top:5070px;font-size:54px">કોની સાથે જશો? ટેગ કરો<small> · TAG THEM</small></div>
+ <div class="step stp" id="fS" style="left:1176px;top:5172px"><b></b><i></i></div>
+ <div class="cr" id="crF" style="left:1156px;top:5225px">Bajri na rotla: Zeel Patel · CC BY-SA 4.0</div>
+</div>
+</div>
+ <div id="xf"><svg class="arch" viewBox="0 0 2400 3600"><path d="M0 3600 L0 1500 C0 900 700 520 1200 160 C1700 520 2400 900 2400 1500 L2400 3600 Z" fill="#1B2F6B"/><path d="M120 3600 L120 1540 C120 1000 760 660 1200 330 C1640 660 2280 1000 2280 1540 L2280 3600" fill="none" stroke="#C8962E" stroke-width="40"/></svg><i class="bw b1"></i><i class="bw b2"></i><i class="bw b3"></i><div class="flash"></div></div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><img class="cmark" src="brand/otlo-corner-mark.svg" alt=""><div id="subs"><div class="sub clip" id="sub0" data-who="" data-start="0.0" data-duration="2.105" data-track-index="20"><div class="g">દાદીના રસોડાનું એક અનાજ,</div><div class="e"><span>A grain from Dadi&#x27;s kitchen</span></div></div><div class="sub clip" id="sub1" data-who="" data-start="2.105" data-duration="2.455" data-track-index="21"><div class="g">ખેતરમાંથી ગાયબ થઈ ગયું. કેમ?</div><div class="e"><span>vanished from the fields. Why?</span></div></div><div class="sub clip" id="sub2" data-who="" data-start="4.56" data-duration="2.132" data-track-index="20"><div class="g">ખેડૂત કહે, કોઈ ખરીદતું નથી.</div><div class="e"><span>The farmer says: no one buys it.</span></div></div><div class="sub clip" id="sub3" data-who="" data-start="6.692" data-duration="2.448" data-track-index="21"><div class="g">ને આપણે કહીએ, ક્યાંય મળતું નથી.</div><div class="e"><span>We say: no one sells it.</span></div></div><div class="sub clip" id="sub4" data-who="" data-start="9.14" data-duration="2.257" data-track-index="20"><div class="g">બંને સાચા! આ ચક્કર તોડવા,</div><div class="e"><span>Both are right! To break the loop,</span></div></div><div class="sub clip" id="sub5" data-who="" data-start="11.397" data-duration="3.883" data-track-index="21"><div class="g">આઈઆઈએમ અમદાવાદમાં શરૂ થયો, એક ખોરાકનો મેળો.</div><div class="e"><span>a food festival began at IIM Ahmedabad.</span></div></div><div class="sub clip" id="sub6" data-who="" data-start="15.28" data-duration="2.124" data-track-index="20"><div class="g">વિચાર સીધો. પહેલાં ચાખો.</div><div class="e"><span>Simple idea. Taste it first. Like it? Ask for it.</span></div></div><div class="sub clip" id="sub7" data-who="" data-start="17.404" data-duration="3.716" data-track-index="21"><div class="g">ભાવે, તો માગો. માગ હોય, તો ખેડૂત ફરી વાવે.</div><div class="e"><span>If there&#x27;s demand, farmers sow it again.</span></div></div><div class="sub clip" id="sub8" data-who="" data-start="21.12" data-duration="4.936" data-track-index="20"><div class="g">એ મેળો, સાત્વિક. આજથી ઓગણત્રીસ ડિસેમ્બર, સોલા ભાગવતમાં,</div><div class="e"><span>That festival is Sattvik. Today to 29 December,</span></div></div><div class="sub clip" id="sub9" data-who="" data-start="26.056" data-duration="2.064" data-track-index="21"><div class="g">સવારે અગિયારથી રાતે નવ.</div><div class="e"><span>Sola Bhagwat, 11 am to 9 pm.</span></div></div><div class="sub clip" id="sub10" data-who="" data-start="28.12" data-duration="1.574" data-track-index="20"><div class="g">દાદીને સાથે લઈ જાઓ.</div><div class="e"><span>Take Dadi along.</span></div></div><div class="sub clip" id="sub11" data-who="" data-start="29.694" data-duration="2.486" data-track-index="21"><div class="g">ને કોની સાથે જશો, એને ટેગ કરો.</div><div class="e"><span>And tag who you&#x27;ll go with.</span></div></div></div>
+<div class="kick"><span class="tag">સેવ કરો લિસ્ટ</span>Sattvik · Ahmedabad</div>
+</div>
+ <div id="end"><img class="sym" src="brand/otlo-symbol-indigo.svg" alt=""><div class="mark">ઓટલો</div><div class="step"><b></b><i></i></div>
+  <div class="tl">ગુજરાતની વાતો, ઓટલા પર</div><div class="hd">@OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script><script src="vendor/otlo-map.js"></script><script src="vendor/otlo-time.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- v7 PROOF PAGE helper (15 Dec 2026). Markup in WORLD: <div class="proof [torn]" id="pf1" style="left:..;top:.."></div>
+// proof('#pf1', at, {page:'sacnilk', crop:[x,y,w,h] (still px), w:900 (on-screen width), site:'sacnilk.com', date:'15 DEC 2026',
+//   marks:[{p:'exact phrase', at:secs, style:'marker'|'underline'|'loop', rect:[x,y,w,h] (optional override, still px)}], zoom:true|false, tilt:-1.6,
+//   out: secs (optional fade-out time)}). Page stills + phrase boxes come from img/page_<name>.png/.json (capture_pages.py) via window.PAGES.
+const proof = (sel, at, o) => {
+  const box = document.querySelector(sel), P = (window.PAGES || {})[o.page];
+  if (!P) throw new Error('proof: no captured page ' + o.page);
+  const [cx, cy, cw, ch] = o.crop || [0, 0, P.size[0], Math.min(P.size[1], 1200)], W = o.w || 900, k = W / cw, H = ch * k;
+  const torn = box.classList.contains('torn');
+  box.innerHTML = `<div class="win"><div class="bar"><i></i><i></i><i></i><u>🔒 ${o.site || ''}</u></div><div class="vp" style="width:${W}px;height:${H}px">
+    <div class="pg"><img src="img/page_${o.page}.png" style="width:${P.size[0] * k}px;height:${P.size[1] * k}px;left:${-cx * k}px;top:${-cy * k}px"></div></div>
+    <div class="sweep"></div></div><div class="src">${o.site || ''}${o.date ? ' · <b>' + o.date + '</b>' : ''}</div>`;
+  const pg = box.querySelector('.pg');
+  if (torn) {
+    let r = 11, pts = []; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= 30; i++) pts.push(`${i / 30 * 100}% ${rnd() * 1.6}%`); for (let i = 0; i <= 30; i++) pts.push(`${100 - rnd() * 1}% ${i / 30 * 100}%`);
+    for (let i = 30; i >= 0; i--) pts.push(`${i / 30 * 100}% ${100 - rnd() * 1.8}%`); for (let i = 30; i >= 0; i--) pts.push(`${rnd() * 1}% ${i / 30 * 100}%`);
+    box.querySelector('.win').style.clipPath = `polygon(${pts.join(',')})`;
+    box.insertAdjacentHTML('afterbegin', `<div class="tp" style="left:40px;top:-18px;transform:rotate(-6deg)"></div><div class="tp" style="right:40px;top:-14px;transform:rotate(5deg)"></div>`);
+  }
+  const ms = (o.marks || []).map((m, i) => {
+    const rc = m.rect || P.rects[m.p]; if (!rc) throw new Error('proof: phrase not captured: ' + m.p);
+    const x = (rc[0] - cx) * k, y = (rc[1] - cy) * k, w = rc[2] * k, h = rc[3] * k, st = m.style || 'marker';
+    let el;
+    if (st === 'underline') { el = document.createElement('div'); el.className = 'ul'; Object.assign(el.style, {left: x + 'px', top: y + h + 2 + 'px', width: w + 'px'}); }
+    else if (st === 'loop') {
+      const rx = w / 2 + 24, ry = h / 2 + 20, c1 = x + w / 2, c2 = y + h / 2;
+      el = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); el.setAttribute('class', 'loop'); el.setAttribute('width', W); el.setAttribute('height', H);
+      el.innerHTML = `<path id="${box.id}_lp${i}" d="M ${c1 - rx * .2} ${c2 - ry} C ${c1 + rx * 1.1} ${c2 - ry * 1.15}, ${c1 + rx * 1.05} ${c2 + ry * 1.1}, ${c1} ${c2 + ry} S ${c1 - rx * 1.12} ${c2 + ry * .2}, ${c1 - rx * .95} ${c2 - ry * .35} S ${c1 + rx * .1} ${c2 - ry * 1.3}, ${c1 + rx * .45} ${c2 - ry * .98}"/>`;
+    } else { el = document.createElement('div'); el.className = 'mk'; Object.assign(el.style, {left: x - 4 + 'px', top: y - 2 + 'px', width: w + 8 + 'px', height: h + 4 + 'px'}); }
+    pg.appendChild(el); return {el, st, x, y, w, h, at: m.at, i};
+  });
+  // entrance: rise + settle (clipping lands with a small tilt); light sweep across the window
+  tl.fromTo(box, {opacity: 0, y: 70, rotation: torn ? (o.tilt ?? -1.6) + 3 : 0, scale: .96}, {opacity: 1, y: 0, rotation: torn ? (o.tilt ?? -1.6) : 0, scale: 1, duration: .55, ease: E}, at);
+  tl.fromTo(box.querySelector('.sweep'), {x: '-120%'}, {x: '120%', duration: .8, ease: 'power2.inOut'}, at + .25);
+  sfx(torn ? 'paper' : 'whoosh', at);
+  // marks land on their words (0-0.1 s before)
+  ms.forEach(m => {
+    if (m.st === 'loop') { const path = '#' + box.id + '_lp' + m.i; tl.fromTo(path, {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.out'}, m.at - .05); }
+    else tl.to(m.el, {scaleX: 1, duration: m.st === 'underline' ? .35 : .4, ease: 'expo.out'}, m.at - .05);
+    sfx('marker', m.at - .05);
+  });
+  // optional camera inside the page: one eased move per group of marks (within .7 s), capped 1.4x, never past the crop edge
+  if (o.zoom && ms.length) {
+    const groups = []; ms.slice().sort((a, b) => a.at - b.at).forEach(m => {
+      const g = groups[groups.length - 1];
+      if (g && m.at - g.last < .7) Object.assign(g, {x0: Math.min(g.x0, m.x), y0: Math.min(g.y0, m.y), x1: Math.max(g.x1, m.x + m.w), y1: Math.max(g.y1, m.y + m.h), last: m.at});
+      else groups.push({at: m.at, last: m.at, x0: m.x, y0: m.y, x1: m.x + m.w, y1: m.y + m.h}); });
+    groups.forEach(g => {
+      const z = Math.max(1.12, Math.min(1.4, (W * .78) / Math.max(1, g.x1 - g.x0)));
+      const fx = Math.min(Math.max((g.x0 + g.x1) / 2, W / (2 * z)), W - W / (2 * z)), fy = Math.min(Math.max((g.y0 + g.y1) / 2, H / (2 * z)), H - H / (2 * z));
+      tl.to(pg, {x: W / 2 - fx * z, y: H / 2 - fy * z, scale: z, duration: 1.1, ease: 'power3.inOut'}, g.at - .3);
+    });
+  } else tl.fromTo(pg, {scale: 1}, {scale: 1.035, duration: 4, ease: 'none', transformOrigin: '50% 30%'}, at);
+  if (o.out !== undefined) tl.to(box, {opacity: 0, y: -30, duration: .35, ease: I}, o.out);
+};
+// ---- v8 helpers (17 Dec 2026). All deterministic, all with a reason on screen.
+// reveal: a photo or panel uncovers along a direction (l, r, u, d) like a page turned over; the content holds still
+const reveal = (sel, at, dir = 'l', dur = .7) => { const from = {l: 'inset(0 100% 0 0)', r: 'inset(0 0 0 100%)', u: 'inset(100% 0 0 0)', d: 'inset(0 0 100% 0)'}[dir];
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel, {clipPath: from}, {clipPath: 'inset(0 0 0 0)', duration: dur, ease: 'power3.inOut'}, at); sfx('paper', at); };
+// pop: a small object (badge, icon, price tag) lands with a little overshoot and a pop sound
+const pop = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, scale: .4, rotation: o.r ?? 0}, {opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'back.out(2.2)', stagger: o.st ?? .12}, at);
+  const n = document.querySelectorAll(sel).length; for (let i = 0; i < n; i++) sfx('pop', at + i * (o.st ?? .12) + .05); };
+// ticks: a checklist where each item gets its tick on the word that names it (times = [secs per item])
+const ticks = (sel, times) => document.querySelectorAll(sel).forEach((el, i) => { const at = times[i]; if (at === undefined) return;
+  enter(el, at - .15, {y: 24, d: .4}); const t = el.querySelector('.tk'); if (t) { tl.fromTo(t, {scale: 0}, {scale: 1, duration: .35, ease: 'back.out(3)'}, at); sfx('tick', at); } });
+// footage: a framed, muted real clip (<div class="foot" id="f1"><video class="clip" muted playsinline data-start=".." data-duration=".." ...></video></div>)
+// rises into place; the video's own data-start/data-duration time it (never play/pause/seek it)
+const footage = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, y: 50, scale: .97}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: E}, at); sfx('shutter', at);
+  if (o.out !== undefined) tl.to(sel, {opacity: 0, duration: .3, ease: I}, o.out); };
+// scene3d: a Three.js shot inside a host div (<div class="s3d" id="m3" style="left:0;top:210px;width:1080px;height:1180px"></div>)
+// types: card3d {img}, diorama {layers}, map3d {to:[lon,lat]}, stack3d {n, kind, color}, petals {n}. See runtime/otlo-3d8.js.
+const scene3d = (sel, at, dur, o = {}) => {
+  if (!window.__otlo3dDone) { window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady.otlo3d = new Promise(r => window.__otlo3dDone = r); }
+  (window.OTLO_3D = window.OTLO_3D || []).push({...o, host: sel, start: at, dur});
+  tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: o.fade ?? .3, ease: 'power2.out'}, at);
+  if (o.out !== false) tl.to(sel, {opacity: 0, duration: .3, ease: I}, at + dur - .3);
+  const s = {card3d: 'whoosh', map3d: 'whoosh', stack3d: 'coin', diorama: 'whoosh'}[o.type]; if (s && o.sfx !== false) sfx(s, at); };
+// ==== OTLO STUDIO 3.0 helpers (23 Dec 2026). Transitions carry the story from one beat to the next; never decoration.
+// jwipe: the jharokha window (brand mark) rises to fill the frame, the camera cuts behind it, the window opens out. Use for chapter turns (max 2 a Reel).
+const jwipe = (at, x, y, z = 1, dur = .9) => { tl.set('#xf', {opacity: 1}, at);
+  tl.fromTo('#xf svg.arch', {scale: .04, opacity: 1}, {scale: 1.05, duration: dur * .5, ease: 'power3.in'}, at); cut(at + dur * .5, x, y, z);
+  tl.to('#xf svg.arch', {scale: 1.6, opacity: 0, duration: dur * .5, ease: 'power2.out'}, at + dur * .5); tl.set('#xf', {opacity: 0}, at + dur + .02);
+  sfx('whoosh', at + dur * .3); };
+// barwipe: the OTLA two-step (brass, kesudo, indigo) sweeps across, the camera cuts behind it. Use for a "but…" turn or a time jump.
+const barwipe = (at, x, y, z = 1, dur = .8) => { tl.set('#xf', {opacity: 1}, at);
+  ['.b1', '.b2', '.b3'].forEach((b, k) => { tl.fromTo('#xf ' + b, {x: -2600}, {x: -200, duration: dur * .45, ease: 'power3.in'}, at + k * .05);
+    tl.to('#xf ' + b, {x: 2200, duration: dur * .45, ease: 'power3.out'}, at + dur * .5 + k * .05); });
+  cut(at + dur * .5 + .1, x, y, z); tl.set('#xf', {opacity: 0}, at + dur + .2); sfx('whoosh', at + dur * .25); };
+// whip: fast camera move with motion blur (a whip pan) for quick "meanwhile" cuts inside one world.
+const whip = (at, x, y, z = 1, dur = .5) => { look(at, x, y, z, dur, 'expo.inOut');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(16px)', duration: dur * .5, ease: 'power2.in'}, at);
+  tl.to('#cam', {filter: 'blur(0px)', duration: dur * .5, ease: 'power2.out'}, at + dur * .5); sfx('whoosh', at + dur * .2); };
+// zoomthru: push the camera INTO a detail (a window, an eye, a photo) and come out in the next zone.
+const zoomthru = (at, fx, fy, x, y, z = 1, dur = .8) => { look(at, fx, fy, 3.2, dur * .55, 'power3.in');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(10px)', duration: dur * .25, ease: 'power2.in'}, at + dur * .3);
+  cut(at + dur * .55, x, y, z * 1.4); look(at + dur * .55, x, y, z, dur * .45, 'power3.out'); tl.to('#cam', {filter: 'blur(0px)', duration: dur * .3}, at + dur * .55);
+  sfx('whoosh', at + dur * .2); };
+// slam: a number or word hits the frame with a white flash and a low impact (the payoff beat only, once or twice a Reel).
+const slam = (sel, at) => { tl.fromTo(sel, {opacity: 0, scale: 2.3}, {opacity: 1, scale: 1, duration: .24, ease: 'power4.in'}, at);
+  tl.fromTo('#xf', {opacity: 0}, {opacity: 1, duration: .01}, at + .24); tl.fromTo('#xf .flash', {opacity: .22}, {opacity: 0, duration: .3}, at + .24); tl.set('#xf', {opacity: 0}, at + .56);
+  sfx('impact', at + .22); };
+// lt3: lower third (name + role) for a person or a place; slides in on the accent bar.
+const lt3 = (sel, at, out) => { tl.fromTo(sel, {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: .5, ease: E}, at); if (out !== undefined) tl.to(sel, {opacity: 0, x: -30, duration: .3, ease: I}, out); };
+// oldfilm: archival flicker on an element holding .arch photos + an .archfx overlay (history reconstructions), from a to b.
+const oldfilm = (sel, a, b) => { for (let t = a, k = 0; t < b; t += 1 / 12, k++) tl.set(sel + ' .archfx', {x: ((k * 53) % 90) - 45, opacity: .22 + ((k * 7) % 5) * .04}, t); };
+// hush: the music bed drops away for a beat (0.3-0.5 s) right before a reveal; pair with slam() or a held image.
+const hush = (at, dur = .45) => sfx('hush:' + dur, at);
+// karaoke subtitles: each word of the Gujarati line lights up as it is spoken (timed by character share inside the subtitle).
+const karaoke = () => document.querySelectorAll('#subs .sub').forEach(d => { const g = d.querySelector('.g'); if (!g || g.dataset.k) return; g.dataset.k = 1;
+  const ws = g.textContent.split(/\s+/).filter(Boolean); g.innerHTML = ws.map(w => `<span class="kw">${w}</span>`).join(' ');
+  const a = +d.dataset.start, D = +d.dataset.duration * .94, tot = ws.reduce((n, w) => n + w.length, 0); let t = a;
+  g.querySelectorAll('.kw').forEach((s, i) => { tl.set(s, {opacity: 1, color: '#FFC08F'}, t); tl.set(s, {color: '#FFFFFF'}, t + Math.max(.18, D * ws[i].length / tot)); t += D * ws[i].length / tot; }); });
+if (window.SUBSTYLE === 'karaoke') karaoke();
+// ---- STUDIO 3.0 drawings (24 Dec 2026): hand-drawn marks, line-art doodles and handwriting, all deterministic (seeded wobble)
+const _rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)(42);
+const _wob = (pts, a = 6) => pts.map(([x, y]) => [x + (_rnd() - .5) * a, y + (_rnd() - .5) * a]);
+const _path = pts => 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L');
+const _curve = pts => { let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`; for (let i = 1; i < pts.length - 1; i++) { const mx = (pts[i][0] + pts[i + 1][0]) / 2, my = (pts[i][1] + pts[i + 1][1]) / 2; d += ` Q${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`; } const l = pts[pts.length - 1]; return d + ` L${l[0].toFixed(1)} ${l[1].toFixed(1)}`; };
+const SHAPES = {
+  circle: (w, h) => { const p = []; for (let i = 0; i <= 26; i++) { const a = -1.2 + i / 24 * Math.PI * 2.08; p.push([w / 2 + Math.cos(a) * w / 2 * (1 + (_rnd() - .5) * .06), h / 2 + Math.sin(a) * h / 2 * (1 + (_rnd() - .5) * .06)]); } return [_curve(p)]; },
+  underline: (w, h) => [_curve(_wob([[0, h * .6], [w * .3, h * .45], [w * .65, h * .58], [w, h * .4]], 8))],
+  double: (w, h) => [_curve(_wob([[0, h * .35], [w * .5, h * .25], [w, h * .3]], 6)), _curve(_wob([[w * .05, h * .8], [w * .55, h * .7], [w * .95, h * .78]], 6))],
+  arrow: (w, h) => [_curve(_wob([[0, h], [w * .35, h * .35], [w * .92, h * .08]], 6)), _path(_wob([[w * .68, h * .02], [w * .95, h * .07], [w * .86, h * .32]], 5))],
+  arrowdown: (w, h) => [_curve(_wob([[w * .5, 0], [w * .45, h * .5], [w * .5, h * .92]], 6)), _path(_wob([[w * .3, h * .72], [w * .5, h * .96], [w * .7, h * .72]], 5))],
+  bracket: (w, h) => [_path(_wob([[0, 0], [0, h * .5], [w * .5, h * .5], [w * .5, h], [w * .5, h * .5], [w, h * .5], [w, 0]], 4))],
+  box: (w, h) => [_path(_wob([[4, 4], [w, 0], [w - 4, h], [0, h - 4], [6, 2]], 7))],
+  cross: (w, h) => [_path(_wob([[0, 0], [w, h]], 8)), _path(_wob([[w, 0], [0, h]], 8))],
+  tick: (w, h) => [_path(_wob([[0, h * .55], [w * .35, h], [w, 0]], 6))],
+  star: (w, h) => { const p = []; for (let i = 0; i <= 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? .42 : 1; p.push([w / 2 + Math.cos(a) * w / 2 * r, h / 2 + Math.sin(a) * h / 2 * r]); } return [_path(_wob(p, 4))]; },
+  sparkle: (w, h) => [_path(_wob([[w / 2, 0], [w / 2, h]], 3)), _path(_wob([[0, h / 2], [w, h / 2]], 3)), _path(_wob([[w * .2, h * .2], [w * .8, h * .8]], 3)), _path(_wob([[w * .8, h * .2], [w * .2, h * .8]], 3))],
+  heart: (w, h) => [_curve([[w / 2, h], [w * .05, h * .5], [w * .1, h * .1], [w * .45, h * .12], [w / 2, h * .32], [w * .55, h * .12], [w * .9, h * .1], [w * .95, h * .5], [w / 2, h]])],
+  book: (w, h) => [_path(_wob([[w * .5, h * .15], [w * .05, h * .05], [w * .05, h * .85], [w * .5, h * .95], [w * .95, h * .85], [w * .95, h * .05], [w * .5, h * .15], [w * .5, h * .95]], 4)),
+    _path(_wob([[w * .14, h * .3], [w * .4, h * .35]], 3)), _path(_wob([[w * .14, h * .45], [w * .4, h * .5]], 3)), _path(_wob([[w * .6, h * .35], [w * .86, h * .3]], 3)), _path(_wob([[w * .6, h * .5], [w * .86, h * .45]], 3))],
+  ship: (w, h) => [_path(_wob([[0, h * .62], [w, h * .62], [w * .82, h * .92], [w * .14, h * .92], [0, h * .62]], 4)), _path(_wob([[w * .48, h * .62], [w * .48, 0]], 3)),
+    _path(_wob([[w * .48, h * .05], [w * .82, h * .5], [w * .48, h * .5]], 4)), _path(_wob([[w * .44, h * .1], [w * .16, h * .5], [w * .44, h * .5]], 4))],
+  pen: (w, h) => [_path(_wob([[w * .1, h * .9], [w * .2, h * .6], [w * .85, h * .05], [w * .95, h * .15], [w * .4, h * .8], [w * .1, h * .9]], 3)), _path(_wob([[w * .2, h * .6], [w * .4, h * .8]], 3))],
+  school: (w, h) => [_path(_wob([[0, h * .45], [w * .5, 0], [w, h * .45]], 4)), _path(_wob([[w * .1, h * .4], [w * .1, h], [w * .9, h], [w * .9, h * .4]], 4)), _path(_wob([[w * .42, h], [w * .42, h * .65], [w * .58, h * .65], [w * .58, h]], 3))],
+  wave: (w, h) => [_curve(_wob([[0, h / 2], [w * .125, 0], [w * .25, h / 2], [w * .375, h], [w * .5, h / 2], [w * .625, 0], [w * .75, h / 2], [w * .875, h], [w, h / 2]], 4))],
+  // 24 Dec v3 additions: a cooking pot with handles, rising steam, a speech bubble, a map pin, a medal, a question mark
+  pot: (w, h) => [_curve(_wob([[w * .08, h * .38], [w * .1, h * .8], [w * .3, h * .97], [w * .7, h * .97], [w * .9, h * .8], [w * .92, h * .38]], 4)), _path(_wob([[w * .02, h * .38], [w * .98, h * .38]], 3)),
+    _curve(_wob([[w * .08, h * .5], [0, h * .52], [w * .08, h * .62]], 2)), _curve(_wob([[w * .92, h * .5], [w, h * .52], [w * .92, h * .62]], 2)), _curve(_wob([[w * .35, h * .38], [w * .5, h * .28], [w * .65, h * .38]], 3))],
+  steam: (w, h) => [0, 1, 2].map(i => _curve(_wob([[w * (.2 + i * .3), h], [w * (.12 + i * .3), h * .7], [w * (.26 + i * .3), h * .45], [w * (.14 + i * .3), h * .2], [w * (.22 + i * .3), 0]], 3))),
+  bubble: (w, h) => [_curve(_wob([[w * .2, h * .78], [w * .02, h * .55], [w * .06, h * .15], [w * .5, h * .02], [w * .94, h * .15], [w * .98, h * .55], [w * .8, h * .78], [w * .4, h * .8], [w * .22, h], [w * .26, h * .78]], 5))],
+  pin: (w, h) => [_curve(_wob([[w / 2, h], [w * .12, h * .45], [w * .2, h * .1], [w / 2, 0], [w * .8, h * .1], [w * .88, h * .45], [w / 2, h]], 3)), SHAPES_circ(w * .5, h * .35, w * .16)],
+  medal: (w, h) => [_path(_wob([[w * .3, 0], [w * .45, h * .42]], 3)), _path(_wob([[w * .7, 0], [w * .55, h * .42]], 3)), SHAPES_circ(w / 2, h * .68, Math.min(w, h) * .3)],
+  leaf: (w, h) => [_curve(_wob([[w * .05, h * .95], [w * .2, h * .35], [w * .6, h * .05], [w * .95, h * .05], [w * .85, h * .5], [w * .45, h * .9], [w * .05, h * .95]], 4)), _path(_wob([[w * .08, h * .92], [w * .7, h * .3]], 3))],
+  car: (w, h) => [_curve(_wob([[w * .04, h * .72], [w * .06, h * .45], [w * .26, h * .4], [w * .36, h * .12], [w * .7, h * .12], [w * .82, h * .4], [w * .96, h * .48], [w * .96, h * .72], [w * .04, h * .72]], 3)), SHAPES_circ(w * .26, h * .76, h * .14), SHAPES_circ(w * .76, h * .76, h * .14)],
+  question: (w, h) => [_curve(_wob([[w * .2, h * .28], [w * .3, h * .05], [w * .7, h * .02], [w * .8, h * .3], [w * .5, h * .5], [w * .5, h * .72]], 4)), _path(_wob([[w * .5, h * .88], [w * .5, h * .95]], 2))]
+};
+function SHAPES_circ(cx, cy, r) { const p = []; for (let i = 0; i <= 22; i++) { const a = i / 20 * Math.PI * 2.05; p.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } return _curve(p); }
+// sketch(sel, shape, at, {dur, col, w}): draws a hand-drawn mark or line-art doodle inside an absolutely placed box (left/top/width/height)
+const sketch = (sel, shape, at, o = {}) => { const el = document.querySelector(sel); const W = el.offsetWidth || parseFloat(el.style.width), H = el.offsetHeight || parseFloat(el.style.height);
+  el.innerHTML = `<svg class="sk" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">` + SHAPES[shape](W, H).map(d => `<path d="${d}" stroke="${o.col || '#F26A21'}" stroke-width="${o.w || 8}"/>`).join('') + '</svg>';
+  gsap.set(el, {opacity: 1}); const ps = el.querySelectorAll('path');
+  tl.fromTo(ps, {drawSVG: '0%'}, {drawSVG: '100%', duration: o.dur || .6, ease: 'power2.inOut', stagger: (o.dur || .6) * .35}, at); if (o.sfx !== false) sfx('marker', at); };
+// handwrite(sel, at, dur): a Gujarati word written stroke by stroke, then filled (an <svg class="hw"><text>…</text></svg>)
+const handwrite = (sel, at, dur = 1.2, col = '#F6EEDF') => { const t = document.querySelector(sel + ' text'); gsap.set(sel, {opacity: 1});
+  t.setAttribute('stroke', col); t.setAttribute('fill', col); t.setAttribute('stroke-width', 3); t.style.strokeDasharray = 2600; t.style.strokeDashoffset = 2600;
+  tl.to(t, {strokeDashoffset: 0, duration: dur, ease: 'power1.inOut'}, at); tl.to(t, {fillOpacity: 1, duration: .4}, at + dur * .75); sfx('marker', at); };
+// cutin(sel, at, from): a cut-out subject (no frame) rises into the scene with a soft shadow
+const cutin = (sel, at, from = {y: 120}) => tl.fromTo(sel, {opacity: 0, ...from}, {opacity: 1, x: 0, y: 0, duration: .7, ease: E}, at);
+// ---- the film
+
+const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), s = id => L[id].s;
+const out = (sel, t, d = .26) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+
+// s1 · frame 0: the jar shelf already drifting, the question up; one jar empties on "vanished"; on "why?" the four grains of Sattvik's 2026 list
+cut(0, 540, 960, 1.04);
+gsap.set(['#aS', '#hA', '#aJ'], {opacity: 1});
+tl.fromTo('#aSi', {scale: 1.0, x: 0}, {scale: 1.12, x: -60, duration: s('s2') + .2, ease: 'none'}, 0);
+tl.fromTo('#aJ', {y: 30, rotation: -1}, {y: 0, rotation: 0, duration: .9, ease: E}, 0);
+tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .5, ease: E, stagger: .08}, 0); kicker(.25); sfx('whoosh', .1);
+show('#eA', .45, .35); show('#aAI', .6, .3);
+look(.3, 540, 990, 1.06, 1.6, 'power2.inOut');
+tl.fromTo('#aJf', {scaleY: 1}, {scaleY: 0, duration: .9, ease: 'power2.in'}, at('s1', .45)); sfx('grain', at('s1', .45));
+tl.fromTo('#aJq', {opacity: 0, scale: .5}, {opacity: 1, scale: 1, duration: .4, ease: 'back.out(2)'}, at('s1', .72)); sfx('pop', at('s1', .74));
+out(['#hA', '#eA', '#aJ', '#aAI'], at('s1', .8)); tl.to('#aS', {opacity: .25, duration: .3}, at('s1', .8));
+enter('#aL', at('s1', .8), {y: 20, d: .4});
+pop('.tab', at('s1', .84), {st: .1}); show('#crA', at('s1', .9), .3);
+look(at('s1', .8), 540, 1000, 1, .6, 'power2.out');
+
+// s2 · the farmer (field) says no one buys it; we (market) say no one sells it; the loop draws between them and spins
+out(['#aL', '.tab', '#crA'], s('s2') - .4); travel(s('s2') - .42, 1620, 960, 1, .85); leak(s('s2') - .36, .45, 1.0);
+out('#aS', s('s2') + .1, .3);
+tl.fromTo('#bF', {opacity: 0, x: -60, rotation: -3}, {opacity: 1, x: 0, rotation: -2, duration: .55, ease: E}, s('s2') - .1); sfx('shutter', s('s2'));
+tl.fromTo('#bFi', {scale: 1.1}, {scale: 1, duration: D('s2') + 1, ease: 'none'}, s('s2') - .1);
+enter('#bS1', at('s2', .12), {y: 30, s: .9}); sfx('pop', at('s2', .14));
+tl.fromTo('#bM', {opacity: 0, x: 60, rotation: 3}, {opacity: 1, x: 0, rotation: 2, duration: .55, ease: E}, at('s2', .46)); sfx('shutter', at('s2', .47));
+tl.fromTo('#bMi', {scale: 1.1}, {scale: 1, duration: D('s2'), ease: 'none'}, at('s2', .46));
+out('#bS1', at('s2', .5)); enter('#bS2', at('s2', .56), {y: 30, s: .9}); sfx('pop', at('s2', .58));
+show('#crB', at('s2', .2), .3);
+tl.set('#bL', {opacity: 1}, at('s2', .4)); draw('#bLa', at('s2', .42), .5); draw('#bLb', at('s2', .78), .5); sfx('swish', at('s2', .8));
+tl.fromTo('#bLg', {rotation: 0}, {rotation: 200, duration: D('s2') * .6 + 1, ease: 'none'}, at('s2', .42));
+look(at('s2', .4), 1620, 980, .97, 1.4, 'power2.inOut');
+
+// s3 · both are right! the loop cracks; IIM Ahmedabad rises in 3D; the festival's own page says it began there
+out(['#bS2', '#crB'], s('s3') - .4); tl.to(['#bF', '#bM'], {opacity: 0, duration: .3}, s('s3') - .3);
+travel(s('s3') - .42, 540, 2880, 1, .85); out('#bL', s('s3') - .1, .2);
+tl.set('#cL', {opacity: 1}, s('s3') - .2);
+show('#cB0', s('s3') - .3, .4); tl.fromTo('#cB0i', {scale: 1.12, x: 0}, {scale: 1.0, x: -40, duration: D('s3') * .45, ease: 'none'}, s('s3') - .3);
+stamp('#cS', s('s3') + .05, -4);
+tl.to('#cLa', {x: -160, y: -120, rotation: -24, opacity: 0, duration: .7, ease: 'power3.in'}, at('s3', .24));
+tl.to('#cLb', {x: 160, y: 120, rotation: 24, opacity: 0, duration: .7, ease: 'power3.in'}, at('s3', .24)); sfx('impact', at('s3', .25));
+out(['#cS', '#cB0'], at('s3', .36));
+scene3d('#c3', at('s3', .36), at('s3', .66) - at('s3', .36), {type: 'card3d', img: 'img/iim.jpg'});
+enter('#cN', at('s3', .42), {y: 24}); show('#crC', at('s3', .44), .3);
+out('#cN', at('s3', .64));
+show('#cBg', at('s3', .62), .4); tl.fromTo('#cBgi', {scale: 1.1}, {scale: 1, duration: 3, ease: 'none'}, at('s3', .62));
+proof('#pC', at('s3', .64), {page: 'iima', crop: [180, 300, 1440, 460], w: 900, site: 'sattvik.sristi.org', date: 'SRISTI · OFFICIAL SITE',
+  marks: [{p: 'iim', rect: [200, 492, 400, 42], at: at('s3', .72)}], zoom: true});
+pop('#cC', at('s3', .86));
+
+// s4 · simple idea: taste → ask → sow (diorama: field behind, millet dish in front); the loop now turns the other way
+out(['#pC', '#cC', '#cBg', '#crC'], s('s4') - .4); travel(s('s4') - .42, 1620, 2880, 1, .85); leak(s('s4') - .36, .45, 1.0);
+scene3d('#d3', s('s4') - .3, D('s4') + .5, {type: 'diorama', push: .2, sfx: false, layers: [{img: 'img/field.jpg', z: -900, x: 0, y: 120, w: 1100}, {img: 'img/rotla.jpg', z: 0, x: 0, y: 170, w: 600}]});
+words('#hD', s('s4') + .05, .12);
+show('#dF', at('s4', .16), .3);
+ticks('.it', [at('s4', .26), at('s4', .5), at('s4', .8)]);
+tl.set('#dL', {opacity: 1}, at('s4', .78)); tl.fromTo('#dLg', {rotation: 0}, {rotation: -300, duration: D('s4') * .3 + .8, ease: 'none'}, at('s4', .78)); sfx('reverse', at('s4', .78));
+show('#crD', at('s4', .3), .3);
+
+// s5 · that festival is Sattvik: the page with the dates (marker), then the date, place and time as brass tags
+out(['#hD', '#dF', '#dL', '#crD'], s('s5') - .4); travel(s('s5') - .42, 540, 4800, 1, .8); leak(s('s5') - .36, .5, 1.0);
+show('#eBg', s('s5') - .3, .5); tl.fromTo('#eBgi', {scale: 1.1}, {scale: 1, duration: D('s5') + 1, ease: 'none'}, s('s5') - .3);
+words('#hE', at('s5', .06), .1); show('#eE', at('s5', .14), .3); sfx('chime', at('s5', .1));
+proof('#pE', at('s5', .24), {page: 'dates', crop: [180, 300, 1440, 640], w: 900, site: 'sristi.org/sattvik', date: 'CHECKED 24 DEC 2026',
+  marks: [{p: 'd1', rect: [236, 438, 462, 50], at: at('s5', .32)}, {p: 'd2', rect: [236, 596, 322, 48], at: at('s5', .44)}], zoom: true, out: at('s5', .5)});
+['#g1', '#g2', '#g3'].forEach((g, k) => { tl.fromTo(g, {opacity: 0, x: -80, rotation: -4}, {opacity: 1, x: 0, rotation: -1.5 + k, duration: .45, ease: E}, [at('s5', .52), at('s5', .64), at('s5', .8)][k]); sfx('tick', [at('s5', .53), at('s5', .65), at('s5', .81)][k]); });
+show('#crE', at('s5', .3), .3);
+
+// s6 · the summary card (save it), take Dadi along, tag who you'll go with
+out(['#hE', '#eE', '#g1', '#g2', '#g3', '#crE'], s('s6') - .35); travel(s('s6') - .38, 1620, 4800, 1, .85);
+out('#eBg', s('s6') + .3, .3);
+tl.fromTo('#fBg', {opacity: 0}, {opacity: 1, duration: .5}, s('s6') - .25); tl.fromTo('#fBgi', {scale: 1.12}, {scale: 1, duration: D('s6') + 3, ease: 'none'}, s('s6') - .25);
+tl.fromTo('#fC', {opacity: 0, y: 60, rotation: 2}, {opacity: 1, y: 0, rotation: 0, duration: .55, ease: E}, s('s6') - .1); sfx('paper', s('s6'));
+tl.fromTo('#fC .r', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .35, stagger: .12, ease: E}, s('s6') + .2);
+words('#hF', at('s6', .05), .1);
+pop('#fT', at('s6', .5)); step('#fS', at('s6', .62)); sfx('chime', at('s6', .64));
+show('#crF', s('s6') + .5, .3);
+out(['#hF', '#fC', '#fT', '#fS', '#crF'], L.s6.e + .05, .3);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters, puppets, maps, time ribbons (otlo-char/map/time.js)
+// ---- corner mark: in with the first frame's settle, out as the end card comes up
+tl.fromTo('.cmark', {opacity: 0}, {opacity: 1, duration: .6, ease: 'power2.out'}, .35);
+tl.to('.cmark', {opacity: 0, duration: .3, ease: I}, window.END_AT);
+// ---- OTLO 2.0 end card, timed to the sonic logo (knock at +0.05 s, notes at +0.78 s and +1.28 s): the window rises, the wordmark
+// settles on the first note, the two-step draws on the second, then tagline, handle and caption cue. Needs a "tail" of 2.6 s or more.
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .35, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .sym', {clipPath: 'inset(100% 0 0 0)', y: 24, opacity: 0}, {clipPath: 'inset(0% 0 0 0)', y: 0, opacity: 1, duration: .8, ease: 'power3.out'}, window.END_AT + .05);
+tl.fromTo('#end .mark', {y: 26, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .62);
+step('#end .step', window.END_AT + 1.1);
+tl.fromTo(['#end .tl', '#end .hd', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .5, stagger: .18, ease: E}, window.END_AT + 1.35);
+sfx('sting', window.END_AT);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script>
+<script type="module">if ((window.OTLO_3D || []).length) import('./vendor/otlo-3d8.js');</script></body></html>

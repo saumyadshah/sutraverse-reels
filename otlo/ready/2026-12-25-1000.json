@@ -1,0 +1,39 @@
+{
+ "dir": "otlo/work/2026-12-25-1000-sattvik",
+ "time": "2026-12-25T10:00+05:30",
+ "caption_file": "otlo/work/2026-12-25-1000-sattvik/caption.txt",
+ "title": "The grain that vanished from Dadi's kitchen, and the festival built to bring it back (Sattvik opens today)",
+ "series": "Amdavad ma Aa Weekend (OTLO 2.0 Save-list look, kesudo)",
+ "plan": "otlo/plans/2026-12-21.md #9 (Status: APPROVED 19 Dec 2026)",
+ "row": "assumed (calendar not read)",
+ "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
+ "tags": ["@sristiorg", "@sattvik_food_festival"],
+ "tags_note": "Handles supplied by Saumya on 19 Dec (plan §7); written in the caption.",
+ "collaborators": [],
+ "why_send": "Opens today; a reason to take Dadi out and to tag who you'll go with. The summary card is the save.",
+ "change_from_plan": "Script as planned. Grains named on screen (kodra, samo, nagli, bajri) only because SRISTI lists them for 2026. Entry shown as 'open to all' (sattvik.sristi.org says so); no fee stated. Frame 0 uses Saumya's approved AI grain-jar visual (labelled AI VISUAL), with a designed jar that empties, because no real jar footage exists; Commons video found nothing usable (field, grain clips missing; the 'roti' hit was a German roast, dropped). Market photo is the Old Grain Market in Moga (Punjab), credited by place.",
+ "facts_verified_24_dec": [
+  "25-29 Dec 2026, 11:00 AM to 9:00 PM, Sola Bhagwat: sristi.org/sattvik + sattvik.sristi.org (both read 24 Dec ~21:30 IST)",
+  "Started at IIM-A: sristi.org/sattvik ('started fourteen years ago at the IIM-A') + sattvik.sristi.org ('was started at the IIM-A')",
+  "Purpose, market incentives for agro-biodiversity; grain list Kodra, Bavta, Nagli, Samo, Jowar, Bajri, Ragi, Maize: both pages",
+  "Open to all; full address Shri Bhagwat Vidyapith, Sola, S.G. Road: sattvik.sristi.org (one source, attributed)"
+ ],
+ "quality_bar": {
+  "topic_test": "6/6 (plan)",
+  "matches Kankaria standard": "yes: story spine (story.md), real Commons photos in 5 of 6 beats, 2 proof pages with markers, card3d (IIM-A) + diorama (field behind, bajri rotla in front), a drawn arrow loop that spins, cracks and reverses, summary card held ~5 s; visual change every 1-2.5 s. One gap: frame 0 is the approved AI visual, not a real photo",
+  "brand": "OTLO 2.0 shell: jharokha corner mark, indigo stage, sandstone type, Anek Gujarati + Inter, kesudo Save-list look with numbered window tabs, brass tags and summary card; photos graded otlo-day / otlo-food; cover from cover-2.0 (list)",
+  "frame0": "jar shelf drifting, claim 'આ અનાજ ગયું ક્યાં?' (4 words), voice at 0 s",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no embedded subtitle track; subtitles are burned in, same as every posted Reel)",
+  "lint_warnings": "HyperFrames lint lists outside_safe_zone (mostly TikTok/Shorts edges and the shell's own subtitles/kicker) and nesting warnings; none are errors and every frame was checked by eye",
+  "lufs": -14.1,
+  "duration_s": 34.98,
+  "chars_per_sec": [11.6, 12.9, 11.2, 11.5, 11.3, 12.3],
+  "voice": "Sadaltager single take, pauses tightened to 0.35 s",
+  "cover_check": "no issues; previews.jpg checked at full screen, 4:5 and 3:4 grid",
+  "proofread": true,
+  "previews_checked": true,
+  "caption_chars": 2127
+ },
+ "review": "Weakest moments: (1) frame 0 is an AI visual (labelled) with a designed jar, not real footage; (2) the IIM-A page is small text on a phone, helped by a zoom and marker; (3) s5 holds the kodra texture behind the tags for about 3 s with only the tags changing. Fixed in review: empty indigo frame under 'both are right' (field photo added), blurred dhokla backdrop that read as red blobs (replaced by kodra), diorama dish hidden under the step panel (moved up), credits overlapping subtitles, the farmer/buyer photos overlapping their labels, cover that cropped to an onion (now kodra grains). Not listened to by ear in this unattended run: voice checked by timing and rate only."
+}

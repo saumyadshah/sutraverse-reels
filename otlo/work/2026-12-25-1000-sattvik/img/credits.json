@@ -28,17 +28,38 @@
   "url": "https://commons.wikimedia.org/wiki/File:Bajri_na_Rotla.JPG"
  },
  {
-  "id": "jowar",
-  "title": "File:Women fanning Sorghum seeds.png",
-  "author": "Joseph Lionceau",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Women_fanning_Sorghum_seeds.png"
+  "id": "bajra",
+  "title": "File:Grain millet, early grain fill, Tifton, 7-3-02.jpg",
+  "author": "unknown",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Grain_millet,_early_grain_fill,_Tifton,_7-3-02.jpg"
  },
  {
-  "id": "cliptava",
-  "title": "File:Gefüllter - Rollbraten, aus dem Backofen 2018.webm",
-  "author": "Kalinkas Kueche",
-  "licence": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gef%C3%BCllter_-_Rollbraten,_aus_dem_Backofen_2018.webm"
+  "id": "kodo",
+  "title": "File:Harka Nuppu (Cooked Kodo Millet Rice).jpg",
+  "author": "Sannidhishetty",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Harka_Nuppu_(Cooked_Kodo_Millet_Rice).jpg"
+ },
+ {
+  "id": "nagli",
+  "title": "File:Eleusine coracana MHNT.BOT.2015.34.17.jpg",
+  "author": "Roger Culos",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Eleusine_coracana_MHNT.BOT.2015.34.17.jpg"
+ },
+ {
+  "id": "samo",
+  "title": "File:Echinochloa frumentacea MHNT.BOT.2013.22.37.jpg",
+  "author": "Roger Culos",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Echinochloa_frumentacea_MHNT.BOT.2013.22.37.jpg"
+ },
+ {
+  "id": "jars",
+  "title": "AI visual: grain jars (supplied by Saumya, 19 Dec 2026, approved)",
+  "author": "AI-generated",
+  "licence": "AI visual, labelled",
+  "url": "otlo/refs/plan-2026-12-21/09-grain-jars.png"
  }
 ]
