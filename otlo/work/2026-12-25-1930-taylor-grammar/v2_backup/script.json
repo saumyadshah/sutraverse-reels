@@ -1,0 +1,133 @@
+{
+ "cast": {
+  "M": {
+   "voice": "Charon",
+   "gender": "M"
+  },
+  "F": {
+   "voice": "Autonoe",
+   "gender": "F"
+  }
+ },
+ "single_take": true,
+ "persona": false,
+ "direction": "A natural, expressive Gujarati documentary narrator telling a surprising true story to a friend: warm, confident, conversational, clear diction, real variation in pace where the story turns, emphasis only on the key name or number. No whispering, no movie-trailer voice.",
+ "studio": true,
+ "studio3": true,
+ "subs": "bilingual",
+ "subs_style": "karaoke",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture-3",
+  "gain": 0.8
+ },
+ "ambience": "room",
+ "max_duration": 44,
+ "upscale": true,
+ "lines": [
+  {
+   "id": "s1",
+   "speaker": "M",
+   "gu": "ગુજરાતી વ્યાકરણના પિતા કહેવાય છે, એમનું નામ હતું, જોસેફ ટેલર!",
+   "en": [
+    "The man called the father of Gujarati grammar",
+    "was named Joseph Taylor!"
+   ]
+  },
+  {
+   "id": "s2",
+   "speaker": "M",
+   "gu": "જન્મ, દક્ષિણ ભારતમાં. ભણતર, સ્કોટલેન્ડની ગ્લાસગો યુનિવર્સિટીમાં. ને કામ, ગુજરાતમાં.",
+   "en": [
+    "Born in south India. Studied at Glasgow University.",
+    "And worked in Gujarat."
+   ]
+  },
+  {
+   "id": "s3",
+   "speaker": "M",
+   "gu": "લોકો સાથે વાત કરવા, પહેલાં એમણે ગુજરાતી શીખી. ને મિત્રો બન્યા, કવિ દલપતરામ.",
+   "en": [
+    "To talk with people, he first learnt Gujarati.",
+    "Among his friends: the poet Dalpatram."
+   ]
+  },
+  {
+   "id": "s4",
+   "speaker": "M",
+   "gu": "પછી, અઢારસો સડસઠમાં, એમણે ગુજરાતી ભાષાનું વ્યાકરણ લખ્યું. ને એ પણ, ગુજરાતીમાં!",
+   "en": [
+    "Then, in 1867, he wrote a grammar of Gujarati.",
+    "And he wrote it in Gujarati!"
+   ]
+  },
+  {
+   "id": "s5",
+   "speaker": "M",
+   "gu": "એ ચોપડી, મુંબઈ ઇલાકાની શાળાઓમાં ભણાવાઈ, ને ઓગણીસો ત્રણ સુધી, નવી આવૃત્તિઓ છપાતી રહી.",
+   "en": [
+    "The book was taught in schools of the Bombay Presidency,",
+    "with new editions until 1903."
+   ]
+  },
+  {
+   "id": "s6",
+   "speaker": "M",
+   "gu": "જેનું ગુજરાતી સૌથી પાકું છે, એ મિત્રને, આ ક્રિસમસે આ મોકલો.",
+   "en": [
+    "This Christmas, send this",
+    "to the friend with the best Gujarati."
+   ],
+   "tail": 2.8
+  }
+ ],
+ "images": [
+  {
+   "id": "dalpat",
+   "source": "commons",
+   "query": "Dalpatram",
+   "min_width": 300
+  },
+  {
+   "id": "dalpat",
+   "source": "wiki_poster",
+   "page": "Dalpatram",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "glasgow",
+   "source": "commons",
+   "query": "University of Glasgow Old College High Street",
+   "min_width": 800
+  },
+  {
+   "id": "glasgow",
+   "source": "commons",
+   "query": "Glasgow University 19th century",
+   "min_width": 800
+  },
+  {
+   "id": "press",
+   "source": "commons",
+   "query": "letterpress printing press type",
+   "min_width": 900
+  },
+  {
+   "id": "school",
+   "source": "commons",
+   "query": "Bombay Presidency school 19th century",
+   "min_width": 700
+  }
+ ],
+ "experiment": {
+  "treatment": "archive",
+  "narrator": "M",
+  "structure": "hero's turn",
+  "hook_type": "unlikely pair",
+  "metaphor": "an 1867 printed page"
+ }
+}

@@ -9,9 +9,9 @@
    "gender": "F"
   }
  },
- "single_take": true,
+ "single_take": false,
  "persona": false,
- "direction": "A natural, expressive Gujarati documentary narrator telling a surprising true story to a friend: warm, confident, conversational, clear diction, real variation in pace where the story turns, emphasis only on the key name or number. No whispering, no movie-trailer voice.",
+ "direction": "Two friends telling a surprising true Gujarati story, natural everyday conversational pace: not slow, not rushed, like normal speech on a phone call. Warm, curious, clear diction; lift on the twist, smile on the joke. No whispering, no trailer voice.",
  "studio": true,
  "studio3": true,
  "subs": "bilingual",
@@ -26,61 +26,85 @@
   "gain": 0.8
  },
  "ambience": "room",
- "max_duration": 44,
+ "max_duration": 46,
  "upscale": true,
  "lines": [
   {
    "id": "s1",
    "speaker": "M",
-   "gu": "ગુજરાતી વ્યાકરણના પિતા કહેવાય છે, એમનું નામ હતું, જોસેફ ટેલર!",
+   "gu": "તમે શાળામાં જે ગુજરાતી વ્યાકરણ ભણ્યા, એનો પાયો નાખનાર, ગુજરાતી નહોતા!",
    "en": [
-    "The man called the father of Gujarati grammar",
-    "was named Joseph Taylor!"
+    "The Gujarati grammar you learnt at school?",
+    "The man who laid its foundation wasn't Gujarati!"
    ]
   },
   {
    "id": "s2",
-   "speaker": "M",
-   "gu": "જન્મ, દક્ષિણ ભારતમાં. ભણતર, સ્કોટલેન્ડની ગ્લાસગો યુનિવર્સિટીમાં. ને કામ, ગુજરાતમાં.",
+   "speaker": "F",
+   "gu": "શું વાત કરો છો! તો પછી કોણ?",
    "en": [
-    "Born in south India. Studied at Glasgow University.",
-    "And worked in Gujarat."
+    "No way! Then who?"
    ]
   },
   {
    "id": "s3",
    "speaker": "M",
-   "gu": "લોકો સાથે વાત કરવા, પહેલાં એમણે ગુજરાતી શીખી. ને મિત્રો બન્યા, કવિ દલપતરામ.",
+   "gu": "બેલ્લારીમાં જન્મેલો એક સ્કોટિશ છોકરો, જે કન્નડ, મરાઠી ને તમિળ બોલતો મોટો થયો. નામ, જોસેફ ટેલર.",
    "en": [
-    "To talk with people, he first learnt Gujarati.",
-    "Among his friends: the poet Dalpatram."
+    "A Scottish boy born in Bellary, who grew up speaking",
+    "Kannada, Marathi and Tamil. His name: Joseph Taylor."
    ]
   },
   {
    "id": "s4",
-   "speaker": "M",
-   "gu": "પછી, અઢારસો સડસઠમાં, એમણે ગુજરાતી ભાષાનું વ્યાકરણ લખ્યું. ને એ પણ, ગુજરાતીમાં!",
+   "speaker": "F",
+   "gu": "જુઓ, ભાષા એટલે રસોઈ, ને વ્યાકરણ એટલે એની રેસીપી. ગુજરાતી રસોઈ તો સદીઓથી બનતી હતી.",
    "en": [
-    "Then, in 1867, he wrote a grammar of Gujarati.",
-    "And he wrote it in Gujarati!"
+    "Look: a language is the cooking, grammar is its recipe.",
+    "Gujarati cooking had gone on for centuries."
    ]
   },
   {
    "id": "s5",
    "speaker": "M",
-   "gu": "એ ચોપડી, મુંબઈ ઇલાકાની શાળાઓમાં ભણાવાઈ, ને ઓગણીસો ત્રણ સુધી, નવી આવૃત્તિઓ છપાતી રહી.",
+   "gu": "પણ એની રેસીપી? અંગ્રેજીમાં, ને એ પણ પરદેશીઓ માટે.",
    "en": [
-    "The book was taught in schools of the Bombay Presidency,",
-    "with new editions until 1903."
+    "But its recipe? In English, and only for foreigners."
    ]
   },
   {
    "id": "s6",
-   "speaker": "M",
-   "gu": "જેનું ગુજરાતી સૌથી પાકું છે, એ મિત્રને, આ ક્રિસમસે આ મોકલો.",
+   "speaker": "F",
+   "gu": "અઢારસો સડસઠમાં ટેલરે એ રેસીપી લખી, ગુજરાતીમાં, ને આપણા માટે!",
    "en": [
-    "This Christmas, send this",
-    "to the friend with the best Gujarati."
+    "In 1867 Taylor wrote that recipe:",
+    "in Gujarati, and for us!"
+   ]
+  },
+  {
+   "id": "s7",
+   "speaker": "M",
+   "gu": "એ ચોપડી મુંબઈ ઇલાકાની શાળાઓમાં ભણાવાઈ, ને એમને નામ મળ્યું, ગુજરાતી વ્યાકરણના પિતા.",
+   "en": [
+    "The book was taught in Bombay Presidency schools,",
+    "and he was called the father of Gujarati grammar."
+   ]
+  },
+  {
+   "id": "s8",
+   "speaker": "F",
+   "gu": "ને એમના મિત્રો? કવિ દલપતરામ, ને ડેવિડ લિવિંગસ્ટન!",
+   "en": [
+    "And his friends? The poet Dalpatram, and David Livingstone!"
+   ]
+  },
+  {
+   "id": "s9",
+   "speaker": "M",
+   "gu": "આ ક્રિસમસે, એ મિત્રને મોકલો, જે કહે છે, ગુજરાતીમાં વળી વ્યાકરણ શું?",
+   "en": [
+    "This Christmas, send this to the friend who says:",
+    "'Gujarati has grammar?'"
    ],
    "tail": 2.8
   }
@@ -111,16 +135,22 @@
    "min_width": 800
   },
   {
-   "id": "press",
-   "source": "commons",
-   "query": "letterpress printing press type",
-   "min_width": 900
-  },
-  {
    "id": "school",
    "source": "commons",
    "query": "Bombay Presidency school 19th century",
    "min_width": 700
+  },
+  {
+   "id": "livingstone",
+   "source": "commons",
+   "query": "David Livingstone portrait photograph",
+   "min_width": 500
+  },
+  {
+   "id": "livingstone",
+   "source": "wiki_poster",
+   "page": "David Livingstone",
+   "credit": "Wikipedia"
   }
  ],
  "experiment": {
@@ -129,5 +159,7 @@
   "structure": "hero's turn",
   "hook_type": "unlikely pair",
   "metaphor": "an 1867 printed page"
- }
+ },
+ "dialogue_mode": "per_host",
+ "pace_target": 9.9
 }

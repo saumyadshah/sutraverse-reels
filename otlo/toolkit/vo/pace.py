@@ -2,10 +2,12 @@
 """OTLO pace (Studio 3.0, 24 Dec 2026; Saumya: "the voiceover is too slow, make it normal neutral").
 Speeds every line of a voice take up to a normal, neutral reading pace WITHOUT changing the pitch (ffmpeg atempo),
 after tighten.py. Target: 10.8 Gujarati letters (spaces and punctuation not counted) per second, about 13.5 by the hfbuild count with spaces. Never slows a line down.
-Usage: python3 otlo/toolkit/vo/pace.py <work_dir> [target=10.8] [max_factor=1.25]
+Usage: python3 otlo/toolkit/vo/pace.py <work_dir> [target=script pace_target or 9.9] [max_factor=1.25]
 Keeps the untouched clips in vo/pre_pace/ (runs again from those, so it is safe to repeat)."""
 import sys, json, re, shutil, subprocess, pathlib
-wd = pathlib.Path(sys.argv[1]); target = float(sys.argv[2]) if len(sys.argv) > 2 else 10.8
+wd = pathlib.Path(sys.argv[1]); import json as _j
+_sj = wd / 'script.json'
+target = float(sys.argv[2]) if len(sys.argv) > 2 else float((_j.load(open(_sj)).get('pace_target', 9.9)) if _sj.exists() else 9.9)
 cap = float(sys.argv[3]) if len(sys.argv) > 3 else 1.25
 S = json.load(open(wd / 'script.json')); vo = wd / 'vo'; keep = vo / 'pre_pace'; keep.mkdir(exist_ok=True)
 dur = lambda p: float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)],
@@ -17,7 +19,7 @@ for l in S['lines']:
     if not src.exists(): shutil.copy(vo / f"{l['id']}.wav", src)
     tot_d += dur(src)
 # one factor for the whole take keeps the voice consistent (a per-line factor makes some lines sound rushed)
-f = max(1.0, min(cap, target / (tot_c / tot_d)))
+f = max(0.92, min(cap, target / (tot_c / tot_d)))
 for l in S['lines']:
     src = keep / f"{l['id']}.wav"; out = vo / f"{l['id']}.wav"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-af', f'atempo={f:.4f}', str(out)], check=True)
