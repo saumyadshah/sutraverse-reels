@@ -1,48 +1,21 @@
 PAGE pti BLOCKED {} blocked words: access denied; scroll_to phrase not found: Rs 1.25 crore; phrase not in view: Rs 1.25 crore
 PAGE ians BLOCKED {} blocked words: access denied; scroll_to phrase not found: Rs. 4.45 crore; phrase not in view: Rs. 4.45 crore
-PAGE dave ok {'is not tradition': [554, 439, 284, 54]} 
+PAGE dave ok {'is not tradition': [1076, 439, 318, 66]} 
 PAGE hostel BLOCKED {} blocked words: access denied; scroll_to phrase not found: girls' hostel; phrase not in view: girls' hostel
 kirti exists
 harm2 exists
 harm exists
+notes COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+notes COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 notes COMMONS: no freely licensed match
 stage COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stage COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stage COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stage COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 stage COMMONS: no freely licensed match
 crowd COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 crowd COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 crowd COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+crowd COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 crowd COMMONS: no freely licensed match
-take 0 gemini-3.1-flash-tts-preview 429
-take 0 gemini-2.5-flash-preview-tts 429
-take 1 gemini-3.1-flash-tts-preview 429
-take 1 gemini-2.5-flash-preview-tts 429
-take 2 gemini-3.1-flash-tts-preview 429
-take 2 gemini-2.5-flash-preview-tts 429
-take 3 gemini-3.1-flash-tts-preview 429
-take 3 gemini-2.5-flash-preview-tts 429
-take 4 gemini-3.1-flash-tts-preview 429
-take 4 gemini-2.5-flash-preview-tts 200
-SINGLE TAKE OK gemini-2.5-flash-preview-tts 16.4 s, cuts [5.09, 10.12]
-take 0 gemini-3.1-flash-tts-preview 429
-take 0 gemini-2.5-flash-preview-tts 429
-take 1 gemini-3.1-flash-tts-preview 429
-take 1 gemini-2.5-flash-preview-tts 429
-take 2 gemini-3.1-flash-tts-preview 429
-take 2 gemini-2.5-flash-preview-tts 429
-take 3 gemini-3.1-flash-tts-preview 429
-take 3 gemini-2.5-flash-preview-tts 429
-take 4 gemini-3.1-flash-tts-preview 429
-take 4 gemini-2.5-flash-preview-tts 429
-SINGLE TAKE FAILED
-s2 kept (existing clip)
-s4 kept (existing clip)
-s6 kept (existing clip)
-s1 ok via gemini-3.8-flash-tts
-s3 ok via gemini-3.8-flash-tts
-s5 gemini-3.8-flash-tts HTTP 429
-s5 gemini-3.1-flash-tts-preview HTTP 429
-s5 gemini-2.5-flash-preview-tts HTTP 429
-s5 ok via gemini-3.8-flash-tts
-s7 gemini-3.8-flash-tts HTTP 429
-s7 ok via gemini-3.1-flash-tts-preview
 ASSETS OK
