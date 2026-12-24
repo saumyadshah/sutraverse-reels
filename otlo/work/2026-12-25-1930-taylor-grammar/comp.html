@@ -1,104 +1,114 @@
-<!-- OTLO STUDIO 3.0 PILOT 1 · treatment: ARCHIVE RECONSTRUCTION · narrator: male (Charon) · structure: hero's turn · hook: unlikely pair
- "The man called the father of Gujarati grammar was named Joseph Taylor" · plan 2026-12-21 #10 (Fri 25 Dec 19:30) · History look (teal, stepwell frames)
- Metaphor object: the typed index card / the 1867 page. Archive frames flicker like old film; the name is TYPED; chapter turns on the jharokha wipe,
- the 1867 turn on the two-step bar wipe; one 3D shot (map3d to Gujarat); payoff year slammed after a hush.
- Path: A index card (540,960) → B three places (1620,960) ⇢jwipe C learning + Dalpatram (540,2880) ⇢barwipe D 1867 (1620,2880) → E schools (540,4800) → F share (1620,4800) -->
+<!-- OTLO STUDIO 3.0 PILOT 1 (v2, 24 Dec: Saumya "voice too slow; more drawings, animations, explainer stuff; images not always in frames, cut-outs")
+ Treatment: ARCHIVE + EXPLAINER · narrator male (Charon, paced to neutral) · structure: hero's turn · hook: unlikely pair · plan 2026-12-21 #10
+ Metaphor: the notebook page. Taylor and Dalpatram are CUT-OUTS on a drawn world; hand-drawn marks, doodles (ship, books, stars),
+ a handwritten ક ખ ગ, a grammar explainer (કર્તા · કર્મ · ક્રિયા) drawn under a real Gujarati sentence, photos as pinned polaroids or full-bleed.
+ Path: A (540,960) → B (1620,960) ⇢jwipe C (540,2880) ⇢barwipe D (1620,2880) → E (540,4800) → F (1620,4800) -->
 <!--STYLE-->
 :root{--accent:var(--teal)}
 #world{position:absolute;left:0;top:0;width:2160px;height:5760px}
 .wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(15,92,95,.32),transparent 70%),radial-gradient(35% 14% at 78% 16%,rgba(200,150,46,.14),transparent 70%),
   radial-gradient(40% 14% at 25% 50%,rgba(200,150,46,.12),transparent 70%),radial-gradient(40% 14% at 75% 50%,rgba(15,92,95,.26),transparent 70%),
   radial-gradient(40% 16% at 30% 83%,rgba(15,92,95,.22),transparent 70%),radial-gradient(40% 14% at 75% 83%,rgba(242,106,33,.10),transparent 70%)}
+.zone{position:absolute;overflow:hidden}
+.kick{background:rgba(27,47,107,.9);padding:6px 16px 6px 6px;border-radius:12px}
 .hl{position:absolute;font:760 108px/1.06 'Anek Gujarati';font-stretch:86%;color:var(--sand);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.7)}
 .hl em{font-style:normal;color:var(--kesudo);line-height:1.1}
 .hl .ln{display:block;line-height:1.22}
 .hl .wd{line-height:1.1}
+.hl.ink{color:var(--indigo);text-shadow:none}
 .en{position:absolute;font:700 28px/1.3 'Inter';letter-spacing:5px;color:#E6E2D8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.85)}
+.en.ink{color:rgba(27,47,107,.8);text-shadow:none}
 .cr{position:absolute;font:600 22px/1.3 'Inter';color:#C9C4D6;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
-.ill{position:absolute;font:700 20px 'Inter';letter-spacing:4px;color:rgba(30,26,23,.65);opacity:1}
-/* archive frame: photo, sepia, flicker overlay, brass stepped corners */
-.af{position:absolute;opacity:0;padding:14px;background:var(--brass);filter:drop-shadow(0 26px 40px rgba(0,0,0,.6));
-  clip-path:polygon(0 36px,18px 36px,18px 18px,36px 18px,36px 0,calc(100% - 36px) 0,calc(100% - 36px) 18px,calc(100% - 18px) 18px,calc(100% - 18px) 36px,100% 36px,100% calc(100% - 36px),calc(100% - 18px) calc(100% - 36px),calc(100% - 18px) calc(100% - 18px),calc(100% - 36px) calc(100% - 18px),calc(100% - 36px) 100%,36px 100%,36px calc(100% - 18px),18px calc(100% - 18px),18px calc(100% - 36px),0 calc(100% - 36px))}
-.af .in{position:relative;width:100%;height:100%;overflow:hidden;background:#2a2620}
-.af img{position:absolute;left:0;top:0;width:100%}
-/* the index card (the metaphor object) */
-.card{position:absolute;opacity:0;background:#F3E8D2;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.6);overflow:hidden;
-  background-image:repeating-linear-gradient(180deg,transparent 0 63px,rgba(15,92,95,.28) 63px 65px)}
-.card .hd{position:absolute;left:0;right:0;top:0;height:64px;background:rgba(168,50,45,.12);border-bottom:3px solid rgba(168,50,45,.55)}
-.card .k{position:absolute;font:700 26px 'Inter';letter-spacing:6px;color:rgba(30,26,23,.6)}
-.card .v{position:absolute;font:700 64px/1 'Inter';letter-spacing:3px;color:#1E1A17;white-space:nowrap}
+.cr.ink{color:rgba(30,26,23,.6);text-shadow:none}
+.lbl{position:absolute;opacity:0;white-space:nowrap;font:700 54px/1.15 'Anek Gujarati';font-stretch:100%;color:var(--indigo)}
+.lbl small{display:block;font:700 20px/1.6 'Inter';letter-spacing:4px;color:rgba(27,47,107,.75)}
+.lbl.lt{color:var(--sand)} .lbl.lt small{color:#D9D3C6}
+.card{position:absolute;opacity:0;background:#FBF4E4;border-radius:6px;box-shadow:0 26px 50px rgba(0,0,0,.45);overflow:hidden;background-image:repeating-linear-gradient(180deg,transparent 0 55px,rgba(15,92,95,.25) 55px 57px)}
+.card .k{position:absolute;font:700 22px 'Inter';letter-spacing:6px;color:rgba(30,26,23,.55)}
+.card .v{position:absolute;font:700 54px/1 'Inter';letter-spacing:3px;color:#1E1A17;white-space:nowrap}
 .card .v span{opacity:0}
-.card .g{position:absolute;font:760 96px/1.1 'Anek Gujarati';font-stretch:86%;color:var(--indigo);white-space:nowrap;opacity:0}
-.place{position:absolute;opacity:0;white-space:nowrap}
-.place b{display:block;font:760 64px/1.15 'Anek Gujarati';font-stretch:86%;color:var(--sand);text-shadow:0 4px 16px rgba(0,0,0,.8)}
-.place small{display:block;font:700 22px/1.5 'Inter';letter-spacing:5px;color:#D9D3C6}
-svg.route{position:absolute;left:0;top:0;overflow:visible}
-svg.route path{fill:none;stroke:var(--brass);stroke-width:6;stroke-dasharray:16 14;stroke-linecap:round}
-.dot{position:absolute;width:34px;height:34px;border-radius:50%;background:var(--kesudo);box-shadow:0 0 0 10px rgba(242,106,33,.25);opacity:0}
+.card .g{position:absolute;font:760 84px/1.1 'Anek Gujarati';font-stretch:86%;color:var(--kesudo);white-space:nowrap;opacity:0}
 .s3d{position:absolute}
-.abc{position:absolute;opacity:0;white-space:nowrap;font:760 220px/1 'Anek Gujarati';font-stretch:86%;color:var(--sand);text-shadow:0 8px 30px rgba(0,0,0,.6)}
-.abc .wd{display:inline-block;margin-right:40px}
-/* D: the 1867 book (designed, labelled) */
-.book{position:absolute;opacity:0;background:linear-gradient(135deg,#7A2A20,#5A1D16);border-radius:6px 14px 14px 6px;box-shadow:inset 18px 0 0 rgba(0,0,0,.25),0 34px 70px rgba(0,0,0,.65)}
-.book .t1{position:absolute;left:0;right:0;top:120px;text-align:center;font:760 82px/1.15 'Anek Gujarati';font-stretch:86%;color:#E9C46A}
-.book .t2{position:absolute;left:0;right:0;top:360px;text-align:center;font:700 26px 'Inter';letter-spacing:6px;color:#E9C46A}
-.book .rule{position:absolute;left:90px;right:90px;height:4px;background:#E9C46A;opacity:.7}
-.book .il{position:absolute;left:0;right:0;bottom:22px;text-align:center;font:700 18px 'Inter';letter-spacing:4px;color:rgba(233,196,106,.6)}
-.big{position:absolute;opacity:0;white-space:nowrap;font:760 240px/1 'Anek Gujarati';font-stretch:86%;color:var(--kesudo);text-shadow:0 8px 30px rgba(0,0,0,.7)}
-.seal{position:absolute;padding:12px 28px 6px;border:5px solid var(--brass);border-radius:14px;color:var(--sand);font:700 58px/1.2 'Anek Gujarati';font-stretch:100%;background:rgba(15,92,95,.9);opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.5)}
+.big{position:absolute;opacity:0;white-space:nowrap;font:760 230px/1 'Anek Gujarati';font-stretch:86%;color:var(--kesudo)}
+.sent{position:absolute;opacity:0;white-space:nowrap;font:760 104px/1 'Anek Gujarati';font-stretch:86%;color:var(--indigo)}
+.sent span{display:inline-block;margin-right:34px}
+.role{position:absolute;opacity:0;white-space:nowrap;text-align:center;font:760 52px/1.1 'Anek Gujarati';font-stretch:100%;color:var(--kesudo)}
+.role small{display:block;font:700 18px/1.6 'Inter';letter-spacing:4px;color:rgba(27,47,107,.75)}
+.seal{position:absolute;padding:12px 28px 6px;border:5px solid var(--brass);border-radius:14px;color:var(--sand);font:700 58px/1.2 'Anek Gujarati';font-stretch:100%;background:rgba(15,92,95,.92);opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.4)}
 .seal small{display:block;font:600 22px/1.5 'Inter';letter-spacing:4px;color:#E6E2D8}
-.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:var(--kesudo);color:#fff;font:700 46px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.55)}
-.chip small{font:700 22px 'Inter';letter-spacing:3px}
-.shr{position:absolute;width:84px;height:84px;opacity:0}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img{position:absolute;left:0;top:0}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.92) 0,rgba(15,23,51,.35) 30%,rgba(15,23,51,.2) 50%,rgba(15,23,51,.75) 78%,rgba(15,23,51,.97) 100%)}
+.yr{position:absolute;opacity:0;white-space:nowrap;font:760 64px/1 'Anek Gujarati';font-stretch:86%;color:var(--kesudo);text-shadow:0 4px 16px rgba(0,0,0,.7)}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:var(--kesudo);color:#fff;font:700 46px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.45)}
 <!--/STYLE-->
 <!--WORLD-->
 <div id="world"><div class="wall"></div>
- <!-- A · frame 0: an archive photo already moving; the question; the name TYPED on an index card; slammed in Gujarati -->
- <div class="af" id="aF" style="left:250px;top:540px;width:580px;height:760px"><div class="in"><img id="aFi" class="arch" src="img/taylor.jpg" style="width:600px;left:-10px;top:-10px"><div class="archfx"></div></div></div>
- <div class="hl" id="hA" style="left:80px;top:340px"><span class="ln">વ્યાકરણના <em>પિતા</em> કોણ?</span></div>
- <div class="en" id="eA" style="left:86px;top:478px">THE FATHER OF GUJARATI GRAMMAR?</div>
- <div class="card" id="aC" style="left:120px;top:860px;width:840px;height:440px"><div class="hd"></div>
-  <div class="k" style="left:40px;top:20px">NAME</div><div class="v" id="aT" style="left:40px;top:110px"></div>
-  <div class="g" id="aG" style="left:40px;top:220px">જોસેફ ટેલર!</div>
-  <div class="k" style="left:40px;top:362px">KNOWN AS · FATHER OF GUJARATI GRAMMAR</div></div>
- <div class="cr" id="crA" style="left:76px;top:1340px">J. V. S. Taylor · photo from "Mati na Patr ma Daivi Khajano", via Wikipedia</div>
- <!-- B · three places: south India → Glasgow → Gujarat (map3d) -->
- <svg class="route" id="bR" width="2160" height="1500"><path id="bRp" d="M1240 700 C 1420 520, 1600 520, 1760 640 S 1880 900, 1700 1080"/></svg>
- <div class="dot" id="bD1" style="left:1223px;top:683px"></div>
- <div class="place" id="bP1" style="left:1150px;top:740px"><b>દક્ષિણ ભારત</b><small>BORN · SOUTH INDIA</small></div>
- <div class="af" id="bG" style="left:1600px;top:360px;width:470px;height:560px"><div class="in"><img class="arch" src="img/glasgow.jpg" style="width:1300px;left:-390px;top:-880px"><div class="archfx"></div></div></div>
- <div class="place" id="bP2" style="left:1600px;top:940px"><b>ગ્લાસગો</b><small>STUDIED · GLASGOW UNIVERSITY</small></div>
- <div class="cr" id="crB" style="left:1600px;top:1060px">Glasgow, old college · CC0</div>
+ <!-- A · notebook page: Taylor's cut-out, the question, a hand-drawn circle and arrow, his name typed and slammed -->
+ <div class="zone" style="left:0;top:0;width:1080px;height:1920px"><div class="paper" id="aPa"></div></div>
+ <div class="hl ink" id="hA" style="left:80px;top:350px"><span class="ln">વ્યાકરણના <em>પિતા</em> કોણ?</span></div>
+ <div class="en ink" id="eA" style="left:86px;top:488px">THE FATHER OF GUJARATI GRAMMAR?</div>
+ <div class="cut fadeb" id="aT" style="left:430px;top:560px;width:600px"><img src="img/taylor_cut.png"></div>
+ <div id="aM1" style="position:absolute;left:470px;top:560px;width:520px;height:480px;opacity:0"></div>
+ <div class="card" id="aC" style="left:70px;top:900px;width:560px;height:330px"><div class="k" style="left:30px;top:16px">NAME</div><div class="v" id="aN" style="left:30px;top:84px"></div>
+  <div class="g" id="aG" style="left:30px;top:170px">જોસેફ ટેલર!</div></div>
+ <div id="aM2" style="position:absolute;left:300px;top:690px;width:200px;height:190px;opacity:0"></div>
+ <div class="cr ink" id="crA" style="left:76px;top:1330px">J. V. S. Taylor · photo via Wikipedia</div>
+ <!-- B · a drawn route: born in south India → studied in Glasgow → worked in Gujarat (ship doodle sails; polaroid; 3D map) -->
+ <svg class="sk" id="bR" width="2160" height="1600" style="left:0;top:0"><path id="bRp" d="M1230 1180 C 1180 900, 1300 640, 1560 560 S 1980 640, 1930 900 S 1700 1160, 1660 1240" stroke="#C8962E" stroke-width="7" stroke-dasharray="18 16"/></svg>
+ <div class="lbl lt" id="bP1" style="left:1130px;top:1200px">દક્ષિણ ભારત<small>BORN · SOUTH INDIA</small></div>
+ <div id="bS" style="position:absolute;left:1180px;top:1010px;width:130px;height:110px;opacity:0"></div>
+ <div class="polar" id="bG" style="left:1520px;top:380px;width:420px;height:330px;transform:rotate(4deg)"><i></i><img src="img/glasgow.jpg" style="object-position:50% 72%"><b>ગ્લાસગો</b></div>
+ <div class="lbl lt" id="bP2" style="left:1540px;top:770px">ગ્લાસગો યુનિવર્સિટી<small>STUDIED · GLASGOW</small></div>
+ <div class="cr" id="crB" style="left:1540px;top:880px">Glasgow, old college · CC0</div>
  <div class="s3d" id="bM" style="left:1080px;top:200px;width:1080px;height:1220px"></div>
- <div class="place" id="bP3" style="left:1160px;top:330px"><b style="font-size:96px">ગુજરાત</b><small>WORKED · GUJARAT</small></div>
- <!-- C · he learnt Gujarati first; friends: the poet Dalpatram -->
- <div class="abc" id="cA" style="left:120px;top:2300px"><span class="ln">ક ખ ગ</span></div>
- <div class="hl" id="cH" style="left:80px;top:2560px;font-size:92px"><span class="ln">પહેલાં, <em>ગુજરાતી</em> શીખી</span></div>
- <div class="af" id="cD" style="left:90px;top:2290px;width:500px;height:690px"><div class="in"><img class="arch" src="img/dalpat.jpg" style="width:560px;left:-30px;top:-10px"><div class="archfx"></div></div></div>
- <div class="lt3" id="cL" style="left:600px;top:2330px"><b>કવિ દલપતરામ</b><small>Poet · his friend</small></div>
- <div class="cr" id="crC" style="left:96px;top:3000px">Dalpatram: public domain</div>
- <div class="proof" id="pC" style="left:600px;top:2560px"></div>
- <!-- D · 1867: the grammar, written in Gujarati -->
- <div class="af" id="dP" style="left:1110px;top:2290px;width:1000px;height:600px"><div class="in"><img class="arch" src="img/press.jpg" style="width:1300px;left:-140px;top:-120px"><div class="archfx"></div></div></div>
- <div class="cr" id="crD" style="left:1116px;top:2880px">Printing press, 19th c. · Wellcome Collection · CC BY 4.0</div>
- <div class="big" id="dY" style="left:1190px;top:2300px">૧૮૬૭</div>
- <div class="book" id="dB" style="left:1330px;top:2420px;width:640px;height:820px"><div class="rule" style="top:90px"></div>
-  <div class="t1">ગુજરાતી<br>ભાષાનું<br>વ્યાકરણ</div><div class="rule" style="top:470px"></div><div class="t2" style="top:500px">1867</div><div class="il">ILLUSTRATION · NOT THE REAL COVER</div></div>
- <div class="seal" id="dS" style="left:1160px;top:2300px">ગુજરાતીમાં!<small>WRITTEN IN GUJARATI</small></div>
- <div class="proof" id="pD" style="left:1150px;top:2900px"></div>
- <!-- E · taught in Bombay Presidency schools; new editions to 1903 -->
- <div class="af" id="eF" style="left:70px;top:4190px;width:940px;height:560px"><div class="in"><img id="eFi" class="arch" src="img/school.jpg" style="width:1060px;top:-20px"><div class="archfx"></div></div></div>
- <div class="lt3" id="eL" style="left:70px;top:4780px"><b>મુંબઈ ઇલાકાની શાળાઓ</b><small>Bombay Presidency schools</small></div>
- <div class="big" id="eY" style="left:110px;top:4870px;font-size:150px">૧૮૬૭ → ૧૯૦૩</div>
- <div class="en" id="eE" style="left:116px;top:5090px">NEW EDITIONS UNTIL 1903</div>
- <div class="cr" id="crE" style="left:76px;top:4762px">Elphinstone College, Bombay, 1870 · Public domain</div>
- <!-- F · send it to the friend with the best Gujarati -->
- <div class="book" id="fB" style="left:1520px;top:4180px;width:440px;height:560px"><div class="rule" style="top:60px"></div>
-  <div class="t1" style="top:80px;font-size:56px">ગુજરાતી<br>ભાષાનું<br>વ્યાકરણ</div><div class="rule" style="top:330px"></div><div class="t2" style="top:360px">1867</div></div>
- <div class="chip" id="fC" style="left:1160px;top:4260px">🎄 ક્રિસમસ</div>
- <div class="hl" id="hF" style="left:1160px;top:4820px;font-size:100px"><span class="ln">પાકું ગુજરાતી?</span><span class="ln">એ મિત્રને <em>મોકલો</em></span></div>
- <svg class="shr" id="fSh" viewBox="0 0 24 24" style="left:1840px;top:4960px"><path d="M3 11 L21 3 L14 21 L11 13 Z" fill="none" stroke="#F26A21" stroke-width="2.2" stroke-linejoin="round"/></svg>
- <div class="step stp" id="fS" style="left:1166px;top:5100px;opacity:0"><b></b><i></i></div>
+ <div class="lbl lt" id="bP3" style="left:1160px;top:350px;font-size:96px">ગુજરાત<small>WORKED · GUJARAT</small></div>
+ <!-- C · he learnt Gujarati first (handwritten ક ખ ગ on paper), and made friends: the poet Dalpatram (two cut-outs, a drawn heart) -->
+ <div class="zone" style="left:0;top:1920px;width:1080px;height:1920px"><div class="paper" id="cPa"></div></div>
+ <svg class="hw" id="cW" width="960" height="300" style="left:60px;top:2260px"><text x="0" y="230" font-size="250">ક ખ ગ</text></svg>
+ <div id="cU" style="position:absolute;left:70px;top:2540px;width:820px;height:60px;opacity:0"></div>
+ <div class="hl ink" id="cH" style="left:80px;top:2620px;font-size:90px"><span class="ln">પહેલાં, <em>ગુજરાતી</em> શીખી</span></div>
+ <div class="cut fadeb" id="cT" style="left:40px;top:2380px;width:470px"><img src="img/taylor_cut.png"></div>
+ <div class="cut fadeb" id="cD" style="left:560px;top:2330px;width:480px"><img src="img/dalpat_cut.png"></div>
+ <div id="cHe" style="position:absolute;left:470px;top:2420px;width:130px;height:115px;opacity:0"></div>
+ <div class="lbl" id="cL" style="left:600px;top:3010px">કવિ દલપતરામ<small>POET · HIS FRIEND</small></div>
+ <div class="lbl" id="cL2" style="left:80px;top:3010px">ટેલર<small>TAYLOR</small></div>
+ <div class="cr ink" id="crC" style="left:76px;top:3300px">Dalpatram: public domain · Taylor: via Wikipedia</div>
+ <!-- D · 1867: a grammar of Gujarati, IN Gujarati — explainer: a real sentence, its parts drawn underneath -->
+ <div class="zone" style="left:1080px;top:1920px;width:1080px;height:1920px"><div class="paper" id="dPa"></div></div>
+ <div class="big" id="dY" style="left:1190px;top:2380px">૧૮૬૭</div>
+ <div id="dB" style="position:absolute;left:1700px;top:2360px;width:330px;height:260px;opacity:0"></div>
+ <div class="en ink" id="dE" style="left:1166px;top:2640px">WHAT A GRAMMAR DOES:</div>
+ <div class="sent" id="dS" style="left:1170px;top:2730px"><span>રામ</span><span>કેરી</span><span>ખાય છે.</span></div>
+ <div id="dK1" style="position:absolute;left:1170px;top:2860px;width:220px;height:46px;opacity:0"></div>
+ <div id="dK2" style="position:absolute;left:1430px;top:2860px;width:220px;height:46px;opacity:0"></div>
+ <div id="dK3" style="position:absolute;left:1690px;top:2860px;width:330px;height:46px;opacity:0"></div>
+ <div class="role" id="dR1" style="left:1196px;top:2920px">કર્તા<small>SUBJECT</small></div>
+ <div class="role" id="dR2" style="left:1456px;top:2920px">કર્મ<small>OBJECT</small></div>
+ <div class="role" id="dR3" style="left:1750px;top:2920px">ક્રિયા<small>VERB</small></div>
+ <div class="seal" id="dG" style="left:1170px;top:3120px">ગુજરાતીમાં!<small>WRITTEN IN GUJARATI</small></div>
+ <div id="dGa" style="position:absolute;left:1600px;top:3130px;width:120px;height:110px;opacity:0"></div>
+ <!-- E · taught in Bombay Presidency schools (full-bleed photo); new editions until 1903 (drawn books on a drawn timeline) -->
+ <div class="bleed" id="eF" style="left:0;top:3840px;width:1080px;height:1920px"><img id="eFi" class="arch" src="img/school.jpg" style="height:1300px;left:-420px;top:280px"><div class="shd"></div></div>
+ <div class="lt3" id="eL" style="left:70px;top:4210px"><b>મુંબઈ ઇલાકાની શાળાઓ</b><small>Bombay Presidency schools</small></div>
+ <div class="cr" id="crE" style="left:76px;top:4330px">Elphinstone College, Bombay, 1870 · Public domain</div>
+ <svg class="sk" id="eTl" width="1080" height="200" style="left:0;top:5020px"><path id="eTlp" d="M90 100 L990 100" stroke="#F6EEDF" stroke-width="6"/><path id="eTla" d="M960 78 L995 100 L960 122" stroke="#F6EEDF" stroke-width="6"/></svg>
+ <div id="eB1" style="position:absolute;left:100px;top:4840px;width:150px;height:120px;opacity:0"></div>
+ <div id="eB2" style="position:absolute;left:330px;top:4840px;width:150px;height:120px;opacity:0"></div>
+ <div id="eB3" style="position:absolute;left:560px;top:4840px;width:150px;height:120px;opacity:0"></div>
+ <div id="eB4" style="position:absolute;left:790px;top:4840px;width:150px;height:120px;opacity:0"></div>
+ <div class="yr" id="eY1" style="left:100px;top:5140px">૧૮૬૭</div>
+ <div class="yr" id="eY2" style="left:800px;top:5140px">૧૯૦૩</div>
+ <div class="en" id="eE" style="left:330px;top:5160px">NEW EDITIONS</div>
+ <!-- F · Christmas: send it to the friend with the best Gujarati (Taylor cut-out, doodled stars, the share) -->
+ <div class="cut fadeb" id="fT" style="left:1560px;top:4300px;width:460px"><img src="img/taylor_cut.png"></div>
+ <div id="fS1" style="position:absolute;left:1180px;top:4260px;width:90px;height:90px;opacity:0"></div>
+ <div id="fS2" style="position:absolute;left:1430px;top:4380px;width:60px;height:60px;opacity:0"></div>
+ <div id="fS3" style="position:absolute;left:1300px;top:4560px;width:70px;height:70px;opacity:0"></div>
+ <div class="chip" id="fC" style="left:1160px;top:4680px">🎄 ક્રિસમસ</div>
+ <div class="hl" id="hF" style="left:1160px;top:4880px;font-size:100px"><span class="ln">પાકું ગુજરાતી?</span><span class="ln">એ મિત્રને <em>મોકલો</em></span></div>
+ <div id="fA" style="position:absolute;left:1850px;top:5000px;width:150px;height:110px;opacity:0"></div>
+ <div class="step stp" id="fSt" style="left:1166px;top:5160px;opacity:0"><b></b><i></i></div>
 </div>
 <!--/WORLD-->
 <!--HUD-->
@@ -108,72 +118,67 @@ svg.route path{fill:none;stroke:var(--brass);stroke-width:6;stroke-dasharray:16 
 const D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), s = id => L[id].s;
 const out = (sel, t, d = .26) => tl.to(sel, {opacity: 0, duration: d}, t);
 const show = (sel, t, d = .4) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
-// typed English name, one letter at a time (English only; Gujarati is never split below the word)
-const NAME = 'JOSEPH TAYLOR'; document.querySelector('#aT').innerHTML = NAME.split('').map(c => `<span>${c === ' ' ? '&nbsp;' : c}</span>`).join('');
-const type = (sel, t0, step = .07) => { document.querySelectorAll(sel + ' span').forEach((sp, i) => tl.set(sp, {opacity: 1}, t0 + i * step)); sfx('typewriter', t0); };
-oldfilm('#aF', 0, s('s2')); oldfilm('#bG', s('s2'), s('s3')); oldfilm('#cD', s('s3'), s('s4')); oldfilm('#dP', s('s4'), s('s5')); oldfilm('#eF', s('s5'), s('s6'));
+const NAME = 'JOSEPH TAYLOR'; document.querySelector('#aN').innerHTML = NAME.split('').map(c => `<span>${c === ' ' ? '&nbsp;' : c}</span>`).join('');
+const type = (sel, t0, step = .05) => { document.querySelectorAll(sel + ' span').forEach((sp, i) => tl.set(sp, {opacity: 1}, t0 + i * step)); sfx('typewriter', t0); };
 
-// s1 · frame 0: a real 1870 Bombay college photo already drifting under the question; the index card; the name typed, then slammed in Gujarati
-cut(0, 540, 940, 1.04);
-gsap.set(['#aF', '#hA'], {opacity: 1});
-tl.fromTo('#aFi', {y: 0, scale: 1.1}, {y: -20, scale: 1, duration: s('s2') + .3, ease: 'none'}, 0);
-tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .5, ease: E}, 0); kicker(.25); sfx('whoosh', .1);
-show('#eA', .5, .35); show('#crA', .6, .3);
-look(.3, 540, 1000, 1, 1.5, 'power2.inOut');
-tl.fromTo('#aC', {opacity: 0, y: 80, rotation: -3}, {opacity: 1, y: 0, rotation: -1.5, duration: .55, ease: E}, at('s1', .42)); sfx('paper', at('s1', .43));
-type('#aT', at('s1', .55), .06);
-hush(at('s1', .8), .3);
-slam('#aG', at('s1', .84));
+// s1 · frame 0: Taylor's cut-out already rising on a notebook page, the question up; marker circle on his face, arrow to the card; name typed, slammed
+cut(0, 540, 960, 1.03);
+gsap.set(['#aPa', '#hA'], {opacity: 1}); tl.fromTo('#aT', {opacity: 1, y: 60, scale: 1.04}, {y: 0, scale: 1, duration: s('s2') + .2, ease: 'power1.out'}, 0);
+tl.fromTo('#hA .ln', {y: 14}, {y: 0, duration: .45, ease: E}, 0); kicker(.25); sfx('paper', .05);
+show('#eA', .45, .3); show('#crA', .6, .3);
+sketch('#aM1', 'circle', at('s1', .22), {dur: .55, col: '#F26A21', w: 9});
+tl.fromTo('#aC', {opacity: 0, x: -60, rotation: -4}, {opacity: 1, x: 0, rotation: -2, duration: .45, ease: E}, at('s1', .48)); sfx('paper', at('s1', .5));
+sketch('#aM2', 'arrow', at('s1', .5), {dur: .4, col: '#1B2F6B', w: 7, sfx: false});
+type('#aN', at('s1', .56), .045);
+hush(at('s1', .8), .28); slam('#aG', at('s1', .84));
 
-// s2 · born in south India → studied in Glasgow → worked in Gujarat (the route draws; the 3D map dives into Gujarat)
-out(['#hA', '#eA', '#crA', '#aC'], s('s2') - .12); travel(s('s2') - .16, 1620, 960, 1, .8); leak(s('s2') - .1, .4, 1.0);
-out('#aF', s('s2') + .1, .3);
-pop('#bD1', s('s2') + .05); enter('#bP1', s('s2') + .1, {y: 24});
-draw('#bRp', at('s2', .2), 1.1, 'power1.inOut');
-tl.fromTo('#bG', {opacity: 0, y: 60, rotation: 3}, {opacity: 1, y: 0, rotation: 1.5, duration: .55, ease: E}, at('s2', .34)); sfx('shutter', at('s2', .34));
-enter('#bP2', at('s2', .4), {y: 24}); show('#crB', at('s2', .44), .3);
-out(['#bD1', '#bP1', '#bR', '#bG', '#bP2', '#crB'], at('s2', .74));
+// s2 · the route draws; a ship doodle at south India; the Glasgow polaroid pins on; the 3D map dives into Gujarat
+out(['#hA', '#eA', '#crA', '#aC', '#aM1', '#aM2', '#aT'], s('s2') - .12); out('#aPa', s('s2') + .2, .3);
+travel(s('s2') - .16, 1620, 960, 1, .8); leak(s('s2') - .1, .4, 1.0);
+enter('#bP1', s('s2') + .05, {y: 24}); sketch('#bS', 'ship', s('s2') + .1, {dur: .7, col: '#F6EEDF', w: 6, sfx: false});
+draw('#bRp', at('s2', .2), 1.0, 'power1.inOut'); sfx('whoosh', at('s2', .2));
+tl.fromTo('#bG', {opacity: 0, y: -80, rotation: 12}, {opacity: 1, y: 0, rotation: 4, duration: .55, ease: E}, at('s2', .34)); sfx('paper', at('s2', .36));
+enter('#bP2', at('s2', .42), {y: 24}); show('#crB', at('s2', .46), .3);
+out(['#bP1', '#bS', '#bR', '#bG', '#bP2', '#crB'], at('s2', .72));
 scene3d('#bM', at('s2', .74), L.s2.e - at('s2', .74) + .2, {type: 'map3d', to: [72.4, 22.6]});
 enter('#bP3', at('s2', .84), {y: 24});
 
-// s3 · chapter turn on the jharokha wipe: he learnt Gujarati first (letters typed), and made friends: the poet Dalpatram (proof page)
-out('#bP3', s('s3') - .3);
-jwipe(s('s3') - .45, 540, 2880, 1, .9);
-tl.set('#cA', {opacity: 1}, s('s3') + .1); words('#cA', s('s3') + .1, .22); sfx('typewriter', s('s3') + .1);
+// s3 · jharokha wipe into the notebook: ક ખ ગ handwritten and underlined; then two cut-outs, a drawn heart between friends
+out('#bP3', s('s3') - .3); jwipe(s('s3') - .45, 540, 2880, 1, .9);
+tl.set('#cPa', {opacity: 1}, s('s3') - .05);
+handwrite('#cW', s('s3') + .05, 1.2, '#1B2F6B');
+sketch('#cU', 'underline', at('s3', .3), {dur: .45, col: '#F26A21', w: 9, sfx: false});
 words('#cH', at('s3', .34), .1);
-out(['#cA', '#cH'], at('s3', .6));
-tl.fromTo('#cD', {opacity: 0, x: -60, rotation: -2}, {opacity: 1, x: 0, rotation: -1, duration: .55, ease: E}, at('s3', .62)); sfx('shutter', at('s3', .62));
-lt3('#cL', at('s3', .82)); show('#crC', at('s3', .66), .3);
-proof('#pC', at('s3', .7), {page: 'friends', crop: [100, 1380, 1600, 320], w: 400, site: 'newington-cemetery.org.uk', date: 'EDINBURGH',
-  marks: [{p: 'Kavi Dalpatram', at: at('s3', .86), style: 'loop'}], zoom: false});
+out(['#cW', '#cU', '#cH'], at('s3', .58));
+cutin('#cT', at('s3', .6), {x: -120}); cutin('#cD', at('s3', .64), {x: 120}); sfx('whoosh', at('s3', .62));
+show('#cL2', at('s3', .68), .3); sketch('#cHe', 'heart', at('s3', .76), {dur: .5, col: '#F26A21', w: 8});
+enter('#cL', at('s3', .82), {y: 20}); show('#crC', at('s3', .7), .3);
 
-// s4 · the turn on the two-step bar wipe: in 1867 he wrote a grammar of Gujarati, IN Gujarati (hush, then the year)
-out(['#cD', '#cL', '#crC', '#pC'], s('s4') - .2);
-barwipe(s('s4') - .55, 1620, 2880, 1, .8);
-tl.fromTo('#dP', {opacity: 0}, {opacity: 1, duration: .4}, s('s4') - .1); show('#crD', s('s4') + .2, .3);
-tl.fromTo('#dP img', {scale: 1.06}, {scale: 1, duration: D('s4') + .5, ease: 'none'}, s('s4') - .1);
-slam('#dY', at('s4', .1));
-out(['#dY'], at('s4', .4));
-tl.fromTo('#dB', {opacity: 0, y: 90, rotationY: -40, transformPerspective: 1400}, {opacity: 1, y: 0, rotationY: -8, duration: .7, ease: E}, at('s4', .4)); sfx('paper', at('s4', .42));
-hush(at('s4', .72), .3);
-stamp('#dS', at('s4', .76), -4);
+// s4 · two-step bar wipe: 1867 slams; a drawn book; the explainer: a sentence, its parts bracketed and named; IN Gujarati
+out(['#cT', '#cD', '#cHe', '#cL', '#cL2', '#crC'], s('s4') - .2);
+barwipe(s('s4') - .55, 1620, 2880, 1, .8); tl.set('#dPa', {opacity: 1}, s('s4') - .15);
+slam('#dY', at('s4', .1)); sketch('#dB', 'book', at('s4', .16), {dur: .7, col: '#1B2F6B', w: 7, sfx: false});
+show('#dE', at('s4', .3), .3);
+tl.fromTo('#dS', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .4, ease: E}, at('s4', .3)); sfx('pop', at('s4', .3));
+[['#dK1', '#dR1'], ['#dK2', '#dR2'], ['#dK3', '#dR3']].forEach(([k, r], i) => { sketch(k, 'bracket', at('s4', .42) + i * .3, {dur: .3, col: '#F26A21', w: 6, sfx: i === 0}); enter(r, at('s4', .46) + i * .3, {y: -14}); });
+hush(at('s4', .72), .28); stamp('#dG', at('s4', .76), -4); sketch('#dGa', 'tick', at('s4', .82), {dur: .3, col: '#0F5C5F', w: 10, sfx: false});
 
+// s5 · full-bleed 1870 Bombay college photo; lower third; drawn books along a drawn timeline, 1867 → 1903
+out(['#dY', '#dB', '#dE', '#dS', '#dK1', '#dK2', '#dK3', '#dR1', '#dR2', '#dR3', '#dG', '#dGa'], s('s5') - .05); out('#dPa', s('s5') + .3, .3);
+travel(s('s5') - .1, 540, 4800, 1, .8); leak(s('s5') - .05, .4, 1.0);
+tl.fromTo('#eF', {opacity: 0}, {opacity: 1, duration: .45}, s('s5') - .2); tl.fromTo('#eFi', {x: 0, scale: 1.08}, {x: -160, scale: 1, duration: D('s5') + 1, ease: 'none'}, s('s5') - .2);
+lt3('#eL', at('s5', .08)); show('#crE', at('s5', .1), .3);
+draw('#eTlp', at('s5', .5), .6, 'power1.inOut'); draw('#eTla', at('s5', .6), .2);
+['#eB1', '#eB2', '#eB3', '#eB4'].forEach((b, i) => sketch(b, 'book', at('s5', .5) + i * .2, {dur: .4, col: '#F6EEDF', w: 6, sfx: i % 2 === 0}));
+enter('#eY1', at('s5', .52), {y: 20}); show('#eE', at('s5', .66), .3); enter('#eY2', at('s5', .8), {y: 20});
 
-// s5 · taught in Bombay Presidency schools; new editions until 1903 (books stack, the year counts up), proof page
-out(['#dP', '#crD', '#dB', '#dS'], s('s5') - .05); travel(s('s5') - .1, 540, 4800, 1, .8); leak(s('s5') - .3, .4, 1.0);
-tl.fromTo('#eF', {opacity: 0}, {opacity: 1, duration: .45}, s('s5') - .25); tl.fromTo('#eFi', {x: 0}, {x: -100, duration: D('s5') + .5, ease: 'none'}, s('s5') - .25);
-show('#crE', s('s5') + .2, .3);
-lt3('#eL', at('s5', .1));
-out('#eL', at('s5', .52));
-enter('#eY', at('s5', .58), {y: 40}); sfx('typewriter', at('s5', .6));
-show('#eE', at('s5', .66), .3);
-
-// s6 · Christmas: send it to the friend with the best Gujarati
-out(['#eY', '#eE', '#eF', '#crE'], s('s6') - .25); travel(s('s6') - .3, 1620, 4800, 1, .85);
-tl.fromTo('#fB', {opacity: 0, y: 70, rotation: 4}, {opacity: 1, y: 0, rotation: 2, duration: .6, ease: E}, s('s6') - .1);
-leak(s('s6') + .2, .5, 1.4);
+// s6 · Christmas: Taylor's cut-out, doodled stars, the ask
+out(['#eL', '#eTl', '#eB1', '#eB2', '#eB3', '#eB4', '#eY1', '#eY2', '#eE', '#crE'], s('s6') - .25); out('#eF', s('s6') + .1, .3);
+travel(s('s6') - .3, 1620, 4800, 1, .85);
+cutin('#fT', s('s6') - .1, {y: 120}); leak(s('s6') + .2, .5, 1.2);
 words('#hF', at('s6', .04), .1);
-pop('#fC', at('s6', .52)); sfx('chime', at('s6', .4));
-pop('#fSh', at('s6', .76)); step('#fS', at('s6', .8));
-out(['#hF', '#fC', '#fS', '#fSh', '#fB'], L.s6.e + .05, .3);
+['#fS1', '#fS2', '#fS3'].forEach((f, i) => sketch(f, i === 1 ? 'sparkle' : 'star', at('s6', .3) + i * .12, {dur: .35, col: '#E9C46A', w: 6, sfx: false}));
+pop('#fC', at('s6', .52)); sfx('chime', at('s6', .55));
+sketch('#fA', 'arrow', at('s6', .76), {dur: .4, col: '#F26A21', w: 8}); step('#fSt', at('s6', .8));
+out(['#hF', '#fC', '#fSt', '#fA', '#fT', '#fS1', '#fS2', '#fS3'], L.s6.e + .05, .3);
 <!--/BUILD-->
