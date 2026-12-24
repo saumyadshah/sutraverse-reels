@@ -139,6 +139,5 @@
   "hook_type": "question",
   "metaphor": "one note that travels"
  },
- "dialogue_mode": "per_host",
- "voice_hold": true
+ "dialogue_mode": "per_host"
 }
