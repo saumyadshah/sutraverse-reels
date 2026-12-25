@@ -1,0 +1,92 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.45
+ },
+ "max_duration": 60,
+ "pace_target": 9.9,
+ "experiment": {
+  "treatment": "STUDIO 4.0 documentary: real photos + depth camera + Blender insert",
+  "hook_type": "surprising number",
+  "structure": "how-it's-made",
+  "cta": "share with the family you fly with"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "તમે જે પતંગ ઉડાવો છો, એ સાત જોડી હાથમાંથી પસાર થઈને આવે છે.",
+   "en": [
+    "The kite you fly passes through",
+    "seven pairs of hands."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "આસામથી આવેલો વાંસ કોઈ છોલે છે, ને કોઈ એમાંથી ઢઢ્ઢો અને કમાન બનાવે છે.",
+   "en": [
+    "Someone peels bamboo from Assam,",
+    "someone shapes the spine and the bow."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "કોઈ કાગળ કાપે છે, કોઈ કિનારે દોરી ચોંટાડે છે, ને કોઈ પૂંછડી બનાવે છે.",
+   "en": [
+    "Someone cuts the paper, someone glues",
+    "the string border, someone makes the tail."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ગુજરાતમાં લગભગ એક લાખ ત્રીસ હજાર લોકો આ કામ કરે છે. ને દસમાંથી સાત, સ્ત્રીઓ છે.",
+   "en": [
+    "About 1.3 lakh people in Gujarat",
+    "do this work. Seven in ten are women."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ઘણાં ઘરોમાં તો વર્ષના નવ મહિના, પતંગ જ બને છે.",
+   "en": [
+    "In many homes, kites are made",
+    "nine months of the year."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ને એક હજાર પતંગના ઢઢ્ઢા ચોંટાડવાના મળે, લગભગ પાંસઠ રૂપિયા.",
+   "en": [
+    "Gluing the spines of a thousand kites",
+    "pays about 65 rupees."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "ઉત્તરાયણમાં બે દિવસ આકાશ રંગીન થાય છે. એની પાછળ, આખા વર્ષની મહેનત છે.",
+   "en": [
+    "For two days at Uttarayan the sky",
+    "fills with colour. Behind it, a year of work."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "આ વખતે પતંગ લો, તો એનો ઢઢ્ઢો જરૂર જોજો. ને જેમની સાથે પતંગ ચગાવો છો, એમને આ મોકલો.",
+   "en": [
+    "This year, look at your kite's spine.",
+    "Send this to the people you fly with."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
