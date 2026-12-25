@@ -1,0 +1,94 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm Gujarati presenter telling a surprising true story to a friend: conversational, clear, steady natural pace, real curiosity on the opening question, neutral and fair on both sides, emphasis only on the key number or name. No whispering, no trailer voice.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.45
+ },
+ "max_duration": 60,
+ "pace_target": 9.9,
+ "images": [],
+ "experiment": {
+  "treatment": "STUDIO 4.0 five layers: 3D stage + map + counters + real faces + AI crowd",
+  "structure": "question -> follow the money -> numbers -> a voice -> today -> vote",
+  "hook_type": "question over a spectacle",
+  "cta": "comment 1 or 2"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ડાયરામાં નોટોનો વરસાદ થાય છે. પણ આ પૈસા, જાય છે ક્યાં?",
+   "en": [
+    "It rains notes at a dayro.",
+    "But where does this money go?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ઘણા ડાયરા, કોઈ કામ માટે ફાળો ભેગો કરવા જ થાય છે, જેમ કે ગૌસેવા કે છાત્રાલય.",
+   "en": [
+    "Many dayros are held to raise funds for a cause,",
+    "like cow care or a hostel."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "કાલાવડ, બે હજાર પંદર. ગૌસેવાના એક ડાયરામાં, આયોજકોએ કહ્યું, આશરે સાડા ચાર કરોડ.",
+   "en": [
+    "Kalavad, 2015. At a dayro for cow care,",
+    "organisers announced about ₹4.5 crore."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "એમાંથી સ્ટેજ પર ઉડાડેલી નોટો, આશરે સવા કરોડની. બાકીનું દાન, સીધું જમા થયું.",
+   "en": [
+    "Of that, notes thrown on stage: about ₹1.25 crore.",
+    "The rest was donated directly."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "એ જ વર્ષે, લોકગાયક પ્રફુલ દવેએ કહ્યું, નોટો ઉડાડવી, એ પરંપરા નથી, અપમાન છે.",
+   "en": [
+    "That year, folk singer Praful Dave said:",
+    "showering notes is not tradition, it is an insult."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તોય, આ વર્ષે મે મહિનામાં, ખંભાળિયામાં, ગાયક લગભગ નોટોમાં ઢંકાઈ ગયા.",
+   "en": [
+    "Still, this May in Khambhaliya,",
+    "a singer was nearly buried in notes."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "આયોજકો કહે છે, આ પૈસા, દીકરીઓની હોસ્ટેલ માટે છે.",
+   "en": [
+    "The organisers say this money",
+    "is for a girls' hostel."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "તો તમે શું કહો? એક, ઉડાડો. બે, સીધું દાન આપો. કૉમેન્ટમાં લખો.",
+   "en": [
+    "So what do you say? 1: shower it.",
+    "2: donate it directly. Comment below."
+   ],
+   "tail": 2.6
+  }
+ ]
+}

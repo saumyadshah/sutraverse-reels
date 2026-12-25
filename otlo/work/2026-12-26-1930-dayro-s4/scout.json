@@ -1,0 +1,74 @@
+{
+ "queries": [
+  {
+   "q": "Kirtidan Gadhvi",
+   "kind": "commons_category",
+   "n": 6
+  },
+  {
+   "q": "Praful Dave",
+   "kind": "commons_category",
+   "n": 6
+  },
+  {
+   "q": "Dayro",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "Lok Dayro",
+   "kind": "commons_category",
+   "n": 8
+  },
+  {
+   "q": "Bhikhudan Gadhvi",
+   "kind": "commons_category",
+   "n": 4
+  },
+  {
+   "q": "money rain",
+   "kind": "pixabay_video",
+   "n": 5
+  },
+  {
+   "q": "indian rupee notes",
+   "kind": "pixabay_photo",
+   "n": 6
+  },
+  {
+   "q": "rupee notes falling",
+   "kind": "pixabay_video",
+   "n": 4
+  },
+  {
+   "q": "concert crowd night stage lights",
+   "kind": "pixabay_video",
+   "n": 5
+  },
+  {
+   "q": "harmonium",
+   "kind": "pixabay_photo",
+   "n": 4
+  },
+  {
+   "q": "tabla",
+   "kind": "pixabay_video",
+   "n": 3
+  },
+  {
+   "q": "donation box",
+   "kind": "pixabay_photo",
+   "n": 3
+  },
+  {
+   "q": "cow shelter india",
+   "kind": "pixabay_photo",
+   "n": 3
+  },
+  {
+   "q": "indian school girls",
+   "kind": "pixabay_photo",
+   "n": 3
+  }
+ ]
+}
