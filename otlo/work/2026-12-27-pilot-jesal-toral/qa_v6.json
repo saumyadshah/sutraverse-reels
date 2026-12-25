@@ -1,0 +1,196 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 62.19,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.901,
+   "gu": "અંજારમાં બે સમાધિ છે. લોકો કહે છે, દર વર્ષે એ થોડી થોડી નજીક આવે છે!",
+   "en": [
+    "In Anjar there are two tombs.",
+    "People say they move a little closer every year!"
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s2",
+   "s": 5.901,
+   "e": 11.633,
+   "gu": "એ સમાધિ છે જેસલ અને તોરલની. ને એમની વાર્તા શરૂ થાય છે, ચૌદમી સદીના કચ્છમાં.",
+   "en": [
+    "They belong to Jesal and Toral,",
+    "and their story begins in 14th-century Kutch."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s3",
+   "s": 11.633,
+   "e": 18.688,
+   "gu": "જેસલ જાડેજા, એક ખૂંખાર બહારવટિયો. ગામ લૂંટે, ઢોર ઉપાડે, લોકો એના નામથી ધ્રૂજે.",
+   "en": [
+    "Jesal Jadeja, a feared outlaw.",
+    "He raided villages and stole cattle; people trembled at his name."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s4",
+   "s": 18.688,
+   "e": 24.691,
+   "gu": "ને તોરલ, એક કાઠી સ્ત્રી. એની ભક્તિ, એના ભજન, ને એની સુંદરતા, બધે વખણાય.",
+   "en": [
+    "And Toral, a Kathi woman,",
+    "famous for her devotion, her hymns and her beauty."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s5",
+   "s": 24.691,
+   "e": 29.118,
+   "gu": "જેસલે તોરલને બળજબરીથી ઉપાડી જવાની કોશિશ કરી. પણ ફાવ્યો નહીં.",
+   "en": [
+    "Jesal tried to carry Toral off by force.",
+    "He failed."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s6",
+   "s": 29.118,
+   "e": 35.634,
+   "gu": "પછી સાધુનો વેશ લઈને આવ્યો, ને પકડાઈ ગયો. શરત મળી, તોરલ જોઈતી હોય, તો સાચો સાધુ બનવું પડશે.",
+   "en": [
+    "Then he came disguised as an ascetic and was caught.",
+    "The condition: to have Toral, he must truly become an ascetic."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s7",
+   "s": 35.634,
+   "e": 40.297,
+   "gu": "થોડા દિવસમાં જેસલ થાક્યો, ને ફરી બળ વાપર્યું. પણ તોરલ ડગી નહીં.",
+   "en": [
+    "Soon Jesal tired of it and used force again.",
+    "But Toral did not waver."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s8",
+   "s": 40.297,
+   "e": 48.188,
+   "gu": "ધીમે ધીમે, તોરલની ભક્તિએ બહારવટિયાને સાચો સંત બનાવી દીધો. આજે પણ ગવાય છે, પાપ તારું પરકાશ, જાડેજા.",
+   "en": [
+    "Slowly, Toral's devotion turned the outlaw into a true saint.",
+    "People still sing: 'Paap taru parkash, Jadeja'."
+   ],
+   "who": "M"
+  },
+  {
+   "id": "s9",
+   "s": 48.188,
+   "e": 54.621,
+   "gu": "બંનેની સમાધિ અંજારમાં છે. ને લોકવાયકા કહે છે, જે દિવસે બંને સમાધિ અડી જશે...",
+   "en": [
+    "Both rest in Anjar.",
+    "And legend says, the day the two tombs touch..."
+   ],
+   "who": "F"
+  },
+  {
+   "id": "s10",
+   "s": 54.621,
+   "e": 59.191,
+   "gu": "એ દિવસે દુનિયાનો અંત આવશે! તમે આ સમાધિ જોઈ છે? કૉમેન્ટમાં કહો.",
+   "en": [
+    "...the world will end!",
+    "Have you seen these tombs? Tell us in the comments."
+   ],
+   "who": "M"
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "gsap_repeated_fromto_without_baseline",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "gsap_tween_tail",
+  "gsap_tween_tail",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.5,
+  13.1,
+  11.1,
+  11.8,
+  13.6,
+  13.8,
+  13.5,
+  12.4,
+  11.8,
+  13.6
+ ],
+ "sfx_to_voice_peak": 0.49,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
