@@ -1,0 +1,35 @@
+{
+ "dir": "otlo/work/2026-12-25-trend-godhra-vadapav",
+ "time": "2026-12-25T11:00+05:30",
+ "caption_file": "otlo/work/2026-12-25-trend-godhra-vadapav/caption.txt",
+ "proposal_id": "P1225A-1",
+ "title": "A rat in the vada pav at Godhra station: the stall is sealed. What you can do on your next train",
+ "series": "OTLO Trend (NOW, news, neutral format)",
+ "needs_approval": true,
+ "approval_note": "Topic approved by Saumya in chat 25 Dec ~07:45 IST ('Approve P1225A-1', hook A). Trend Reel: posts only after her 'Post it'. 11:00 suggested (60 min after the 10:00 Sattvik post; 19:30 post later).",
+ "facts_verified_25_dec": [
+  "Viral video: rat gnawing vada pav buns at a food stall, Godhra railway station: Sandesh 24 Dec 20:43; Gujarat First 24 Dec 23:51; NewsBytes 24 Dec 18:12",
+  "Railways sprayed pesticide / cleaned, then sealed the stall: Sandesh (quoted line on screen); Gujarat First (sealed, cleaning); NewsBytes (closed, deep cleaning + pest control)",
+  "139 call/SMS, RailMadad app, keep a photo/video as proof: Onmanorama 27 Mar 2026; Rail Madad portal takes complaints online/app/SMS: services.india.gov.in (Ministry of Railways)",
+  "Kept off screen: platform, filming date, fine, stall name/operator, official quote (none reported)"
+ ],
+ "tags": "none (news about a private vendor: no tags)",
+ "quality_bar": {
+  "standard": "Kankaria-level: real Commons photos (Godhra Jn), two news proof pages with marks (Sandesh screengrab with the rat looped; Gujarat First headline marked; Sandesh sentence with two marks), card3d vada pav taped SEALED, slam + seal stamp, phone dialing 139, ticked checklist, WhatsApp share bubble",
+  "story": "story.md",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subtitles are burned in)",
+  "sfx_to_voice_peak": 0.44,
+  "flash_frames_repaired": [],
+  "duration_s": 31.06,
+  "chars_per_sec": [10.3, 14.7, 11.1, 12.0, 12.8, 13.9],
+  "music": "otlo-city-3 (Piya-Vaggo by Ostenvegr, CC BY, credited in caption)",
+  "cover": "cover.html (cover-2.0, now) -> thumb.png; previews.jpg checked, grid 3:4 readable",
+  "frames_reviewed": true,
+  "cutcheck": "cutcheck.py targets the old window.render pipeline and cannot run on HyperFrames builds; hyperframes check (text hidden/cut/overlap) = 0 errors, frames reviewed every 0.5 s",
+  "matches_kankaria_standard": "close: one 3D shot (card3d) instead of two; no real footage found on Commons"
+ },
+ "experiment": {"treatment": "documentary-proof news", "narrator": "Sadaltager", "structure": "hook-proof-turn-howto-share", "hook": "shock + familiar food", "metaphor": "vada pav taped SEALED"},
+ "review": "Strongest: frame 0 is the real Godhra station with 'વડાપાઉંમાં ઉંદર!', and by 1.7 s Sandesh's own screengrab shows the rat with a loop drawn on it; the payoff is useful (139 slams on a phone, three ticks). Weakest: s2 runs at 14.7 chars/s (just over 14); the Sandesh clipping in s3 is one line of small newsprint (readable only once zoomed); no real station footage, so motion comes from photo push-ins, proof pages and the 3D card.",
+ "neutrality": "'As reported' on screen and in the voice; no stall name, operator or faces; we never use the viral clip itself, only the outlets' published pages; food safety only, no reference to Godhra's past; no health advice beyond 'report it'."
+}

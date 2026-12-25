@@ -1,0 +1,149 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 31.06,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.34,
+   "gu": "ગોધરા સ્ટેશનના એક સ્ટોલ પર, વડાપાઉંના પાઉં કોતરતો ઉંદર!",
+   "en": [
+    "At a stall on Godhra station:",
+    "a rat gnawing the vada pav buns!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.34,
+   "e": 8.88,
+   "gu": "આનો વીડિયો વાયરલ થયો, ને રેલવે તંત્ર હરકતમાં આવ્યું.",
+   "en": [
+    "The video went viral,",
+    "and the railways moved."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 8.88,
+   "e": 13.48,
+   "gu": "અહેવાલ મુજબ, સ્ટોલ પર દવા છંટાઈ, ને પછી, સ્ટોલ સીલ!",
+   "en": [
+    "As reported, the stall was sprayed,",
+    "and then sealed."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 13.48,
+   "e": 17.66,
+   "gu": "પણ સવાલ આપણો છે. તમારી સાથે આવું થાય, તો શું કરશો?",
+   "en": [
+    "But the real question is ours:",
+    "if it happens to you, what do you do?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 17.66,
+   "e": 25.46,
+   "gu": "એક ત્રણ નવ પર ફોન કે મેસેજ કરો, અથવા રેલ મદદ એપ પર ફરિયાદ કરો. ને ફોટો કે વીડિયો, સાબિતી તરીકે રાખો.",
+   "en": [
+    "Call or SMS 139, or complain on the RailMadad app.",
+    "Keep a photo or video as proof."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 25.46,
+   "e": 28.26,
+   "gu": "આ અઠવાડિયે ટ્રેનમાં જનારને, આ મોકલી દો.",
+   "en": [
+    "Send this to whoever's",
+    "taking a train this week."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "content_overlap",
+  "container_overflow",
+  "escaped_container",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.3,
+  14.7,
+  11.1,
+  12.0,
+  12.8,
+  13.9
+ ],
+ "sfx_to_voice_peak": 0.45,
+ "music_credit": "Music: Piya-Vaggo (Pleasure) by Ostenvegr (CC BY, jamendo)",
+ "flash_frames_repaired": []
+}

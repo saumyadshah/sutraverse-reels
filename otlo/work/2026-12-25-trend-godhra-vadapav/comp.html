@@ -1,0 +1,188 @@
+<!-- OTLO 2.0 (STUDIO §10) + v6/v7/v8 · P1225A-1 "A rat in the vada pav at Godhra station: the stall is sealed. What you can do" · OTLO Trend (NOW, kesudo)
+ Style: night-desk news on the indigo stage; real photos lead (Godhra Jn, Commons), two proof pages carry the incident (Sandesh's screengrab of the
+ viral video with the rat, Gujarat First's headline, Sandesh's line on spraying + sealing). We never use the viral clip itself.
+ Metaphor object: the vada pav (example photo). It is taped SEALED at the turn, then the phone with 139 replaces it in the payoff.
+ Share trigger: a WhatsApp bubble to "whoever is taking a train this week".
+ Neutral: "as reported", no stall name, no operator, no faces; food safety only; nothing about Godhra's past.
+ TIMING RULE (11.8): every exit / camera move starts at the NEXT line's start.
+ Path: A station + Sandesh rat still (540,960) s1 → B Gujarat First headline, viral, railways moved (1620,960) s2 → C Sandesh clipping, sprayed, SEALED
+ (540,2880) s3 ⇢barwipe D card3d vada pav taped, "what would you do?" (1620,2880) s4 → E 139 / RailMadad / proof checklist + phone (540,4800) s5
+ → F WhatsApp bubble, send it (1620,4800) s6. 3D: card3d (vada pav). -->
+<!--STYLE-->
+:root{--accent:var(--kesudo)}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(242,106,33,.18),transparent 70%),
+  radial-gradient(35% 14% at 78% 16%,rgba(200,150,46,.14),transparent 70%),radial-gradient(40% 14% at 25% 50%,rgba(168,50,45,.14),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(242,106,33,.14),transparent 70%),radial-gradient(40% 16% at 30% 83%,rgba(200,150,46,.14),transparent 70%),
+  radial-gradient(40% 14% at 75% 83%,rgba(242,106,33,.16),transparent 70%)}
+.hl{position:absolute;font:760 124px/1.06 'Anek Gujarati';font-stretch:86%;color:var(--sand);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:var(--kesudo);line-height:1.1}
+.hl .ln{display:block;line-height:1.2}
+.hl .wd{line-height:1.1}
+.en{position:absolute;font:700 30px/1.3 'Inter';letter-spacing:5px;color:#E6E2D8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.9)}
+.cr{position:absolute;font:600 22px/1.3 'Inter';color:#D3CEDF;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.95)}
+.ex{position:absolute;padding:6px 14px 4px;border-radius:6px;background:rgba(15,23,51,.85);border:2px solid var(--brass);font:700 20px/1.3 'Inter';letter-spacing:4px;color:var(--sand);opacity:0;white-space:nowrap}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.94) 0,rgba(15,23,51,.5) 26%,rgba(15,23,51,.25) 50%,rgba(15,23,51,.7) 78%,rgba(15,23,51,.97) 100%)}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:var(--kesudo);color:#fff;font:700 52px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.55)}
+.chip small{font:700 22px/1.3 'Inter';letter-spacing:3px}
+.chip.iv{background:var(--sand);color:var(--indigo)}
+.ltx{position:absolute;opacity:0;white-space:nowrap;padding:14px 26px 8px 34px;background:rgba(15,23,51,.9);border-left:10px solid var(--kesudo);border-radius:0 12px 12px 0}
+.ltx b{display:block;font:760 58px/1.15 'Anek Gujarati';font-stretch:90%;color:var(--sand)}
+.ltx small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#E9C46A}
+.seal{position:absolute;padding:12px 34px 6px;border:8px solid #fff;border-radius:18px;color:#fff;font:760 150px/1.05 'Anek Gujarati';font-stretch:86%;background:rgba(168,50,45,.95);opacity:0;white-space:nowrap;box-shadow:0 20px 44px rgba(0,0,0,.6)}
+.seal small{display:block;font:700 28px/1.5 'Inter';letter-spacing:8px;color:#FFE3DA;text-align:center}
+.sk{position:absolute;opacity:0}
+.sk svg{overflow:visible}.sk path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.s3d{position:absolute}
+/* D: SEALED tape across the vada pav */
+.tape{position:absolute;left:-60px;width:1200px;height:96px;opacity:0;background:repeating-linear-gradient(135deg,#F2C230 0 46px,#1E1A17 46px 92px);box-shadow:0 12px 26px rgba(0,0,0,.55);
+  font:800 44px/96px 'Inter';letter-spacing:14px;color:#fff;text-align:center;white-space:nowrap}
+.tape span{background:#A8322D;padding:6px 24px 4px;border-radius:6px}
+.q{position:absolute;opacity:0;font:760 400px/1 'Anek Gujarati';font-stretch:86%;color:var(--kesudo);text-shadow:0 14px 40px rgba(0,0,0,.6)}
+/* E: checklist (numbered rows) + a phone */
+.list{position:absolute;opacity:0;width:600px}
+.it{position:relative;display:flex;align-items:center;gap:22px;height:150px;opacity:0;white-space:nowrap}
+.it .tk{display:inline-block;width:76px;height:76px;border-radius:50%;background:var(--kesudo);color:#fff;text-align:center;font:760 48px/80px 'Anek Gujarati';font-stretch:86%;flex:none;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.it b{display:block;font:760 66px/1.12 'Anek Gujarati';font-stretch:88%;color:var(--sand)}
+.it small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#E9C46A}
+.phone{position:absolute;opacity:0;width:340px;height:700px;border-radius:56px;background:#0E1430;border:12px solid #2B3566;box-shadow:0 34px 70px rgba(0,0,0,.65)}
+.phone .scr{position:absolute;left:18px;top:60px;right:18px;bottom:60px;border-radius:30px;background:linear-gradient(180deg,#1B2F6B,#0F1733);overflow:hidden}
+.phone .notch{position:absolute;left:50%;top:18px;margin-left:-60px;width:120px;height:26px;border-radius:14px;background:#2B3566}
+.phone .num{position:absolute;left:0;right:0;top:110px;text-align:center;font:760 130px/1.1 'Anek Gujarati';font-stretch:86%;color:#fff}
+.phone .lat{position:absolute;left:0;right:0;top:270px;text-align:center;font:800 32px/1.2 'Inter';letter-spacing:6px;color:#E9C46A}
+.phone .call{position:absolute;left:50%;bottom:70px;margin-left:-62px;width:124px;height:124px;border-radius:50%;background:#2FA84F;box-shadow:0 0 0 0 rgba(47,168,79,.5)}
+.phone .call:after{content:'';position:absolute;left:38px;top:38px;width:48px;height:48px;background:#fff;
+  clip-path:polygon(18% 0,38% 4%,46% 28%,34% 40%,60% 66%,72% 54%,96% 62%,100% 82%,84% 100%,40% 86%,8% 50%,0 18%)}
+.src{position:absolute;opacity:0;font:600 22px/1.3 'Inter';letter-spacing:1px;color:#D3CEDF;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.95)}
+/* F: WhatsApp bubble */
+.wa{position:absolute;opacity:0;background:#DCF8C6;border-radius:28px 28px 6px 28px;padding:24px 36px 16px;box-shadow:0 20px 40px rgba(0,0,0,.5);white-space:nowrap}
+.wa .who{font:700 24px/1.4 'Inter';color:#0F5C5F;letter-spacing:1px}
+.wa .msg{font:760 64px/1.2 'Anek Gujarati';font-stretch:92%;color:#1E1A17}
+.wa .tm{font:600 20px/1.4 'Inter';color:rgba(30,26,23,.55);text-align:right}
+.stp{position:absolute;opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <!-- A · frame 0: Godhra station already pushing in, "a rat in the vada pav!"; then Sandesh's screengrab of the viral video, the rat looped -->
+ <div class="bleed" id="aB" style="left:0;top:0;width:1080px;height:1920px"><img id="aBi" src="img/godhra.jpg" style="object-position:38% 50%"><div class="shd"></div></div>
+ <div class="hl" id="hA" style="left:80px;top:330px"><span class="ln">વડાપાઉંમાં <em>ઉંદર!</em></span></div>
+ <div class="en" id="eA" style="left:86px;top:492px">A RAT IN THE VADA PAV · GODHRA STATION</div>
+ <div class="ltx" id="ltA" style="left:0;top:1120px"><b>ગોધરા રેલવે સ્ટેશન</b><small>PANCHMAHAL · GUJARAT</small></div>
+ <div class="cr" id="crA" style="left:80px;top:1250px">Godhra Jn: Arjuncm3 · CC BY-SA 3.0</div>
+ <div class="proof" id="pA" style="left:130px;top:600px"></div>
+ <!-- B · the video went viral; the railways moved (Gujarat First headline, marked) -->
+ <div class="bleed" id="bB" style="left:1080px;top:0;width:1080px;height:1920px"><img id="bBi" src="img/godhra.jpg" style="object-position:70% 50%;filter:blur(8px)"><div class="shd" style="background:rgba(15,23,51,.8)"></div></div>
+ <div class="hl" id="hB" style="left:1160px;top:330px;font-size:116px"><span class="ln">વીડિયો <em>વાયરલ</em></span></div>
+ <div class="proof" id="pB" style="left:1170px;top:560px"></div>
+ <div class="chip" id="kB" style="left:1170px;top:1010px">રેલવે હરકતમાં<small> · RAILWAYS ACT</small></div>
+ <div class="sk" id="skB" style="left:1170px;top:1100px;width:520px;height:40px"></div>
+ <!-- C · as reported: sprayed, then SEALED (Sandesh's own line, torn clipping), the seal slams -->
+ <div class="bleed" id="cB" style="left:0;top:1920px;width:1080px;height:1920px"><img id="cBi" src="img/vadapav.jpg" style="filter:blur(10px)"><div class="shd" style="background:rgba(15,23,51,.82)"></div></div>
+ <div class="chip iv" id="kC" style="left:80px;top:2230px">અહેવાલ મુજબ<small> · AS REPORTED</small></div>
+ <div class="proof" id="pC" style="left:40px;top:2440px"></div>
+ <div class="ltx" id="ltC" style="left:0;top:2760px"><b>દવાનો છંટકાવ</b><small>PESTICIDE SPRAYED</small></div>
+ <div class="seal" id="sC" style="left:300px;top:2930px">સીલ!<small>SEALED</small></div>
+ <!-- D · the turn: the vada pav, taped SEALED (card3d), "if it happens to you, what will you do?" -->
+ <div class="s3d" id="d3" style="left:1080px;top:2200px;width:1080px;height:1100px"></div>
+ <div class="ex" id="exD" style="left:1160px;top:3200px">EXAMPLE PHOTO · VADA PAV</div>
+ <div class="cr" id="crD" style="left:1160px;top:3250px">Vada pav: Sharvarism · CC BY-SA 4.0</div>
+ <div class="tape" id="tp1" style="left:1020px;top:2620px;transform:rotate(-8deg)"><span>SEALED · સીલ</span></div>
+ <div class="tape" id="tp2" style="left:1020px;top:2800px;transform:rotate(6deg)"><span>SEALED · સીલ</span></div>
+ <div class="hl" id="hD1" style="left:1160px;top:2250px;font-size:104px"><span class="ln">પણ સવાલ <em>આપણો</em></span></div>
+ <div class="hl" id="hD2" style="left:1160px;top:2250px;font-size:116px"><span class="ln">તમારી સાથે થાય,</span><span class="ln">તો <em>શું કરશો?</em></span></div>
+ <div class="q" id="qD" style="left:1780px;top:2840px">?</div>
+ <!-- E · the payoff: 139 (call or SMS) · RailMadad app · keep a photo/video; the phone dials 139 -->
+ <div class="bleed" id="eB" style="left:0;top:3840px;width:1080px;height:1920px"><img id="eBi" src="img/platform.jpg" style="filter:blur(3px)"><div class="shd" style="background:linear-gradient(180deg,rgba(15,23,51,.95) 0,rgba(15,23,51,.72) 30%,rgba(15,23,51,.72) 70%,rgba(15,23,51,.97) 100%)"></div></div>
+ <div class="hl" id="hE" style="left:80px;top:4170px;font-size:108px"><span class="ln">આવું થાય <em>તો</em></span></div>
+ <div class="phone" id="phE" style="left:600px;top:4400px"><div class="notch"></div><div class="scr"><div class="num" id="phN">૧૩૯</div><div class="lat">RAIL MADAD</div><div class="call" id="phC"></div></div></div>
+ <div class="list" id="lsE" style="left:70px;top:4380px">
+   <div class="it" id="e1"><span class="tk">૧</span><div><b>૧૩૯</b><small>CALL OR SMS</small></div></div>
+   <div class="it" id="e2"><span class="tk">૨</span><div><b>રેલ મદદ એપ</b><small>RAILMADAD APP</small></div></div>
+   <div class="it" id="e3"><span class="tk">૩</span><div><b>ફોટો / વીડિયો</b><small>KEEP IT AS PROOF</small></div></div></div>
+ <div class="src" id="srcE" style="left:80px;top:5160px">Sources: Onmanorama · RailMadad, Ministry of Railways (india.gov.in)</div>
+ <div class="cr" id="crE" style="left:80px;top:5200px">Platform: Ravi Dwivedi · CC BY-SA 4.0 · representative</div>
+ <!-- F · send it to whoever is taking a train this week -->
+ <div class="bleed" id="fB" style="left:1080px;top:3840px;width:1080px;height:1920px"><img id="fBi" src="img/godhra.jpg" style="object-position:30% 50%"><div class="shd"></div></div>
+ <div class="wa" id="waF" style="left:1250px;top:4420px"><div class="who">~ તમે</div><div class="msg">ટ્રેનમાં જાઓ છો?</div><div class="msg">આ પહેલાં જો 👇</div><div class="tm">20:45 ✓✓</div></div>
+ <div class="hl" id="hF" style="left:1160px;top:4900px;font-size:100px"><span class="ln">ટ્રેનમાં જનારને</span><span class="ln"><em>મોકલો</em></span></div>
+ <div class="step stp" id="fS" style="left:1166px;top:5160px"><b></b><i></i></div>
+ <div class="cr" id="crF" style="left:1160px;top:5195px">Godhra Jn: Arjuncm3 · CC BY-SA 3.0</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">OTLO હમણાં</span>Godhra · Panchmahal</div>
+<!--/HUD-->
+<!--BUILD-->
+const D = id => L[id].e - L[id].s, s = id => L[id].s, at = (id, f) => L[id].s + f * D(id);
+const W = (id, sub, off = 0) => { const l = L[id], i = l.gu.indexOf(sub); if (i < 0) throw new Error('word not in line: ' + sub); return l.s + (l.e - l.s) * i / l.gu.length + off; };
+const out = (sel, t, d = .24) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .35) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+
+// s1 · frame 0: the station already pushing in, the claim up; lower third; Sandesh's screengrab rises, the rat gets a loop on "ઉંદર"
+cut(0, 540, 960, 1.05);
+gsap.set(['#aB', '#hA'], {opacity: 1});
+tl.fromTo('#aBi', {scale: 1.0, x: 0}, {scale: 1.14, x: -40, duration: s('s2') + .3, ease: 'none'}, 0);
+tl.fromTo('#hA .ln', {y: 16}, {y: 0, duration: .5, ease: E}, 0); kicker(.25); sfx('whoosh', .1);
+tl.fromTo('#hA em', {scale: 1}, {scale: 1.1, duration: .22, yoyo: true, repeat: 1, transformOrigin: '30% 60%'}, .55); sfx('pop', .6);
+show('#eA', .45, .3);
+look(.3, 540, 960, 1, 1.4, 'power2.inOut');
+lt3('#ltA', W('s1', 'ગોધરા', .1), W('s1', 'વડાપાઉંના', -.1)); show('#crA', .5, .3);
+out('#crA', W('s1', 'વડાપાઉંના', -.1));
+proof('#pA', W('s1', 'વડાપાઉંના', -.05), {page: 'sandesh', crop: [520, 640, 760, 640], w: 820, site: 'sandesh.com', date: '24 DEC 2026',
+  marks: [{p: 'rat', style: 'loop', rect: [868, 850, 140, 440], at: W('s1', 'ઉંદર', -.05)}]});
+tl.to('#aB', {opacity: .45, duration: .4}, W('s1', 'વડાપાઉંના', -.05));
+
+// s2 · the video went viral (Gujarat First headline, marker on "વીડિયો વાયરલ"); the railways moved (chip + drawn underline)
+out(['#hA', '#eA', '#pA'], s('s2')); travel(s('s2'), 1620, 960, 1, .85); leak(s('s2') + .05, .4, .9);
+show('#bB', .5, .3); tl.fromTo('#bBi', {scale: 1.12}, {scale: 1, duration: D('s2') + .6, ease: 'none'}, s('s2'));
+words('#hB', s('s2') + .3, .1);
+proof('#pB', at('s2', .18), {page: 'gfirst', crop: [440, 300, 920, 200], w: 900, site: 'gujaratfirst.com', date: '24 DEC 2026',
+  marks: [{p: 'viral', rect: [900, 376, 238, 54], at: W('s2', 'વાયરલ', -.05)}]});
+pop('#kB', W('s2', 'રેલવે', -.1));
+sketch('#skB', 'underline', W('s2', 'હરકતમાં', -.05), {dur: .45, col: '#F6EEDF', w: 7});
+
+// s3 · as reported: sprayed, then sealed (Sandesh's sentence, two marks), the seal slams on "સીલ"
+out(['#hB', '#pB', '#kB', '#skB', '#bB'], s('s3')); travel(s('s3'), 540, 2880, 1, .85);
+show('#cB', s('s2') + .5, .3); tl.fromTo('#cBi', {scale: 1.1}, {scale: 1, duration: D('s3') + .6, ease: 'none'}, s('s3'));
+pop('#kC', s('s3') + .3);
+proof('#pC', at('s3', .2), {page: 'sandesh', crop: [690, 1921, 1100, 50], w: 1000, site: 'sandesh.com', date: '24 DEC 2026', zoom: true,
+  marks: [{p: 'spray', rect: [833, 1925, 198, 44], at: W('s3', 'દવા', -.05)}, {p: 'seal', rect: [1560, 1925, 92, 44], at: W('s3', 'સીલ', -.05)}]});
+lt3('#ltC', W('s3', 'દવા', .15));
+slam('#sC', W('s3', 'સીલ', -.4)); tl.to('#sC', {rotation: -5, duration: .01}, W('s3', 'સીલ', -.15));
+
+// s4 · the turn (barwipe): the vada pav rises in 3D and gets taped SEALED; "but the question is ours"; "if it happens to you, what will you do?"
+out(['#kC', '#pC', '#ltC', '#sC', '#cB'], s('s4') + .48, .05);
+barwipe(s('s4'), 1620, 2880, 1, .8);
+scene3d('#d3', s('s4') + .45, D('s4') + .2, {type: 'card3d', img: 'img/vadapav.jpg', out: false});
+show('#exD', s('s4') + .9, .3); show('#crD', s('s4') + .9, .3);
+words('#hD1', s('s4') + .5, .1);
+tl.fromTo('#tp1', {opacity: 0, x: -400}, {opacity: 1, x: 0, duration: .35, ease: 'power3.out'}, at('s4', .3)); sfx('swish', at('s4', .3));
+tl.fromTo('#tp2', {opacity: 0, x: 400}, {opacity: 1, x: 0, duration: .35, ease: 'power3.out'}, at('s4', .38)); sfx('swish', at('s4', .38));
+out('#hD1', W('s4', 'તમારી', -.35), .2);
+words('#hD2', W('s4', 'તમારી', 0), .1);
+tl.fromTo('#qD', {opacity: 0, scale: .4, rotation: -20}, {opacity: 1, scale: 1, rotation: 8, duration: .55, ease: 'back.out(2)'}, W('s4', 'શું', -.05)); sfx('pop', W('s4', 'શું'));
+
+// s5 · the payoff: 139 slams on the phone, then the checklist ticks on each spoken item; sources on screen
+out(['#hD2', '#qD', '#tp1', '#tp2', '#exD', '#crD', '#d3'], s('s5'), .25); travel(s('s5'), 540, 4800, 1, .85); leak(s('s5') + .05, .45, 1.0);
+show('#eB', s('s4') + .9, .3); tl.fromTo('#eBi', {scale: 1.1}, {scale: 1, duration: D('s5') + .8, ease: 'none'}, s('s5'));
+words('#hE', s('s5') + .3, .1);
+tl.fromTo('#phE', {opacity: 0, y: 120, rotation: 6}, {opacity: 1, y: 0, rotation: 3, duration: .6, ease: E}, s('s5') + .2); sfx('shutter', s('s5') + .25);
+tl.set('#lsE', {opacity: 1}, s('s5') + .2);
+hush(W('s5', 'એક', -.4), .4);
+slam('#phN', W('s5', 'એક', -.05));
+ticks('.it', [W('s5', 'ત્રણ', 0), W('s5', 'રેલ', 0), W('s5', 'ફોટો', 0)]);
+for (let k = 0; k < 3; k++) tl.fromTo('#phC', {boxShadow: '0 0 0 0 rgba(47,168,79,.6)'}, {boxShadow: '0 0 0 46px rgba(47,168,79,0)', duration: .8, ease: 'power2.out'}, W('s5', 'ફોન', 0) + k * .8);
+show('#srcE', at('s5', .3), .3); show('#crE', at('s5', .3), .3);
+tl.to('#e1', {opacity: .55, duration: .3}, W('s5', 'રેલ', -.1)); tl.to('#e2', {opacity: .55, duration: .3}, W('s5', 'ફોટો', -.1));
+
+// s6 · send it: the WhatsApp bubble lands, the headline, the OTLA step
+out(['#hE', '#phE', '#lsE', '#srcE', '#crE', '#eB'], s('s6')); travel(s('s6'), 1620, 4800, 1, .85);
+show('#fB', s('s5') + .5, .3); tl.fromTo('#fBi', {scale: 1.12}, {scale: 1, duration: D('s6') + 3, ease: 'none'}, s('s6'));
+tl.fromTo('#waF', {opacity: 0, y: 60, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.8)', transformOrigin: '100% 100%'}, s('s6') + .3); sfx('pop', s('s6') + .35);
+words('#hF', at('s6', .35), .1);
+step('#fS', at('s6', .7)); sfx('chime', at('s6', .72));
+show('#crF', s('s6') + .5, .3);
+out(['#waF', '#hF', '#fS', '#crF'], L.s6.e + .05, .3);
+<!--/BUILD-->
