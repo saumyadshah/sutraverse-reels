@@ -1,0 +1,42 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-culture-2"},
+ "ambience": "street",
+ "max_duration": 38,
+ "upscale": true,
+ "lines": [
+  {"id": "s1", "gu": "ઉત્તરાયણ પહેલાં, અમદાવાદના બ્રિજ પર આ તાર કોણ બાંધે છે?",
+   "en": ["Before Uttarayan, who ties these wires", "across Amdavad's bridges?"]},
+  {"id": "s2", "gu": "શાહપુરના મનોજભાઈ ભાવસાર, ને એમનું મિશન સેફ ઉત્તરાયણ.",
+   "en": ["Manojbhai Bhavsar of Shahpur,", "and his Mission Safe Uttarayan."]},
+  {"id": "s3", "gu": "શરૂઆત થઈ બે હજાર આઠમાં, પતંગની દોરીથી થયેલા એક જીવલેણ અકસ્માત પછી.",
+   "en": ["It began in 2008,", "after a fatal kite-string accident."]},
+  {"id": "s4", "gu": "ઉપરથી પડતી દોરી તાર પર અટકે, ને બાઇકવાળાના ગળા સુધી ન પહોંચે.",
+   "en": ["Falling string catches on the wire,", "not on a rider's neck."]},
+  {"id": "s5", "gu": "બાઇક માટે તારનું ગાર્ડ પણ એમણે બનાવ્યું. ને આ બધું, પોતાના ખર્ચે, દર ઉત્તરાયણ પહેલાં.",
+   "en": ["He made a wire guard for bikes too.", "All at his own cost, before every Uttarayan."]},
+  {"id": "s6", "gu": "રોજ બ્રિજ પરથી બાઇક લઈને જનારને, આ મોકલી દો.",
+   "en": ["Send this to whoever", "rides over a bridge every day."], "tail": 2.8}
+ ],
+ "thumb": {"gu": "આ તાર કોણ બાંધે છે?", "en": "Who ties these wires?"},
+ "images": [
+  {"id": "bridge", "source": "commons", "query": "Nehru Bridge Ahmedabad", "min_width": 1000},
+  {"id": "bridge", "source": "commons", "query": "Ellis Bridge Ahmedabad", "min_width": 900},
+  {"id": "bridge", "source": "commons", "query": "Sabarmati bridge Ahmedabad", "min_width": 900},
+  {"id": "flyover", "source": "commons", "query": "flyover Ahmedabad traffic", "min_width": 1000},
+  {"id": "flyover", "source": "commons", "query": "Ahmedabad flyover", "min_width": 900},
+  {"id": "kites", "source": "commons", "query": "Uttarayan kites sky Ahmedabad", "min_width": 1000},
+  {"id": "kites", "source": "commons", "query": "kite festival Gujarat sky", "min_width": 900},
+  {"id": "manja", "source": "commons", "query": "manja kite string spool", "min_width": 900},
+  {"id": "manja", "source": "commons", "query": "kite string reel firki", "min_width": 800},
+  {"id": "clipkites", "source": "commons_video", "query": "Uttarayan kites", "seconds": 6, "start": 0},
+  {"id": "clipkites", "source": "commons_video", "query": "kite flying India", "seconds": 6, "start": 0}
+ ]
+}
