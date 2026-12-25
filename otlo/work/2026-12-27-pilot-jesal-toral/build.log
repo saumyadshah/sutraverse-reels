@@ -1,10 +1,7 @@
-samadhi_real COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-samadhi_real ok File:Surya anjar.jpg Public domain
-samadhi_real exists
 take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 40.6 s, cuts [7.45, 15.53, 24.24, 34.6]
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 45.2 s, cuts [4.66, 12.18, 16.84, 22.79, 26.2, 34.82]
 take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 39.8 s, cuts [8.13, 17.91, 23.99, 30.85]
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 31.2 s, cuts [3.37, 10.65, 16.48, 21.71]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
@@ -15,5 +12,7 @@ s7 kept (existing clip)
 s8 kept (existing clip)
 s9 kept (existing clip)
 s10 kept (existing clip)
+s11 kept (existing clip)
+s12 kept (existing clip)
 
 ASSETS OK
