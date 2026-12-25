@@ -1,0 +1,172 @@
+<!-- OTLO 2.0 (STUDIO §10) + v6/v7/v8 · P1225P-1 "He ties wires on Amdavad's bridges every Uttarayan, at his own cost" · OTLO Trend (NOW, kesudo)
+ Style: character story told through real photos: Nehru Bridge (Commons) at frame 0, then his own photos (supplied by Saumya, banner phone and
+ registration numbers blurred), The Better India 2017 as the proof page for 2008, a drawn diagram of how the wire catches the string.
+ Metaphor object: the WIRE, drawn across frame 0, catching the string in s4, and becoming the OTLA step at the end.
+ Share trigger: WhatsApp bubble to "whoever rides over a bridge". TIMING RULE (11.8): exits and camera moves start at the NEXT line's start.
+ Path: A bridge + wire (540,960) s1 → B his portrait (1620,960) s2 → C 2008 + proof page (540,2880) s3 ⇢barwipe D diagram (1620,2880) s4
+ → E him on the lift + 3 ticks (540,4800) s5 → F WhatsApp, send it (1620,4800) s6. -->
+<!--STYLE-->
+:root{--accent:var(--kesudo)}
+#world{position:absolute;left:0;top:0;width:2160px;height:5760px}
+.wall{position:absolute;inset:-1200px;background:radial-gradient(40% 18% at 30% 16%,rgba(242,106,33,.18),transparent 70%),
+  radial-gradient(35% 14% at 78% 16%,rgba(200,150,46,.14),transparent 70%),radial-gradient(40% 14% at 25% 50%,rgba(168,50,45,.14),transparent 70%),
+  radial-gradient(40% 14% at 75% 50%,rgba(242,106,33,.14),transparent 70%),radial-gradient(40% 16% at 30% 83%,rgba(200,150,46,.14),transparent 70%),
+  radial-gradient(40% 14% at 75% 83%,rgba(242,106,33,.16),transparent 70%)}
+.hl{position:absolute;font:760 124px/1.06 'Anek Gujarati';font-stretch:86%;color:var(--sand);opacity:0;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:var(--kesudo);line-height:1.1}
+.hl .ln{display:block;line-height:1.2}
+.hl .wd{line-height:1.1}
+.en{position:absolute;font:700 30px/1.3 'Inter';letter-spacing:5px;color:#E6E2D8;opacity:0;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.9)}
+.cr{position:absolute;font:600 22px/1.3 'Inter';color:#D3CEDF;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.95)}
+.bleed{position:absolute;overflow:hidden;opacity:0}
+.bleed img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.bleed .shd{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.94) 0,rgba(15,23,51,.5) 26%,rgba(15,23,51,.2) 50%,rgba(15,23,51,.7) 78%,rgba(15,23,51,.97) 100%)}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:40px;background:var(--kesudo);color:#fff;font:700 52px/1.25 'Anek Gujarati';font-stretch:100%;opacity:0;white-space:nowrap;box-shadow:0 16px 34px rgba(0,0,0,.55)}
+.chip small{font:700 22px/1.3 'Inter';letter-spacing:3px}
+.chip.iv{background:var(--sand);color:var(--indigo)}
+.ltx{position:absolute;opacity:0;white-space:nowrap;padding:14px 26px 8px 34px;background:rgba(15,23,51,.9);border-left:10px solid var(--kesudo);border-radius:0 12px 12px 0}
+.ltx b{display:block;font:760 64px/1.15 'Anek Gujarati';font-stretch:90%;color:var(--sand)}
+.ltx small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#E9C46A}
+.big{position:absolute;opacity:0;font:760 300px/1 'Anek Gujarati';font-stretch:86%;color:var(--sand);text-shadow:0 14px 40px rgba(0,0,0,.6);white-space:nowrap}
+.big em{font-style:normal;color:var(--kesudo)}
+.pcard{position:absolute;opacity:0;overflow:hidden;border:8px solid var(--sand);border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.pcard img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.svgx{position:absolute;opacity:0;overflow:visible}
+.svgx path,.svgx line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.svgx circle{fill:none}
+/* E: checklist */
+.list{position:absolute;opacity:0;width:900px}
+.it{position:relative;display:flex;align-items:center;gap:22px;height:150px;opacity:0;white-space:nowrap}
+.it .tk{display:inline-block;width:76px;height:76px;border-radius:50%;background:var(--kesudo);color:#fff;text-align:center;font:760 48px/80px 'Anek Gujarati';font-stretch:86%;flex:none;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.it b{display:block;font:760 66px/1.12 'Anek Gujarati';font-stretch:88%;color:var(--sand);text-shadow:0 4px 16px rgba(0,0,0,.8)}
+.it small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#E9C46A;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.src{position:absolute;opacity:0;font:600 22px/1.3 'Inter';letter-spacing:1px;color:#D3CEDF;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.95)}
+.wa{position:absolute;opacity:0;background:#DCF8C6;border-radius:28px 28px 6px 28px;padding:24px 36px 16px;box-shadow:0 20px 40px rgba(0,0,0,.5);white-space:nowrap}
+.wa .who{font:700 24px/1.4 'Inter';color:#0F5C5F;letter-spacing:1px}
+.wa .msg{font:760 64px/1.2 'Anek Gujarati';font-stretch:92%;color:#1E1A17}
+.wa .tm{font:600 20px/1.4 'Inter';color:rgba(30,26,23,.55);text-align:right}
+.stp{position:absolute;opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world"><div class="wall"></div>
+ <!-- A · frame 0: Nehru Bridge pushing in; a wire draws across the sky; a kite string falls onto it -->
+ <div class="bleed" id="aB" style="left:0;top:0;width:1080px;height:1920px"><img id="aBi" src="img/bridge.jpg" style="object-position:30% 50%"><div class="shd"></div></div>
+ <svg class="svgx" id="wA" style="left:0;top:0" width="1080" height="1920"><path id="wAw" d="M -20 760 C 300 800, 780 800, 1100 750" stroke="#F6EEDF" stroke-width="7"/>
+   <path id="wAs" d="M 820 520 C 760 600, 840 660, 760 720 S 700 790, 690 800" stroke="#F26A21" stroke-width="4"/></svg>
+ <div class="hl" id="hA" style="left:80px;top:330px"><span class="ln">આ તાર કોણ</span><span class="ln"><em>બાંધે છે?</em></span></div>
+ <div class="en" id="eA" style="left:86px;top:640px">WHO TIES THESE WIRES? · AMDAVAD</div>
+ <div class="ltx" id="ltA" style="left:0;top:1160px"><b>નેહરુ બ્રિજ</b><small>SABARMATI · AHMEDABAD</small></div>
+ <div class="cr" id="crA" style="left:80px;top:1290px">Nehru Bridge: Wikimedia Commons · CC BY-SA 3.0</div>
+ <!-- B · the man: his portrait in front of his own banner -->
+ <div class="bleed" id="bB" style="left:1080px;top:0;width:1080px;height:1920px"><img id="bBi" src="img/manoj.jpg" style="object-position:44% 30%;filter:blur(14px)"><div class="shd" style="background:rgba(15,23,51,.72)"></div></div>
+ <div class="pcard" id="bC" style="left:1140px;top:300px;width:960px;height:720px"><img id="bCi" src="img/manoj.jpg"></div>
+ <div class="ltx" id="ltB" style="left:1080px;top:1080px"><b>મનોજભાઈ ભાવસાર</b><small>SHAHPUR · AHMEDABAD</small></div>
+ <div class="chip" id="kB" style="left:1160px;top:1260px">મિશન સેફ ઉત્તરાયણ<small> · MISSION SAFE UTTARAYAN</small></div>
+ <div class="cr" id="crB" style="left:1160px;top:1380px">Photo: supplied to OTLO · numbers on banner blurred</div>
+ <!-- C · it began in 2008, after a fatal accident (The Better India, 2017, marked) -->
+ <div class="bleed" id="cB" style="left:0;top:1920px;width:1080px;height:1920px"><img id="cBi" src="img/kites.jpg" style="filter:blur(6px)"><div class="shd" style="background:rgba(15,23,51,.72)"></div></div>
+ <div class="big" id="yC" style="left:80px;top:2330px">૨૦૦<em>૮</em></div>
+ <div class="chip iv" id="kC" style="left:90px;top:2650px">એક જીવલેણ અકસ્માત<small> · ONE FATAL ACCIDENT</small></div>
+ <div class="proof" id="pC" style="left:60px;top:2810px"></div>
+ <div class="cr" id="crC" style="left:80px;top:3560px">Kites: Wikimedia Commons · CC BY 2.0</div>
+ <!-- D · how it works: the string catches on the wire, not on the rider's neck -->
+ <div class="bleed" id="dB" style="left:1080px;top:1920px;width:1080px;height:1920px"><img id="dBi" src="img/flyover.jpg" style="filter:blur(5px)"><div class="shd" style="background:rgba(15,23,51,.78)"></div></div>
+ <div class="hl" id="hD" style="left:1160px;top:2250px;font-size:112px"><span class="ln">દોરી <em>તાર પર</em></span><span class="ln">અટકે</span></div>
+ <svg class="svgx" id="dg" style="left:1080px;top:2500px" width="1080" height="900">
+   <line id="dgP1" x1="140" y1="760" x2="140" y2="260" stroke="#C8962E" stroke-width="14"/>
+   <line id="dgP2" x1="940" y1="760" x2="940" y2="260" stroke="#C8962E" stroke-width="14"/>
+   <path id="dgDeck" d="M 40 770 L 1040 770" stroke="#F6EEDF" stroke-width="16"/>
+   <path id="dgW" d="M 140 270 C 400 300, 680 300, 940 270" stroke="#F6EEDF" stroke-width="8"/>
+   <path id="dgS" d="M 760 -40 C 700 60, 800 120, 700 190 S 600 260, 560 288" stroke="#F26A21" stroke-width="5"/>
+   <path id="dgS2" d="M 560 288 C 520 400, 500 520, 470 640" stroke="#F26A21" stroke-width="5" stroke-dasharray="14 16" opacity=".55"/>
+   <circle id="dgB1" cx="380" cy="728" r="40" stroke="#F6EEDF" stroke-width="8"/><circle id="dgB2" cx="560" cy="728" r="40" stroke="#F6EEDF" stroke-width="8"/>
+   <path id="dgBk" d="M 380 728 L 450 650 L 560 728 M 450 650 L 520 650 L 540 620 M 450 650 L 470 560 L 500 520" stroke="#F6EEDF" stroke-width="8"/>
+   <circle id="dgH" cx="500" cy="490" r="30" stroke="#F6EEDF" stroke-width="8"/>
+   <path id="dgX" d="M 420 360 L 540 470 M 540 360 L 420 470" stroke="#A8322D" stroke-width="14"/>
+ </svg>
+ <div class="en" id="eD" style="left:1160px;top:3500px">THE STRING STOPS ON THE WIRE, NOT ON A NECK</div>
+ <!-- E · him on the lift: three ticks -->
+ <div class="bleed" id="eB" style="left:0;top:3840px;width:1080px;height:1920px"><img id="eBi" src="img/manojbridge.jpg" style="object-position:50% 35%"><div class="shd" style="background:linear-gradient(180deg,rgba(15,23,51,.85) 0,rgba(15,23,51,.15) 22%,rgba(15,23,51,.1) 40%,rgba(15,23,51,.8) 60%,rgba(15,23,51,.97) 100%)"></div></div>
+ <div class="list" id="lsE" style="left:70px;top:4720px">
+   <div class="it" id="e1"><span class="tk">✓</span><div><b>બાઇક માટે ગાર્ડ</b><small>A WIRE GUARD FOR BIKES</small></div></div>
+   <div class="it" id="e2"><span class="tk">✓</span><div><b>પોતાના ખર્ચે</b><small>AT HIS OWN COST</small></div></div>
+   <div class="it" id="e3"><span class="tk">✓</span><div><b>દર ઉત્તરાયણ પહેલાં</b><small>BEFORE EVERY UTTARAYAN</small></div></div></div>
+ <div class="src" id="srcE" style="left:80px;top:4150px">Sources: The Better India (2017) · ETV Bharat (Jan 2026)</div>
+ <div class="cr" id="crE" style="left:80px;top:4190px">Photo (2018): supplied to OTLO</div>
+ <!-- F · send it -->
+ <div class="bleed" id="fB" style="left:1080px;top:3840px;width:1080px;height:1920px"><img id="fBi" src="img/bridge.jpg" style="object-position:70% 50%"><div class="shd"></div></div>
+ <div class="wa" id="waF" style="left:1250px;top:4420px"><div class="who">~ તમે</div><div class="msg">બ્રિજ પરથી જાય છે?</div><div class="msg">આ જો 👇</div><div class="tm">20:45 ✓✓</div></div>
+ <div class="hl" id="hF" style="left:1160px;top:4880px;font-size:100px"><span class="ln">બ્રિજ પરથી જનારને</span><span class="ln"><em>મોકલો</em></span></div>
+ <div class="step stp" id="fS" style="left:1166px;top:5150px"><b></b><i></i></div>
+ <div class="cr" id="crF" style="left:1160px;top:5195px">Nehru Bridge: Wikimedia Commons · CC BY-SA 3.0</div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">OTLO હમણાં</span>Amdavad · Uttarayan</div>
+<!--/HUD-->
+<!--BUILD-->
+const D = id => L[id].e - L[id].s, s = id => L[id].s, at = (id, f) => L[id].s + f * D(id);
+const W = (id, sub, off = 0) => { const l = L[id], i = l.gu.indexOf(sub); if (i < 0) throw new Error('word not in line: ' + sub); return l.s + (l.e - l.s) * i / l.gu.length + off; };
+const out = (sel, t, d = .24) => tl.to(sel, {opacity: 0, duration: d}, t);
+const show = (sel, t, d = .35) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d}, t);
+
+// s1 · frame 0: the bridge already pushing in, the question up; the wire draws across the sky, a string falls onto it
+cut(0, 540, 960, 1.05);
+gsap.set(['#aB', '#hA', '#wA'], {opacity: 1});
+tl.fromTo('#aBi', {scale: 1.0, x: 0}, {scale: 1.14, x: -40, duration: s('s2') + .3, ease: 'none'}, 0);
+tl.fromTo('#hA .ln', {y: 16}, {y: 0, duration: .5, ease: E, stagger: .08}, 0); kicker(.25); sfx('whoosh', .1);
+draw('#wAw', .15, .9); sfx('swish', .2);
+draw('#wAs', 1.0, .8); sfx('pop', 1.75);
+tl.fromTo('#hA em', {scale: 1}, {scale: 1.08, duration: .22, yoyo: true, repeat: 1, transformOrigin: '30% 60%'}, W('s1', 'કોણ', -.05));
+show('#eA', .5, .3);
+look(.3, 540, 960, 1, 1.4, 'power2.inOut');
+lt3('#ltA', W('s1', 'અમદાવાદના', 0), s('s2')); show('#crA', .6, .3);
+
+// s2 · the man: portrait, name lower third on his name, the mission chip
+out(['#hA', '#eA', '#wA', '#crA'], s('s2')); travel(s('s2'), 1620, 960, 1, .85); leak(s('s2') + .05, .4, .9);
+show('#bB', s('s1') + 1, .3); tl.fromTo('#bBi', {scale: 1.12}, {scale: 1, duration: D('s2') + .6, ease: 'none'}, s('s2'));
+tl.fromTo('#bC', {opacity: 0, y: 80, rotation: 3, scale: .94}, {opacity: 1, y: 0, rotation: -1.5, scale: 1, duration: .6, ease: E}, s('s2') + .15); sfx('shutter', s('s2') + .2);
+tl.fromTo('#bCi', {scale: 1.1}, {scale: 1, duration: D('s2') + .6, ease: 'none'}, s('s2'));
+lt3('#ltB', W('s2', 'મનોજભાઈ', -.1));
+pop('#kB', W('s2', 'મિશન', -.1)); show('#crB', s('s2') + .4, .3);
+
+// s3 · the re-hook: 2008 slams, one fatal accident, The Better India's line marked on "2008"
+out(['#ltB', '#kB', '#crB', '#bB', '#bC'], s('s3') + .5, .05); travel(s('s3'), 540, 2880, 1, .85);
+show('#cB', s('s2') + .5, .3); tl.fromTo('#cBi', {scale: 1.1}, {scale: 1, duration: D('s3') + .6, ease: 'none'}, s('s3'));
+slam('#yC', W('s3', 'બે', -.15));
+pop('#kC', W('s3', 'જીવલેણ', -.1)); show('#crC', s('s3') + .4, .3);
+proof('#pC', at('s3', .3), {page: 'betterindia', crop: [300, 405, 1180, 420], w: 960, site: 'thebetterindia.com', date: '9 JAN 2017',
+  marks: [{p: '2008', at: at('s3', .45)}]});
+
+// s4 · the turn (barwipe): the diagram: poles, deck, the wire; the string falls and stops on the wire; the rider stays clear
+out(['#yC', '#kC', '#pC', '#crC', '#cB'], s('s4') + .48, .05);
+barwipe(s('s4'), 1620, 2880, 1, .8);
+show('#dB', s('s4') + .4, .3);
+words('#hD', s('s4') + .5, .1);
+tl.set('#dg', {opacity: 1}, s('s4') + .45);
+draw('#dgDeck', s('s4') + .5, .5); draw('#dgP1', s('s4') + .6, .4); draw('#dgP2', s('s4') + .65, .4);
+draw(['#dgB1', '#dgB2', '#dgBk', '#dgH'], s('s4') + .8, .6);
+draw('#dgW', s('s4') + .9, .6); sfx('swish', s('s4') + .9);
+draw('#dgS', W('s4', 'દોરી', -.05), .9);
+tl.fromTo('#dgW', {attr: {d: 'M 140 270 C 400 300, 680 300, 940 270'}}, {attr: {d: 'M 140 270 C 400 330, 640 340, 940 270'}, duration: .3, ease: 'back.out(3)'}, W('s4', 'તાર પર', 0)); sfx('pop', W('s4', 'તાર પર', 0));
+draw('#dgS2', W('s4', 'ગળા', -.3), .4);
+draw('#dgX', W('s4', 'ગળા', 0), .35); sfx('marker', W('s4', 'ગળા', 0));
+show('#eD', at('s4', .55), .3);
+
+// s5 · payoff: him on the lift tying a wire; three ticks on their words; sources
+out(['#hD', '#dg', '#eD', '#dB'], s('s5'), .25); travel(s('s5'), 540, 4800, 1, .85); leak(s('s5') + .05, .45, 1.0);
+show('#eB', s('s4') + .9, .3); tl.fromTo('#eBi', {scale: 1.12, y: 0}, {scale: 1, y: -30, duration: D('s5') + .8, ease: 'none'}, s('s5'));
+tl.set('#lsE', {opacity: 1}, s('s5') + .2);
+ticks('.it', [W('s5', 'ગાર્ડ', -.2), W('s5', 'ખર્ચે', -.2), W('s5', 'દર', -.1)]);
+show('#srcE', at('s5', .3), .3); show('#crE', at('s5', .3), .3);
+tl.to('#e1', {opacity: .55, duration: .3}, W('s5', 'ખર્ચે', -.3)); tl.to('#e2', {opacity: .55, duration: .3}, W('s5', 'દર', -.2));
+
+// s6 · send it: WhatsApp bubble, headline, OTLA step (the wire)
+out(['#lsE', '#srcE', '#crE', '#eB'], s('s6')); travel(s('s6'), 1620, 4800, 1, .85);
+show('#fB', s('s5') + .5, .3); tl.fromTo('#fBi', {scale: 1.12}, {scale: 1, duration: D('s6') + 3, ease: 'none'}, s('s6'));
+tl.fromTo('#waF', {opacity: 0, y: 60, scale: .9}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(1.8)', transformOrigin: '100% 100%'}, s('s6') + .3); sfx('pop', s('s6') + .35);
+words('#hF', at('s6', .35), .1);
+step('#fS', at('s6', .7)); sfx('chime', at('s6', .72));
+show('#crF', s('s6') + .5, .3);
+out(['#waF', '#hF', '#fS', '#crF'], L.s6.e + .05, .3);
+<!--/BUILD-->

@@ -1,0 +1,35 @@
+{
+ "dir": "otlo/work/2026-12-26-trend-bridge-wires",
+ "time": "2026-12-26T11:00+05:30",
+ "caption_file": "otlo/work/2026-12-26-trend-bridge-wires/caption.txt",
+ "proposal_id": "P1225P-1",
+ "title": "He ties wires on Amdavad's bridges every Uttarayan, at his own cost",
+ "series": "OTLO Trend (NOW, character story)",
+ "needs_approval": true,
+ "approval_note": "Topic approved by Saumya in chat on 25 Dec (evening), no changes, so hook A. She supplied his photos in chat. This is a Trend Reel, so it posts only after she says 'Post it'. Suggested slot: 26 Dec 11:00, 60 min after the 10:00 calendar post.",
+ "facts_verified_25_dec": [
+  "Ties wires on Ahmedabad bridges before Uttarayan so kite string doesn't hurt riders: The Better India 9 Jan 2017; ETV Bharat 10 Jan 2026",
+  "Began in 2008 after a fatal kite-string accident: The Better India (Dec 2008, a death); ETV Bharat (accidents in 2008 and 2010)",
+  "Made a wire guard for bikes: The Better India (copper-wire guards); ETV Bharat (U-shaped ring)",
+  "Pays himself (with friends): The Better India; ETV Bharat",
+  "Shahpur: ETV Bharat only (in the lower third)",
+  "Kept off screen: 19 years, 33 or 18 bridges, this year's start date, who provides the lift, 'no government money'"
+ ],
+ "tags": "none (private individual); if Saumya has his Instagram handle and his OK, tag him as a collaborator",
+ "quality_bar": {
+  "standard": "Close to Kankaria. Real photos lead: Nehru Bridge (Commons) at frame 0 with a wire drawn across it, his portrait as a framed card, The Better India proof page with 2008 marked, a drawn diagram of the wire catching the string, him on the lift with 3 ticks, and a WhatsApp share bubble.",
+  "story": "story.md",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subtitles are burned in)",
+  "sfx_to_voice_peak": 0.4,
+  "duration_s": 31.42,
+  "chars_per_sec": [13.7, 10.7, 11.5, 13.3, 13.3, 14.6],
+  "music": "otlo-culture-2 (Solyuga by KraftiM, CC BY, credited in caption)",
+  "cover": "cover.html (cover-2.0, now) -> thumb.png; previews.jpg checked, grid 3:4 readable",
+  "frames_reviewed": true,
+  "matches_kankaria_standard": "close: no 3D shot and no real footage (none on Commons). The motion comes from photo push-ins, the proof page, the drawn wire and the diagram."
+ },
+ "experiment": {"treatment": "character story", "narrator": "Sadaltager", "structure": "question-reveal-origin-howto-share", "hook": "curiosity loop", "metaphor": "the wire"},
+ "review": "Strongest: frame 0 is a real Amdavad bridge with a wire drawing across it and the question already on screen. His real face lands by 5 s, and the diagram makes the idea clear without words. Weakest: s6 runs at 14.6 chars/s, slightly over 14. The diagram is simple line art. The bike photo is an upscaled 2018 picture, so it is a little soft. I have not listened to the take by ear; the pace numbers are in range.",
+ "photos": "Both photos supplied by Saumya in chat. The phone and 80G registration numbers on the banner are blurred. The bridge photo is the right half of a 2018 collage that looks like The Better India's header; Saumya must confirm it came from him."
+}
