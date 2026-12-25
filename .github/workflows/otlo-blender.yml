@@ -1,0 +1,74 @@
+name: Otlo blender
+# Parallel Blender renders (Studio 4.0, 25 Dec 2026). Trigger: push a change to otlo/toolkit/blender_queue.txt with ONE line:
+#   <dir> <script.py> <out_dir> <chunks>
+# Each of <chunks> jobs runs Blender 4.5 LTS (Cycles CPU) on <dir>/<script.py> with env CHUNK (0-based) and NCHUNK; the
+# script renders only its share of frames into <dir>/<out_dir>/f_####.png. A last job collects all frames and commits them.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["otlo/toolkit/blender_queue.txt"]
+permissions:
+  contents: write
+concurrency: { group: otlo-blender, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      wd: ${{ steps.q.outputs.wd }}
+      script: ${{ steps.q.outputs.script }}
+      out: ${{ steps.q.outputs.out }}
+      chunks: ${{ steps.q.outputs.chunks }}
+      list: ${{ steps.q.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: q
+        run: |
+          read -r wd script out n < otlo/toolkit/blender_queue.txt
+          echo "wd=$wd" >> $GITHUB_OUTPUT; echo "script=$script" >> $GITHUB_OUTPUT; echo "out=$out" >> $GITHUB_OUTPUT
+          echo "chunks=$n" >> $GITHUB_OUTPUT
+          echo "list=[$(seq -s, 0 $((n-1)))]" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender
+        run: |
+          ver=$(curl -sL https://download.blender.org/release/Blender4.5/ | grep -o 'blender-4\.5\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1); echo "Blender $ver"
+          curl -sL "https://download.blender.org/release/Blender4.5/$ver" | tar -xJ -C /tmp && mv /tmp/blender-4.5.*-linux-x64 /tmp/blender
+      - name: Render chunk
+        env:
+          CHUNK: ${{ matrix.chunk }}
+          NCHUNK: ${{ needs.plan.outputs.chunks }}
+          OUT: ${{ needs.plan.outputs.out }}
+        run: |
+          wd="${{ needs.plan.outputs.wd }}"
+          ( cd "$wd" && timeout 6600 /tmp/blender/blender -b --factory-startup --python-exit-code 1 -P "${{ needs.plan.outputs.script }}" ) > log.txt 2>&1 && echo "BLENDER OK" >> log.txt || echo "BLENDER FAILED" >> log.txt
+          tail -12 log.txt; mkdir -p "$wd/$OUT"; cp log.txt "$wd/$OUT/log_${CHUNK}.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: ${{ needs.plan.outputs.wd }}/${{ needs.plan.outputs.out }}
+  collect:
+    needs: [plan, render]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: ${{ needs.plan.outputs.wd }}/${{ needs.plan.outputs.out }}
+      - name: Commit frames
+        run: |
+          ls "${{ needs.plan.outputs.wd }}/${{ needs.plan.outputs.out }}" | wc -l
+          git config user.name "Otlo bot"; git config user.email "saumyadshah@users.noreply.github.com"
+          git add -A otlo/work
+          git diff --cached --quiet || git commit -m "Otlo blender: frames via GitHub Actions"
+          for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; sleep 5; done

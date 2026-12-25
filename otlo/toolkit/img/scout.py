@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """OTLO Studio 4.0 · scout: download CANDIDATE real photos and clips for a Reel so the director can choose shots.
 Runs in GitHub Actions (lab job `<dir> scout`). Reads <dir>/scout.json:
-  {"queries": [{"q": "kite making Ahmedabad", "kind": "commons_image|commons_video|openverse_image|pexels_photo|pexels_video", "n": 8}]}
+  {"queries": [{"q": "kite making Ahmedabad", "kind": "commons_image|commons_video|openverse_image|pexels_photo|pexels_video|pixabay_photo|pixabay_video", "n": 8}]}
 Writes <dir>/scout/<kind>_<k>.<ext> (images max 1600 px, videos first 8 s, 720 px, no audio), scout/index.json with
 title, author, licence and page URL for every file (only CC0 / PD / CC BY / CC BY-SA on Commons; Pexels licence),
 and scout/sheet_<n>.jpg contact sheets labelled with each file's key."""
@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw
 d = pathlib.Path(sys.argv[1]); cfg = json.load(open(d / 'scout.json')); out = d / 'scout'; out.mkdir(exist_ok=True)
 UA = {"User-Agent": "OtloBot/1.0 (https://instagram.com/otlo.gujarat; saumyadshah@users.noreply.github.com)"}
 OK = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? ?[0-9.]*)', re.I)
-PK = os.getenv('PEXELS_API_KEY'); idx = json.load(open(out / 'index.json')) if (out / 'index.json').exists() else []
+PK = os.getenv('PEXELS_API_KEY'); XK = os.getenv('PIXABAY_API_KEY'); idx = json.load(open(out / 'index.json')) if (out / 'index.json').exists() else []
 seen = {e['url'] for e in idx}; n = len(idx)
 
 def strip(h): return re.sub('<[^>]+>', '', h or '').strip()
@@ -93,6 +93,24 @@ for qi, q in enumerate(cfg['queries']):
                     save_vid(fs[-1]['link'], key, meta)
                 else: save_img(requests.get(v['src']['large2x'], timeout=60).content, key, meta)
                 seen.add(v['url']); n += 1; got += 1
+        elif kind.startswith('pixabay'):
+            if not XK: print('no PIXABAY_API_KEY: skipped', q['q']); continue
+            vid = kind == 'pixabay_video'
+            r = requests.get('https://pixabay.com/api/' + ('videos/' if vid else ''), timeout=40,
+                             params={'key': XK, 'q': q['q'], 'per_page': 30, 'safesearch': 'true'}).json()
+            for v in r.get('hits', []):
+                if got >= nmax: break
+                if v['pageURL'] in seen: continue
+                meta = {'title': f"Pixabay {'video' if vid else 'photo'} {v['id']}", 'author': v.get('user', ''),
+                        'licence': 'Pixabay licence', 'url': v['pageURL'], 'query': q['q']}
+                key = f"{'xv' if vid else 'xp'}{n:03d}"
+                if vid:
+                    vs = v.get('videos', {}); f = vs.get('large') or vs.get('medium') or {}
+                    if not f.get('url'): f = vs.get('medium') or {}
+                    if not f.get('url'): continue
+                    save_vid(f['url'], key, meta)
+                else: save_img(requests.get(v.get('largeImageURL') or v['webformatURL'], timeout=60).content, key, meta)
+                seen.add(v['pageURL']); n += 1; got += 1
         print(q['q'], kind, 'got', got)
     except Exception as e: print('ERR', q['q'], e)
     json.dump(idx, open(out / 'index.json', 'w'), indent=1, ensure_ascii=False)

@@ -1,0 +1,20 @@
+{"queries": [
+ {"q": "embers fire night", "kind": "pixabay_video", "n": 6},
+ {"q": "campfire flames", "kind": "pixabay_video", "n": 5},
+ {"q": "highway night traffic India", "kind": "pixabay_video", "n": 5},
+ {"q": "highway night car lights", "kind": "pixabay_video", "n": 5},
+ {"q": "pressure cooker", "kind": "pixabay_video", "n": 4},
+ {"q": "pressure cooker", "kind": "pixabay_photo", "n": 4},
+ {"q": "steam food pot", "kind": "pixabay_video", "n": 4},
+ {"q": "smoke dark background", "kind": "pixabay_video", "n": 4},
+ {"q": "clay pot", "kind": "pixabay_photo", "n": 6},
+ {"q": "sweet potato", "kind": "pixabay_photo", "n": 3},
+ {"q": "purple yam", "kind": "pixabay_photo", "n": 3},
+ {"q": "potatoes", "kind": "pixabay_photo", "n": 3},
+ {"q": "green beans flat", "kind": "pixabay_photo", "n": 3},
+ {"q": "Indian vegetable curry", "kind": "pixabay_photo", "n": 4},
+ {"q": "Acalypha indica", "kind": "commons_category", "n": 6},
+ {"q": "Phyllanthus reticulatus", "kind": "commons_category", "n": 6},
+ {"q": "Undhiyu", "kind": "commons_category", "n": 8},
+ {"q": "Elephant foot yam", "kind": "commons_category", "n": 4}
+]}
