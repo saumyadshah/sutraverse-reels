@@ -29,21 +29,28 @@
   "reels_check": "13 checks, 0 failed, 1 warning (no embedded subtitle track; subtitles are burned in, same as every posted Reel)",
   "lint_warnings": "HyperFrames lint lists outside_safe_zone (mostly TikTok/Shorts edges and the shell's own subtitles/kicker) and nesting warnings; none are errors and every frame was checked by eye",
   "lufs": -14.1,
-  "duration_s": 34.98,
+  "duration_s": 47.02,
   "chars_per_sec": [
-   11.6,
-   12.9,
-   11.2,
-   11.5,
    11.3,
-   12.3
+   13.2,
+   9.2,
+   13.6,
+   14.4,
+   10.4,
+   13.0
   ],
   "voice": "Sadaltager single take, pauses tightened to 0.35 s",
   "cover_check": "no issues; previews.jpg checked at full screen, 4:5 and 3:4 grid",
   "proofread": true,
   "previews_checked": true,
-  "caption_chars": 2127
+  "caption_chars": 2134
  },
  "review": "Weakest moments: (1) frame 0 is an AI visual (labelled) with a designed jar, not real footage; (2) the IIM-A page is small text on a phone, helped by a zoom and marker; (3) s5 holds the kodra texture behind the tags for about 3 s with only the tags changing. Fixed in review: empty indigo frame under 'both are right' (field photo added), blurred dhokla backdrop that read as red blobs (replaced by kodra), diorama dish hidden under the step panel (moved up), credits overlapping subtitles, the farmer/buyer photos overlapping their labels, cover that cropped to an onion (now kodra grains). Not listened to by ear in this unattended run: voice checked by timing and rate only.",
- "hold": "REMAKE in progress (Saumya 25 Dec 09:05: too fast, visuals don't hold, grain names not spoken, add detail). Do NOT publish this version."
+ "hold": "REMAKE v2 built 25 Dec 09:35, awaiting Saumya's 'Post it' (she rejected v1 at 09:05). Publish only after her yes.",
+ "remake_v2": {
+  "why": "Saumya 25 Dec: too fast, visuals didn't hold, grain names not spoken, needed more detail",
+  "changes": "7 lines, 47.0 s (was 35.0). Grain names spoken (kodra, samo, nagli, bajri, jowar) with a tab landing on each name and holding ~7 s; new line on low rain + nutrition (sattvik.sristi.org); 'Sattvik' said twice; venue as Bhagwat Vidyapith, Sola; 'open to all' spoken. Each beat holds one main visual for its whole line: grain tabs ~7 s, farmer/market + loop ~6.7 s, IIM card3d then its photo behind the proof page ~3.5 s, diorama ~4.7 s, dates page ~4.5 s with three marks as spoken, then four brass tags ~3 s, summary card ~5 s. Camera glides 1.1 s between beats only.",
+  "qa": "hyperframes check 0 errors; Reels check 13 checks, 0 failed, 1 warning (subtitle track); -14.1 LUFS; chars/s 9.2-14.4; reviewed every 0.5 s",
+  "jowar_photo": "Sorghum bicolor (noir) MHNT, Roger Culos, CC BY-SA 4.0"
+ }
 }
