@@ -37,5 +37,9 @@
   },
   "review": "v3 (24 Dec): new story (myth-bust hook, mystery silhouette, Bellary + Kannada/Marathi/Tamil, recipe metaphor, 1867 card flip with karta-karma-kriya, Livingstone + Dalpatram, WhatsApp share CTA); M/F conversation; voice paced to 9.9 letters/s per line; every scene holds until its line is spoken. 48.3 s, -14.2 LUFS, 0 check errors. Lines s5 and s9 came from a backup TTS model (quota). Awaiting Saumya.",
   "approved": "Saumya, in chat 24 Dec 09:14 IST (\"it's good\") after reviewing v3",
-  "tags": []
+  "tags": [],
+  "vidiq_upload": "ecf9aab1-b8b9-47ec-b800-434652d96dc4",
+  "vidiq_post": "5bb7ba0e-3d22-41d6-b089-9ebd3e3cbbfe",
+  "vidiq_revision": "694fdbcd",
+  "vidiq_publication": "959d3418-c01e-427d-b7ab-1d9b717166d0"
 }
