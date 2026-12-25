@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """OTLO Studio 4.0 · scout: download CANDIDATE real photos and clips for a Reel so the director can choose shots.
 Runs in GitHub Actions (lab job `<dir> scout`). Reads <dir>/scout.json:
-  {"queries": [{"q": "kite making Ahmedabad", "kind": "commons_image|commons_video|pexels_photo|pexels_video", "n": 8}]}
+  {"queries": [{"q": "kite making Ahmedabad", "kind": "commons_image|commons_video|openverse_image|pexels_photo|pexels_video", "n": 8}]}
 Writes <dir>/scout/<kind>_<k>.<ext> (images max 1600 px, videos first 8 s, 720 px, no audio), scout/index.json with
 title, author, licence and page URL for every file (only CC0 / PD / CC BY / CC BY-SA on Commons; Pexels licence),
 and scout/sheet_<n>.jpg contact sheets labelled with each file's key."""
-import os, sys, json, re, io, pathlib, subprocess, requests
+import os, sys, json, re, io, pathlib, subprocess, requests, time
 from PIL import Image, ImageDraw
 d = pathlib.Path(sys.argv[1]); cfg = json.load(open(d / 'scout.json')); out = d / 'scout'; out.mkdir(exist_ok=True)
 UA = {"User-Agent": "OtloBot/1.0 (https://instagram.com/otlo.gujarat; saumyadshah@users.noreply.github.com)"}
@@ -29,9 +29,15 @@ for qi, q in enumerate(cfg['queries']):
     try:
         if kind.startswith('commons'):
             ft = 'bitmap' if kind == 'commons_image' else 'video'
-            r = requests.get('https://commons.wikimedia.org/w/api.php', headers=UA, timeout=40, params={
-                'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': q['q'] + f' filetype:{ft}', 'gsrnamespace': 6,
-                'gsrlimit': 40, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': 1600}).json()
+            for attempt in range(4):
+                rr = requests.get('https://commons.wikimedia.org/w/api.php', headers=UA, timeout=40, params={
+                    'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': q['q'] + f' filetype:{ft}', 'gsrnamespace': 6,
+                    'gsrlimit': 40, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': 1600})
+                if rr.status_code == 200 and rr.text.startswith('{'): break
+                print('commons', rr.status_code, rr.text[:120].replace('\n', ' ')); time.sleep(20 * (attempt + 1))
+            r = rr.json() if rr.text.startswith('{') else {}
+            if 'error' in r: print('commons error', r['error'])
+            time.sleep(3)
             for p in sorted(r.get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 0)):
                 if got >= nmax: break
                 ii = p['imageinfo'][0]; md = ii.get('extmetadata', {})
@@ -44,6 +50,17 @@ for qi, q in enumerate(cfg['queries']):
                     save_img(requests.get(ii.get('thumburl') or ii['url'], headers=UA, timeout=60).content, key, meta)
                 else: save_vid(ii['url'], key, meta)
                 seen.add(ii['descriptionurl']); n += 1; got += 1
+        elif kind == 'openverse_image':
+            rr = requests.get('https://api.openverse.org/v1/images/', headers=UA, timeout=40, params={'q': q['q'], 'license': 'cc0,by,by-sa,pdm', 'page_size': 40})
+            if rr.status_code != 200: print('openverse', rr.status_code, rr.text[:120])
+            for v in (rr.json().get('results', []) if rr.status_code == 200 else []):
+                if got >= nmax: break
+                if v.get('foreign_landing_url') in seen or (v.get('width') or 0) < 900: continue
+                lic = ('CC0' if v['license'] == 'cc0' else 'Public domain' if v['license'] == 'pdm' else f"CC {v['license'].upper()} {v.get('license_version') or ''}").strip()
+                meta = {'title': v.get('title') or 'untitled', 'author': v.get('creator') or '', 'licence': lic, 'url': v.get('foreign_landing_url'), 'query': q['q'], 'source': v.get('source')}
+                try: save_img(requests.get(v['url'], headers=UA, timeout=60).content, f'ov{n:03d}', meta)
+                except Exception as ex: print('ov fail', ex); continue
+                seen.add(v.get('foreign_landing_url')); n += 1; got += 1
         elif kind.startswith('pexels'):
             if not PK: print('no PEXELS_API_KEY: skipped', q['q']); continue
             vid = kind == 'pexels_video'
