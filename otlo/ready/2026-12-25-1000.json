@@ -6,8 +6,10 @@
  "series": "Amdavad ma Aa Weekend (OTLO 2.0 Save-list look, kesudo)",
  "plan": "otlo/plans/2026-12-21.md #9 (Status: APPROVED 19 Dec 2026)",
  "row": "assumed (calendar not read)",
- "approved": "auto: planned Reel (standing rule, Saumya 11 Dec 2026)",
- "tags": ["@sristiorg", "@sattvik_food_festival"],
+ "tags": [
+  "@sristiorg",
+  "@sattvik_food_festival"
+ ],
  "tags_note": "Handles supplied by Saumya on 19 Dec (plan §7); written in the caption.",
  "collaborators": [],
  "why_send": "Opens today; a reason to take Dadi out and to tag who you'll go with. The summary card is the save.",
@@ -28,12 +30,20 @@
   "lint_warnings": "HyperFrames lint lists outside_safe_zone (mostly TikTok/Shorts edges and the shell's own subtitles/kicker) and nesting warnings; none are errors and every frame was checked by eye",
   "lufs": -14.1,
   "duration_s": 34.98,
-  "chars_per_sec": [11.6, 12.9, 11.2, 11.5, 11.3, 12.3],
+  "chars_per_sec": [
+   11.6,
+   12.9,
+   11.2,
+   11.5,
+   11.3,
+   12.3
+  ],
   "voice": "Sadaltager single take, pauses tightened to 0.35 s",
   "cover_check": "no issues; previews.jpg checked at full screen, 4:5 and 3:4 grid",
   "proofread": true,
   "previews_checked": true,
   "caption_chars": 2127
  },
- "review": "Weakest moments: (1) frame 0 is an AI visual (labelled) with a designed jar, not real footage; (2) the IIM-A page is small text on a phone, helped by a zoom and marker; (3) s5 holds the kodra texture behind the tags for about 3 s with only the tags changing. Fixed in review: empty indigo frame under 'both are right' (field photo added), blurred dhokla backdrop that read as red blobs (replaced by kodra), diorama dish hidden under the step panel (moved up), credits overlapping subtitles, the farmer/buyer photos overlapping their labels, cover that cropped to an onion (now kodra grains). Not listened to by ear in this unattended run: voice checked by timing and rate only."
+ "review": "Weakest moments: (1) frame 0 is an AI visual (labelled) with a designed jar, not real footage; (2) the IIM-A page is small text on a phone, helped by a zoom and marker; (3) s5 holds the kodra texture behind the tags for about 3 s with only the tags changing. Fixed in review: empty indigo frame under 'both are right' (field photo added), blurred dhokla backdrop that read as red blobs (replaced by kodra), diorama dish hidden under the step panel (moved up), credits overlapping subtitles, the farmer/buyer photos overlapping their labels, cover that cropped to an onion (now kodra grains). Not listened to by ear in this unattended run: voice checked by timing and rate only.",
+ "hold": "REMAKE in progress (Saumya 25 Dec 09:05: too fast, visuals don't hold, grain names not spoken, add detail). Do NOT publish this version."
 }
