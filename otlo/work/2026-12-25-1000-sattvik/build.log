@@ -1,40 +1,14 @@
-PAGE dates ok {'25th to 29th December 2026': [240, 440, 1320, 68]} 
-PAGE iima ok {'was started at the IIM-A': [1492, 439, 52, 36]} 
-field COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-field COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-field COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-field ok File:Pearl millet in summer.jpg CC BY 4.0
-field exists
-field exists
-market ok File:Old Grain Market Moga 03.jpg CC BY-SA 4.0
-market exists
-market exists
-iim COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-iim COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-iim COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-iim ok File:Louis Kahn Plaza, IIM Ahmedabad.jpg CC BY-SA 4.0
-iim exists
-rotla COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-rotla COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-rotla ok File:Bajri na Rotla.JPG CC BY-SA 4.0
-rotla exists
-rotla exists
-jowar COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-jowar COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-jowar ok File:Women fanning Sorghum seeds.png CC BY-SA 4.0
-clipfield COMMONS VIDEO: no freely licensed match
-clipfield COMMONS VIDEO: no freely licensed match
-clipgrain commons_video ERROR RuntimeError video over 250 MB
-clipgrain COMMONS VIDEO: no freely licensed match
-cliptava ok commons_video File:Gefüllter - Rollbraten, aus dem Backofen 2018.webm
-cliptava exists
+jowar ok File:Sorghum bicolor noir MHNT.BOT.2016.12.2.jpg CC BY-SA 4.0
+jowar exists
+jowar exists
 take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 36.1 s, cuts [5.09, 10.44, 17.05, 23.5, 31.42]
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 50.8 s, cuts [5.73, 13.42, 21.18, 27.89, 33.84, 46.43]
 s1 kept (existing clip)
 s2 kept (existing clip)
 s3 kept (existing clip)
 s4 kept (existing clip)
 s5 kept (existing clip)
 s6 kept (existing clip)
+s7 kept (existing clip)
 
 ASSETS OK
