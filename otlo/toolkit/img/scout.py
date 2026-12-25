@@ -27,13 +27,28 @@ def save_vid(url, key, meta):
 for qi, q in enumerate(cfg['queries']):
     kind, nmax = q['kind'], q.get('n', 8); got = 0
     try:
-        if kind.startswith('commons'):
+        if kind == 'commons_category':      # category members: no search engine involved (works when search is "too busy")
+            r = requests.get('https://commons.wikimedia.org/w/api.php', headers=UA, timeout=40, params={
+                'action': 'query', 'format': 'json', 'generator': 'categorymembers', 'gcmtitle': 'Category:' + q['q'], 'gcmtype': 'file',
+                'gcmlimit': 60, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime', 'iiurlwidth': 1600}).json()
+            if 'error' in r: print('commons error', r['error'])
+            for p in r.get('query', {}).get('pages', {}).values():
+                if got >= nmax: break
+                ii = p['imageinfo'][0]; md = ii.get('extmetadata', {})
+                if not ii.get('mime', '').startswith('image/') or ii.get('width', 0) < 900: continue
+                lic = strip(md.get('LicenseShortName', {}).get('value')); author = strip(md.get('Artist', {}).get('value'))[:80]
+                if not OK.match(lic) or ii['descriptionurl'] in seen: continue
+                meta = {'title': p['title'], 'author': author, 'licence': lic, 'url': ii['descriptionurl'], 'query': q['q']}
+                save_img(requests.get(ii.get('thumburl') or ii['url'], headers=UA, timeout=60).content, f'cc{n:03d}', meta)
+                seen.add(ii['descriptionurl']); n += 1; got += 1
+            time.sleep(2)
+        elif kind.startswith('commons'):
             ft = 'bitmap' if kind == 'commons_image' else 'video'
             for attempt in range(4):
                 rr = requests.get('https://commons.wikimedia.org/w/api.php', headers=UA, timeout=40, params={
                     'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': q['q'] + f' filetype:{ft}', 'gsrnamespace': 6,
                     'gsrlimit': 40, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': 1600})
-                if rr.status_code == 200 and rr.text.startswith('{'): break
+                if rr.status_code == 200 and rr.text.startswith('{') and 'too-busy' not in rr.text: break
                 print('commons', rr.status_code, rr.text[:120].replace('\n', ' ')); time.sleep(20 * (attempt + 1))
             r = rr.json() if rr.text.startswith('{') else {}
             if 'error' in r: print('commons error', r['error'])
@@ -51,7 +66,7 @@ for qi, q in enumerate(cfg['queries']):
                 else: save_vid(ii['url'], key, meta)
                 seen.add(ii['descriptionurl']); n += 1; got += 1
         elif kind == 'openverse_image':
-            rr = requests.get('https://api.openverse.org/v1/images/', headers=UA, timeout=40, params={'q': q['q'], 'license': 'cc0,by,by-sa,pdm', 'page_size': 40})
+            rr = requests.get('https://api.openverse.org/v1/images/', headers=UA, timeout=40, params={'q': q['q'], 'license': 'cc0,by,by-sa,pdm', 'page_size': 20})
             if rr.status_code != 200: print('openverse', rr.status_code, rr.text[:120])
             for v in (rr.json().get('results', []) if rr.status_code == 200 else []):
                 if got >= nmax: break

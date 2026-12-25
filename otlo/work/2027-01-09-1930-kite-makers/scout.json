@@ -1,7 +1,52 @@
 {
  "queries": [
   {
+   "q": "Uttarayan",
+   "kind": "commons_category",
+   "n": 12
+  },
+  {
+   "q": "Uttarayan in Ahmedabad",
+   "kind": "commons_category",
+   "n": 12
+  },
+  {
+   "q": "Kite making",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "Kite making in India",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "Kites of India",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "International Kite Festival (Gujarat)",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "Kite shops",
+   "kind": "commons_category",
+   "n": 6
+  },
+  {
+   "q": "Kite flying in India",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
    "q": "kite making",
+   "kind": "openverse_image",
+   "n": 10
+  },
+  {
+   "q": "uttarayan kites",
    "kind": "openverse_image",
    "n": 10
   },
@@ -11,44 +56,9 @@
    "n": 8
   },
   {
-   "q": "uttarayan",
-   "kind": "openverse_image",
-   "n": 10
-  },
-  {
-   "q": "kite festival ahmedabad",
-   "kind": "openverse_image",
-   "n": 8
-  },
-  {
    "q": "makar sankranti kites",
    "kind": "openverse_image",
-   "n": 6
-  },
-  {
-   "q": "kite flying terrace india",
-   "kind": "openverse_image",
-   "n": 6
-  },
-  {
-   "q": "Uttarayan kites",
-   "kind": "commons_image",
-   "n": 10
-  },
-  {
-   "q": "kite making India",
-   "kind": "commons_image",
    "n": 8
-  },
-  {
-   "q": "kite market Ahmedabad",
-   "kind": "commons_image",
-   "n": 6
-  },
-  {
-   "q": "kite flying India",
-   "kind": "commons_video",
-   "n": 4
   }
  ]
 }
