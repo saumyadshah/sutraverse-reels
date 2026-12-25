@@ -12,9 +12,10 @@ Why: on 25 Dec 2026 Saumya stopped production because character designs and visu
 - **No cartoon, code-drawn, paper-cut or plastic-looking people.** Retired: otlo-char.js, characters/jesal_toral.py,
   characters/papercut.py, AniDoodle (for OTLO).
 - People come from, in this order: (1) real footage and real photos (Wikimedia Commons, official film/event material
-  with credit, partner/organiser clips, Pexels with the free key); (2) photoreal illustrations made in Canva (free),
-  with consistent faces (make a character reference first, then pass it as imageReferences for every scene),
-  labelled on screen "ચિત્રાંકન · ILLUSTRATION". Saumya does not shoot footage.
+  with credit, partner/organiser clips, Pixabay video and photos via the PIXABAY_API_KEY secret; Pexels keys are paused); (2) photoreal Canva
+  illustrations (free), consistent faces (character reference first, passed as imageReferences for every scene),
+  labelled on screen "AI IMAGE · ILLUSTRATIVE". Realistic characters approved by Saumya (25 Dec 2026): at most one
+  per Reel, where a person makes the story human; they never speak or lip-sync. Saumya does not shoot footage.
 - Rhythm: **5 Reels + 2 carousels a week**, one post a day at 19:30 IST (from the week of 28 Dec 2026).
 - Approval: only **news and trend** topics need Saumya's approval of a concept card before production.
   Everything else follows the weekly plan, the QA gate and show-me-first where she asks for it.
@@ -45,12 +46,34 @@ Why: on 25 Dec 2026 Saumya stopped production because character designs and visu
 - On-screen text: few words, slow and readable (Saumya), Gujarati big + English small, never covering a face.
 - Music very mild under the voice; SFX sparse and motivated (editor-sfx-sparse).
 
+## 3b. The five visual layers (approved by Saumya, 25 Dec 2026; first full use: Umbadiyu)
+Every voice line is one beat; each beat takes the layer that explains it best. A Reel normally uses four or five layers
+and no layer carries more than half the running time. Never only photos, never only animation.
+| Layer | Job | Made with |
+|---|---|---|
+| R · Real evidence | proves the place, food, people, event exist | Commons/Openverse/Pixabay photos and clips, depth_cam moves, graded |
+| 3D · Reconstruction | shows a process or moment no camera caught (inside, underground, the past, steps) | Blender (`otlo-blender` workflow, parallel), 2.5D scenes |
+| G · Explanation | places, numbers, steps, comparisons, names at a glance | st-map (otlo-map.js), counters, labelled cards, diagrams, timelines |
+| C · Character | a human face for a real community or job | Canva photoreal still (labelled), depth push, real smoke/fire layers |
+| T · Type, sound, finish | carries the story on mute, sets mood | kinetic Gujarati type, voice, mild music, motivated SFX, grade |
+- **Direction card per Reel** (in the concept card): story shape, one visual metaphor, colour world, camera language,
+  sound palette. Example: Umbadiyu = then-and-now mystery, "the flip", night fire.
+- **Beat rule**, asked in order for every line: a genuine photo or clip that proves it? a hidden process to reveal?
+  a number, place or step to explain? is a person needed? The answers pick the layers; a beat may stack two
+  (real footage with a map on top, a 3D shot with real flames screen-blended over it).
+- Inserts that land on a spoken word (an inset card, a map pin, an ingredient) are not scene changes; the scene
+  itself still changes only at a line end.
+- Real footage at 720 px (scout downloads) works as overlays (fire, smoke, light) and blurred backgrounds, not as a
+  hero shot. Check every screen-blended overlay on the contact sheet: smoke clips can show as a blob.
+
 ## 4. Tools (free, tested 25 Dec 2026)
 | Need | Tool |
 |---|---|
 | Parallax / dolly / push / crane / rack focus on a still or photo | `python3 otlo/toolkit/img/depth_cam.py IN OUT.mp4 --move push|pull|dolly-left|dolly-right|crane-up|crane-down --dur 4 --focus x,y [--rack near|far]` (Depth Anything V2 Small + LaMa, CPU, ~40 s per 4 s shot) |
 | Word timing, subtitle sync, split check | `python3 otlo/toolkit/vo/wordtime.py <dir>` (faster-whisper small, CPU) |
-| 3D places, objects, maps, title elements (never people) | `<dir>/blender.py` + lab job `<dir> blender` (Blender 4.5 LTS in GitHub Actions; Cycles CPU ≈14 s/frame at 540x960: render short shots small, upscale with img/upscale.py; frames land in `<dir>/blender_out/`) |
+| 3D places, objects, cut-aways, maps (never people) | Parallel: one line `<dir> <script.py> <out_dir> <chunks>` in `otlo/toolkit/blender_queue.txt` runs the "Otlo blender" workflow (each chunk renders its share from env CHUNK/NCHUNK/OUT; a collect job commits all frames). 336 frames at 540x960 in 12 chunks ≈ 10 min. A failed chunk can be re-rendered in the session (`CHUNK=n NCHUNK=12 OUT=... python3 script.py`, bpy installed). Single job: lab `<dir> blender`. Test stills: `TEST=30,240 PCT=50 SAMPLES=8 python3 script.py`. Booleans leave a flat face on the cut plane and empty material slots: delete cut faces, reset materials (see work/2026-12-umbadiyu-s4/umb3d.py) |
+| Real footage and photos | `<dir>/scout.json` + lab `<dir> scout`: kinds commons_category, commons_image, commons_video, openverse_image, pixabay_photo, pixabay_video (key set), pexels_* (no key) |
+| Gujarat maps | `.st-map` with zoom/route/pin children (runtime/otlo-map.js, 2011 districts never labelled) |
 | Composition, type, grade, transitions, render, loudness, platform check | HyperFrames 0.10.33 + GSAP + ffmpeg-skill via `bin/hfbuild.py` |
 | Cut-outs, upscaling | rembg, Real-ESRGAN (`img/upscale.py`) |
 | Photoreal illustrations | Canva generate-image (free) with character references |
