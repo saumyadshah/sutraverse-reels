@@ -6,6 +6,7 @@ name: Otlo lab
 #   <dir> musiclib    more music beds from Openverse (CC0 / CC BY) per <dir>/music_cc.json (toolkit/music/fetch_music.py)
 #                     (Lyria RealTime was shut down on 15 Dec 2026 and Lyria 3 has no free tier, so make_music.py no longer works)
 #   <dir> demo        full studio build of a test Reel (hfbuild.py) with real voice/music/sfx mix; never published
+#   <dir> scout       downloads candidate real photos/clips (Commons free licences, Pexels) per <dir>/scout.json (toolkit/img/scout.py)
 #   <dir> blender     runs <dir>/blender.py in Blender 4.5 LTS (headless, Cycles CPU) for 3D places, objects and maps; log in <dir>/blender_log.txt
 #   <dir> plates      painted empty background plates via Gemini image models per <dir>/plates.json (toolkit/img/make_plates.py)
 #   <dir> upscale     upscale every image under 1400 px in <dir>/img (toolkit/img/upscale.py, Real-ESRGAN x4plus on CPU)
@@ -34,6 +35,7 @@ jobs:
       - name: Run lab queue
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           while read -r wd mode <&3; do
             [ -z "$wd" ] && continue
@@ -53,6 +55,7 @@ jobs:
               python -m playwright install --with-deps chromium > /dev/null; (cd otlo/toolkit && npm install --silent)
               timeout 1500 python3 otlo/toolkit/bin/hfbuild.py "$wd" > "$wd/build.log" 2>&1 && echo "BUILD OK" >> "$wd/build.log" || echo "BUILD FAILED" >> "$wd/build.log"
               grep -v "hf-progress\|Streaming\|check warn" "$wd/build.log" | tail -25
+            elif [ "$mode" = "scout" ]; then timeout 1500 python3 otlo/toolkit/img/scout.py "$wd" || true
             elif [ "$mode" = "blender" ]; then
               if [ ! -x /tmp/blender/blender ]; then ver=$(curl -sL https://download.blender.org/release/Blender4.5/ | grep -o 'blender-4\.5\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1); echo "Blender $ver"; curl -sL "https://download.blender.org/release/Blender4.5/$ver" | tar -xJ -C /tmp && mv /tmp/blender-4.5.*-linux-x64 /tmp/blender; fi
               ( cd "$wd" && timeout 5000 /tmp/blender/blender -b --factory-startup --python-exit-code 1 -P blender.py ) > "$wd/blender_log.txt" 2>&1 && echo "BLENDER OK" >> "$wd/blender_log.txt" || echo "BLENDER FAILED" >> "$wd/blender_log.txt"

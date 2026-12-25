@@ -1,0 +1,14 @@
+{"queries": [
+ {"q": "kite making Ahmedabad", "kind": "commons_image", "n": 8},
+ {"q": "kite maker India", "kind": "commons_image", "n": 8},
+ {"q": "Uttarayan kites", "kind": "commons_image", "n": 10},
+ {"q": "Makar Sankranti kite flying Gujarat", "kind": "commons_image", "n": 8},
+ {"q": "kite market Ahmedabad", "kind": "commons_image", "n": 6},
+ {"q": "manja thread kite", "kind": "commons_image", "n": 5},
+ {"q": "kite flying India", "kind": "commons_video", "n": 5},
+ {"q": "kite making", "kind": "pexels_photo", "n": 8},
+ {"q": "kites india festival", "kind": "pexels_photo", "n": 8},
+ {"q": "kite flying india", "kind": "pexels_video", "n": 8, "portrait": true},
+ {"q": "kites sky", "kind": "pexels_video", "n": 6, "portrait": true},
+ {"q": "bamboo craft hands", "kind": "pexels_video", "n": 5, "portrait": true}
+]}
