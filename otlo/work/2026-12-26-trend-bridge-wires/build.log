@@ -1,0 +1,26 @@
+PAGE betterindia ok {'2008': [603, 440, 94, 54], 'bridges': [599, 1279, 144, 54]} 
+PAGE etv ok {'Mission Save Uttarayan': [874, 367, 436, 56]} phrase not in view: bridges
+bridge COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+bridge ok File:Nehru bridge.JPG CC BY-SA 3.0
+bridge exists
+bridge exists
+flyover ok File:FLY OVER ON S.G.ROAD.JPG CC BY-SA 3.0
+flyover exists
+kites COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+kites ok File:A night lit up on Makar Sankranti Uttarayana Festival with Kites and Lights India.jpg CC BY 2.0
+kites exists
+manja COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+manja COMMONS: no freely licensed match
+manja COMMONS: no freely licensed match
+clipkites COMMONS VIDEO: no freely licensed match
+clipkites COMMONS VIDEO: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 31.9 s, cuts [4.6, 10.06, 16.21, 21.2, 28.18]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK

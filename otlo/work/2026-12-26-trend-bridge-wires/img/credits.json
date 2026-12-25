@@ -1,4 +1,37 @@
 [
- {"id": "manoj", "title": "Manojbhai Bhavsar (portrait)", "author": "supplied to OTLO by Saumya, 25 Dec 2026; phone and registration numbers blurred", "licence": "used with permission", "url": ""},
- {"id": "manojbridge", "title": "Manojbhai Bhavsar tying a bridge wire (dated 01/01/2018)", "author": "supplied to OTLO by Saumya, 25 Dec 2026", "licence": "used with permission", "url": ""}
+ {
+  "id": "manoj",
+  "title": "Manojbhai Bhavsar (portrait)",
+  "author": "supplied to OTLO by Saumya, 25 Dec 2026; phone and registration numbers blurred",
+  "licence": "used with permission",
+  "url": ""
+ },
+ {
+  "id": "manojbridge",
+  "title": "Manojbhai Bhavsar tying a bridge wire (dated 01/01/2018)",
+  "author": "supplied to OTLO by Saumya, 25 Dec 2026",
+  "licence": "used with permission",
+  "url": ""
+ },
+ {
+  "id": "bridge",
+  "title": "File:Nehru bridge.JPG",
+  "author": "Jaimil joshi",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nehru_bridge.JPG"
+ },
+ {
+  "id": "flyover",
+  "title": "File:FLY OVER ON S.G.ROAD.JPG",
+  "author": "Kalyan Shah",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:FLY_OVER_ON_S.G.ROAD.JPG"
+ },
+ {
+  "id": "kites",
+  "title": "File:A night lit up on Makar Sankranti Uttarayana Festival with Kites and Lights India.jpg",
+  "author": "Bhavishya Goel from Gothenburg, Sweden",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_night_lit_up_on_Makar_Sankranti_Uttarayana_Festival_with_Kites_and_Lights_India.jpg"
+ }
 ]
