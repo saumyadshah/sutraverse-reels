@@ -19,8 +19,9 @@
   "qa_report": "otlo/work/2026-12-26-1930-dayro-s4/qa_report.md"
  },
  "caption_file": "otlo/work/2026-12-26-1930-dayro-s4/caption.txt",
- "show_me_first": true,
- "approval_note": "Studio 4.0 remake. Post only after Saumya says yes in chat; if no yes by the slot, skip it.",
+ "show_me_first": false,
+ "approval_note": "Approved by Saumya 26 Dec 05:26 IST. Post at 19:30 on 26 Dec.",
  "cover": "otlo/work/2026-12-26-1930-dayro-s4/cover.jpg",
- "replaces": "otlo/work/2026-12-26-1930-dayro-notes (Studio 3.0, not to be posted)"
+ "replaces": "otlo/work/2026-12-26-1930-dayro-notes (Studio 3.0, not to be posted)",
+ "approved": "yes: Saumya in chat, 26 Dec 2026 05:26 IST ('Yes')"
 }
