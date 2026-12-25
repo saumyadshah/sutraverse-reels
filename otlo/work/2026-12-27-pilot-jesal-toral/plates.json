@@ -1,0 +1,29 @@
+{
+ "style": "Hand-painted gouache and watercolour illustration with fine ink contour lines and visible paper grain, Gujarati folk-art inspired, rich palette of deep indigo night blues, kesudo orange and brass gold, warm light only from lamps, fire or the sky, cinematic lighting, strong value contrast, soft dark vignette, painterly, not photorealistic, not 3D.",
+ "plates": [
+  {
+   "id": "samadhi",
+   "prompt": "Inside a small old village shrine in Anjar, Kutch: two simple tombs side by side covered with red and saffron cloth and marigold garlands, a low tiled roof on wooden posts, small brass oil lamps glowing, evening light through the doorway, the two tombs only a hand-width apart in the centre of the frame."
+  },
+  {
+   "id": "kutch_night",
+   "prompt": "Vast dry Kutch landscape at night under a full moon: cracked pale earth, thorny babul trees, a far-off cluster of round mud bhunga huts with conical thatched roofs, dust haze, deep indigo sky full of stars, empty foreground ground for a rider to be added later."
+  },
+  {
+   "id": "village_dusk",
+   "prompt": "A Kathiawadi village at dusk: a small whitewashed temple with a saffron flag, a raised clay platform (otla) in front with brass lamps and a tulsi planter, mud houses with mirror-work doorways, orange and violet sky, empty clay ground in the foreground."
+  },
+  {
+   "id": "ashram_night",
+   "prompt": "Courtyard of a simple ascetic ashram at midnight: a glowing dhuni fire pit in the middle, earthen walls, a trident stand, a few scattered flowers and a small brass bell, moonlight from above, warm firelight and long shadows on the walls, empty space beside the fire."
+  },
+  {
+   "id": "rann_dawn",
+   "prompt": "The white Rann of Kutch at dawn: endless white salt flats with hexagonal cracks, soft mist, a huge pale sun rising, pink, peach and gold sky, calm and spiritual, empty foreground."
+  },
+  {
+   "id": "anjar_lane",
+   "prompt": "An old lane in Anjar town, Kutch, in warm evening light: stone houses with carved wooden doorways and balconies, a small shrine niche with a lamp, bandhani cloth drying on a line, empty lane."
+  }
+ ]
+}

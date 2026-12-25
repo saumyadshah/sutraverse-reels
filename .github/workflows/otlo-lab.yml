@@ -6,6 +6,7 @@ name: Otlo lab
 #   <dir> musiclib    more music beds from Openverse (CC0 / CC BY) per <dir>/music_cc.json (toolkit/music/fetch_music.py)
 #                     (Lyria RealTime was shut down on 15 Dec 2026 and Lyria 3 has no free tier, so make_music.py no longer works)
 #   <dir> demo        full studio build of a test Reel (hfbuild.py) with real voice/music/sfx mix; never published
+#   <dir> plates      painted empty background plates via Gemini image models per <dir>/plates.json (toolkit/img/make_plates.py)
 #   <dir> upscale     upscale every image under 1400 px in <dir>/img (toolkit/img/upscale.py, Real-ESRGAN x4plus on CPU)
 # Every job skips files it already made, so a re-run costs nothing.
 on:
@@ -51,6 +52,7 @@ jobs:
               python -m playwright install --with-deps chromium > /dev/null; (cd otlo/toolkit && npm install --silent)
               timeout 1500 python3 otlo/toolkit/bin/hfbuild.py "$wd" > "$wd/build.log" 2>&1 && echo "BUILD OK" >> "$wd/build.log" || echo "BUILD FAILED" >> "$wd/build.log"
               grep -v "hf-progress\|Streaming\|check warn" "$wd/build.log" | tail -25
+            elif [ "$mode" = "plates" ]; then timeout 1500 python3 otlo/toolkit/img/make_plates.py "$wd" || true
             elif [ "$mode" = "upscale" ]; then
               pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu >/dev/null 2>&1 || true
               pip install -q spandrel >/dev/null 2>&1 || true

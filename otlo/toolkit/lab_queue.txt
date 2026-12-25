@@ -1,2 +1,1 @@
-# Otlo lab queue (see .github/workflows/otlo-lab.yml). One job per line: <dir> <mode>. Jobs skip what they already made (demo always rebuilds).
-otlo/work/_library/sfx sfxlib
+otlo/work/2026-12-27-pilot-jesal-toral plates
