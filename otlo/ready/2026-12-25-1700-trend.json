@@ -1,6 +1,6 @@
 {
  "dir": "otlo/work/2026-12-26-trend-bridge-wires",
- "time": "2026-12-26T11:00+05:30",
+ "time": "2026-12-25T17:05+05:30",
  "caption_file": "otlo/work/2026-12-26-trend-bridge-wires/caption.txt",
  "proposal_id": "P1225P-1",
  "title": "He ties wires on Amdavad's bridges every Uttarayan, at his own cost",
@@ -23,13 +23,28 @@
   "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subtitles are burned in)",
   "sfx_to_voice_peak": 0.4,
   "duration_s": 31.42,
-  "chars_per_sec": [13.7, 10.7, 11.5, 13.3, 13.3, 14.6],
+  "chars_per_sec": [
+   13.7,
+   10.7,
+   11.5,
+   13.3,
+   13.3,
+   14.6
+  ],
   "music": "otlo-culture-2 (Solyuga by KraftiM, CC BY, credited in caption)",
   "cover": "cover.html (cover-2.0, now) -> thumb.png; previews.jpg checked, grid 3:4 readable",
   "frames_reviewed": true,
   "matches_kankaria_standard": "close: no 3D shot and no real footage (none on Commons). The motion comes from photo push-ins, the proof page, the drawn wire and the diagram."
  },
- "experiment": {"treatment": "character story", "narrator": "Sadaltager", "structure": "question-reveal-origin-howto-share", "hook": "curiosity loop", "metaphor": "the wire"},
+ "experiment": {
+  "treatment": "character story",
+  "narrator": "Sadaltager",
+  "structure": "question-reveal-origin-howto-share",
+  "hook": "curiosity loop",
+  "metaphor": "the wire"
+ },
  "review": "Strongest: frame 0 is a real Amdavad bridge with a wire drawing across it and the question already on screen. His real face lands by 5 s, and the diagram makes the idea clear without words. Weakest: s6 runs at 14.6 chars/s, slightly over 14. The diagram is simple line art. The bike photo is an upscaled 2018 picture, so it is a little soft. I have not listened to the take by ear; the pace numbers are in range.",
- "photos": "Both photos supplied by Saumya in chat. The phone and 80G registration numbers on the banner are blurred. The bridge photo is the right half of a 2018 collage that looks like The Better India's header; Saumya must confirm it came from him."
+ "photos": "Both photos supplied by Saumya in chat. The phone and 80G registration numbers on the banner are blurred. The bridge photo is the right half of a 2018 collage that looks like The Better India's header; Saumya must confirm it came from him.",
+ "approved": "Saumya in chat, 25 Dec 2026 ~17:00 IST: 'Post it right away' (after seeing the Reel, cover and caption)",
+ "publish_plan": "publish now from this chat (window 11:00-18:30; today's 19:30 post is more than 60 min away)"
 }
