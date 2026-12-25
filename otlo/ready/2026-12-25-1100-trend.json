@@ -22,14 +22,29 @@
   "sfx_to_voice_peak": 0.44,
   "flash_frames_repaired": [],
   "duration_s": 31.06,
-  "chars_per_sec": [10.3, 14.7, 11.1, 12.0, 12.8, 13.9],
+  "chars_per_sec": [
+   10.3,
+   14.7,
+   11.1,
+   12.0,
+   12.8,
+   13.9
+  ],
   "music": "otlo-city-3 (Piya-Vaggo by Ostenvegr, CC BY, credited in caption)",
   "cover": "cover.html (cover-2.0, now) -> thumb.png; previews.jpg checked, grid 3:4 readable",
   "frames_reviewed": true,
   "cutcheck": "cutcheck.py targets the old window.render pipeline and cannot run on HyperFrames builds; hyperframes check (text hidden/cut/overlap) = 0 errors, frames reviewed every 0.5 s",
   "matches_kankaria_standard": "close: one 3D shot (card3d) instead of two; no real footage found on Commons"
  },
- "experiment": {"treatment": "documentary-proof news", "narrator": "Sadaltager", "structure": "hook-proof-turn-howto-share", "hook": "shock + familiar food", "metaphor": "vada pav taped SEALED"},
+ "experiment": {
+  "treatment": "documentary-proof news",
+  "narrator": "Sadaltager",
+  "structure": "hook-proof-turn-howto-share",
+  "hook": "shock + familiar food",
+  "metaphor": "vada pav taped SEALED"
+ },
  "review": "Strongest: frame 0 is the real Godhra station with 'વડાપાઉંમાં ઉંદર!', and by 1.7 s Sandesh's own screengrab shows the rat with a loop drawn on it; the payoff is useful (139 slams on a phone, three ticks). Weakest: s2 runs at 14.7 chars/s (just over 14); the Sandesh clipping in s3 is one line of small newsprint (readable only once zoomed); no real station footage, so motion comes from photo push-ins, proof pages and the 3D card.",
- "neutrality": "'As reported' on screen and in the voice; no stall name, operator or faces; we never use the viral clip itself, only the outlets' published pages; food safety only, no reference to Godhra's past; no health advice beyond 'report it'."
+ "neutrality": "'As reported' on screen and in the voice; no stall name, operator or faces; we never use the viral clip itself, only the outlets' published pages; food safety only, no reference to Godhra's past; no health advice beyond 'report it'.",
+ "approved": "Saumya in chat, 25 Dec 2026 ~08:40 IST: 'Yes' to 'post this Reel to @otlo.gujarat at 11:00 today, with the caption as attached' (after seeing Reel, cover, caption)",
+ "publish_plan": "publish from this chat at 11:00 IST"
 }
