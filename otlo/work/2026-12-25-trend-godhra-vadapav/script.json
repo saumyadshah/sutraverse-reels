@@ -1,0 +1,43 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A confident, warm professional presenter explaining an interesting story to a friend: conversational, clear, steady medium pace, natural Gujarati pronunciation, light smile in the voice, emphasis only on the key number or name.",
+ "studio": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-city-3"},
+ "ambience": "crowd",
+ "max_duration": 38,
+ "upscale": true,
+ "lines": [
+  {"id": "s1", "gu": "ગોધરા સ્ટેશનના એક સ્ટોલ પર, વડાપાઉંના પાઉં કોતરતો ઉંદર!",
+   "en": ["At a stall on Godhra station:", "a rat gnawing the vada pav buns!"]},
+  {"id": "s2", "gu": "આનો વીડિયો વાયરલ થયો, ને રેલવે તંત્ર હરકતમાં આવ્યું.",
+   "en": ["The video went viral,", "and the railways moved."]},
+  {"id": "s3", "gu": "અહેવાલ મુજબ, સ્ટોલ પર દવા છંટાઈ, ને પછી, સ્ટોલ સીલ!",
+   "en": ["As reported, the stall was sprayed,", "and then sealed."]},
+  {"id": "s4", "gu": "પણ સવાલ આપણો છે. તમારી સાથે આવું થાય, તો શું કરશો?",
+   "en": ["But the real question is ours:", "if it happens to you, what do you do?"]},
+  {"id": "s5", "gu": "એક ત્રણ નવ પર ફોન કે મેસેજ કરો, અથવા રેલ મદદ એપ પર ફરિયાદ કરો. ને ફોટો કે વીડિયો, સાબિતી તરીકે રાખો.",
+   "en": ["Call or SMS 139, or complain on the RailMadad app.", "Keep a photo or video as proof."]},
+  {"id": "s6", "gu": "આ અઠવાડિયે ટ્રેનમાં જનારને, આ મોકલી દો.",
+   "en": ["Send this to whoever's", "taking a train this week."], "tail": 2.8}
+ ],
+ "thumb": {"gu": "વડાપાઉંમાં ઉંદર!", "en": "A rat in the vada pav"},
+ "images": [
+  {"id": "godhra", "source": "commons", "query": "Godhra Junction railway station", "min_width": 900},
+  {"id": "godhra", "source": "commons", "query": "Godhra railway station", "min_width": 800},
+  {"id": "vadapav", "source": "commons", "query": "vada pav", "min_width": 1000},
+  {"id": "vadapav", "source": "commons", "query": "vada pav Mumbai street food", "min_width": 900},
+  {"id": "stall", "source": "commons", "query": "railway station food stall India", "min_width": 1000},
+  {"id": "stall", "source": "commons", "query": "Indian railway platform stall", "min_width": 900},
+  {"id": "rat", "source": "commons", "query": "brown rat Rattus norvegicus", "min_width": 1000},
+  {"id": "rat", "source": "commons", "query": "rat", "min_width": 900},
+  {"id": "platform", "source": "commons", "query": "Indian railway platform passengers", "min_width": 1000},
+  {"id": "cliptrain", "source": "commons_video", "query": "Indian Railways train arriving station", "seconds": 6, "start": 0},
+  {"id": "cliptrain", "source": "commons_video", "query": "train arriving platform India", "seconds": 6, "start": 0},
+  {"id": "cliptrain", "source": "commons_video", "query": "train station India", "seconds": 6, "start": 0}
+ ]
+}
