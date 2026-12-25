@@ -54,7 +54,7 @@ jobs:
               timeout 1500 python3 otlo/toolkit/bin/hfbuild.py "$wd" > "$wd/build.log" 2>&1 && echo "BUILD OK" >> "$wd/build.log" || echo "BUILD FAILED" >> "$wd/build.log"
               grep -v "hf-progress\|Streaming\|check warn" "$wd/build.log" | tail -25
             elif [ "$mode" = "blender" ]; then
-              if [ ! -x /tmp/blender/blender ]; then ver=$(curl -s https://download.blender.org/release/Blender4.5/ | grep -o 'blender-4\.5\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1); echo "Blender $ver"; curl -sL "https://download.blender.org/release/Blender4.5/$ver" | tar -xJ -C /tmp && mv /tmp/blender-4.5.*-linux-x64 /tmp/blender; fi
+              if [ ! -x /tmp/blender/blender ]; then ver=$(curl -sL https://download.blender.org/release/Blender4.5/ | grep -o 'blender-4\.5\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1); echo "Blender $ver"; curl -sL "https://download.blender.org/release/Blender4.5/$ver" | tar -xJ -C /tmp && mv /tmp/blender-4.5.*-linux-x64 /tmp/blender; fi
               ( cd "$wd" && timeout 5000 /tmp/blender/blender -b --factory-startup --python-exit-code 1 -P blender.py ) > "$wd/blender_log.txt" 2>&1 && echo "BLENDER OK" >> "$wd/blender_log.txt" || echo "BLENDER FAILED" >> "$wd/blender_log.txt"
               tail -15 "$wd/blender_log.txt"
             elif [ "$mode" = "plates" ]; then timeout 1500 python3 otlo/toolkit/img/make_plates.py "$wd" || true
