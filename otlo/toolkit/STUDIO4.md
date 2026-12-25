@@ -50,7 +50,7 @@ Why: on 25 Dec 2026 Saumya stopped production because character designs and visu
 |---|---|
 | Parallax / dolly / push / crane / rack focus on a still or photo | `python3 otlo/toolkit/img/depth_cam.py IN OUT.mp4 --move push|pull|dolly-left|dolly-right|crane-up|crane-down --dur 4 --focus x,y [--rack near|far]` (Depth Anything V2 Small + LaMa, CPU, ~40 s per 4 s shot) |
 | Word timing, subtitle sync, split check | `python3 otlo/toolkit/vo/wordtime.py <dir>` (faster-whisper small, CPU) |
-| 3D places, objects, maps, title elements (never people) | `<dir>/blender.py` + lab job `<dir> blender` (Blender 4.5 LTS in GitHub Actions; Cycles CPU) |
+| 3D places, objects, maps, title elements (never people) | `<dir>/blender.py` + lab job `<dir> blender` (Blender 4.5 LTS in GitHub Actions; Cycles CPU ≈14 s/frame at 540x960: render short shots small, upscale with img/upscale.py; frames land in `<dir>/blender_out/`) |
 | Composition, type, grade, transitions, render, loudness, platform check | HyperFrames 0.10.33 + GSAP + ffmpeg-skill via `bin/hfbuild.py` |
 | Cut-outs, upscaling | rembg, Real-ESRGAN (`img/upscale.py`) |
 | Photoreal illustrations | Canva generate-image (free) with character references |

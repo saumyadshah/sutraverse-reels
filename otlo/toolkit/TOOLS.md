@@ -60,3 +60,16 @@ Examples: `otlo/work/2026-11-28-1230-rani-ki-vav-note/`, `otlo/work/2026-11-28-1
 - Lyria RealTime (make_music.py) stopped working on 15 Dec 2026; Lyria 3 is paid only ($0.04 a clip): not used.
 - Voice test: Gemini 3.1 Flash TTS inline tags vs Indic Parler-TTS (Apache-2.0, Gujarati voices Yash/Neha). IndicF5 (MIT) can clone a
   voice but needs a consenting speaker's clip: not used. Sarvam Bulbul is paid after a small signup credit: not used (free-only rule).
+
+## 25 Dec 2026: OTLO STUDIO 4.0 audit (Saumya's production reset; details in STUDIO4.md and the proposal doc)
+| Item | Licence | Tested here | Decision |
+|---|---|---|---|
+| skills-4/ (25 knowledge skills from scrollmark/social-skills, pavelhov/social-media-skills, iart-ai/motion-design-skills, aminghaseminia/blender-animation-skill; 2 reference skills from Liamrjohnston/remotion-motion-graphics-skill) | MIT | read; index in skills-4/INDEX.md | **Adopted** (knowledge only; no runtimes) |
+| Depth Anything V2 Small (HF transformers) + LaMa ONNX (Carve/LaMa-ONNX) → `img/depth_cam.py` | Apache-2.0 | ✅ 4 s 1080x1920 dolly/push with rack focus in ~40 s on CPU, no ghosting | **Adopted** |
+| faster-whisper small → `vo/wordtime.py` | MIT | ✅ Gujarati word onsets in ~4 s per line; flags wrong voice splits | **Adopted** |
+| Blender 4.5 LTS (lab job `blender`) / bpy 5.3 | GPL (tool only, output ours) | ✅ bpy runs; Cycles 1080x1920 ~52 s/frame here; GitHub Actions test 25 Dec: Blender 4.5.18, 48 frames 540x960 at 24 samples in 661 s (≈14 s/frame); render 3D shots at 540x960 and upscale with Real-ESRGAN | **Adopted for 3D places/objects/maps only, never people** |
+| Spotlight-Revenue/social-content-planner, mattypark/Motion-graphics-skill | no licence | read | **Rejected** (cannot be used) |
+| SunCl8/video-shotcraft-skill | Apache-2.0 | read | **Rejected** (product promos; same as 11 Dec decision) |
+| AI video (vidIQ etc.) | paid credits | priced | **Not used** (Saumya: free only) |
+| otlo-char.js, characters/*.py (jesal_toral, papercut), AniDoodle | ours / Apache | — | **Retired for OTLO** (below the standard) |
+| Account skills content-factory, reel-builder, going-viral, viral-hook-writer, hook-mining, reel-scripter, reel-analyzer, content-research, content-repurposer, series-planner, story-sequencer, ugc-creator-brief, b-roll-shot-list, video-making | — | — | **Retired for OTLO** (overlap; Saumya may delete them in her Claude settings) |
