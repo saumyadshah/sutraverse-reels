@@ -1,0 +1,11 @@
+# QA report: Umbadiyu (Studio 4.0 full-method pilot)
+- Duration 42.5 s (voice 40.1 s + end card); HyperFrames check 0 errors; reels check 13/0 failed (only warning: no subtitle track); music gain 0.45.
+- Voice: single take (Autonoe), pauses tightened, paced to 9.9 chars/s; wordtime 0 warnings. One shot per voice line; inserts (cooker card, map, ingredients, leaves) appear on their spoken word.
+- Layers: real photos/footage (pot, fire, highway, vegetables, leaves, undhiyu, cooker), Blender reconstruction (bury 5.4 s, cut-away 8 s; 12 parallel jobs, ~10 min), animated map (Dungri to Umargam), AI character (labelled), type, sound.
+- Frame review every 0.5 s (85 frames). Fixed: smoke overlays that showed as a blob (removed), split-screen wipe (clip-path), kicker overlap, leaf card over the masala chip, tag class clash.
+- Facts: Wikipedia (Undhiyu, Umbadiyu), Bruite, Times of Urbania, Goya; all in caption.
+- Not perfect:
+  - The only free photo of a real umbadiyu pot is low resolution; the close-up in beat 7 looks grainy.
+  - Pixabay clips came at 720 px; used as overlays and blurred backgrounds, not as hero shots.
+  - The 3D is clean and readable but stylised (simple vegetable shapes), not photoreal.
+  - The night-drive footage is generic, not filmed in Valsad; the map carries the place.

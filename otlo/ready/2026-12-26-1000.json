@@ -1,28 +1,24 @@
 {
-  "dir": "otlo/work/2026-12-26-1000-umbadiyu",
-  "time": "2026-12-26T10:00+05:30",
-  "title": "Why is this pot upside down? Umbadiyu, Gujarat's winter barbecue (Studio 3.0 pilot 2)",
-  "series": "Studio 3.0 pilot · Food look",
-  "plan": "otlo/plans/2026-12-21.md #11",
-  "experiment": {
-    "treatment": "sensory food mystery",
-    "narrator": "female (Autonoe)",
-    "structure": "mystery",
-    "hook_type": "odd object (upside-down pot)",
-    "metaphor": "the pot is its own oven",
-    "length_s": 33.58
-  },
-  "facts_verified": [
-    "Umbadiyu cooked upside down in a clay pot in embers, kalar/kamboi leaves, Valsad highway stalls: Wikipedia Umbadiyu + Bruite capture",
-    "Name from 'undhu' given as 'it's said'"
-  ],
-  "quality_bar": {
-    "hyperframes_check_errors": 0,
-    "reels_check": "13 checks, 0 failed, 1 warnings",
-    "lufs": -14.2
-  },
-  "review": "24 Dec: hook = real embers + drawn upside-down pot + '?', no-oil/no-water crossed badges; drawn highway map (Dungri, NH 48); ingredient circles drop into a drawn pot, leaves seal it; AI pot (labelled) flips into embers; real umbadiyu reveal; name arrow ઊંધું → ઉંબાડિયું; road-trip group chat CTA. Voice paced per line (raw take was slow, 1.25x).",
-  "caption_file": "otlo/work/2026-12-26-1000-umbadiyu/caption.txt",
-  "show_me_first": true,
-  "approval_note": "PILOT: post only after Saumya says yes in chat (Studio 3.0). If not approved by the slot, skip the slot."
+ "dir": "otlo/work/2026-12-umbadiyu-s4",
+ "time": "2026-12-26T10:00+05:30",
+ "title": "Undhiyu's original home: umbadiyu (Studio 4.0 full-method pilot)",
+ "series": "Food · Studio 4.0",
+ "plan": "otlo/plans/2026-12-21.md #11",
+ "facts_verified": [
+  "Umbadiyu cooked upside down in a clay pot in embers, kalar/kamboi leaves, Valsad highway stalls: Wikipedia Umbadiyu + Bruite capture",
+  "Name from 'undhu' given as 'it's said'"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 42.51,
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-umbadiyu-s4/qa_report.md"
+ },
+ "caption_file": "otlo/work/2026-12-umbadiyu-s4/caption.txt",
+ "show_me_first": true,
+ "approval_note": "Studio 4.0 remake. Post only after Saumya says yes in chat; if no yes by the slot, skip it.",
+ "cover": "otlo/work/2026-12-umbadiyu-s4/cover.jpg",
+ "replaces": "otlo/work/2026-12-26-1000-umbadiyu (Studio 3.0 version, not to be posted)"
 }
