@@ -1,0 +1,168 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 43.81,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.27,
+   "gu": "તમે જે પતંગ ઉડાવો છો, એ સાત જોડી હાથમાંથી પસાર થઈને આવે છે.",
+   "en": [
+    "The kite you fly passes through",
+    "seven pairs of hands."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.27,
+   "e": 9.64,
+   "gu": "આસામથી આવેલો વાંસ કોઈ છોલે છે, ને કોઈ એમાંથી ઢઢ્ઢો અને કમાન બનાવે છે.",
+   "en": [
+    "Someone peels bamboo from Assam,",
+    "someone shapes the spine and the bow."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 9.64,
+   "e": 14.082,
+   "gu": "કોઈ કાગળ કાપે છે, કોઈ કિનારે દોરી ચોંટાડે છે, ને કોઈ પૂંછડી બનાવે છે.",
+   "en": [
+    "Someone cuts the paper, someone glues",
+    "the string border, someone makes the tail."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 14.082,
+   "e": 20.885,
+   "gu": "ગુજરાતમાં લગભગ એક લાખ ત્રીસ હજાર લોકો આ કામ કરે છે. ને દસમાંથી સાત, સ્ત્રીઓ છે.",
+   "en": [
+    "About 1.3 lakh people in Gujarat",
+    "do this work. Seven in ten are women."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 20.885,
+   "e": 24.998,
+   "gu": "ઘણાં ઘરોમાં તો વર્ષના નવ મહિના, પતંગ જ બને છે.",
+   "en": [
+    "In many homes, kites are made",
+    "nine months of the year."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 24.998,
+   "e": 29.303,
+   "gu": "ને એક હજાર પતંગના ઢઢ્ઢા ચોંટાડવાના મળે, લગભગ પાંસઠ રૂપિયા.",
+   "en": [
+    "Gluing the spines of a thousand kites",
+    "pays about 65 rupees."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 29.303,
+   "e": 35.198,
+   "gu": "ઉત્તરાયણમાં બે દિવસ આકાશ રંગીન થાય છે. એની પાછળ, આખા વર્ષની મહેનત છે.",
+   "en": [
+    "For two days at Uttarayan the sky",
+    "fills with colour. Behind it, a year of work."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s8",
+   "s": 35.198,
+   "e": 41.21,
+   "gu": "આ વખતે પતંગ લો, તો એનો ઢઢ્ઢો જરૂર જોજો. ને જેમની સાથે પતંગ ચગાવો છો, એમને આ મોકલો.",
+   "en": [
+    "This year, look at your kite's spine.",
+    "Send this to the people you fly with."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "clip_ends_past_root_duration",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  13.8,
+  12.8,
+  15.5,
+  11.6,
+  11.2,
+  13.5,
+  11.7,
+  13.6
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
