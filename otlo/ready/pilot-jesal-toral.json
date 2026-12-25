@@ -2,16 +2,17 @@
   "dir": "otlo/work/2026-12-27-pilot-jesal-toral",
   "time": null,
   "caption_file": "otlo/work/2026-12-27-pilot-jesal-toral/caption.txt",
-  "title": "Jesal–Toral: the Anjar tombs that move closer every year (Illustrated pilot 1)",
+  "title": "Jesal–Toral: the outlaw no king could stop (Illustrated pilot 1 v2)",
   "series": "Illustrated pilot · Lok katha",
   "show_me_first": true,
   "approval_note": "PILOT: not scheduled. Post only after Saumya says yes in chat and picks a slot.",
   "experiment": {
-    "treatment": "ILLUSTRATED (code-painted plates + drawn character rigs)",
+    "treatment": "ILLUSTRATED v2: Canva paintings + parallax cut-outs + motion graphics",
     "narrator": "F Autonoe / M Charon",
     "structure": "legend arc",
-    "hook_type": "local mystery belief",
-    "length_s": 62.2
+    "hook_type": "the one who… / contrast",
+    "length_s": 57.9,
+    "cta": "1-2-3 comment riddle"
   },
   "facts_verified": [
     "Jesal outlaw, Toral Kathi woman famed for devotion/hymns/beauty, force failed, ascetic disguise caught, condition to become ascetic, force again foiled, transformed, Anjar: Gazetteer of the Bombay Presidency, Cutch (1880) pp. 210-211",
@@ -24,7 +25,7 @@
     "lufs": -14.1,
     "pace": "9.8 letters/s"
   },
-  "review": "v1 (25 Dec). Gemini image quota is 0 on the free tier, so plates are code-painted (paint_plates.py). The Commons 'samadhi' photo turned out to be a Surya idol and was dropped. Awaiting Saumya.",
+  "review": "v2 (25 Dec): Saumya asked for a better story, drawings and animation. New hook and 12-line two-voice script (modelled on folk-legend outliers: 'the one who…' hook, comment riddle), 10 Canva paintings with consistent characters, parallax, light and particle motion. 57.9 s, -14.1 LUFS, 0 check errors. Awaiting Saumya.",
   "approved": null,
   "tags": []
 }
