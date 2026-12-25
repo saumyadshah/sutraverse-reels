@@ -33,11 +33,14 @@ def paper(name, rgb):
     nt.links.new(n.outputs['Fac'], mix.inputs['Factor']); nt.links.new(mix.outputs['Result'], b.inputs['Base Color']); return m
 
 def wood():
-    m = bpy.data.materials.new('wood'); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']; b.inputs['Roughness'].default_value = .55
-    wv = nt.nodes.new('ShaderNodeTexWave'); wv.inputs['Scale'].default_value = 5.5; wv.inputs['Distortion'].default_value = 9; wv.inputs['Detail'].default_value = 6
-    cr = nt.nodes.new('ShaderNodeValToRGB'); cr.color_ramp.elements[0].color = (.10, .05, .025, 1); cr.color_ramp.elements[1].color = (.30, .16, .08, 1)
-    nt.links.new(wv.outputs['Fac'], cr.inputs['Fac']); nt.links.new(cr.outputs['Color'], b.inputs['Base Color'])
-    bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = .15; nt.links.new(wv.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], b.inputs['Normal'])
+    """quiet, streaky table grain: stretched noise along one axis, low contrast, so it reads as wood and never as pattern"""
+    m = bpy.data.materials.new('wood'); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']; b.inputs['Roughness'].default_value = .5
+    tc = nt.nodes.new('ShaderNodeTexCoord'); mp = nt.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (1.0, 14.0, 1.0)
+    nz = nt.nodes.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 3.0; nz.inputs['Detail'].default_value = 10; nz.inputs['Roughness'].default_value = .62
+    cr = nt.nodes.new('ShaderNodeValToRGB'); cr.color_ramp.elements[0].color = (.16, .085, .045, 1); cr.color_ramp.elements[1].color = (.26, .14, .07, 1)
+    nt.links.new(tc.outputs['Object'], mp.inputs['Vector']); nt.links.new(mp.outputs['Vector'], nz.inputs['Vector'])
+    nt.links.new(nz.outputs['Fac'], cr.inputs['Fac']); nt.links.new(cr.outputs['Color'], b.inputs['Base Color'])
+    bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = .08; nt.links.new(nz.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], b.inputs['Normal'])
     return m
 
 TOP, RIGHT, BOT, LEFT, MID = Vector((0, .78, 0)), Vector((.64, .06, 0)), Vector((0, -.64, 0)), Vector((-.64, .06, 0)), Vector((0, .06, 0))
@@ -115,7 +118,7 @@ bpy.ops.object.camera_add(); cam = bpy.context.object; sc.camera = cam; cam.data
 cam.data.dof.use_dof = True; cam.data.dof.aperture_fstop = 2.8
 bpy.ops.object.empty_add(location=(0, .02, 0)); tgt = bpy.context.object; cam.data.dof.focus_object = tgt
 tc = cam.constraints.new('TRACK_TO'); tc.target = tgt; tc.track_axis = 'TRACK_NEGATIVE_Z'; tc.up_axis = 'UP_Y'
-for t, loc in ((0, (-.35, -2.3, 3.1)), (.55, (-.15, -2.0, 2.6)), (1, (.12, -1.55, 2.05))):
+for t, loc in ((0, (-.3, -2.1, 2.8)), (.55, (-.12, -1.75, 2.3)), (1, (0.0, -1.5, 2.0))):
     cam.location = loc; cam.keyframe_insert('location', frame=F(t))
 def _fcurves(act):
     if hasattr(act, 'fcurves'): return list(act.fcurves)           # Blender 4.x
