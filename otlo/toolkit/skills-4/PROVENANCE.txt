@@ -1,0 +1,25 @@
+hook-anatomy <- scrollmark/social-skills @ 7522420
+trend-radar <- scrollmark/social-skills @ 7522420
+read-the-room <- scrollmark/social-skills @ 7522420
+content-autopsy <- scrollmark/social-skills @ 7522420
+platform-fluency <- scrollmark/social-skills @ 7522420
+editor-camera-directing <- scrollmark/social-skills @ 7522420
+editor-looks <- scrollmark/social-skills @ 7522420
+editor-transitions <- scrollmark/social-skills @ 7522420
+editor-sfx-sparse <- scrollmark/social-skills @ 7522420
+editor-captions <- scrollmark/social-skills @ 7522420
+instagram-growth <- pavelhov/social-media-skills @ 1680b37
+short-form-video-script <- pavelhov/social-media-skills @ 1680b37
+scripting-and-storyboarding <- pavelhov/social-media-skills @ 1680b37
+seasonal-and-moment-marketing <- pavelhov/social-media-skills @ 1680b37
+analytics-and-reporting <- pavelhov/social-media-skills @ 1680b37
+animation-principles <- iart-ai/motion-design-skills @ 1af5229
+color-motion <- iart-ai/motion-design-skills @ 1af5229
+shot-composition <- iart-ai/motion-design-skills @ 1af5229
+motion-art-direction <- iart-ai/motion-design-skills @ 1af5229
+beat-sync-editing <- iart-ai/motion-design-skills @ 1af5229
+motion-background <- iart-ai/motion-design-skills @ 1af5229
+blender-animation <- aminghaseminia/blender-animation-skill @ a49faba
+video-composition <- aminghaseminia/blender-animation-skill @ a49faba
+ref-cinematic-camera <- Liamrjohnston/remotion-motion-graphics-skill @ b860c79 (reference only)
+ref-motion-graphics <- Liamrjohnston/remotion-motion-graphics-skill @ b860c79 (reference only)
