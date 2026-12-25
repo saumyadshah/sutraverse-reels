@@ -17,8 +17,9 @@
   "qa_report": "otlo/work/2026-12-umbadiyu-s4/qa_report.md"
  },
  "caption_file": "otlo/work/2026-12-umbadiyu-s4/caption.txt",
- "show_me_first": true,
- "approval_note": "Studio 4.0 remake. Post only after Saumya says yes in chat; if no yes by the slot, skip it.",
+ "show_me_first": false,
+ "approval_note": "Approved by Saumya 25 Dec 22:24 IST. Post at 10:00 on 26 Dec.",
  "cover": "otlo/work/2026-12-umbadiyu-s4/cover.jpg",
- "replaces": "otlo/work/2026-12-26-1000-umbadiyu (Studio 3.0 version, not to be posted)"
+ "replaces": "otlo/work/2026-12-26-1000-umbadiyu (Studio 3.0 version, not to be posted)",
+ "approved": "yes: Saumya in chat, 25 Dec 2026 22:24 IST ('Yes')"
 }
