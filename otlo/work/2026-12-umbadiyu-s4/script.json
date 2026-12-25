@@ -1,0 +1,94 @@
+{
+ "voice": "Autonoe",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, confident Gujarati documentary storyteller revealing a surprising food secret to a friend: conversational, clear, natural pace, real curiosity in the opening question, a small smile on the cooker line, emphasis only on ઊંધું and ઉંબાડિયું. No whispering, no trailer voice.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.45
+ },
+ "ambience": "kitchen",
+ "max_duration": 60,
+ "pace_target": 9.9,
+ "images": [],
+ "experiment": {
+  "treatment": "STUDIO 4.0 full method: real + 3D + map + character + type",
+  "structure": "then-and-now mystery",
+  "hook_type": "question about a familiar name",
+  "cta": "send to Mumbai-highway drivers"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ઊંધિયાને ઊંધિયું કેમ કહે છે? જવાબ છે, આ ઊંધું માટલું.",
+   "en": [
+    "Why is undhiyu called undhiyu?",
+    "The answer is this upside-down pot."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પહેલાં શાક ભરેલું માટલું, ઊંધું કરી જમીનમાં દટાતું. હવે ઘરમાં, કૂકર.",
+   "en": [
+    "Once, a pot full of vegetables was turned over",
+    "and buried in the ground. Now homes use a cooker."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "પણ વલસાડ પાસેના હાઈવે પર, આ રીત આજે પણ જીવે છે. નામ, ઉંબાડિયું.",
+   "en": [
+    "But on a highway near Valsad,",
+    "this method is still alive. Its name: umbadiyu."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "આદિવાસી ખેડૂત પરિવારોની, આ શિયાળુ વાનગી છે.",
+   "en": [
+    "It is a winter dish",
+    "of the tribal farming families here."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "અંદર પાપડી, બટાકા, રતાળુ, કંદ, શક્કરિયાં ને લીલો મસાલો. મોઢે, કલાર ને કંબોઈનાં પાન.",
+   "en": [
+    "Inside: papdi, potatoes, purple yam, kand, sweet potato, green masala.",
+    "At the mouth: kalar and kamboi leaves."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પછી માટલું ઊંધું, ખાડામાં, ઉપર છાણાંની આગ. ન તેલ, ન પાણી. શાક પોતાની વરાળમાં રંધાય.",
+   "en": [
+    "Then upside down into a pit, a dung-cake fire on top.",
+    "No oil, no water: it cooks in its own steam."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "એટલે જ એને કહે છે, ગુજરાતનું બાર્બેક્યૂ.",
+   "en": [
+    "That is why it is called",
+    "Gujarat's barbecue."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "ઊંધિયું રસોડામાં ગયું, ઉંબાડિયું હજી હાઈવે પર છે. મુંબઈ હાઈવે પર જનારને, આ મોકલો.",
+   "en": [
+    "Undhiyu moved to the kitchen; umbadiyu is still on the highway.",
+    "Send this to anyone driving the Mumbai highway."
+   ]
+  }
+ ]
+}
