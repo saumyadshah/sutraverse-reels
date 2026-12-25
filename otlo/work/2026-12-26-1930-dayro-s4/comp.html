@@ -1,0 +1,130 @@
+<!-- OTLO STUDIO 4.0 · Dayro · "ડાયરામાં નોટોનો વરસાદ: પૈસા જાય ક્યાં?" · question -> follow the money -> numbers -> a voice -> today -> vote
+ Layers per beat: 1 Blender stage, notes start to rain (3D) · 2 real hand with notes + flow graphic to two causes (R+G) ·
+ 3 real night crowd + Gujarat map pin Kalavad + counter (R+G) · 4 Blender storm + split bar (3D+G) · 5 quote card,
+ sourced (T+G) · 6 realistic audience member showering notes (C, labelled) · 7 Blender: the harmonium nearly buried +
+ hostel card with a representative photo (3D+R) · 8 vote cards (G). One shot per voice line. Notes are stylised slips. -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.shot{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;overflow:hidden}
+.shot video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,12,.68) 0%,rgba(10,8,12,0) 34%,rgba(10,8,12,0) 60%,rgba(10,8,12,.62) 100%)}
+.dim{position:absolute;inset:0;background:rgba(10,8,12,.55)}
+.hl{position:absolute;left:84px;font:800 108px/1.08 'Anek Gujarati';font-stretch:82%;color:#F4EAD7;opacity:0;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:#F2A93B}
+.hl .ln{display:block;line-height:1.22}
+.en{position:absolute;left:90px;font:700 28px/1.3 'Inter';letter-spacing:6px;color:#E9DFCB;opacity:0;white-space:nowrap;text-shadow:0 3px 14px rgba(0,0,0,.85)}
+.cr{position:absolute;left:84px;font:600 22px/1.3 'Inter';letter-spacing:1px;color:#D9D1C1;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.ltag{position:absolute;right:70px;font:700 20px 'Inter';letter-spacing:3px;color:#F2A93B;background:rgba(14,13,18,.72);padding:6px 14px;border-radius:8px;opacity:0;white-space:nowrap}
+.box{position:absolute;left:390px;top:790px;width:300px;padding:14px 0 6px;text-align:center;border:5px solid #F2A93B;border-radius:18px;background:rgba(14,13,18,.78);font:800 56px/1.2 'Anek Gujarati';color:#F4EAD7;opacity:0}
+.cause{position:absolute;width:280px;text-align:center;opacity:0}
+.cause img{width:200px;height:200px;border-radius:50%;border:6px solid #F4EAD7;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+.cause span{display:block;margin-top:8px;font:800 50px/1.2 'Anek Gujarati';color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.9)}
+.flow{position:absolute;left:0;top:0;opacity:0}
+.big{position:absolute;left:84px;font:800 150px/1 'Anek Gujarati';font-stretch:80%;color:#F2A93B;opacity:0;white-space:nowrap;text-shadow:0 8px 36px rgba(0,0,0,.7)}
+.bar{position:absolute;left:84px;top:640px;width:912px;height:120px;border-radius:16px;overflow:hidden;opacity:0;display:flex;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.bar i{display:block;height:100%}
+.bar .a{width:27.8%;background:#E4572E}
+.bar .b{flex:1;background:#6FA35A}
+.blab{position:absolute;font:800 50px/1.2 'Anek Gujarati';color:#F4EAD7;opacity:0;white-space:nowrap;text-shadow:0 3px 14px rgba(0,0,0,.9)}
+.blab small{display:block;font:700 24px/1.3 'Inter';letter-spacing:3px;color:#E9DFCB}
+.quote{position:absolute;left:84px;top:560px;width:912px;padding:44px 48px 36px;border-left:12px solid #F2A93B;background:rgba(14,13,18,.78);border-radius:10px;opacity:0}
+.quote p{font:800 84px/1.25 'Anek Gujarati';color:#F4EAD7;margin:0}
+.quote p em{font-style:normal;color:#F2A93B}
+.quote b{display:block;margin-top:26px;font:800 46px/1.2 'Anek Gujarati';color:#E9DFCB}
+.quote small{display:block;margin-top:6px;font:600 24px/1.3 'Inter';letter-spacing:2px;color:#CFC6B6}
+.pinlab{position:absolute;left:84px;top:520px;padding:10px 26px 4px;border-radius:14px;background:#E4572E;color:#F4EAD7;font:800 54px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap}
+.card{position:absolute;opacity:0;border-radius:22px;overflow:hidden;border:6px solid #F4EAD7;box-shadow:0 22px 60px rgba(0,0,0,.6)}
+.card img{display:block;width:100%;height:100%;object-fit:cover}
+.card b{position:absolute;left:0;right:0;bottom:0;padding:10px 18px 4px;background:rgba(14,13,18,.8);font:800 50px/1.2 'Anek Gujarati';color:#F4EAD7;white-space:nowrap}
+.vote{position:absolute;top:620px;width:430px;height:430px;border-radius:24px;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border:6px solid #F4EAD7;background:rgba(14,13,18,.8)}
+.vote b{font:800 170px/1 'Inter';color:#F2A93B}
+.vote span{font:800 66px/1.2 'Anek Gujarati';color:#F4EAD7;margin-top:10px}
+.vote small{font:700 24px/1.3 'Inter';letter-spacing:3px;color:#E9DFCB}
+.seal{position:absolute;left:84px;padding:16px 34px 8px;border:6px solid #F2A93B;border-radius:18px;color:#F4EAD7;font:800 52px/1.2 'Anek Gujarati';background:rgba(14,13,18,.66);opacity:0;white-space:nowrap}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <div class="shot" id="v1"><video id="vid1" muted playsinline src="img/clips/r1_rain.mp4" data-start="0" data-duration="5.0"></video><div class="shade"></div></div>
+ <div class="shot" id="v2"><video id="vid2" muted playsinline src="img/clips/c2_hand.mp4" data-start="4.729" data-duration="5.6"></video><div class="shade"></div><div class="dim"></div></div>
+ <div class="shot" id="v3"><video id="vid3" muted playsinline src="img/clips/bg_crowd.mp4" data-start="9.938" data-duration="7.3" style="opacity:.6"></video><div class="shade"></div>
+  <div class="st-map" style="left:40px;top:640px;width:1000px;height:760px">
+   <i class="zoom" data-ll="22.25,70.6" data-k="1.9" data-at="10.3" data-dur="1.6"></i>
+   <i class="pin" data-ll="22.21,70.38" data-at="10.6" data-label="કાલાવડ" data-sub="Kalavad · 2015" data-side="r"></i>
+  </div></div>
+ <div class="shot" id="v4"><video id="vid4" muted playsinline src="img/clips/r4_storm.mp4" data-start="16.943" data-duration="5.6"></video><div class="shade"></div><div class="dim" style="background:rgba(10,8,12,.35)"></div></div>
+ <div class="shot" id="v5"><video id="vid5" muted playsinline src="img/clips/r5_quote.mp4" data-start="22.294" data-duration="6.5" style="filter:blur(10px) brightness(.55)"></video><div class="shade"></div></div>
+ <div class="shot" id="v6"><video id="vid6" muted playsinline src="img/clips/c6_crowd.mp4" data-start="28.64" data-duration="5.0"></video><div class="shade"></div></div>
+ <div class="shot" id="v7"><video id="vid7" muted playsinline src="img/clips/r7_pile.mp4" data-start="33.365" data-duration="3.6"></video><div class="shade"></div></div>
+ <div class="shot" id="v8"><video id="vid8" muted playsinline src="img/clips/r8_end.mp4" data-start="36.807" data-duration="7.0" style="filter:blur(8px) brightness(.5)"></video><div class="shade"></div></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">ડાયરો</span>Lok dayro</div>
+<div class="hl" id="h1" style="top:330px"><span class="ln">નોટોનો <em>વરસાદ</em></span></div>
+<div class="hl" id="h1b" style="top:480px;font-size:92px"><span class="ln">પૈસા જાય <em>ક્યાં?</em></span></div>
+<div class="ltag" id="t1" style="top:1352px">3D RECONSTRUCTION · OTLO</div>
+<div class="hl" id="h2" style="top:330px;font-size:92px"><span class="ln">કોઈ <em>કામ</em> માટે ફાળો</span></div>
+<svg class="flow" id="fl" viewBox="0 0 1080 1920" width="1080" height="1920"><g stroke="#F2A93B" stroke-width="8" fill="none" stroke-linecap="round">
+ <path d="M540 920 C 540 990, 330 990, 300 1040"/><path d="M540 920 C 540 990, 750 990, 780 1040"/></g></svg>
+<div class="box" id="bx">ફાળો</div>
+<div class="cause" id="ca" style="left:160px;top:1040px"><img src="img/o_cow.png" alt=""><span>ગૌસેવા</span></div>
+<div class="cause" id="cb" style="left:640px;top:1040px"><img src="img/o_girls.png" alt=""><span>છાત્રાલય</span></div>
+<div class="cr" id="c2" style="top:1352px;left:84px">Photos: Pixabay (representative)</div>
+<div class="hl" id="h3" style="top:330px;font-size:92px"><span class="ln">કાલાવડ, <em>2015</em></span></div>
+<div class="big" id="n3" style="top:470px">₹0</div>
+<div class="cr" id="c3" style="top:1352px">PTI via Business Standard, 31 May 2015 · organisers' figure · crowd: Pixabay</div>
+<div class="hl" id="h4" style="top:330px;font-size:92px"><span class="ln">₹4.5 કરોડમાંથી</span></div>
+<div class="bar" id="br"><i class="a"></i><i class="b"></i></div>
+<div class="blab" id="la" style="left:84px;top:790px">ઉડાડેલી નોટો<small>≈ ₹1.25 CRORE · ON STAGE</small></div>
+<div class="blab" id="lb" style="left:560px;top:790px">બાકી: સીધું દાન<small>DEPOSITED DIRECTLY</small></div>
+<div class="cr" id="c4" style="top:1352px">PTI, 31 May 2015</div>
+<div class="quote" id="qt"><p>“નોટો ઉડાડવી, એ <em>પરંપરા નથી</em>, અપમાન છે.”</p><b>પ્રફુલ દવે, લોકગાયક</b><small>DESHGUJARAT · 7 OCT 2015</small></div>
+<div class="hl" id="h5" style="top:330px;font-size:92px"><span class="ln">એ જ વર્ષે, <em>એક અવાજ</em></span></div>
+<div class="hl" id="h6" style="top:330px;font-size:96px"><span class="ln">તોય, <em>મે 2026</em></span></div>
+<div class="pinlab" id="p6">📍 ખંભાળિયા</div>
+<div class="ltag" id="t6" style="top:1352px">AI IMAGE · ILLUSTRATIVE</div>
+<div class="hl" id="h7" style="top:330px;font-size:92px"><span class="ln">આયોજકો કહે છે:</span></div>
+<div class="card" id="hc" style="left:200px;top:520px;width:680px;height:520px"><img src="img/girls.jpg" alt=""><b>દીકરીઓની હોસ્ટેલ માટે</b></div>
+<div class="cr" id="c7" style="top:1352px">Daily Pioneer, NewsX, May 2026 · photo: Pixabay (representative)</div>
+<div class="hl" id="h8" style="top:330px;font-size:100px"><span class="ln">તમે શું <em>કહો?</em></span></div>
+<div class="vote" id="o1" style="left:84px"><b>1</b><span>ઉડાડો</span><small>SHOWER IT</small></div>
+<div class="vote" id="o2" style="left:566px"><b>2</b><span>સીધું દાન</span><small>DONATE DIRECTLY</small></div>
+<div class="seal" id="cta" style="top:1130px">કૉમેન્ટમાં 1 કે 2 લખો 👇</div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, D = id => L[id].e - L[id].s, at = (id, f) => L[id].s + f * D(id), w = (id, t) => L[id].s + t;
+const show = (sel, t, d = .6) => tl.fromTo(sel, {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const hide = (sel, t, d = .4) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.out'}, t);
+let cur = null; const shot = (id, t, d = .3) => { tl.fromTo('#' + id, {opacity: 0}, {opacity: 1, duration: d, immediateRender: false}, t); if (cur) tl.set('#' + cur, {opacity: 0}, t + d); cur = id; };
+kicker(.3);
+// 1 · hook: the stage, notes begin to rain (3D); the question
+tl.set('#v1', {opacity: 1}, 0); cur = 'v1'; sfx('whoosh', .02);
+slam('#h1', .2); show('#h1b', w('s1', 1.6), .6); show('#t1', .8, .5);
+// 2 · follow the money: many dayros raise funds for a cause
+hide(['#h1', '#h1b', '#t1'], s('s2') - .12); shot('v2', s('s2'));
+show('#h2', s('s2') + .2, .6); pop('#bx', w('s2', 1.5)); show('#c2', s('s2') + .6, .4);
+tl.fromTo('#fl', {opacity: 0}, {opacity: 1, duration: .5, immediateRender: false}, w('s2', 3.5));
+pop('#ca', w('s2', 4.1)); pop('#cb', w('s2', 4.6));
+// 3 · Kalavad 2015: the map pin, then the announced figure counts up
+hide(['#h2', '#bx', '#fl', '#ca', '#cb', '#c2'], s('s3') - .12); shot('v3', s('s3')); sfx('whoosh', s('s3'));
+show('#h3', s('s3') + .2, .6); show('#c3', s('s3') + .6, .4);
+show('#n3', w('s3', 4.2), .3); tl.to({v: 0}, {v: 4.5, duration: 1.8, ease: 'power2.out', onUpdate() { document.querySelector('#n3').textContent = '₹' + this.targets()[0].v.toFixed(1) + ' કરોડ'; }}, w('s3', 4.3)); sfx('tick', w('s3', 4.3)); sfx('coin', w('s3', 6.2));
+// 4 · of that: the split bar (3D storm behind)
+hide(['#h3', '#n3', '#c3'], s('s4') - .12); shot('v4', s('s4'));
+show('#h4', s('s4') + .2, .6); show('#c4', s('s4') + .6, .4);
+tl.fromTo('#br', {opacity: 0, scaleX: 0}, {opacity: 1, scaleX: 1, transformOrigin: '0% 50%', duration: .8, ease: 'power2.out', immediateRender: false}, w('s4', 1.0));
+show('#la', w('s4', 1.7), .5); show('#lb', w('s4', 4.1), .5);
+// 5 · a voice: the quote, sourced
+hide(['#h4', '#br', '#la', '#lb', '#c4'], s('s5') - .12); shot('v5', s('s5'));
+show('#h5', s('s5') + .2, .6); show('#qt', w('s5', 3.0), .7); sfx('paper', w('s5', 3.0));
+// 6 · still, May 2026: a realistic audience member showers notes (AI image, labelled)
+hide(['#h5', '#qt'], s('s6') - .12); shot('v6', s('s6'), .4);
+show('#h6', s('s6') + .2, .6); pop('#p6', w('s6', 1.7)); show('#t6', s('s6') + .4, .5);
+// 7 · the organisers say: for a girls' hostel (3D pile behind)
+hide(['#h6', '#p6', '#t6'], s('s7') - .12); shot('v7', s('s7'));
+show('#h7', s('s7') + .15, .5); footage('#hc', w('s7', 1.7)); show('#c7', s('s7') + .5, .4);
+// 8 · vote
+hide(['#h7', '#hc', '#c7'], s('s8') - .12); shot('v8', s('s8'), .4);
+show('#h8', s('s8') + .15, .6); pop('#o1', w('s8', 1.5)); pop('#o2', w('s8', 2.1)); show('#cta', w('s8', 3.9), .6);
+hide(['#h8', '#o1', '#o2', '#cta'], L.s8.e + .9, .4);
+<!--/BUILD-->
