@@ -1,0 +1,35 @@
+PAGE sandesh ok {'ઉંદર કોતરતો': [676, 174, 123, 28], 'સીલ કરી દેવામાં આવ્યો': [1567, 1933, 203, 34]} 
+PAGE gfirst ok {'સીલ': [1630, 237, 46, 38], 'ગોધરા રેલવે સ્ટેશન': [856, 237, 182, 38]} 
+PAGE manorama BLOCKED {} blocked words: access denied; scroll_to phrase not found: 139; phrase not in view: 139; phrase not in view: Railmadad app
+godhra COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+godhra ok File:Godhra jn railway station.JPG CC BY-SA 3.0
+godhra exists
+vadapav ok File:Crunchy Crispy Vada pav.jpg CC BY-SA 4.0
+vadapav exists
+stall COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stall COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stall COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stall COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stall COMMONS: no freely licensed match
+stall COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+stall COMMONS: no freely licensed match
+rat COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+rat COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+rat COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+rat COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+rat COMMONS: no freely licensed match
+rat ok File:Brown Rat (Rattus norvegicus) also called Norway Rat or Common Rat -with food container - Mathias Baldwin Park, Philadelphia, Pennsylvania, USA.jpg CC BY-SA 4.0
+platform ok File:A passenger train on Platform 3 of Patna Junction.jpg CC BY-SA 4.0
+cliptrain commons_video ERROR RuntimeError video over 250 MB
+cliptrain COMMONS VIDEO: no freely licensed match
+cliptrain COMMONS VIDEO: no freely licensed match
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 30.7 s, cuts [6.18, 9.93, 14.67, 19.21, 27.27]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
