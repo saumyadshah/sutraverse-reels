@@ -1,1 +1,1 @@
-otlo/work/2026-12-27-1000-vijaya-vilas jali3d.py frames3d 12
+otlo/work/viksit-gujarat-reel vg3d.py frames 40
