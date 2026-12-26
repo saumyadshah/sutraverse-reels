@@ -1,12 +1,20 @@
 {
- "dir": "otlo/work/2027-01-09-1930-kite-makers",
+ "dir": "otlo/work/2027-01-09-1930-kite-explainer",
  "time": "2027-01-09T19:30:00+05:30",
- "caption_file": "otlo/work/2027-01-09-1930-kite-makers/caption.txt",
- "cover": "otlo/work/2027-01-09-1930-kite-makers/cover.jpg",
- "title": "Kite makers: seven pairs of hands (Uttarayan series, Studio 4.0 pilot)",
+ "caption_file": "otlo/work/2027-01-09-1930-kite-explainer/caption.txt",
+ "cover": "otlo/work/2027-01-09-1930-kite-explainer/cover.jpg",
+ "title": "One kite, seven pairs of hands (explainer, Studio 4.0)",
  "series": "Uttarayan",
  "needs_approval": false,
  "show_me_first": true,
  "note": "Planned post, not news. Studio 4.0 pilot: Saumya reviews before it goes out.",
- "quality_bar": {"studio": "4.0", "hyperframes_check_errors": 0, "reels_check": "13 checks, 0 failed, 1 warnings", "duration_s": 43.81, "frame_review": "every 0.5 s", "qa_report": "otlo/work/2027-01-09-1930-kite-makers/qa_report.md"}
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 43.96,
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2027-01-09-1930-kite-explainer/qa_report.md"
+ },
+ "replaces": "otlo/work/2027-01-09-1930-kite-makers (rejected by Saumya 26 Dec)"
 }
