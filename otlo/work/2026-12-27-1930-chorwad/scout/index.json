@@ -295,5 +295,60 @@
   "file": "xp026.jpg",
   "w": 855,
   "h": 1280
+ },
+ {
+  "title": "File:Dhirubhai_Ambani_2002_stamp_of_India.jpg",
+  "author": "see Wikipedia file page",
+  "licence": "non-free (credited)",
+  "url": "https://en.wikipedia.org/wiki/File:Dhirubhai_Ambani_2002_stamp_of_India.jpg",
+  "query": "Dhirubhai Ambani",
+  "key": "ew027",
+  "file": "ew027.jpg",
+  "w": 237,
+  "h": 312
+ },
+ {
+  "title": "File:4 View from Mahabat Maqbara and Bahauddin Maqbra are mausoleums in Junagadh, Gujarat, India.jpg",
+  "author": "Sneha G Gupta",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:4_View_from_Mahabat_Maqbara_and_Bahauddin_Maqbra_are_mausoleums_in_Junagadh,_Gujarat,_India.jpg",
+  "query": "Junagadh district",
+  "key": "cc028",
+  "file": "cc028.jpg",
+  "w": 1014,
+  "h": 1463
+ },
+ {
+  "title": "File:Chhatri of Lord Swaminarayan's Charanavind.jpg",
+  "author": "Jadia_gaurang (talk) (Uploads)",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chhatri_of_Lord_Swaminarayan%27s_Charanavind.jpg",
+  "query": "Junagadh district",
+  "key": "cc029",
+  "file": "cc029.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "title": "File:Coconut trees near Vanthali, Gujarat.jpg",
+  "author": "Natha Odedara",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Coconut_trees_near_Vanthali,_Gujarat.jpg",
+  "query": "Junagadh district",
+  "key": "cc030",
+  "file": "cc030.jpg",
+  "w": 960,
+  "h": 720
+ },
+ {
+  "title": "File:Cultivation of peanut crop in Junagadh region of Western India.jpg",
+  "author": "Abhay iari",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cultivation_of_peanut_crop_in_Junagadh_region_of_Western_India.jpg",
+  "query": "Junagadh district",
+  "key": "cc031",
+  "file": "cc031.jpg",
+  "w": 1600,
+  "h": 1200
  }
 ]
