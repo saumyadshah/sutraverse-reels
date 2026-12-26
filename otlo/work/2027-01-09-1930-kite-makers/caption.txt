@@ -19,7 +19,7 @@ Send this to the people you fly kites with.
 ━━━━━━━━━━━━━━
 📚 Sources & References:
 * PARI, "Kite makers craft Gujarat's Sankranti skies", Pratishtha Pandya, 13 Jan 2022 (seven pairs of hands; 1.28 lakh workers, 7 in 10 women; ₹65 per 1,000 spines; bamboo from Assam via Kolkata)
-* Reuters via Khaleej Times, 19 Dec 2024 (130,000+ people in kite-making, government estimate; 2–3 days of flying)
+* Reuters via Khaleej Times, 19 Dec 2024 (130,000+ people in kite-making, government estimate; 2–3 days of flying; Gujarat makes about 65% of India's kites)
 * Gujarat Samachar English, 31 Dec 2024 (families make kites nine months a year)
 
 🖼️ Image & Design Credits:
@@ -27,6 +27,8 @@ Send this to the people you fly kites with.
 * Manjha makers: Samarthmandavia, via Wikimedia Commons, CC BY-SA 4.0
 * Spools: Scott Dexter, via Wikimedia Commons, CC BY-SA 2.0
 * Kite festival: Kaushik Patel, via Openverse/Flickr, CC BY 2.0
+* The woman gluing spines is an AI-generated illustrative image (labelled in the Reel)
+* Gujarat map: OTLO
 * The kite assembling on the table is a 3D animation made by OTLO (Blender)
 * Music: OTLO original bed
 🎨 Original research, storytelling, 3D & design: OTLO

@@ -9,3 +9,8 @@
   - The sky photographer's name is truncated in the Commons data ("pradeep kumar chatte…"); check the full name on the Commons file page before posting.
   - The festival photo is a white salt-flat festival (Kaushik Patel's title says Modhera); no place is claimed on screen.
   - In s6/s8 the 3D kite fills the frame and the tail is cropped at the bottom.
+
+## 26 Dec 2026: five-layer upgrade
+- Beat 6: the 3D spine close-up replaced by a realistic kite maker gluing spines (AI image, labelled; Canva), so the 7-in-10-women fact has a human face; the ₹65 block moved below her face.
+- Beat 7: Gujarat map + stamp "ભારતની 65% પતંગ, ગુજરાતમાં" (Reuters via Khaleej Times, 19 Dec 2024) over the dimmed festival photo.
+- Layers now: real photos (sky, manjha makers, spools, festival), 3D (assembly, final kite), graphics (step list, counter, people, months, map, stamps), character (AI, labelled), type. Check 0 errors; reels check 13/0 failed.

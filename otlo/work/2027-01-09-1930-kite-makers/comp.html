@@ -24,6 +24,8 @@
 .months div{width:58px;height:96px;border-radius:10px;background:#F2A93B;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font:700 20px 'Inter';color:#1B1A22}
 .months div.off{background:rgba(244,234,215,.16);color:#E9DFCB;outline:2px dashed rgba(244,234,215,.4)}
 .seal{position:absolute;left:84px;padding:16px 34px 8px;border:6px solid #F2A93B;border-radius:18px;color:#F4EAD7;font:800 50px/1.2 'Anek Gujarati';background:rgba(14,13,18,.62);opacity:0;white-space:nowrap}
+.stamp65{position:absolute;left:84px;top:1160px;padding:12px 30px 4px;border-radius:14px;background:rgba(14,13,18,.78);border:5px solid #F2A93B;color:#F4EAD7;font:800 58px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap}
+.stamp65 em{font-style:normal;color:#F2A93B}
 .tag3d{position:absolute;right:70px;top:1352px;font:700 20px 'Inter';letter-spacing:3px;color:#F2A93B;background:rgba(14,13,18,.7);padding:6px 14px;border-radius:8px;opacity:0;white-space:nowrap}
 <!--/STYLE-->
 <!--WORLD-->
@@ -32,8 +34,9 @@
  <div class="shot" id="v2"><video id="vid2" muted playsinline src="img/clips/kite3d.mp4" data-start="4.27" data-duration="10"></video><div class="shade"></div></div>
  <div class="shot" id="v3"><video id="vid3" muted playsinline src="img/clips/s4_thread.mp4" data-start="14.08" data-duration="7.2"></video><div class="shade"></div></div>
  <div class="shot" id="v4"><video id="vid4" muted playsinline src="img/clips/s5_spools.mp4" data-start="20.88" data-duration="4.5"></video><div class="shade"></div></div>
- <div class="shot" id="v5"><video id="vid5" muted playsinline src="img/clips/s6_spine.mp4" data-start="24.99" data-duration="4.6"></video><div class="shade"></div></div>
- <div class="shot" id="v6"><video id="vid6" muted playsinline src="img/clips/s7_festival.mp4" data-start="29.3" data-duration="6.3"></video><div class="shade"></div></div>
+ <div class="shot" id="v5"><video id="vid5" muted playsinline src="img/clips/s6_maker.mp4" data-start="24.99" data-duration="4.6"></video><div class="shade"></div></div>
+ <div class="shot" id="v6"><video id="vid6" muted playsinline src="img/clips/s7_festival.mp4" data-start="29.3" data-duration="6.3" style="filter:brightness(.6)"></video><div class="shade"></div>
+  <div class="st-map" style="left:140px;top:640px;width:800px;height:600px"><i class="zoom" data-ll="22.6,71.4" data-k="1" data-at="31.6" data-dur="1.2"></i></div></div>
  <div class="shot" id="v7"><video id="vid7" muted playsinline src="img/clips/s8_final.mp4" data-start="35.19" data-duration="8.8"></video><div class="shade"></div></div>
 </div>
 <!--/WORLD-->
@@ -69,9 +72,12 @@
 <div class="en" id="e5" style="top:480px">MANY HOMES MAKE KITES NINE MONTHS A YEAR</div>
 <div class="months" id="mo" style="top:560px"><div>J</div><div>F</div><div>M</div><div>A</div><div>M</div><div class="off">J</div><div class="off">J</div><div class="off">A</div><div>S</div><div>O</div><div>N</div><div>D</div></div>
 <div class="en" id="e5b" style="top:676px;left:430px;letter-spacing:3px">ચોમાસું · MONSOON BREAK</div>
-<div class="big" id="n6" style="top:330px">₹65</div>
-<div class="hl" id="h6" style="top:510px;font-size:72px"><span class="ln">1,000 ઢઢ્ઢા ચોંટાડવાના</span></div>
-<div class="cr" id="c6" style="top:620px">PARI, 2022 · gluing the spines of 1,000 kites</div>
+<div class="big" id="n6" style="top:960px">₹65</div>
+<div class="hl" id="h6" style="top:1130px;font-size:72px"><span class="ln">1,000 ઢઢ્ઢા ચોંટાડવાના</span></div>
+<div class="cr" id="c6" style="top:1240px;background:rgba(14,13,18,.7);padding:4px 12px;border-radius:6px">PARI, 2022 · gluing the spines of 1,000 kites</div>
+<div class="tag3d" id="tai">AI IMAGE · ILLUSTRATIVE</div>
+<div class="stamp65" id="s65">ભારતની <em>65%</em> પતંગ, ગુજરાતમાં</div>
+<div class="cr" id="c65" style="top:1352px">Reuters via Khaleej Times, 19 Dec 2024 · photo: Kaushik Patel, CC BY 2.0</div>
 <div class="hl" id="h7" style="top:330px"><span class="ln"><em>2 દિવસ</em> આકાશ</span></div>
 <div class="hl" id="h7b" style="top:470px;font-size:80px"><span class="ln">આખા વર્ષની મહેનત</span></div>
 <div class="hl" id="h8" style="top:330px;font-size:96px"><span class="ln">આ વખતે,</span><span class="ln"><em>ઢઢ્ઢો</em> જોજો</span></div>
@@ -98,12 +104,12 @@ hide(['#n4', '#e4', '#pp', '#h4b', '#c4'], s('s5') - .15); shot('v4', s('s5'));
 show('#h5', s('s5') + .2, .6); show('#e5', s('s5') + .6, .5); show('#mo', s('s5') + .9, .5); tl.from('#mo div', {opacity: 0, y: 16, stagger: .06, duration: .3, immediateRender: false}, s('s5') + .9); show('#e5b', s('s5') + 1.9, .5);
 // s6 · what it pays
 hide(['#h5', '#e5', '#mo', '#e5b'], s('s6') - .15); shot('v5', s('s6'));
-show('#h6', s('s6') + .3, .6); stamp('#n6', at('s6', .62), -4); show('#c6', at('s6', .7), .5);
+show('#h6', s('s6') + .3, .6); show('#tai', s('s6') + .4, .5); stamp('#n6', at('s6', .62), -4); show('#c6', at('s6', .7), .5);
 // s7 · two days of sky, a year of work
-hide(['#n6', '#h6', '#c6'], s('s7') - .15); shot('v6', s('s7'), .5);
-show('#h7', s('s7') + .3, .7); show('#h7b', at('s7', .55), .7);
+hide(['#n6', '#h6', '#c6', '#tai'], s('s7') - .15); shot('v6', s('s7'), .5);
+show('#h7', s('s7') + .3, .7); show('#h7b', at('s7', .55), .7); stamp('#s65', at('s7', .45), -2); show('#c65', s('s7') + .5, .4);
 // s8 · back to the kite: look at its spine; share
-hide(['#h7', '#h7b'], s('s8') - .15); shot('v7', s('s8'), .5);
+hide(['#h7', '#h7b', '#s65', '#c65'], s('s8') - .15); shot('v7', s('s8'), .5);
 show('#h8', s('s8') + .3, .7); show('#cta', at('s8', .55), .6);
 hide(['#h8', '#cta'], L.s8.e + .15, .4);
 <!--/BUILD-->
