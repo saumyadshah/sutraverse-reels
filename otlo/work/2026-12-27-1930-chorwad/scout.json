@@ -1,49 +1,34 @@
 {
  "queries": [
   {
-   "q": "Chorwad",
+   "q": "Chorvad",
    "kind": "commons_category",
    "n": 12
   },
   {
-   "q": "Dhirubhai Ambani",
-   "kind": "commons_category",
-   "n": 10
-  },
-  {
-   "q": "Dhirubhai Ambani",
+   "q": "Chorwad beach",
    "kind": "commons_image",
    "n": 6
   },
   {
-   "q": "Girnar",
-   "kind": "commons_category",
-   "n": 10
-  },
-  {
-   "q": "Aden harbour",
+   "q": "Chorvad",
    "kind": "commons_image",
    "n": 6
   },
   {
-   "q": "Steamer Point Aden",
+   "q": "Dhirubhai Ambani stamp",
    "kind": "commons_image",
    "n": 4
   },
   {
-   "q": "Masjid Bunder",
+   "q": "Dhirubhai Ambani",
+   "kind": "enwiki_pageimage",
+   "credit": "see Wikipedia file page"
+  },
+  {
+   "q": "Junagadh district",
    "kind": "commons_category",
-   "n": 6
-  },
-  {
-   "q": "Indian bhajiya pakora frying",
-   "kind": "pixabay_photo",
    "n": 4
-  },
-  {
-   "q": "vintage telephone",
-   "kind": "pixabay_photo",
-   "n": 3
   }
  ]
 }
