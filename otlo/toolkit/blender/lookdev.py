@@ -272,7 +272,7 @@ def ground(size=40, mat=None, subdiv=0):
     return g
 
 
-def lathe(name, profile, segments=96, mat=None, smooth=True):
+def lathe(name, profile, segments=96, mat=None, smooth=True, subdiv=2):
     """Procedural modelling: revolve a (radius, height) profile, e.g. a matka, lota or pillar."""
     import bmesh
     me = bpy.data.meshes.new(name); bm = bmesh.new()
@@ -289,6 +289,8 @@ def lathe(name, profile, segments=96, mat=None, smooth=True):
     o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
     if smooth:
         for p in me.polygons: p.use_smooth = True
+    if subdiv:   # smooth silhouette: no visible kinks between profile points
+        m = o.modifiers.new("sub", "SUBSURF"); m.levels = 1; m.render_levels = subdiv
     if mat: assign(o, mat)
     return o
 
@@ -345,7 +347,7 @@ def scatter(target, collection, density=20.0, scale=(0.6, 1.4), seed=1, mask_cen
     ci.inputs["Separate Children"].default_value = True; ci.inputs["Reset Children"].default_value = True
     inst = N.new("GeometryNodeInstanceOnPoints"); inst.inputs["Pick Instance"].default_value = True
     rv = N.new("FunctionNodeRandomValue"); rv.data_type = "FLOAT_VECTOR"
-    rv.inputs[0].default_value = (0, 0, 0); rv.inputs[1].default_value = (0.3, 0.3, 6.283)
+    rv.inputs[0].default_value = (0, 0, 0); rv.inputs[1].default_value = (6.283, 6.283, 6.283)
     rs = N.new("FunctionNodeRandomValue"); rs.data_type = "FLOAT"; rs.inputs[2].default_value, rs.inputs[3].default_value = scale
     rs.inputs["Seed"].default_value = seed + 7
     join = N.new("GeometryNodeJoinGeometry")
