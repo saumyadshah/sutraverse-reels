@@ -66,6 +66,19 @@ and no layer carries more than half the running time. Never only photos, never o
 - Real footage at 720 px (scout downloads) works as overlays (fire, smoke, light) and blurred backgrounds, not as a
   hero shot. Check every screen-blended overlay on the contact sheet: smoke clips can show as a blob.
 
+
+## 3c. Default style: the motion-graphics explainer (Saumya, 26 Dec 2026)
+Saumya rejected the kite Reel that leaned on a Canva character and Blender 3D ("the Canva image, its 3D looks bad") and
+approved the rebuilt explainer as "Perfect". From now on the default Reel is a motion-graphics explainer:
+- Every beat explains with a drawn graphic that lands on its spoken word: exploded diagrams with numbered labels,
+  route maps (India: svg-maps/india, CC BY 4.0; Gujarat: st-map), step-by-step builds with a numbered badge row and a
+  big step name, counters, pictogram rows, a worked calculation, gauges, rings and timelines.
+- Real photos and footage stay, as soft plates (blur, veil, slow zoom) or one clear closing image; never depth-warped.
+- No AI characters and no Blender by default. Use them only when a beat cannot be explained any other way, and show
+  Saumya that beat first.
+- Reference build: `otlo/work/2027-01-09-1930-kite-explainer/` (comp.tpl.html builds the kite, cane, pictograms,
+  stack and ring in code).
+
 ## 4. Tools (free, tested 25 Dec 2026)
 | Need | Tool |
 |---|---|
