@@ -1,6 +1,6 @@
 {
  "dir": "otlo/work/2026-12-27-trend-rajkot-leopard",
- "time": "2026-12-26T17:55+05:30",
+ "time": "2026-12-26T17:50+05:30",
  "title": "A wild leopard got into Rajkot's zoo: caught in two nights, zoo open again",
  "series": "OTLO Trend",
  "proposal_id": "P1226P-1",
@@ -30,5 +30,11 @@
  "critical_review": "Clear 6-beat news explainer; every on-screen fact on 2+ sources; hook frame is a real leopard photo labelled as a file image. Weakest part: simple pictograms in beat 5 and an illustrative (not real) zoo plan, labelled as such.",
  "caption_file": "otlo/work/2026-12-27-trend-rajkot-leopard/caption.txt",
  "cover": "otlo/work/2026-12-27-trend-rajkot-leopard/cover.jpg",
- "show_me_first": false
+ "show_me_first": false,
+ "metricool_post": {
+  "id": 486666860,
+  "uuid": "-3837274144624717974",
+  "scheduled": "2026-12-26T17:50 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)"
+ }
 }
