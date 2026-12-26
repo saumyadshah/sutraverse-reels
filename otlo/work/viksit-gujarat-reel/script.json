@@ -1,0 +1,88 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "vg-original",
+  "gain": 0.35
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [],
+ "direction": "A warm, dignified Gujarati documentary narrator: calm, proud, unhurried, natural everyday speed, small pauses at commas, a sense of wonder on the stepwell and quiet confidence on the future. No trailer voice, no whispering.",
+ "experiment": {
+  "treatment": "Competition entry, Viksit Gujarat: one continuous 3D camera journey from a stepwell's water to a skyline, original motion graphics",
+  "structure": "heritage depth -> recognition -> same Gujarat builds upward -> global link -> then/now -> theme",
+  "hook_type": "wonder",
+  "cta": "none (competition)"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "એક હજાર વર્ષ પહેલાં, ગુજરાતે, ધરતીની અંદર, સાત માળ ઊંડું, એક મંદિર બાંધ્યું.",
+   "en": [
+    "A thousand years ago, Gujarat built a temple",
+    "seven levels deep, inside the earth."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "રાણકી વાવ. પાણીના સન્માનમાં, ઊંધું મંદિર. પથ્થરમાં, પાંચસોથી વધુ મૂર્તિઓ.",
+   "en": [
+    "Rani ki Vav. An inverted temple, honouring water.",
+    "Over 500 sculptures in stone."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "આજે, એ વાવ, દુનિયાના વારસામાં છે. ને સો રૂપિયાની નોટ પર પણ.",
+   "en": [
+    "Today it is a UNESCO World Heritage Site,",
+    "and it is on the ₹100 note."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને એ જ ગુજરાત, હવે, ઉપર તરફ બાંધે છે. ગિફ્ટ સિટી. ભારતનું પહેલું, આંતરરાષ્ટ્રીય નાણાકીય કેન્દ્ર.",
+   "en": [
+    "And the same Gujarat now builds upward.",
+    "GIFT City: India's first international financial centre."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "એક હજારથી વધુ સંસ્થાઓ, અહીંથી, દુનિયા સાથે જોડાય છે.",
+   "en": [
+    "Over a thousand institutions",
+    "connect with the world from here."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ત્યારે, પાણી માટે. આજે, દુનિયા માટે.",
+   "en": [
+    "Then, for water.",
+    "Today, for the world."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "વિકસિત ગુજરાત. ધરતીના ઊંડાણથી, દુનિયાના ભવિષ્ય સુધી.",
+   "en": [
+    "Viksit Gujarat.",
+    "From the depths of the earth to the world's future."
+   ],
+   "tail": 3.0
+  }
+ ],
+ "shell": "shell-personal.html",
+ "personal": true
+}
