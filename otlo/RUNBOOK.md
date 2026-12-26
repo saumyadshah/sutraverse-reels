@@ -484,8 +484,8 @@ Not sponsored.                              (when the subject could look promoti
   `createScheduledPost` (blogId from that result; date = now + 3 min, Asia/Kolkata; providers [{"network":"instagram"}];
   instagramData {"type":"REEL","showReelOnFeed":true}; media [raw.githubusercontent URL of reel.mp4]; text = the caption;
   autoPublish true). Write `metricool_post` (its id/plannerUrl) into the ready file and push. Never use both for one slot: a ready
-  file with `vidiq_post` that is still running is not sent to Metricool. As of 17 Dec Metricool has NO network connected
-  (blog 7486477): until Saumya connects Instagram there, log "Metricool not connected" and alert as before.
+  file with `vidiq_post` that is still running is not sent to Metricool. Since 26 Dec 2026 Metricool blog 7486477 (brand "Otlo") has
+  Instagram otlo.gujarat connected: it is the PRIMARY publisher because it sets the designed cover (see the cover rule in 8-PUBLISH).
 - Catch-up runs fire at 10:25 and 19:55 IST. If the slot's ready file has no permalink, they publish it late
   (continuing an existing container, never a second one) and record "posted late". If they still can't, they email
   Saumya "OTLO ACTION NEEDED" with the failed step. A PUBLISH run that is blocked must log the exact step and push,
