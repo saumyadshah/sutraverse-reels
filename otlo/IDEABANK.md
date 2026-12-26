@@ -54,7 +54,7 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 - Dayro: how a night of stories works (rules, roles, why notes rain) · S · dayro season · photos · scholars
 - Garba vs Dandiya vs Raas: what is the difference? · A · Navratri · real footage · scholarly sources
 - Tarnetar fair: decorated umbrellas and the Draupadi legend · S · Bhadarvo (Aug-Sep) · photos · Gujarat Tourism
-- Rogan art: one family in Nirona keeps it alive · K · craft day · photos · news (check family names)
+- Rogan art: one family in Nirona keeps it alive · K · craft day · photos · news (check family names) · PLANNED 28 Dec 2026
 - Patola: why a Patan patola takes months (double ikat) · N · wedding season · photos · Salvi family interviews
 - Ajrakh's 16 steps · K · craft · photos · craft sources
 - Pithora paintings of the Rathwa community · C · Adivasi Diwas 9 Aug · photos · Tribal museum
@@ -112,18 +112,20 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 - Hidden places: Saputara, Polo Forest, Zarwani, Hathab beach · D/N · travel season · photos
 
 ## Added 26 Dec 2026 (Saturday plan)
-- Kamurta: why weddings stop 16 Dec – 14 Jan · A · Kamurta · wedding footage + calendar graphic · DeshGujarat 16 Dec 2026, FPJ · PLANNED 28 Dec 2026
-- Naliya, Gujarat's freezer · K · cold wave · map + Commons Naliya photos · DeshGujarat daily IMD reports · PLANNED 29 Dec 2026
-- 2026 Gujarati box office: 75 films < Laalo · A · year end · official posters · Sacnilk 16 Dec 2026 + second outlet · PLANNED 31 Dec 2026
+- Kamurta: why weddings stop 16 Dec – 14 Jan · A · Kamurta · wedding footage + calendar graphic · DeshGujarat 16 Dec 2026, FPJ · ALREADY POSTED 9 Dec 2026 (dropped from plan 2026-12-28)
+- Naliya, Gujarat's freezer · K · cold wave · map + Commons Naliya photos · DeshGujarat daily IMD reports · ALREADY POSTED 12 Dec 2026 (dropped)
+- 2026 Gujarati box office: 75 films < Laalo · A · year end · official posters · Sacnilk 16 Dec 2026 + second outlet · DROPPED: Laalo-vs-2026 angle posted 16, 19, 20 Dec
 - Kahevats for New Year resolutions (carousel) · A · 1 Jan · Pixabay photos · GujaratiLexicon, Bhagavadgomandal · PLANNED 1 Jan 2027
 - Vikram Sarabhai: the Amdavadi on the Moon · C · 30 Dec death anniversary / 12 Aug birthday · Commons PRL, IIM-A · ISRO, IIMA · PLANNED 2 Jan 2027
-- Adadiya pak, Ba's winter box (carousel) · A/S · coldest weeks · real photos · two recipes · PLANNED 3 Jan 2027
+- Adadiya pak, Ba's winter box (carousel) · A/S · coldest weeks · real photos · two recipes · ALREADY IN 5 Dec vasanu Reel (dropped)
 - The Tata story begins in Navsari · D · 28 Dec (Ratan Tata) / 3 Mar (Jamsetji) · Commons birthplace photos · Tata Central Archives, tata.com · RESERVE A w/c 28 Dec
-- Super Kaand and the first Gujarati releases of 2027 · A · Friday releases · official posters · District + one more · RESERVE B w/c 28 Dec
+- Super Kaand and the first Gujarati releases of 2027 · A · Friday releases · official posters · District + IMDb + official · PLANNED 31 Dec 2026 (Saumya asked for it); reactions post = Reserve B
 - Gujarat's 2027 holidays and long weekends (save carousel) · A · when the GAD list is published · type + calendar · GAD notification + DeshGujarat · WAITING for the official list
 - Tarak Mehta: the Gujarati column "Duniya ne Undha Chashma" behind TV's longest sitcom · C (Ahmedabad) · 26 Dec birthday (2027) / 1 Mar · book cover, Commons portrait · Chitralekha, Vishwakosh
 - Dalpatram's "Karoliyo": the spider poem every Gujarati child learnt · A · 21 Jan birthday · type + spider-web macro · Vishwakosh, Wikisource
 - Modhera Uttarardh Mahotsav: dance at the Sun Temple after Uttarayan · N · January festival (check 2027 dates) · Gujarat Tourism photos · Gujarat Tourism, DeshGujarat
+- Gujarat's three New Years (Bestu Varas, 1 Jan, Navroz) · A/D · New Year week · calendars + Commons Udvada · DeshGujarat, holiday list · PLANNED 29 Dec 2026
+- Uttarayan sweet shelf: chikki, tal sankli, mamra laddu (carousel) · A · 10 days before 14 Jan · real photos · two recipes · PLANNED 3 Jan 2027
 - Ponkh nagar: Surat's 15-day green-grain season · D · Dec-Jan (with a dated ponkh-nagar opening) · real photos · Surat news, two outlets
 
 (Add 10 ideas every Saturday from STRATEGY4.md §4.)
