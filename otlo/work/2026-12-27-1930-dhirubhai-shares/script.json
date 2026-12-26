@@ -1,0 +1,87 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.4
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [],
+ "direction": "A warm, calm Gujarati storyteller talking to a friend over tea: unhurried, natural everyday speed (never rushed), small pauses at the commas, a gentle smile. Light emphasis only on 1977, dus rupiya, atthavan hajar, saat ganu, medan and saat lakh. No trailer voice, no whispering.",
+ "experiment": {
+  "treatment": "Studio 4.0 story: share certificate, gated 'club' graphic, user-supplied Dhirubhai photo and Reliance logo, people-dot counter, maidan crowd, growth line",
+  "structure": "what-if hook -> closed club -> the invitation -> 58,000 -> AGM in a maidan -> ₹1,000 payoff -> birthday share",
+  "hook_type": "what if (your grandfather)",
+  "cta": "send to the first investor in your family",
+  "pace": "slower: one idea per line, scenes hold 5-7 s"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "૧૯૭૭માં, તમારા દાદાએ, દસ રૂપિયાનો એક શેર લીધો હોત, તો?",
+   "en": [
+    "1977. What if your grandfather",
+    "had bought one ₹10 share?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "એ જમાનામાં, શેરબજાર, ફક્ત મોટા શેઠિયાઓનું હતું.",
+   "en": [
+    "Back then, the stock market",
+    "belonged to a rich few."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "પણ ધીરુભાઈ અંબાણીએ, નાનાં ગામ અને શહેરના, સામાન્ય લોકોને, ભાગીદાર બનાવ્યા.",
+   "en": [
+    "But Dhirubhai Ambani made ordinary people",
+    "from small towns his partners."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "રિલાયન્સનો પહેલો શેર, દસ રૂપિયામાં. અઠ્ઠાવન હજાર લોકો જોડાયા, ને ઇશ્યૂ, સાત ગણો ભરાયો.",
+   "en": [
+    "Reliance's first share: ₹10.",
+    "58,000 people joined. Oversubscribed 7 times."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "પછી, કંપનીની વાર્ષિક સભા, હોલમાં નહીં, મેદાનમાં ભરાતી. હજારો શેરધારકો, એક સાથે.",
+   "en": [
+    "Later, the company's AGM moved",
+    "from a hall to a maidan. Thousands, together."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ને ૧૯૭૭ના એક હજાર રૂપિયા, ૨૦૧૨ સુધીમાં, સાત લાખથી વધુ થઈ ગયા.",
+   "en": [
+    "And ₹1,000 from 1977",
+    "grew past ₹7 lakh by 2012."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "કાલે, ધીરુભાઈનો જન્મદિવસ. ઘરના પહેલા રોકાણકારને, આ મોકલો.",
+   "en": [
+    "Tomorrow is Dhirubhai's birthday.",
+    "Send this to your family's first investor."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
