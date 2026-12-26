@@ -12,7 +12,7 @@
  "speed": 1.0,
  "music": {
   "track": "otlo-culture",
-  "gain": 0.4
+  "gain": 0.3
  },
  "max_duration": 60,
  "pace_target": 0,

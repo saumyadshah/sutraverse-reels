@@ -1,0 +1,168 @@
+<!-- OTLO STUDIO 4.0 · Dhirubhai: the man who made ordinary Gujaratis shareholders (remake, Saumya 26 Dec: "too fast", "no Dhirubhai or Reliance photo")
+ Pace rule for this one: ONE shot per voice line, no mid-line cuts, every move 0.9-1.4 s, text holds until the line ends.
+ 1 what-if: share card already moving at frame 0, 1977 stamp, question builds · 2 closed club: a stock-exchange facade, gate bars close ·
+ 3 Dhirubhai (photo supplied by Saumya) slides in, people icons walk in, "partners" · 4 Reliance logo (supplied) + ₹10 share, people-dot grid
+ fills while a counter runs to 58,000, 7x stamp · 5 hall crossed out -> a maidan fills with dots, "AGM" · 6 ₹1,000 -> ₹7.78 lakh line draws slowly ·
+ 7 Dhirubhai again, birthday, share ask. -->
+<!--STYLE-->
+:root{--accent:var(--kesudo)}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.shot{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#24346E 0%,#101836 72%)}
+.hl{position:absolute;left:84px;right:84px;font:800 92px/1.14 'Anek Gujarati';font-stretch:84%;color:#F6EEDF;opacity:0;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.hl em{font-style:normal;color:#F6C66B}
+.cr{position:absolute;left:84px;top:1352px;font:600 21px/1.3 'Inter';letter-spacing:1px;color:#D9D1C1;opacity:0;white-space:nowrap}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:14px;font:800 52px/1.2 'Anek Gujarati';color:#F6EEDF;background:rgba(14,13,18,.7);border:3px solid rgba(246,238,223,.5);opacity:0;white-space:nowrap}
+.chip small{font:700 20px 'Inter';letter-spacing:3px;margin-left:12px;color:#E9DFCB}
+.cert{position:absolute;left:150px;top:720px;width:780px;height:500px;opacity:0;background:#F3E6CC;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.cert:before{content:'';position:absolute;inset:18px;border:6px double #A8813A;border-radius:6px}
+.cert .t{position:absolute;left:0;right:0;top:70px;text-align:center;font:800 30px 'Inter';letter-spacing:10px;color:#7A5A2E}
+.cert .v{position:absolute;left:0;right:0;top:140px;text-align:center;font:800 170px/1 'Anek Gujarati';color:#1B2F6B}
+.cert .s{position:absolute;left:0;right:0;top:345px;text-align:center;font:700 26px 'Inter';letter-spacing:6px;color:#7A5A2E}
+.cert .seal{position:absolute;right:58px;bottom:44px;width:110px;height:110px;border-radius:50%;background:#A8322D;opacity:.85}
+.stamp{position:absolute;left:560px;top:620px;padding:6px 26px 0;border:8px solid #F26A21;border-radius:14px;color:#F26A21;font:800 110px/1 'Inter';transform:rotate(-12deg);opacity:0;background:rgba(16,24,54,.35)}
+.big{position:absolute;left:84px;font:800 170px/1 'Anek Gujarati';font-stretch:80%;color:#F6C66B;opacity:0;white-space:nowrap;text-shadow:0 8px 36px rgba(0,0,0,.6)}
+.big small{font:800 56px 'Anek Gujarati';color:#F6EEDF;margin-left:16px}
+.photo{position:absolute;left:60px;top:560px;width:1272px;height:964px;opacity:0;transform-origin:50% 100%}
+.photo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+.glow{position:absolute;left:300px;top:640px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(242,198,107,.35),rgba(242,198,107,0) 65%);opacity:0}
+.logo{position:absolute;left:300px;top:470px;width:480px;height:340px;padding:30px;box-sizing:border-box;background:#FBF6EC;border-radius:24px;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.logo img{width:100%;height:100%;object-fit:contain}
+.share{position:absolute;left:84px;top:1250px;padding:16px 34px 8px;border-radius:60px;background:#F26A21;color:#fff;font:800 54px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.share svg{width:46px;height:46px;vertical-align:-6px;margin-left:14px}
+svg.fx{position:absolute;left:0;top:0;opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <div class="shot" id="v1"></div>
+ <div class="shot" id="v2"></div>
+ <div class="shot" id="v3"><div class="glow" id="gl3"></div></div>
+ <div class="shot" id="v4"></div>
+ <div class="shot" id="v5"></div>
+ <div class="shot" id="v6"></div>
+ <div class="shot" id="v7"><div class="glow" id="gl7" style="left:260px;top:600px"></div></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">ગુજરાતી કહાની</span>Dhirubhai Ambani · 1932–2002</div>
+<!-- 1 -->
+<div class="cert" id="ct"><div class="t">EQUITY SHARE</div><div class="v">₹૧૦</div><div class="s">ONE SHARE · 1977</div><div class="seal"></div></div>
+<div class="stamp" id="st1">1977</div>
+<div class="hl" id="h1" style="top:300px">તમારા દાદાએ <em>₹૧૦</em>નો<br>એક શેર લીધો હોત તો?</div>
+<!-- 2 -->
+<div class="hl" id="h2" style="top:300px">શેરબજાર:<br><em>મોટા શેઠિયાઓનું</em></div>
+<svg class="fx" id="club" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <g fill="none" stroke="#F6C66B" stroke-width="6" stroke-linejoin="round">
+  <path d="M220 760 L540 600 L860 760 Z"/><rect x="220" y="760" width="640" height="34"/>
+  <g id="cols"><rect x="260" y="794" width="44" height="380"/><rect x="380" y="794" width="44" height="380"/><rect x="656" y="794" width="44" height="380"/><rect x="776" y="794" width="44" height="380"/></g>
+  <rect x="190" y="1174" width="700" height="30"/></g>
+ <text x="540" y="740" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" letter-spacing="8" fill="#F6C66B">SHARE BAZAAR</text>
+ <g id="bars" stroke="#F26A21" stroke-width="10" stroke-linecap="round"><path d="M460 820 V1170"/><path d="M500 820 V1170"/><path d="M540 820 V1170"/><path d="M580 820 V1170"/><path d="M620 820 V1170"/><path d="M450 990 H630"/></g>
+ <g id="lock" fill="#F26A21"><rect x="515" y="975" width="50" height="42" rx="6"/><path d="M524 975 v-14 a16 16 0 0 1 32 0 v14" fill="none" stroke="#F26A21" stroke-width="8"/></g>
+</svg>
+<div class="chip" id="g2" style="left:84px;top:1250px">ફક્ત થોડા લોકો<small>A CLOSED CLUB</small></div>
+<!-- 3 -->
+<div class="hl" id="h3" style="top:300px">ધીરુભાઈ અંબાણી</div>
+<div class="photo" id="ph3" style="left:-40px;top:520px;width:1100px;height:834px"><img src="img/dhirubhai_cut2x.png"></div>
+<svg class="fx" id="ppl" viewBox="0 0 1080 1920" width="1080" height="1920"><g fill="#F6C66B" id="pplg"></g></svg>
+<div class="chip" id="g3" style="left:84px;top:470px">સામાન્ય લોકો = <span style="color:#F6C66B">ભાગીદાર</span></div>
+<div class="cr" id="c3">Photo: Dhirubhai Ambani</div>
+<!-- 4 -->
+<div class="logo" id="lg"><img src="img/reliance_logo.png"></div>
+<div class="chip" id="g4" style="left:300px;top:840px">પહેલો શેર · ₹૧૦<small>1977 IPO</small></div>
+<svg class="fx" id="dots" viewBox="0 0 1080 1920" width="1080" height="1920"><g id="dotg"></g></svg>
+<div class="big" id="n4" style="top:1180px">૦<small>લોકો</small></div>
+<div class="stamp" id="st4" style="left:700px;top:1090px;font-size:96px">7×</div>
+<div class="cr" id="c4" style="top:300px">Reliance Textile Industries · Nov 1977 · 57,949 shareholders</div>
+<!-- 5 -->
+<div class="hl" id="h5" style="top:300px">સભા <em>મેદાનમાં</em></div>
+<svg class="fx" id="hall" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <g transform="translate(110 560)"><rect width="300" height="200" rx="12" fill="none" stroke="#E9DFCB" stroke-width="6"/><path d="M0 0 L150 -70 L300 0" fill="none" stroke="#E9DFCB" stroke-width="6"/>
+  <text x="150" y="120" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="52" fill="#E9DFCB">હોલ</text>
+  <path id="xx" d="M-20 -80 L320 220 M320 -80 L-20 220" stroke="#F26A21" stroke-width="14" stroke-linecap="round" fill="none" stroke-dasharray="460" stroke-dashoffset="460"/></g>
+ <g transform="translate(540 1000)"><ellipse rx="430" ry="250" fill="rgba(106,170,90,.18)" stroke="#F6C66B" stroke-width="6"/><ellipse rx="250" ry="130" fill="none" stroke="#F6C66B" stroke-width="3" stroke-dasharray="10 10"/>
+  <g id="crowd" fill="#F6EEDF"></g>
+  <rect x="-60" y="-26" width="120" height="52" rx="8" fill="#F26A21"/><text y="12" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#fff">AGM</text></g>
+</svg>
+<div class="chip" id="g5" style="left:84px;top:1270px">હજારો શેરધારકો, એક સાથે</div>
+<div class="cr" id="c5" style="top:440px">Mumbai, 1980s · Cross Maidan, 1986</div>
+<!-- 6 -->
+<div class="hl" id="h6" style="top:300px"><em>₹૧,૦૦૦</em> (૧૯૭૭) →</div>
+<svg class="fx" id="gr" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <path d="M120 1180 H960 M120 1180 V560" stroke="#E9DFCB" stroke-width="4" fill="none" opacity=".6"/>
+ <path id="gline" d="M130 1170 C 400 1160, 560 1120, 700 1000 S 900 640, 950 580" stroke="#F6C66B" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="1100" stroke-dashoffset="1100"/>
+ <circle id="gdot" cx="950" cy="580" r="20" fill="#F26A21" opacity="0"/>
+ <text x="130" y="1225" font-family="Inter" font-weight="800" font-size="30" fill="#E9DFCB">1977</text><text x="950" y="1225" text-anchor="end" font-family="Inter" font-weight="800" font-size="30" fill="#E9DFCB">2012</text>
+</svg>
+<div class="big" id="n6" style="top:430px;font-size:150px">₹૧,૦૦૦</div>
+<div class="cr" id="c6">Mukesh Ambani, RIL AGM, June 2012 (Business Standard)</div>
+<!-- 7 -->
+<div class="hl" id="h7" style="top:300px">કાલે, <em>૨૮ ડિસેમ્બર</em><br>ધીરુભાઈનો જન્મદિવસ</div>
+<div class="photo" id="ph7" style="left:-60px;top:480px;width:1100px;height:834px"><img src="img/dhirubhai_cut2x.png"></div>
+<div class="share" id="sh">ઘરના પહેલા રોકાણકારને મોકલો<svg viewBox="0 0 24 24"><path fill="#fff" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, w = (id, t) => L[id].s + t, LE = id => L[id].e;
+const show = (sel, t, d = 1.0) => tl.fromTo(sel, {opacity: 0, y: 24}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const hide = (sel, t, d = .5) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.inOut'}, t);
+let cur = null; const shot = (id, t, d = .6) => { tl.fromTo('#' + id, {opacity: 0}, {opacity: 1, duration: d, immediateRender: false}, t); if (cur) tl.set('#' + cur, {opacity: 0}, t + d); cur = id; };
+const NS = 'http://www.w3.org/2000/svg', mk = (g, tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); g.appendChild(e); return e; };
+const person = (g, x, y, k) => { const p = document.createElementNS(NS, 'g'); p.setAttribute('transform', `translate(${x} ${y}) scale(${k})`); mk(p, 'circle', {cx: 0, cy: -46, r: 16}); mk(p, 'path', {d: 'M-24 0 Q-24 -28 0 -28 Q24 -28 24 0 Z'}); g.appendChild(p); return p; };
+kicker(.3);
+// 1 · frame 0: the share card is already rising; 1977 stamps; the question builds and HOLDS to the line end
+tl.set('#v1', {opacity: 1}, 0); cur = 'v1';
+tl.fromTo('#ct', {opacity: 1, y: 300, rotation: 8}, {y: 0, rotation: -3, duration: 1.4, ease: 'power3.out', immediateRender: true}, 0); sfx('whoosh', .02);
+tl.fromTo('#st1', {opacity: 0, scale: 2.2}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)', immediateRender: false}, .35); sfx('stamp', .7);
+show('#h1', 1.2, 1.1);
+tl.to('#ct', {rotation: 0, y: -12, duration: LE('s1') - 1.6, ease: 'sine.inOut'}, 1.6);
+// 2 · the share bazaar: a facade, the gate closes, a lock
+hide(['#h1', '#ct', '#st1'], s('s2') - .3, .4); shot('v2', s('s2'));
+show('#h2', s('s2') + .2); tl.fromTo('#club', {opacity: 0}, {opacity: 1, duration: .9, immediateRender: false}, s('s2') + .3);
+tl.fromTo('#bars path', {scaleY: 0, transformOrigin: '50% 0%'}, {scaleY: 1, duration: .9, stagger: .12, ease: 'power2.out', immediateRender: false}, w('s2', 1.6));
+tl.fromTo('#lock', {opacity: 0, scale: .5, transformOrigin: '540px 990px'}, {opacity: 1, scale: 1, duration: .5, ease: 'back.out(2)', immediateRender: false}, w('s2', 2.8)); sfx('lock', w('s2', 2.9));
+show('#g2', w('s2', 3.2), .8);
+// 3 · Dhirubhai slides in slowly; ordinary people walk in at "saamanya loko"
+hide(['#h2', '#club', '#g2'], s('s3') - .3, .4); shot('v3', s('s3'));
+show('#h3', s('s3') + .2);
+tl.fromTo('#ph3', {opacity: 0, x: 160, scale: .96}, {opacity: 1, x: 0, scale: 1, duration: 1.4, ease: 'power2.out', immediateRender: false}, s('s3') + .4);
+tl.to('#ph3', {scale: 1.04, duration: LE('s3') - s('s3') - 1.8, ease: 'none'}, s('s3') + 1.8);
+tl.fromTo('#gl3', {opacity: 0}, {opacity: 1, duration: 1.2, immediateRender: false}, s('s3') + .6);
+
+show('#g3', w('s3', 4.8), .8); show('#c3', s('s3') + .8, .5);
+// 4 · Reliance logo + ₹10 share; a grid of people-dots fills while the counter runs to 58,000; 7x stamp
+hide(['#h3', '#ph3', '#gl3', '#ppl', '#g3', '#c3'], s('s4') - .3, .4); shot('v4', s('s4'));
+tl.fromTo('#lg', {opacity: 0, scale: .9}, {opacity: 1, scale: 1, duration: 1.0, ease: 'power2.out', immediateRender: false}, s('s4') + .2);
+show('#g4', w('s4', 1.4), .8); show('#c4', s('s4') + .6, .5);
+{ const g = document.querySelector('#dotg'); for (let r = 0; r < 6; r++) for (let c = 0; c < 18; c++) mk(g, 'circle', {cx: 115 + c * 50, cy: 960 + r * 34, r: 11, fill: (r * 18 + c) % 7 ? '#F6EEDF' : '#F6C66B'}); }
+tl.set('#dots', {opacity: 1}, w('s4', 2.6));
+tl.fromTo('#dotg circle', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, stagger: {each: .022, from: 'start'}, ease: 'power1.out', immediateRender: false}, w('s4', 2.6));
+show('#n4', w('s4', 2.6), .6);
+{ const el = document.querySelector('#n4'), o = {v: 0}, f = v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v / 10) * 10) + '<small>લોકો</small>';
+  tl.fromTo(o, {v: 0}, {v: 58000, duration: 2.2, ease: 'power2.out', immediateRender: false, onUpdate: () => { el.innerHTML = f(o.v); }}, w('s4', 2.7));
+  tl.call(() => { el.innerHTML = f(58000); }, null, w('s4', 4.95)); }
+sfx('tick', w('s4', 2.8));
+tl.fromTo('#st4', {opacity: 0, scale: 2.2}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)', immediateRender: false}, w('s4', 6.2)); sfx('stamp', w('s4', 6.6));
+// 5 · not a hall: a maidan fills with shareholders
+hide(['#lg', '#g4', '#dots', '#n4', '#st4', '#c4'], s('s5') - .3, .4); shot('v5', s('s5'));
+show('#h5', s('s5') + .2); tl.fromTo('#hall', {opacity: 0}, {opacity: 1, duration: .9, immediateRender: false}, s('s5') + .3);
+tl.to('#xx', {strokeDashoffset: 0, duration: .7, ease: 'power2.inOut'}, w('s5', 2.9)); sfx('whoosh', w('s5', 2.9));
+{ const g = document.querySelector('#crowd'); let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; let n = 0; while (n < 260) { const x = (rnd() * 2 - 1) * 410, y = (rnd() * 2 - 1) * 235; const q = (x / 410) ** 2 + (y / 235) ** 2, qi = (x / 270) ** 2 + (y / 150) ** 2; if (q < .95 && qi > 1.05) { mk(g, 'circle', {cx: x.toFixed(1), cy: y.toFixed(1), r: 7}); n++; } } }
+tl.fromTo('#crowd circle', {opacity: 0}, {opacity: 1, duration: .25, stagger: {each: .012, from: 'random'}, immediateRender: false}, w('s5', 4.1));
+show('#g5', w('s5', 5.8), .8); show('#c5', w('s5', 1.0), .5);
+// 6 · ₹1,000 grows slowly into ₹7.78 lakh
+hide(['#h5', '#hall', '#g5', '#c5'], s('s6') - .3, .4); shot('v6', s('s6'));
+show('#h6', s('s6') + .2); tl.fromTo('#gr', {opacity: 0}, {opacity: 1, duration: .8, immediateRender: false}, s('s6') + .3);
+tl.to('#gline', {strokeDashoffset: 0, duration: 3.6, ease: 'power1.in'}, w('s6', 1.6));
+tl.to('#gdot', {opacity: 1, duration: .3}, w('s6', 5.2)); sfx('pop', w('s6', 5.2));
+show('#n6', w('s6', 1.4), .6);
+{ const el = document.querySelector('#n6'), o = {v: 1000}, f = v => '₹' + new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v / 100) * 100);
+  tl.fromTo(o, {v: 1000}, {v: 778000, duration: 3.6, ease: 'power1.in', immediateRender: false, onUpdate: () => { el.innerText = f(o.v); }}, w('s6', 1.6));
+  tl.call(() => { el.innerText = '₹૭.૭૮ લાખ'; }, null, w('s6', 5.25)); }
+show('#c6', s('s6') + .8, .5);
+// 7 · Dhirubhai again, birthday, share
+hide(['#h6', '#gr', '#n6', '#c6'], s('s7') - .3, .4); shot('v7', s('s7'));
+show('#h7', s('s7') + .2);
+tl.fromTo('#ph7', {opacity: 0, scale: .95}, {opacity: 1, scale: 1, duration: 1.3, ease: 'power2.out', immediateRender: false}, s('s7') + .3);
+tl.fromTo('#gl7', {opacity: 0}, {opacity: 1, duration: 1.2, immediateRender: false}, s('s7') + .4);
+show('#sh', w('s7', 2.8), .9);
+hide(['#h7', '#ph7', '#gl7', '#sh'], LE('s7') + .9, .5);
+<!--/BUILD-->

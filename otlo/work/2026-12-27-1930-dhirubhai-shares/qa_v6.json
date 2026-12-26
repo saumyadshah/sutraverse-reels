@@ -1,0 +1,152 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 50.96,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 6.37,
+   "gu": "૧૯૭૭માં, તમારા દાદાએ, દસ રૂપિયાનો એક શેર લીધો હોત, તો?",
+   "en": [
+    "1977. What if your grandfather",
+    "had bought one ₹10 share?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 6.37,
+   "e": 11.16,
+   "gu": "એ જમાનામાં, શેરબજાર, ફક્ત મોટા શેઠિયાઓનું હતું.",
+   "en": [
+    "Back then, the stock market",
+    "belonged to a rich few."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 11.16,
+   "e": 17.62,
+   "gu": "પણ ધીરુભાઈ અંબાણીએ, નાનાં ગામ અને શહેરના, સામાન્ય લોકોને, ભાગીદાર બનાવ્યા.",
+   "en": [
+    "But Dhirubhai Ambani made ordinary people",
+    "from small towns his partners."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 17.62,
+   "e": 26.08,
+   "gu": "રિલાયન્સનો પહેલો શેર, દસ રૂપિયામાં. અઠ્ઠાવન હજાર લોકો જોડાયા, ને ઇશ્યૂ, સાત ગણો ભરાયો.",
+   "en": [
+    "Reliance's first share: ₹10.",
+    "58,000 people joined. Oversubscribed 7 times."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 26.08,
+   "e": 34.23,
+   "gu": "પછી, કંપનીની વાર્ષિક સભા, હોલમાં નહીં, મેદાનમાં ભરાતી. હજારો શેરધારકો, એક સાથે.",
+   "en": [
+    "Later, the company's AGM moved",
+    "from a hall to a maidan. Thousands, together."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 34.23,
+   "e": 42.53,
+   "gu": "ને ૧૯૭૭ના એક હજાર રૂપિયા, ૨૦૧૨ સુધીમાં, સાત લાખથી વધુ થઈ ગયા.",
+   "en": [
+    "And ₹1,000 from 1977",
+    "grew past ₹7 lakh by 2012."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 42.53,
+   "e": 48.36,
+   "gu": "કાલે, ધીરુભાઈનો જન્મદિવસ. ઘરના પહેલા રોકાણકારને, આ મોકલો.",
+   "en": [
+    "Tomorrow is Dhirubhai's birthday.",
+    "Send this to your family's first investor."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  8.5,
+  9.8,
+  11.5,
+  10.2,
+  9.7,
+  7.3,
+  9.8
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
