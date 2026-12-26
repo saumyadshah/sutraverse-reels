@@ -8,3 +8,9 @@
   - No free-licence photo of Praful Dave or Kirtidan Gadhvi exists, so the quote is a sourced card, not a face.
   - Cow and schoolgirl photos are representative stock (labelled), not from these events.
   - The 3D notes are plain coloured slips by design (no currency images).
+
+## PREP re-check, 26 Dec 2026 14:20 IST (scheduled run)
+- Caption: caption_lint (formula v5) failed on the old "Image & Design Credits" block (production words). Removed it (all photos Pixabay, no credit needed; honesty labels stay on screen). Lint now OK, 1,704 characters, 5 hashtags, [keywords] line.
+- Sound: true peak was -1.4 dBTP (gate ≤ -1.5). Audio lowered 0.3 dB, video stream copied untouched: now -14.3 LUFS, -1.7 dBTP.
+- cover_check.py OK. Contact sheet every 0.5 s re-reviewed (contact_05s.jpg, 88 frames): no cut or overlapping text, AI image labelled, end card clean.
+- Tag verified today: @kirtidangadhviofficial (verified account, Kirtidan Gadhvi, 2.1M followers). Neutral tag only.
