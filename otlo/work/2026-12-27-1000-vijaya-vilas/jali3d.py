@@ -12,7 +12,7 @@ import lookdev as ld
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 preview = "preview" in argv
 still = "still" in argv or preview
-FR = int(os.environ.get("FRAMES", 150))
+FR = int(os.environ.get("FRAMES", 180))
 ld.reset()
 ld.render_setup(res=(270, 480) if preview else ((1080, 1920) if still else (540, 960)),
                 samples=12 if preview else (96 if still else 40), noise=0.04 if preview else 0.02,
@@ -135,14 +135,16 @@ so = bpy.data.objects.new("Sun", sun); bpy.context.collection.objects.link(so)
 d = Vector((0.32, -1.0, -0.62)).normalized()
 so.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
 # faint bounce fill so the hall is dim, not black
-fill = ld.area_light((0, -2.5, 3.2), (0, 1, 1.2), size=4, power=40, color=(1.0, 0.75, 0.55), name="Bounce")
-fill.visible_volume_scatter = False; fill.visible_camera = False   # fill lifts the walls but never fogs the air
+fill = ld.area_light((0, -2.5, 3.2), (0, 2, 1.8), size=4, power=150, color=(1.0, 0.72, 0.5), name="Bounce")
+fill.visible_volume_scatter = False; fill.visible_camera = False; fill.visible_glossy = False   # lifts the walls, never fogs the air
+side = ld.area_light((-2.6, 1.5, 2.6), (0, 3.4, 2.0), size=2.5, power=70, color=(1.0, 0.62, 0.42), name="WallKiss")
+side.visible_volume_scatter = False; side.visible_camera = False; side.visible_glossy = False   # warm grazing light reveals the red sandstone
 
 # ---- atmosphere: hall-only fog (domain inside the room, starting below the floor) + dust in the beams
 if not os.environ.get("NOFOG"): ld.fog_volume(size=(W - 0.05, D - 0.05, H + 0.3), center=(0, 0, H / 2 - 0.15), density=float(os.environ.get("FOG", 0.25)),
               anisotropy=0.7, color=(1.0, 0.93, 0.86), height_falloff=False, step_rate=6.0 if preview else 3.0)
 if not preview:
-    ld.dust_motes(count=160, bounds=((-1.4, 1.4), (-0.5, 3.2), (0.2, 3.2)), size=0.0025, glow=0.8, drift=0.12, frames=(1, FR))
+    ld.dust_motes(count=220, bounds=((-0.4, 1.5), (0.6, 3.3), (0.15, 3.0)), size=0.0025, glow=0.0, drift=0.12, frames=(1, FR))   # not emissive: specks only show where the sun hits them
 
 # ---- camera: low 24 mm view across the floor pattern to the window; slow push-in for the animation
 cam, tgt = ld.camera(loc=(1.15, -2.4, 1.15), target=(0.0, 3.4, 1.95), lens=24, fstop=4.0, focus=(0.0, 3.5, 1.6))
