@@ -1,0 +1,53 @@
+{
+ "queries": [
+  {
+   "q": "Vijaya Vilas Palace.jpg",
+   "kind": "commons_image"
+  },
+  {
+   "q": "VIJAYA-VILAS palace balcony View.jpg",
+   "kind": "commons_image"
+  },
+  {
+   "q": "VIJAYA-VILAS palace inside dome design.jpg",
+   "kind": "commons_image"
+  },
+  {
+   "q": "Evening View on the top of the Vijaya Vilas Palace - Mandavi, Gujarat, India.jpg",
+   "kind": "commons_image"
+  },
+  {
+   "q": "Mandvi beach area near to VIJAYA-VILAS palace.jpg",
+   "kind": "commons_image"
+  },
+  {
+   "q": "VIJAYA-VILAS palace.jpg",
+   "kind": "commons_image"
+  },
+  {
+   "q": "Vijaya Vilas Palace",
+   "kind": "commons_category",
+   "n": 14
+  },
+  {
+   "q": "Mandvi Beach",
+   "kind": "commons_category",
+   "n": 6
+  },
+  {
+   "q": "Széchenyi Chain Bridge",
+   "kind": "commons_category",
+   "n": 6
+  },
+  {
+   "q": "Budapest chain bridge",
+   "kind": "pixabay_photo",
+   "n": 4
+  },
+  {
+   "q": "Mandvi",
+   "kind": "commons_category",
+   "n": 6
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, delighted Gujarati presenter sharing a surprising film-and-history fact with a friend: conversational, clear, steady natural pace, a smile on the twist, emphasis only on Gujarat, Mandvi, nine years, seventy years and Hungary. No whispering, no trailer voice.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.4
+ },
+ "max_duration": 60,
+ "pace_target": 9.9,
+ "images": [],
+ "experiment": {
+  "treatment": "STUDIO 4.0 + Visual Production Bible: real palace photos, map dive, first lookdev 3D beat (jali light), postcard flip",
+  "structure": "wrong guess -> place -> history -> film link -> double twist -> birthday share",
+  "hook_type": "myth correction",
+  "cta": "send to the friend who loves the film"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "'હમ દિલ દે ચુકે સનમ'ની હવેલી, રાજસ્થાનમાં નથી. ગુજરાતમાં છે!",
+   "en": [
+    "The haveli from Hum Dil De Chuke Sanam",
+    "isn't in Rajasthan. It's in Gujarat!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "કચ્છનું માંડવી. દરિયા પાસે ઊભો છે, લાલ પથ્થરનો વિજય વિલાસ પેલેસ.",
+   "en": [
+    "Mandvi, Kutch. By the sea stands",
+    "Vijaya Vilas, a palace of red stone."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "મહારાવે, યુવરાજ માટે બનાવ્યો, ઉનાળાનો મહેલ. પૂરો થતાં, નવ વર્ષ લાગ્યાં.",
+   "en": [
+    "The Maharao built it for the prince,",
+    "a summer palace. It took nine years."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને એના સિત્તેર વર્ષ પછી, એ જ જાળી ને ઝરૂખા પાછળ, સલમાન ને ઐશ્વર્યાની પ્રેમકથા રચાઈ.",
+   "en": [
+    "Seventy years on, behind those same jalis and balconies,",
+    "Salman and Aishwarya's love story unfolded."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને ફિલ્મનું ઇટાલી? એ તો હંગેરી હતું! પણ હવેલી, સો ટકા ગુજરાતી.",
+   "en": [
+    "And the film's Italy? That was Hungary!",
+    "But the haveli: one hundred percent Gujarati."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આજે સલમાનનો જન્મદિવસ. આ ફિલ્મ જેની ફેવરિટ છે, એને મોકલો.",
+   "en": [
+    "Today is Salman's birthday.",
+    "Send this to someone who loves this film."
+   ]
+  }
+ ]
+}
