@@ -1,0 +1,94 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, curious Gujarati explainer presenter walking a friend through how one kite is made: conversational, clear, steady natural pace, counting the seven hands with a light rhythm, a small surprise on \"સાડા છ પૈસા\", warm on the ending. No whispering, no trailer voice.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.45
+ },
+ "max_duration": 60,
+ "pace_target": 9.9,
+ "images": [],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: motion-graphics-led (exploded kite, India route map, assembly line, maths, gauge, calendar ring) with real photo plates",
+  "structure": "one kite -> journey -> seven hands -> people -> pay maths -> scale -> two days",
+  "hook_type": "object explodes into parts",
+  "cta": "look at the spine + send"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આ એક પતંગ છે. પણ એમાં, સાત જોડી હાથની મહેનત છે.",
+   "en": [
+    "This is one kite.",
+    "But seven pairs of hands went into it."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "શરૂઆત આસામથી. ત્યાંનો વાંસ કોલકાતામાં કપાઈને, ગુજરાત આવે છે.",
+   "en": [
+    "It starts in Assam. The bamboo is cut",
+    "in Kolkata, then comes to Gujarat."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "અહીં એક જણ વાંસ છોલે, બીજું ઢઢ્ઢો બનાવે, ત્રીજું કમાન.",
+   "en": [
+    "Here one person peels the bamboo,",
+    "a second makes the spine, a third the bow."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ચોથું કાગળ, પાંચમું કિનારની દોરી, છઠ્ઠું પટ્ટી, ને સાતમું પૂંછડી.",
+   "en": [
+    "A fourth the paper, a fifth the border string,",
+    "a sixth the patches, a seventh the tail."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ગુજરાતમાં આશરે એક લાખ ત્રીસ હજાર લોકો આ કામ કરે છે. દસમાંથી સાત, સ્ત્રીઓ.",
+   "en": [
+    "About 1.3 lakh people in Gujarat do this work.",
+    "Seven in ten are women."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "એક હજાર પતંગના ઢઢ્ઢા ચોંટાડવાના, પાંસઠ રૂપિયા. એટલે એક પતંગના, સાડા છ પૈસા.",
+   "en": [
+    "Gluing the spines of 1,000 kites pays ₹65.",
+    "That is 6.5 paise a kite."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "ભારતની આશરે પાંસઠ ટકા પતંગ, ગુજરાતમાં બને છે. ઘણાં ઘરોમાં, વર્ષના નવ મહિના.",
+   "en": [
+    "About 65% of India's kites are made in Gujarat.",
+    "In many homes, for nine months a year."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "ને આકાશમાં એ ઊડે, બે દિવસ. આ વખતે ઢઢ્ઢો જોજો, ને જેમની સાથે ચગાવો છો, એમને મોકલો.",
+   "en": [
+    "And it flies for two days.",
+    "This time, look at the spine. Send this to the people you fly with."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
