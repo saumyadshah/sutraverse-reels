@@ -1,0 +1,46 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, confident Gujarati explainer presenter telling a friend a surprising local news story: conversational, clear, steady natural pace, a light smile on the surprise in the first line, calm and reassuring on 'બધાં સલામત', emphasis only on the key number or name. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-city-2", "gain": 0.4},
+ "max_duration": 40,
+ "pace_target": 9.9,
+ "proposal_id": "P1226P-1",
+ "thumb": {"gu": "ઝૂમાં બહારનો દીપડો!", "en": "A wild leopard in Rajkot zoo"},
+ "images": [
+  {"id": "zoo", "source": "commons", "query": "Pradyuman Park Zoo Rajkot", "min_width": 900},
+  {"id": "zoo", "source": "commons", "query": "Rajkot zoo", "min_width": 900},
+  {"id": "zoo", "source": "commons", "query": "Pradhyuman Zoological Park", "min_width": 800},
+  {"id": "leopard", "source": "commons", "query": "Indian leopard Panthera pardus fusca", "min_width": 1200},
+  {"id": "leopard", "source": "commons", "query": "Indian leopard Gujarat", "min_width": 1000},
+  {"id": "pug", "source": "commons", "query": "leopard pugmark", "min_width": 800},
+  {"id": "trap", "source": "commons", "query": "leopard trap cage forest department India", "min_width": 800}
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: drawn zoo plan with a pug-mark trail, 9 numbered trap cages, one door slams, 2020 vs 2026 timeline, real zoo/leopard photo plates",
+  "structure": "intruder -> trail -> closed + 9 cages -> caught -> all safe vs 2020 -> open again, share",
+  "hook_type": "role reversal (the leopard came from outside)",
+  "cta": "send to whoever you're taking to the zoo"
+ },
+ "lines": [
+  {"id": "s1", "gu": "રાજકોટના ઝૂમાં એક દીપડો આવ્યો. પણ એ ઝૂનો નહોતો!",
+   "en": ["A leopard turned up in Rajkot's zoo.", "But it wasn't the zoo's!"]},
+  {"id": "s2", "gu": "ગુરુવારે સાંજે, માછલીઘર પાછળ પગલાં દેખાયાં. રાત્રે, ચોકીદારે એને જોયો.",
+   "en": ["Thursday evening: pug marks behind the aquarium.", "At night, a guard saw it."]},
+  {"id": "s3", "gu": "શુક્રવારે ઝૂ બંધ. ને આખા ઝૂમાં, નવ પાંજરાં ગોઠવાયાં.",
+   "en": ["Friday: the zoo shut.", "Nine trap cages went up across it."]},
+  {"id": "s4", "gu": "બીજી જ રાતે, એક પાંજરું બંધ થયું. નર દીપડો પકડાઈ ગયો.",
+   "en": ["The very next night, one cage shut.", "A male leopard, caught."]},
+  {"id": "s5", "gu": "ઝૂનાં પ્રાણી-પક્ષી, બધાં સલામત. બે હજાર વીસમાં, અહીં દીપડાએ હરણ માર્યું હતું.",
+   "en": ["Every animal and bird in the zoo is safe.", "In 2020, a leopard killed a deer here."]},
+  {"id": "s6", "gu": "હવે દીપડો વન વિભાગ પાસે, ને ઝૂ ફરી ખુલ્લું. રજામાં ઝૂ જાઓ, તો સાથે જનારને આ મોકલો.",
+   "en": ["The leopard is with the forest department, the zoo is open again.", "Going this vacation? Send this to whoever's coming."],
+   "tail": 2.6}
+ ]
+}
