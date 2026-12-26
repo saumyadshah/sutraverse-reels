@@ -1,0 +1,116 @@
+<!-- Viksit Gujarat – Shaping Global Future · competition entry by Saumya Shah (PERSONAL: no Otlo branding).
+ One 3D take (vg3d.py) under sparse, slow graphics. Every visual is original: our own 3D model, our own graphics, an original
+ music bed (music.py). No third-party photos, logos or footage. UNESCO and the ₹100 note are named in text only. -->
+<!--STYLE-->
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#0d0a07}
+#world video{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.vig{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,4,.55) 0%,rgba(8,6,4,0) 26%,rgba(8,6,4,0) 62%,rgba(8,6,4,.6) 100%)}
+.lab{position:absolute;left:84px;opacity:0;white-space:nowrap;color:#FBF3E4;text-shadow:0 4px 24px rgba(0,0,0,.65)}
+.lab b{display:block;font:800 88px/1.1 'Anek Gujarati';font-stretch:86%}
+.lab i{display:block;margin-top:10px;font:700 24px 'Inter';font-style:normal;letter-spacing:6px;color:#E8C98A}
+.lab em{font-style:normal;color:#E8C98A}
+.rule{position:absolute;left:84px;height:4px;width:0;background:#E8C98A;opacity:.9}
+.ticks{position:absolute;left:84px;top:560px;display:flex;flex-direction:column;gap:14px;opacity:0}
+.ticks span{display:block;width:70px;height:8px;border-radius:4px;background:#E8C98A;opacity:0}
+.ticks small{font:700 22px 'Inter';letter-spacing:4px;color:#FBF3E4;margin-top:6px}
+.big{position:absolute;left:84px;font:800 150px/1 'Anek Gujarati';font-stretch:82%;color:#E8C98A;opacity:0;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.big small{font:700 46px 'Anek Gujarati';color:#FBF3E4;margin-left:14px}
+.badge{position:absolute;opacity:0;border:3px solid rgba(232,201,138,.85);border-radius:18px;padding:16px 30px 12px;background:rgba(10,8,6,.45);backdrop-filter:blur(2px);white-space:nowrap}
+.badge b{display:block;font:800 52px/1.15 'Anek Gujarati';color:#FBF3E4}
+.badge i{display:block;font:700 22px 'Inter';font-style:normal;letter-spacing:4px;color:#E8C98A}
+svg.fx{position:absolute;left:0;top:0;opacity:0}
+.split{position:absolute;left:0;width:1080px;height:300px;opacity:0;display:flex;align-items:center;gap:28px;padding-left:84px;box-sizing:border-box}
+.split .ar{width:86px;height:86px;border-radius:50%;border:4px solid #E8C98A;display:flex;align-items:center;justify-content:center;font:800 54px 'Inter';color:#E8C98A}
+.split b{font:800 80px/1.1 'Anek Gujarati';color:#FBF3E4}
+.split i{display:block;font:700 22px 'Inter';font-style:normal;letter-spacing:5px;color:#E8C98A}
+#endc{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse at 50% 42%,rgba(20,14,8,.55),rgba(8,6,4,.9) 70%)}
+.et{position:absolute;left:0;right:0;text-align:center;opacity:0;color:#FBF3E4}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <video id="jv" muted playsinline src="img/clips/journey.mp4" data-start="0" data-duration="54.3"></video>
+ <div class="vig"></div>
+ <div id="endc"></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<!-- 1 -->
+<div class="lab" id="a1" style="top:300px"><b>એક હજાર વર્ષ પહેલાં</b><i>A THOUSAND YEARS AGO</i></div>
+<div class="ticks" id="tk"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><small>7 LEVELS DEEP</small></div>
+<!-- 2 -->
+<div class="lab" id="a2" style="top:300px"><b>રાણકી <em>વાવ</em></b><i>RANI KI VAV · PATAN · 11TH CENTURY</i></div>
+<div class="rule" id="r2" style="top:470px"></div>
+<div class="big" id="n2" style="top:1130px">૦<small>મૂર્તિઓ</small></div>
+<!-- 3 -->
+<div class="badge" id="b3a" style="left:84px;top:300px"><b>વિશ્વ વારસો</b><i>UNESCO WORLD HERITAGE · 2014</i></div>
+<svg class="fx" id="note" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <rect id="nr" x="84" y="470" width="520" height="250" rx="16" fill="rgba(10,8,6,.4)" stroke="#E8C98A" stroke-width="4" stroke-dasharray="1600" stroke-dashoffset="1600"/>
+ <text x="120" y="575" font-family="Anek Gujarati" font-weight="800" font-size="92" fill="#FBF3E4">₹૧૦૦</text>
+ <text x="120" y="640" font-family="Inter" font-weight="700" font-size="22" letter-spacing="4" fill="#E8C98A">ON THE BACK OF THE ₹100 NOTE</text>
+</svg>
+<!-- 4 -->
+<div class="lab" id="a4" style="top:300px"><b>ગિફ્ટ સિટી</b><i>GIFT CITY · GANDHINAGAR</i></div>
+<div class="badge" id="b4" style="left:84px;top:470px"><b>ભારતનું પહેલું IFSC</b><i>INDIA'S FIRST INTERNATIONAL FINANCIAL SERVICES CENTRE</i></div>
+<!-- 5 -->
+<svg class="fx" id="globe" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <g transform="translate(540 470)" fill="none" stroke="#E8C98A" stroke-width="3" opacity=".95">
+  <circle r="150"/><ellipse rx="60" ry="150"/><ellipse rx="115" ry="150"/><path d="M-150 0 H150"/><ellipse rx="150" ry="60" transform="translate(0 -70) scale(1 .45)"/><ellipse rx="150" ry="60" transform="translate(0 70) scale(1 .45)"/></g>
+ <g fill="none" stroke="#E8C98A" stroke-width="4" stroke-linecap="round">
+  <path class="arc" d="M300 1180 Q 200 800 430 590" stroke-dasharray="900" stroke-dashoffset="900"/>
+  <path class="arc" d="M470 1150 Q 470 860 520 625" stroke-dasharray="900" stroke-dashoffset="900"/>
+  <path class="arc" d="M620 1160 Q 700 850 600 610" stroke-dasharray="900" stroke-dashoffset="900"/>
+  <path class="arc" d="M780 1190 Q 900 800 660 580" stroke-dasharray="900" stroke-dashoffset="900"/></g>
+</svg>
+<div class="big" id="n5" style="top:690px;left:84px">૦<small>સંસ્થાઓ</small></div>
+<!-- 6 -->
+<div class="split" id="sp1" style="top:330px"><div class="ar">↓</div><div><b>ત્યારે, પાણી માટે</b><i>THEN, FOR WATER</i></div></div>
+<div class="split" id="sp2" style="top:640px"><div class="ar">↑</div><div><b>આજે, દુનિયા માટે</b><i>TODAY, FOR THE WORLD</i></div></div>
+<!-- 7 · end card -->
+<svg class="fx" id="sil" viewBox="0 0 1080 1920" width="1080" height="1920"><g fill="none" stroke="#E8C98A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+ <path id="silp" d="M90 1040 H230 V1070 H260 V1100 H290 V1130 H320 V1160 H350 V1190 H380 V1220 H410 V1040 H520 V980 H560 V900 H600 V960 H640 V820 H690 V930 H730 V870 H770 V1000 H810 V950 H850 V1040 H990" stroke-dasharray="2600" stroke-dashoffset="2600"/></g></svg>
+<div class="et" id="e1" style="top:560px;font:800 128px/1.1 'Anek Gujarati';font-stretch:86%">વિકસિત ગુજરાત</div>
+<div class="et" id="e2" style="top:720px;font:700 34px 'Inter';letter-spacing:3px;color:#E8C98A">VIKSIT GUJARAT – SHAPING GLOBAL FUTURE</div>
+<div class="et" id="e3" style="top:1250px;font:600 40px/1.35 'Anek Gujarati'">ધરતીના ઊંડાણથી,<br>દુનિયાના ભવિષ્ય સુધી</div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, LE = id => L[id].e, w = (id, t) => L[id].s + t;
+const show = (sel, t, d = 1.1) => tl.fromTo(sel, {opacity: 0, y: 22}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const hide = (sel, t, d = .7) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.inOut'}, t);
+const fmt = v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v));
+const counter = (sel, t, to, dur, suffix, plus = '') => { const el = document.querySelector(sel), o = {v: 0};
+  tl.fromTo(o, {v: 0}, {v: to, duration: dur, ease: 'power2.out', immediateRender: false, onUpdate: () => { el.innerHTML = fmt(o.v) + plus + suffix; }}, t);
+  tl.call(() => { el.innerHTML = fmt(to) + plus + suffix; }, null, t + dur + .02); };
+// 1 · a thousand years ago; seven levels tick down
+show('#a1', .5, 1.2);
+tl.set('#tk', {opacity: 1}, w('s1', 4.6));
+tl.to('#tk span', {opacity: 1, duration: .25, stagger: .22, ease: 'power1.out'}, w('s1', 4.7)); sfx('tick', w('s1', 4.7));
+hide(['#a1', '#tk'], LE('s1') - .5);
+// 2 · Rani ki Vav; 500+ sculptures
+show('#a2', s('s2') + .2); tl.to('#r2', {width: 360, duration: 1.0, ease: 'power2.out'}, s('s2') + .8);
+show('#n2', w('s2', 5.4), .6); counter('#n2', w('s2', 5.5), 500, 1.8, '<small>મૂર્તિઓ</small>', '+');
+hide(['#a2', '#r2', '#n2'], LE('s2') - .5);
+// 3 · World Heritage; the ₹100 note (text + an original frame; no copy of the note)
+show('#b3a', s('s3') + .2);
+tl.set('#note', {opacity: 1}, w('s3', 3.4)); tl.to('#nr', {strokeDashoffset: 0, duration: 1.2, ease: 'power2.inOut'}, w('s3', 3.4));
+tl.fromTo('#note text', {opacity: 0}, {opacity: 1, duration: .8, stagger: .2, immediateRender: false}, w('s3', 3.9));
+hide(['#b3a', '#note'], LE('s3') - .5);
+// 4 · GIFT City rises
+show('#a4', w('s4', 4.2)); show('#b4', w('s4', 6.6), 1.0);
+hide(['#a4', '#b4'], LE('s4') - .5);
+// 5 · a thousand institutions, linked to the world
+tl.set('#globe', {opacity: 1}, s('s5'));
+tl.fromTo('#globe g:first-child', {opacity: 0, scale: .8, transformOrigin: '540px 470px'}, {opacity: 1, scale: 1, duration: 1.2, ease: 'power2.out', immediateRender: false}, s('s5'));
+tl.to('#globe .arc', {strokeDashoffset: 0, duration: 1.6, stagger: .25, ease: 'power1.inOut'}, w('s5', .6));
+tl.to('#globe g:first-child', {rotation: 12, duration: LE('s5') - s('s5'), ease: 'none', transformOrigin: '540px 470px'}, s('s5'));
+show('#n5', w('s5', .4), .6); counter('#n5', w('s5', .5), 1000, 2.0, '<small>સંસ્થાઓ</small>', '+');
+tl.set('#n5', {top: 690}, 0);
+hide(['#globe', '#n5'], LE('s5') - .5);
+// 6 · then / now
+show('#sp1', s('s6') + .1, 1.0); show('#sp2', w('s6', 2.4), 1.0);
+hide(['#sp1', '#sp2'], LE('s6') - .4);
+// 7 · end card over the drifting skyline
+tl.to('#endc', {opacity: 1, duration: 1.4, ease: 'power1.inOut'}, s('s7'));
+show('#e1', s('s7') + .3, 1.2); show('#e2', s('s7') + 1.0, 1.0);
+tl.set('#sil', {opacity: 1}, s('s7') + 1.4); tl.to('#silp', {strokeDashoffset: 0, duration: 2.6, ease: 'power1.inOut'}, s('s7') + 1.4);
+show('#e3', w('s7', 2.6), 1.0);
+<!--/BUILD-->
