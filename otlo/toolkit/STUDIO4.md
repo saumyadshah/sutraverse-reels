@@ -131,7 +131,10 @@ one camera language per Reel (written in the direction card).
 - Worlds: Nishita physical sky (strength ~0.2-0.35, low sun 5-12° for golden hour) or a Poly Haven HDRI (CC0). A sun lamp on
   the same angle when a controllable key shadow is needed.
 - Volumes: fog domain must start below the ground (a volume face on the ground plane blacks it out); volume_step_rate 2-4.
-- Drafts 540x960 at 16-32 samples; finals 1080x1920 at 96-160 samples. Target ≤ 25 s per frame per runner; 12 chunks.
+- Measured 26 Dec 2026 (lookdev proof, 1080x1920, 128 samples, fog volume + 250 motes): 13 min for ONE frame on one
+  runner. So: hero stills may be full quality; animated shots render at 540x960 (upscale with Real-ESRGAN), 32-64
+  samples, fog faked with the Mist pass in comp instead of a volume, 12 chunks. Target ≤ 25 s per frame per runner;
+  time one test frame before queueing a shot. Drafts 270x480 at 16 samples (about 5 s on 2 cores).
 - Deterministic animation only (no live particle sims across chunks): keyed or geometry-node motion, so chunks never
   flicker against each other.
 
