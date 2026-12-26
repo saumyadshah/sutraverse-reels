@@ -1,0 +1,11 @@
+# QA report: Trend P1226P-1 · Rajkot zoo leopard (Studio 4.0 explainer, 26 Dec 2026)
+- Approved by Saumya in chat (~16:30 IST); story changed on re-check (leopard caught, zoo reopened) and she chose "build the new angle" (~16:45 IST).
+- Duration 32.53 s; HyperFrames check 0 errors; reels check 13/0 failed (only warning: no subtitle track); -14.2 LUFS, -1.9 dBTP (re-normalised from -1.4 to meet ≤ -1.5).
+- Voice: single take Sadaltager, tightened, paced to 9.9; wordtime 0 warnings. One scene per voice line; graphics land on words (stamp on "પણ એ ઝૂનો", aquarium pin on "માછલીઘર", night on "રાત્રે", guard on "ચોકીદારે", CLOSED on "ઝૂ બંધ", cages on "નવ", door on "પાંજરું બંધ", ✓ on "સલામત", 2020 row on "બે હજાર વીસ", ✕ on "હરણ", OPEN on "ખુલ્લું", CTA on "રજામાં").
+- Layers: R (leopard file photo, labelled "not the Rajkot leopard"; pug-mark photo plate; real Pradyuman Park photo with deer), G (illustrative zoo plan labelled "not to scale", pug-mark trail, 9 numbered cages, 1/9, 2026 vs 2020 rows), T (kinetic Gujarati + English, stamps, mild music). No AI images, no 3D, no people.
+- Frame 0: leopard photo already pushing in + hook "દીપડો જાતે ઝૂમાં ઘૂસ્યો!".
+- Text: text_inventory.txt proofread word by word. Subtitle splits fixed to match the English (s3, s5, s6 commas).
+- cutcheck.py not applicable (v5 page tool; needs window.render); HyperFrames layout check covers overflow/overlap (2 overlaps found and fixed: gate label, cage 2 label).
+- Frame review every 0.5 s (contact_05s.jpg). Fixed: hook text over the leopard's face (photo moved down), night overlay edge visible during the zoom, cage close-up off to the right edge, zoo photo crop now shows the deer, credit line cut at the right edge.
+- Cover: separate cover.jpg, cover_check OK, readable at 150 px. Caption: caption_lint OK (2,100 chars).
+- Not perfect: pictograms in the 2026/2020 rows are simple; the cover's credit line falls just outside the 4:5 feed crop (credit is also in the caption).

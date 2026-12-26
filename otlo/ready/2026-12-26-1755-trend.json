@@ -1,0 +1,34 @@
+{
+ "dir": "otlo/work/2026-12-27-trend-rajkot-leopard",
+ "time": "2026-12-26T17:55+05:30",
+ "title": "A wild leopard got into Rajkot's zoo: caught in two nights, zoo open again",
+ "series": "OTLO Trend",
+ "proposal_id": "P1226P-1",
+ "needs_approval": true,
+ "approved": "Saumya in chat 26 Dec 2026 ~16:30 IST ('Approve'); reframe after capture approved ~16:45 IST ('Build the new angle')",
+ "facts_verified": [
+  "Pug marks Thu evening behind aquarium: DeshGujarat 25 Dec; Bombay Samachar 25 Dec",
+  "Guard saw it at night: Gujarat Samachar English 25 Dec; DeshGujarat 26 Dec; Bombay Samachar 25 Dec",
+  "Zoo closed Friday: DeshGujarat; Gujarat Samachar English; Bombay Samachar; NationPress (IANS)",
+  "Nine trap cages; male leopard caught overnight; handed to forest dept; zoo reopened: Gujarat Samachar English 26 Dec; DeshGujarat 26 Dec",
+  "No zoo animal or bird harmed: DeshGujarat 25 Dec (Dr Rakesh Hirpara); Bombay Samachar 25 Dec (Dr R K Hirpara)",
+  "Feb 2020 leopard killed a deer in the zoo: DeshGujarat 17 Feb 2020; CZA annual report Rajkot zoo 2019-20",
+  "137 acres: Bombay Samachar 25 Dec; CZA AR 2019-20 (55.37 ha)"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 32.53,
+  "loudness": "-14.2 LUFS, -1.9 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-27-trend-rajkot-leopard/qa_report.md",
+  "contact_sheet": "otlo/work/2026-12-27-trend-rajkot-leopard/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Clear 6-beat news explainer; every on-screen fact on 2+ sources; hook frame is a real leopard photo labelled as a file image. Weakest part: simple pictograms in beat 5 and an illustrative (not real) zoo plan, labelled as such.",
+ "caption_file": "otlo/work/2026-12-27-trend-rajkot-leopard/caption.txt",
+ "cover": "otlo/work/2026-12-27-trend-rajkot-leopard/cover.jpg",
+ "show_me_first": false
+}
