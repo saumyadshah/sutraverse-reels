@@ -16,7 +16,7 @@ Why: on 25 Dec 2026 Saumya stopped production because character designs and visu
   illustrations (free), consistent faces (character reference first, passed as imageReferences for every scene),
   labelled on screen "AI IMAGE · ILLUSTRATIVE". Realistic characters approved by Saumya (25 Dec 2026): at most one
   per Reel, where a person makes the story human; they never speak or lip-sync. Saumya does not shoot footage.
-- Rhythm: **5 Reels + 2 carousels a week**, one post a day at 19:30 IST (from the week of 28 Dec 2026).
+- Rhythm: **7 Reels a week, no carousels** (Saumya, 26 Dec 2026; replaces 5 Reels + 2 carousels), one post a day at 19:30 IST (from the week of 28 Dec 2026).
 - Approval: only **news and trend** topics need Saumya's approval of a concept card before production.
   Everything else follows the weekly plan, the QA gate and show-me-first where she asks for it.
 

@@ -1,4 +1,5 @@
 # Otlo weekly planning
+> **Rhythm (Saumya, 26 Dec 2026): 7 Reels a week, no carousels, one post a day at 19:30 IST.** Overrides every slot pattern below.
 > **Studio 4.0 content strategy (Saumya, 26 Dec 2026) wins over everything below:** plan from `otlo/STRATEGY4.md`
 > (7 pillars incl. Gujarati Sahitya, series, weekly mix, region rule, scorecard ≥ 22/35, peg calendar) and pull ideas from
 > `otlo/IDEABANK.md` (add 10 new ideas every Saturday). Each planned slot gets a production brief
