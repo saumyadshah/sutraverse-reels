@@ -28,15 +28,19 @@ for qi, q in enumerate(cfg['queries']):
     kind, nmax = q['kind'], q.get('n', 8); got = 0
     try:
         if kind == 'enwiki_pageimage':      # the infobox image of an English Wikipedia article (e.g. a film poster, non-free: credit the owner)
-            r = requests.get('https://en.wikipedia.org/w/api.php', headers=UA, timeout=40, params={
-                'action': 'query', 'format': 'json', 'titles': q['q'], 'prop': 'pageimages', 'piprop': 'original|name'}).json()
-            for pg in r['query']['pages'].values():
-                o = pg.get('original')
-                if not o: continue
-                meta = {'title': 'File:' + pg.get('pageimage', ''), 'author': q.get('credit', 'rights holder'), 'licence': 'non-free (credited)',
-                        'url': 'https://en.wikipedia.org/wiki/File:' + pg.get('pageimage', ''), 'query': q['q']}
-                save_img(requests.get(o['source'], headers=UA, timeout=60).content, f'ew{n:03d}', meta); n += 1
-            continue
+            ims = requests.get('https://en.wikipedia.org/w/api.php', headers=UA, timeout=40, params={
+                'action': 'parse', 'format': 'json', 'page': q['q'], 'prop': 'images'}).json()['parse']['images']
+            ims = [f for f in ims if f.lower().endswith(('.jpg', '.jpeg', '.png')) and 'logo' not in f.lower()]
+            ims.sort(key=lambda f: ('poster' not in f.lower(), ims.index(f)))
+            for f in ims[:1]:
+                ii = requests.get('https://en.wikipedia.org/w/api.php', headers=UA, timeout=40, params={
+                    'action': 'query', 'format': 'json', 'titles': 'File:' + f, 'prop': 'imageinfo', 'iiprop': 'url'}).json()
+                for pg in ii['query']['pages'].values():
+                    u = pg['imageinfo'][0]['url']
+                    meta = {'title': 'File:' + f, 'author': q.get('credit', 'rights holder'), 'licence': 'non-free (credited)',
+                            'url': 'https://en.wikipedia.org/wiki/File:' + f, 'query': q['q']}
+                    save_img(requests.get(u, headers=UA, timeout=60).content, f'ew{n:03d}', meta); n += 1
+            print(q['q'], kind, 'done'); continue
         if kind == 'commons_category':      # category members: no search engine involved (works when search is "too busy")
             r = requests.get('https://commons.wikimedia.org/w/api.php', headers=UA, timeout=40, params={
                 'action': 'query', 'format': 'json', 'generator': 'categorymembers', 'gcmtitle': 'Category:' + q['q'], 'gcmtype': 'file',
