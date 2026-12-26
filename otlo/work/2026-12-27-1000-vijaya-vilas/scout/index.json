@@ -284,5 +284,49 @@
   "file": "cc025.jpg",
   "w": 1600,
   "h": 1200
+ },
+ {
+  "title": "File:Salman khan spotted.jpg",
+  "author": "Shrinivaskulkarni1388",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Salman_khan_spotted.jpg",
+  "query": "Salman Khan",
+  "key": "ci026",
+  "file": "ci026.jpg",
+  "w": 1600,
+  "h": 1060
+ },
+ {
+  "title": "File:Salman Khan 2.jpg",
+  "author": "EdiDevil",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Salman_Khan_2.jpg",
+  "query": "Salman Khan",
+  "key": "ci027",
+  "file": "ci027.jpg",
+  "w": 1080,
+  "h": 1350
+ },
+ {
+  "title": "File:Nizami Bandhu with Salman Khan.jpg",
+  "author": "Akshay Kumar",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nizami_Bandhu_with_Salman_Khan.jpg",
+  "query": "Salman Khan",
+  "key": "ci028",
+  "file": "ci028.jpg",
+  "w": 960,
+  "h": 720
+ },
+ {
+  "title": "File:Aishwarya Rai Bachchan inaugurates Kalyan Jewellers' store.jpg",
+  "author": "Bollywood Hungama",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aishwarya_Rai_Bachchan_inaugurates_Kalyan_Jewellers%27_store.jpg",
+  "query": "Aishwarya Rai",
+  "key": "ci029",
+  "file": "ci029.jpg",
+  "w": 960,
+  "h": 636
  }
 ]
