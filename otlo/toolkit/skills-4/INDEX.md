@@ -36,6 +36,6 @@ no scene change before a voice line ends, neutral voice pace), free tools only, 
 | Sound | vo pipeline, editor-sfx-sparse | beat-sync-editing |
 | Caption, SEO | RUNBOOK §7-v5 + bin/caption_lint.py | caption-and-hashtags, hashtag-keyword-research |
 | Cover | STUDIO4 §5b + bin/cover_check.py | cover-thumbnail-brief |
-| QA | STUDIO4 §5 + qa_report.md | skills-ref/video-director/references/polish-rounds.md |
+| QA | STUDIO4 §5 + qa_report.md | skills-ref/video-director/references/polish-rounds.md, skills-ref/motion-video-director (run fetch.sh first; preview-loop and approval-before-render habits) |
 | Analytics | insights.md, vidIQ analytics | content-autopsy, analytics-and-reporting, analytics-readout |
 Not used by OTLO renders: the Remotion skills (kept for maps/reference), video-shotcraft's Remotion code, video-director's scripts.

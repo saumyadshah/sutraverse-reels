@@ -29,3 +29,4 @@ skills-ref/video-shotcraft <- Vincentwei1021/video-shotcraft @ ab34074 (Apache-2
 # Not installed: mattypark/motion-graphics-skill (no licence), bradautomates/head-of-content (needs paid Apify scraping; vidIQ + content-research cover it),
 # a "Social Content Planner" repo (no canonical repo found; content-calendar, series-planner and content-pillar-builder account skills cover it).
 # Remotion Agent Skills: already present as account skills (remotion-*); OTLO renders with HyperFrames, Remotion kept for maps/reference.
+skills-ref/motion-video-director <- mattypark/motion-graphics-skill @ 5db5896 (no licence upstream; added at Saumya's request 26 Dec 2026; fetched by fetch.sh into a git-ignored folder, not redistributed; knowledge only: its ElevenLabs/paid-MCP steps are replaced by OTLO's free pipeline)
