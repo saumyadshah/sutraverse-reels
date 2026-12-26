@@ -1,53 +1,24 @@
 {
  "queries": [
   {
-   "q": "Vijaya Vilas Palace.jpg",
-   "kind": "commons_image"
+   "q": "Hum Dil De Chuke Sanam",
+   "kind": "enwiki_pageimage",
+   "credit": "Bhansali Productions"
   },
   {
-   "q": "VIJAYA-VILAS palace balcony View.jpg",
-   "kind": "commons_image"
-  },
-  {
-   "q": "VIJAYA-VILAS palace inside dome design.jpg",
-   "kind": "commons_image"
-  },
-  {
-   "q": "Evening View on the top of the Vijaya Vilas Palace - Mandavi, Gujarat, India.jpg",
-   "kind": "commons_image"
-  },
-  {
-   "q": "Mandvi beach area near to VIJAYA-VILAS palace.jpg",
-   "kind": "commons_image"
-  },
-  {
-   "q": "VIJAYA-VILAS palace.jpg",
-   "kind": "commons_image"
-  },
-  {
-   "q": "Vijaya Vilas Palace",
+   "q": "Salman Khan",
    "kind": "commons_category",
-   "n": 14
+   "n": 16
   },
   {
-   "q": "Mandvi Beach",
+   "q": "Aishwarya Rai Bachchan",
    "kind": "commons_category",
-   "n": 6
+   "n": 12
   },
   {
-   "q": "Széchenyi Chain Bridge",
+   "q": "Salman Khan in 2010s",
    "kind": "commons_category",
-   "n": 6
-  },
-  {
-   "q": "Budapest chain bridge",
-   "kind": "pixabay_photo",
-   "n": 4
-  },
-  {
-   "q": "Mandvi",
-   "kind": "commons_category",
-   "n": 6
+   "n": 8
   }
  ]
 }
