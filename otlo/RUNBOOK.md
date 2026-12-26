@@ -439,6 +439,9 @@ Not sponsored.                              (when the subject could look promoti
   otlo/logs/<today>.md, push, and end the run's reply with "OTLO ACTION NEEDED: <slot> news Reel is ready but not
   approved. Open the Otlo chat and say 'Post it' (or what to change)." Only a chat session where Saumya approved adds
   `approved` to a news/trend Reel. A ready file with `"hold"` is never published.
+- **Already scheduled in Metricool (26 Dec 2026):** a ready file with `metricool_post` is never uploaded or published again by
+  vidIQ or Metricool. PUBLISH and CATCH-UP runs call Metricool `getScheduledPosts` for that day, find the post by id/uuid,
+  record the permalink and status, and only if Metricool shows it FAILED follow 8-PUBLISH normally.
 - **Cover rule (Saumya, 26 Dec 2026; STUDIO4.md §5b).** Every post carries its designed `cover.jpg`; never rely on the first
   frame. vidIQ's Instagram destination has no cover field, Metricool does (`videoThumbnailUrl`). So: if Metricool
   `getBrandSettings` shows Instagram connected for @otlo.gujarat, publish through Metricool as the PRIMARY path

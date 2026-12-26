@@ -4,10 +4,29 @@
  "title": "The Hum Dil De Chuke Sanam haveli is in Gujarat (Vijaya Vilas, Mandvi) · Salman Khan's birthday",
  "series": "History · Studio 4.0 · first Visual Production Bible 3D beat",
  "plan": "otlo/plans/2026-12-21.md #13",
- "facts_verified": ["1920-1929, Khengarji III for Yuvraj Vijayaraji: Gujarat Tourism; kachchh.nic.in", "HDDCS and Lagaan filmed here: Wikipedia", "Budapest stood in for Italy: Wikipedia; IIFA; Republic World"],
- "quality_bar": {"studio": "4.0 + bible 3d", "hyperframes_check_errors": 0, "reels_check": "13 checks, 0 failed, 1 warnings", "duration_s": 33.47, "frame_review": "every 0.5 s", "qa_report": "otlo/work/2026-12-27-1000-vijaya-vilas/qa_report.md"},
+ "facts_verified": [
+  "1920-1929, Khengarji III for Yuvraj Vijayaraji: Gujarat Tourism; kachchh.nic.in",
+  "HDDCS and Lagaan filmed here: Wikipedia",
+  "Budapest stood in for Italy: Wikipedia; IIFA; Republic World"
+ ],
+ "quality_bar": {
+  "studio": "4.0 + bible 3d",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 33.47,
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-27-1000-vijaya-vilas/qa_report.md"
+ },
  "caption_file": "otlo/work/2026-12-27-1000-vijaya-vilas/caption.txt",
  "cover": "otlo/work/2026-12-27-1000-vijaya-vilas/cover.jpg",
- "show_me_first": true,
- "approval_note": "Timely peg (Salman's birthday). Post only after Saumya says yes in chat."
+ "show_me_first": false,
+ "approval_note": "Approved 26 Dec 14:10 IST. Scheduled in Metricool for 27 Dec 10:00 with the designed cover. PUBLISH/CATCH-UP runs must NOT post it again: only check its status in Metricool and record the permalink.",
+ "approved": "yes: Saumya in chat, 26 Dec 2026 14:10 IST ('Yes')",
+ "metricool_post": {
+  "id": 486499695,
+  "uuid": "-3963198591107776155",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7486477&openWithPostUuid=-3963198591107776155",
+  "publishAt": "2026-12-27T10:00+05:30",
+  "cover": "designed cover.jpg set as videoThumbnailUrl"
+ }
 }
