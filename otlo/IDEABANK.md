@@ -18,7 +18,7 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 - Gijubhai Badheka: "Moochhali Maa", the Montessori of Gujarat · S (Bhavnagar) · 15 Nov Children's Day · Dakshinamurti Bhavnagar photo · Dakshinamurti, Vishwakosh
 - Kundanika Kapadia's "Saat Paglan Akashma": the feminist novel that shook Gujarati homes · A · Women's Day 8 Mar · book cover · Sahitya Akademi 1985 award check
 - Joseph Macwan's "Angaliyat": Dalit life in Charotar, Sahitya Akademi award · C · Ambedkar Jayanti 14 Apr · Charotar village photo · Sahitya Akademi
-- K. M. Munshi's Patan trilogy: how a novelist made Solanki history popular · N · Somnath story peg · Patan Rani ki Vav photo · Vishwakosh
+- K. M. Munshi's Patan trilogy: how a novelist made Solanki history popular · N · Somnath story peg · Patan Rani ki Vav photo · Vishwakosh · PLANNED 30 Dec 2026 (plan 2026-12-28 #3)
 - Chandrakant Bakshi: the Kolkata-Gujarati who wrote "Paralysis" · A · birth anniversary · city photos · Vishwakosh
 - Hemchandracharya's grammar for Siddharaj Jaisinh: the elephant procession for a book · N (Patan) · Patan stories · Patan photos · Vishwakosh, Prabandh Chintamani (legend vs fact)
 - Akho's chhappa: 400-year-old satire that still bites · C (Jetalpur/Ahmedabad) · relatable today · old Ahmedabad photo · Vishwakosh
@@ -110,5 +110,20 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 - Relatable: the Gujarati family WhatsApp group, the NRI season, the wedding season budget · A · seasons · real footage
 - Village stories: Punsari (model village), Dharmaj (the NRI village of Charotar), Gir's Banej (one-voter booth) · C/S · elections or news · photos
 - Hidden places: Saputara, Polo Forest, Zarwani, Hathab beach · D/N · travel season · photos
+
+## Added 26 Dec 2026 (Saturday plan)
+- Kamurta: why weddings stop 16 Dec – 14 Jan · A · Kamurta · wedding footage + calendar graphic · DeshGujarat 16 Dec 2026, FPJ · PLANNED 28 Dec 2026
+- Naliya, Gujarat's freezer · K · cold wave · map + Commons Naliya photos · DeshGujarat daily IMD reports · PLANNED 29 Dec 2026
+- 2026 Gujarati box office: 75 films < Laalo · A · year end · official posters · Sacnilk 16 Dec 2026 + second outlet · PLANNED 31 Dec 2026
+- Kahevats for New Year resolutions (carousel) · A · 1 Jan · Pixabay photos · GujaratiLexicon, Bhagavadgomandal · PLANNED 1 Jan 2027
+- Vikram Sarabhai: the Amdavadi on the Moon · C · 30 Dec death anniversary / 12 Aug birthday · Commons PRL, IIM-A · ISRO, IIMA · PLANNED 2 Jan 2027
+- Adadiya pak, Ba's winter box (carousel) · A/S · coldest weeks · real photos · two recipes · PLANNED 3 Jan 2027
+- The Tata story begins in Navsari · D · 28 Dec (Ratan Tata) / 3 Mar (Jamsetji) · Commons birthplace photos · Tata Central Archives, tata.com · RESERVE A w/c 28 Dec
+- Super Kaand and the first Gujarati releases of 2027 · A · Friday releases · official posters · District + one more · RESERVE B w/c 28 Dec
+- Gujarat's 2027 holidays and long weekends (save carousel) · A · when the GAD list is published · type + calendar · GAD notification + DeshGujarat · WAITING for the official list
+- Tarak Mehta: the Gujarati column "Duniya ne Undha Chashma" behind TV's longest sitcom · C (Ahmedabad) · 26 Dec birthday (2027) / 1 Mar · book cover, Commons portrait · Chitralekha, Vishwakosh
+- Dalpatram's "Karoliyo": the spider poem every Gujarati child learnt · A · 21 Jan birthday · type + spider-web macro · Vishwakosh, Wikisource
+- Modhera Uttarardh Mahotsav: dance at the Sun Temple after Uttarayan · N · January festival (check 2027 dates) · Gujarat Tourism photos · Gujarat Tourism, DeshGujarat
+- Ponkh nagar: Surat's 15-day green-grain season · D · Dec-Jan (with a dated ponkh-nagar opening) · real photos · Surat news, two outlets
 
 (Add 10 ideas every Saturday from STRATEGY4.md §4.)

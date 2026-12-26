@@ -143,3 +143,26 @@ Account 13–19 Dec: 131,066 views, 108,910 reached, 2,500 shares, 619 saves, +1
 - 2026-12-24 TREND evening: proposed 2 (P1224P-1 Gir lion-cub video probe, 32/40, arrest held until a second credible source; P1224P-2 AMC parking: 200-road plan dropped and lot fees up to 4x, 31/40). Graded: this morning had none; no open proposals; no new desk approvals since P1220A-1 (the 24 Dec calendar posts and Studio pilots aside). No new numbers since the 19 Dec look-back. Note: the AMC parking lead passed only because DeshGujarat (citing TOI) carried it a day later, so keep a single-source civic lead alive for 24 h and re-search it in English; aggregators (Daily Pinnacle, Khanlist) don't count as a second source.
 - 2026-12-25 TREND evening: proposed 1 (P1225P-1 Manojbhai Bhavsar's anti-manja bridge wires from 26 Dec, 31/40; 2026 start single-source, re-check before building). Graded: P1225A-1 (Godhra vada pav) APPROVED same morning with hook A and built; P1224P-1 (Gir cubs) and P1224P-2 (AMC parking) still open till 26 Dec, unanswered. No new numbers since the 19 Dec look-back. Note: on Christmas, the general and Gujarati searches returned only old index pages and AIR PDFs, so the pass came from re-searching the morning's skipped lead in English (ETV Bharat had last year's profile). On holidays, go straight to the morning's skipped leads and roundups.
 - 2026-12-26 TREND evening: proposed 1 (P1226P-1 wild leopard inside Rajkot's Pradyuman Park Zoo, zoo shut in vacation week, 32/40). Graded: P1225A-1 (Godhra vada pav) and P1225P-1 (bridge wires) both APPROVED and posted 25 Dec; P1224P-1 (Gir cubs) EXPIRED 26 Dec 12:00 unanswered; P1224P-2 (AMC parking) closes today 18:30 unanswered; this morning had none. No new numbers since the 19 Dec look-back. Note: the morning's two best leads (fake notes, cold wave) were still single-source; Gujarat Samachar English search hits were Dec 2024 copies, so check the year on every GS English result. The pass came from the 'related stories' list of a DeshGujarat article, where one headline search returned 6 outlets at once.
+
+## Weekly look-back, 26 Dec 2026 (Mon 21 – Sat 26 Dec; vidIQ read 26 Dec 16:50 IST, 14 Reels, lifetime to date)
+| Reel | Plays | Skip % | Watched % | Shares | Saves |
+|---|---|---|---|---|---|
+| Trend: Ajay Brahmbhatt, Gujarat BJP president (22 Dec) | 17,093 | 56.8 | 31.0 | 76 | 14 |
+| December suitcase: pickle flies, coconut can't (21 Dec) | 4,799 | 33.6 | 49.3 | 13 | 17 |
+| Gujarati love language (24 Dec, trial) | 2,562 | 49.9 | 35.7 | 104 | 28 |
+| 75 parcels: banned manja, Surat (21 Dec) | 1,897 | 43.9 | 36.4 | 3 | 0 |
+| Umbadiyu, Studio 4.0 (26 Dec, 12 h old) | 1,406 | 48.3 | 29.0 | 9 | 1 |
+| Sattvik: the vanished grain, 47 s (25 Dec) | 1,019 | 60.1 | 15.2 | 17 | 6 |
+| Rafi and the Surat tailor (24 Dec) | 451 | 50.7 | 31.0 | 0 | 3 |
+| Seven pairs of hands: kite makers (23 Dec) | 421 | 58.5 | 23.4 | 3 | 2 |
+| Hansa Mehta, "All men" (23 Dec, trial) | 212 | 50.3 | 29.7 | 1 | 1 |
+| Trend: bridge wires (25 Dec) | 187 | 57.8 | 28.7 | 0 | 0 |
+| Kankaria Carnival line-up (22 Dec) | 173 | 71.6 | 14.7 | 0 | 0 |
+| The Sun turned: why kites wait (22 Dec) | 170 | 57.8 | 18.2 | 5 | 0 |
+| Joseph Taylor, Gujarati grammar, 48 s (25 Dec) | 152 | 77.4 | 6.8 | 2 | 0 |
+| Trend: rat in Godhra vada pav (25 Dec) | 143 | 66.7 | 13.1 | 7 | 0 |
+vs STRATEGY §9: median plays 436 (goal 500; last week 361) · skip 56.0% (< 45; 2 of 14 met) · watched 25.9% (≥ 35; 4 of 14 met) · shares per 1,000 7.8 (≥ 8; 12.1 without the BJP Reel) · saves 72 · follows per 1,000 not read (per-Reel follows are null; account read not bought). Totals 30,685 plays, 240 shares, 72 saves, 15 comments.
+- REPEAT: relatable "this is so us" + useful (suitcase: best hold of the week; love language: 40.6 shares per 1,000, OTLO's best share rate). One identity post a week, built to be sent to a named person.
+- STOP: Reels over 35 s (Taylor 48 s and Sattvik 47 s had the two worst watched %); event listings (third week running under 250 plays), astronomy/solstice explainers, gross-out news (Godhra).
+- WATCH: a political-news Reel (Brahmbhatt) brought 56% of the week's plays but from outside OTLO's audience; do not chase it (STRATEGY4 fit). Umbadiyu (Studio 4.0 pilot) is the first new-standard Reel: re-read at 7 days.
+- Plan w/c 28 Dec (otlo/plans/2026-12-28.md, PROPOSED): first one-a-day week, 5 Reels + 2 carousels at 19:30, all 7 pillars once, every Reel ≤ 30 s.

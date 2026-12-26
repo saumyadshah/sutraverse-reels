@@ -29,6 +29,10 @@ CONFIRMED = official page or two independent sources for this year's dates. EXPE
 | 10–12 Jan 2027 | Vibrant Gujarat Global Summit | Gandhinagar | CONFIRMED | Outlook India; Indian Embassy Budapest advisory | city angle only (roads, traffic) |
 | 14 Jan 2027 (Uttarayan) / 15 Jan (Makar Sankranti per panchang; Sun enters Makar ~21:14 IST on 14 Jan) | Uttarayan | all Gujarat | date nuance CONFIRMED (Prokerala; Hindutone/Drik) | – | "14 or 15?" Reel Tue 15 Dec |
 
+| 16 Dec 2026 – 14 Jan 2027 (Sun enters Makar ~21:10–21:14 IST, 14 Jan) | Kamurta: Hindu wedding muhurats pause; resume 15 Jan | all Gujarat | CONFIRMED | DeshGujarat 16 Dec 2026; Free Press Journal (Kharmas 2026) | plan 28 Dec #1 |
+| from 27 Dec 2026 | IMD cold-wave forecast, parts of Gujarat | Kutch, Saurashtra, North | EXPECTED (headline seen 26 Dec; open the IMD note) | DeshGujarat related story | plan 29 Dec #2 (Naliya) |
+| 1 Jan 2027 | Super Kaand (Gujarati film) release | theatres | EXPECTED (District listing only, stored Oct copy) | district.in | Reserve B, w/c 28 Dec |
+
 ## Process
 - WEEKLY PLAN (Saturday): read this file after STRATEGY.md; re-check every EXPECTED row in the next 21 days; update Status and sources here; plan ≥2 pegged food/festival Reels when one qualifies.
 - TREND DESK: if an event in this file starts within 72 h, propose it (it scores freshness from the date, not from news).
