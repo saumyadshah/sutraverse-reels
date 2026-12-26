@@ -75,9 +75,83 @@ approved the rebuilt explainer as "Perfect". From now on the default Reel is a m
   big step name, counters, pictogram rows, a worked calculation, gauges, rings and timelines.
 - Real photos and footage stay, as soft plates (blur, veil, slow zoom) or one clear closing image; never depth-warped.
 - No AI characters and no Blender by default. Use them only when a beat cannot be explained any other way, and show
-  Saumya that beat first.
+  Saumya that beat first. When 3D, realistic CG or a drawn illustration is used, it must meet the Visual Production
+  Bible (3d): technique chosen for the beat, professional look-dev, one grade with the rest of the Reel.
 - Reference build: `otlo/work/2027-01-09-1930-kite-explainer/` (comp.tpl.html builds the kite, cane, pictograms,
   stack and ring in code).
+
+## 3d. Visual Production Bible: studio-grade 3D, illustration and explainer craft (Saumya, 26 Dec 2026)
+Saumya's standing direction: every model, environment, character, sketch and explainer should reach the quality of a
+professional animation and VFX studio, while staying authentic, clear and true to OTLO. **Technique follows the beat**:
+choose what the scene needs, never every effect. The explainer (3c) stays the spine of a Reel; the techniques below
+decide how well each layer is made.
+
+### The look standard (what "studio grade" means here)
+- Believable materials: physically based (PBR) albedo / roughness / normal, real-world scale, no uniform plastic surfaces;
+  wear, dust, tarnish and edge variation where life would put them.
+- Motivated light: one key direction per sequence that matches the real photos around it; global illumination, soft
+  contact shadows and ambient occlusion so nothing floats; atmospheric perspective for depth.
+- Cinematic camera: real focal lengths and f-stops, eased camera paths with a motive, motion blur on movement.
+- One grade: AgX view transform, a sequence look (day / golden hour / dusk / lamp-lit interior / night), the same grain
+  and vignette over CG, footage and graphics so they read as one film.
+- Clarity first: realism never hides the explanation. Labels, arrows and numbers sit on top in OTLO type.
+
+### Pipeline for every 3D or illustrated shot (nothing skipped)
+1. **Reference board**: 4-8 real photos of the subject (Commons / Pixabay via scout), noting scale, materials, light.
+2. **Blockout + animatic**: grey shapes, camera path and timing against the voice line (Workbench or 8-sample preview).
+3. **Look-dev still**: one frame at full quality (materials, light, fog, lens, grade). The first 3D or CG-character beat of
+   any Reel goes to Saumya as a still before animation is rendered.
+4. **Light + atmosphere pass**, then **render** in parallel chunks (otlo-blender), then **composite** into the HyperFrames
+   comp (CG with transparent film or a shadow catcher under the graphics), then **grade** with the rest of the Reel.
+
+### Technique menu by scene type
+| Scene | Techniques to reach for | Avoid / instead |
+|---|---|---|
+| Architecture: stepwell, haveli, temple, pol, fort | procedural modelling (lathe pillars, arrays, geometry-node repetition of jalis, steps, arches), photoscan PBR stone and plaster (Poly Haven, ambientCG), Nishita physical sky or HDRI, volumetric light shafts through openings, atmospheric perspective, 24-35 mm crane or dolly reveal, AO and GI for crevices | fake-clean walls; true displacement on CPU (use bump + bevelled geometry) |
+| Objects, crafts, food (lota, matka, kite, thali) | lathe / curve modelling, PBR metals with tarnish and micro-scratches, subsurface scattering for food, wax, skin of fruit, 85-100 mm macro with f/2-4 depth of field, area-light softbox key + rim, slow turntable or push-in | caustics (slow on CPU), perfect symmetry with no wear |
+| Landscapes, regions, 3D maps | terrain from real elevation (Copernicus DEM GLO-30, free with credit), geometry-node scattering of trees, rocks, crops (instancing), physical sky, haze volume with height falloff, aerial 18-24 mm drone path, map labels as 2D overlay | hand-sculpted fake terrain for real places |
+| Water: sea, river, stepwell pool, rain | Ocean modifier or displaced plane, water shader (IOR 1.333, volume absorption for depth colour), realistic reflections, rain as instanced streaks with motion blur, wet-surface roughness drop, ripples as animated normal | full fluid simulation unless the beat is the splash (Mantaflow only short and low-res) |
+| Fire, smoke, dust, weather | real CC0 fire / smoke footage screen-blended over CG (layer R), dust motes, volumetric fog, dynamic weather by grade + particles + sky change | long smoke simulations on CPU |
+| Characters | prefer real photos for faces (layer C). CG people: MPFB2 human generator + Rigify rig, motion from CMU motion-capture BVH, expressions via MPFB shape keys, short cloth bakes for a dupatta or saree edge, hair as curves; stage them in wide or medium shots, silhouettes, hands at work, crowds by instancing | close-up CG faces (uncanny), stiff T-pose idles, plastic skin |
+| Sketches, illustrations, explainers | art direction first: perspective grid, 3-plane depth (foreground / midground / background parallax), one light direction with cast shadow and rim on flat shapes, dimensional graphics (extruded or isometric diagrams, shadowed cards), precise type on a baseline grid (Anek Gujarati / Baloo Bhai 2 + Inter), 2D/3D integration (a Blender render under SVG labels), motion principles: anticipation, overshoot, follow-through, eased curves, no linear moves | flat clip-art, centre-everything layouts, random easing |
+
+### Camera and lens language
+| Intent | Lens | Aperture | Move |
+|---|---|---|---|
+| Establish a place | 18-28 mm | f/8 (deep) | crane down or slow dolly in, 3-5 s |
+| Story medium | 35-50 mm | f/4 | lateral dolly or push with motive |
+| Hero object / detail | 85-100 mm | f/2-2.8 | slow push-in or rack focus |
+| Aerial / map flight | 18-24 mm | f/8 | eased path, horizon level |
+Shutter 180° (motion_blur_shutter 0.5); handheld noise only for documentary feel; ease-in / ease-out on every key;
+one camera language per Reel (written in the direction card).
+
+### Light, render and budgets (GitHub Actions CPU, no GPU)
+- Cycles CPU with adaptive sampling (noise 0.01-0.03), OpenImageDenoise with albedo + normal, light tree, glossy blur,
+  caustics off, bounces 6 / 3 / 4 / 8. AgX view transform; Medium High Contrast look for day, Base Contrast for night.
+- Worlds: Nishita physical sky (strength ~0.2-0.35, low sun 5-12° for golden hour) or a Poly Haven HDRI (CC0). A sun lamp on
+  the same angle when a controllable key shadow is needed.
+- Volumes: fog domain must start below the ground (a volume face on the ground plane blacks it out); volume_step_rate 2-4.
+- Drafts 540x960 at 16-32 samples; finals 1080x1920 at 96-160 samples. Target ≤ 25 s per frame per runner; 12 chunks.
+- Deterministic animation only (no live particle sims across chunks): keyed or geometry-node motion, so chunks never
+  flicker against each other.
+
+### Compositing and grade
+- Passes when needed: Mist (depth fog in comp), AO, Shadow Catcher (CG object over a real photo plate), Cryptomatte.
+- Lens: fog-glow bloom on highlights, ≤0.5% chromatic dispersion, vignette, grain matched to the real footage.
+- Match CG to photos: same black level, white balance and grain; check side by side on the contact sheet.
+
+### Tools (all free; see section 4)
+`otlo/toolkit/blender/lookdev.py` (render_setup, sky_nishita, world_hdri, pbr, ph_model, mat_metal, mat_procedural,
+mat_water, lathe, rock, scatter, fog_volume, dust_motes, camera, move, handheld, area_light, grade, render_chunk);
+proof scene `examples/lookdev_demo.py`. Blender 4.5 LTS: Cycles, Geometry Nodes, Rigify, Ocean, Mantaflow, compositor.
+Poly Haven (CC0 HDRIs, 8k photoscan textures, hyperreal models; credit "Powered by Poly Haven" in captions when fetched
+through its API), ambientCG (CC0 PBR), MPFB2 (GPL-3, CC0 assets), CMU motion-capture database (free), Copernicus DEM
+(free with credit), Depth Anything V2 + LaMa (depth_cam), Real-ESRGAN, HyperFrames + GSAP for 2D and type.
+
+### Extra QA for CG and illustration (add to section 5)
+No floating objects (contact shadow under everything); real scale; no uniform roughness or plastic metal; no clean CG
+edges (bevel or wear); no fireflies, noise or chunk flicker; motion blur on fast moves; focus on the subject's eye or
+leading edge; CG and photos share one grade; every CG reconstruction labelled ("Illustration" / "3D reconstruction").
 
 ## 4. Tools (free, tested 25 Dec 2026)
 | Need | Tool |
@@ -85,6 +159,7 @@ approved the rebuilt explainer as "Perfect". From now on the default Reel is a m
 | Parallax / dolly / push / crane / rack focus on a still or photo | `python3 otlo/toolkit/img/depth_cam.py IN OUT.mp4 --move push|pull|dolly-left|dolly-right|crane-up|crane-down --dur 4 --focus x,y [--rack near|far]` (Depth Anything V2 Small + LaMa, CPU, ~40 s per 4 s shot) |
 | Word timing, subtitle sync, split check | `python3 otlo/toolkit/vo/wordtime.py <dir>` (faster-whisper small, CPU) |
 | 3D places, objects, cut-aways, maps (never people) | Parallel: one line `<dir> <script.py> <out_dir> <chunks>` in `otlo/toolkit/blender_queue.txt` runs the "Otlo blender" workflow (each chunk renders its share from env CHUNK/NCHUNK/OUT; a collect job commits all frames). 336 frames at 540x960 in 12 chunks ≈ 10 min. A failed chunk can be re-rendered in the session (`CHUNK=n NCHUNK=12 OUT=... python3 script.py`, bpy installed). Single job: lab `<dir> blender`. Test stills: `TEST=30,240 PCT=50 SAMPLES=8 python3 script.py`. Booleans leave a flat face on the cut plane and empty material slots: delete cut faces, reset materials (see work/2026-12-umbadiyu-s4/umb3d.py) |
+| Studio-grade 3D look-dev (PBR, sky/HDRI, fog, instancing, lens, grade) | `otlo/toolkit/blender/lookdev.py` (import in any Blender script; assets cached from Poly Haven API); proof `blender/examples/lookdev_demo.py` (preview: `-- preview`) |
 | Real footage and photos | `<dir>/scout.json` + lab `<dir> scout`: kinds commons_category, commons_image, commons_video, openverse_image, pixabay_photo, pixabay_video (key set), pexels_* (no key) |
 | Gujarat maps | `.st-map` with zoom/route/pin children (runtime/otlo-map.js, 2011 districts never labelled) |
 | Composition, type, grade, transitions, render, loudness, platform check | HyperFrames 0.10.33 + GSAP + ffmpeg-skill via `bin/hfbuild.py` |
@@ -100,5 +175,6 @@ Type and language: Gujarati proofread word by word (text_inventory.txt); Anek Gu
 subtitles match the voice; nothing cut, masked or overlapping (cutcheck.py prints nothing).
 Sound: voice neutral 9.9 letters/s; music mild; -14 LUFS, true peak ≤ -1.5 dBTP.
 Delivery: ffmpeg-skill reels check passes; cover readable at 150 px; caption v4 with sources, [keywords] line, 5 hashtags.
+CG and illustration: the extra checks in 3d.
 Final look: a contact sheet every 0.5 s reviewed by eye. Anything amateurish, generic or artificial → fix and re-render.
 A Reel is not done because it rendered.
