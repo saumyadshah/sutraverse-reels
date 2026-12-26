@@ -328,5 +328,71 @@
   "file": "ci029.jpg",
   "w": 960,
   "h": 636
+ },
+ {
+  "title": "File:Hum_Dil_De_Chuke_Sanam.jpg",
+  "author": "Bhansali Productions",
+  "licence": "non-free (credited)",
+  "url": "https://en.wikipedia.org/wiki/File:Hum_Dil_De_Chuke_Sanam.jpg",
+  "query": "Hum Dil De Chuke Sanam",
+  "key": "ew030",
+  "file": "ew030.jpg",
+  "w": 264,
+  "h": 376
+ },
+ {
+  "title": "File:Cannes 148 (28014130852).jpg",
+  "author": "GabboT",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cannes_148_(28014130852).jpg",
+  "query": "Aishwarya Rai Cannes",
+  "key": "ci031",
+  "file": "ci031.jpg",
+  "w": 1143,
+  "h": 1600
+ },
+ {
+  "title": "File:Actress Aishwarya Rai-Bachchan at Royal Randwick in 2016.jpg",
+  "author": "Hpeterswald",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Actress_Aishwarya_Rai-Bachchan_at_Royal_Randwick_in_2016.jpg",
+  "query": "Aishwarya Rai Bachchan",
+  "key": "ci032",
+  "file": "ci032.jpg",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "title": "File:Life Ball 2013 - opening show 033 Aishwarya Rai Bachchan.jpg",
+  "author": "Manfred Werner (Tsui)",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Life_Ball_2013_-_opening_show_033_Aishwarya_Rai_Bachchan.jpg",
+  "query": "Aishwarya Rai Bachchan",
+  "key": "ci033",
+  "file": "ci033.jpg",
+  "w": 768,
+  "h": 1600
+ },
+ {
+  "title": "File:Aishwarya bachchan.jpg",
+  "author": "Mark  B.",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aishwarya_bachchan.jpg",
+  "query": "Aishwarya Rai Bachchan",
+  "key": "ci034",
+  "file": "ci034.jpg",
+  "w": 876,
+  "h": 1600
+ },
+ {
+  "title": "File:Abhishek n Aishwarya at Raavan London premiere.jpg",
+  "author": "Mark  B.",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Abhishek_n_Aishwarya_at_Raavan_London_premiere.jpg",
+  "query": "Aishwarya Rai Bachchan",
+  "key": "ci035",
+  "file": "ci035.jpg",
+  "w": 1067,
+  "h": 1600
  }
 ]
