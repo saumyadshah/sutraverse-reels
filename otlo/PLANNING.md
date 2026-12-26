@@ -1,4 +1,9 @@
 # Otlo weekly planning
+> **Studio 4.0 content strategy (Saumya, 26 Dec 2026) wins over everything below:** plan from `otlo/STRATEGY4.md`
+> (7 pillars incl. Gujarati Sahitya, series, weekly mix, region rule, scorecard ≥ 22/35, peg calendar) and pull ideas from
+> `otlo/IDEABANK.md` (add 10 new ideas every Saturday). Each planned slot gets a production brief
+> (`toolkit/templates/production_brief.md`) before PREP builds it.
+
 
 Every **Saturday** a scheduled run plans the **next Mon–Sun** (14 posts) so the content follows what is
 actually happening: festivals, Friday film releases, reviews, box office, OTT drops, weather, news in Gujarat,

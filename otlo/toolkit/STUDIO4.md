@@ -147,8 +147,8 @@ one camera language per Reel (written in the direction card).
 `otlo/toolkit/blender/lookdev.py` (render_setup, sky_nishita, world_hdri, pbr, ph_model, mat_metal, mat_procedural,
 mat_water, lathe, rock, scatter, fog_volume, dust_motes, camera, move, handheld, area_light, grade, render_chunk);
 proof scene `examples/lookdev_demo.py`. Blender 4.5 LTS: Cycles, Geometry Nodes, Rigify, Ocean, Mantaflow, compositor.
-Poly Haven (CC0 HDRIs, 8k photoscan textures, hyperreal models; credit "Powered by Poly Haven" in captions when fetched
-through its API), ambientCG (CC0 PBR), MPFB2 (GPL-3, CC0 assets), CMU motion-capture database (free), Copernicus DEM
+Poly Haven (CC0 HDRIs, 8k photoscan textures, hyperreal models; the API credit "Powered by Poly Haven" lives in
+toolkit/blender/README.md, never in captions), ambientCG (CC0 PBR), MPFB2 (GPL-3, CC0 assets), CMU motion-capture database (free), Copernicus DEM
 (free with credit), Depth Anything V2 + LaMa (depth_cam), Real-ESRGAN, HyperFrames + GSAP for 2D and type.
 
 ### Extra QA for CG and illustration (add to section 5)
@@ -170,6 +170,18 @@ leading edge; CG and photos share one grade; every CG reconstruction labelled ("
 | Photoreal illustrations | Canva generate-image (free) with character references |
 | Craft knowledge | `toolkit/skills-4/INDEX.md` (which skill for which step) |
 
+## 5b. The cover is a separate deliverable (Saumya, 26 Dec 2026: mandatory, permanent)
+- The video's first frame is NOT the cover. The video opens on its own 1-2 s hook (an event, not a title card). The cover is
+  designed separately for the profile grid and the Reels tab: `<dir>/cover.html` (copy `toolkit/templates/cover-2.0.html`)
+  rendered to `<dir>/cover.jpg`, 1080x1920.
+- Design: one clear subject (a real photo of the person, place, dish or film), a curiosity headline of 2-5 Gujarati words
+  (big) with a short English line, the series chip, OTLO corner mark; one idea only; high contrast. Everything that must
+  read sits inside y 300-1600 (grid 3:4 crop is y 240-1680; feed 4:5 crop is y 285-1635). Never a misleading promise.
+- Check: `python3 otlo/toolkit/bin/cover_check.py <dir>` must print OK (size, not the first frame), then look at
+  `cover_check.jpg`: readable at 150 px, nothing important cut by the crops. Use the cover-thumbnail-brief skill for
+  three headline options; pick the clearest.
+- Publishing sets the cover explicitly (RUNBOOK 8-PUBLISH, cover rule). Deliver cover.jpg with every READY package.
+
 ## 5. QA gate (all must pass on the rendered file; record in qa_report.md)
 Story: frame 0 event; every scene a beat; shot list followed; no scene change before its line ends.
 Image: people real or photoreal with natural proportions and expressions; same face across shots; consistent light and
@@ -177,7 +189,7 @@ grade; purposeful camera; illustrations labelled.
 Type and language: Gujarati proofread word by word (text_inventory.txt); Anek Gujarati or Baloo Bhai 2 only;
 subtitles match the voice; nothing cut, masked or overlapping (cutcheck.py prints nothing).
 Sound: voice neutral 9.9 letters/s; music mild; -14 LUFS, true peak ≤ -1.5 dBTP.
-Delivery: ffmpeg-skill reels check passes; cover readable at 150 px; caption v4 with sources, [keywords] line, 5 hashtags.
+Delivery: ffmpeg-skill reels check passes; cover_check.py OK and cover readable at 150 px (§5b); caption_lint.py OK (formula v5: no production notes, sources, [keywords] line, 5 hashtags).
 CG and illustration: the extra checks in 3d.
 Final look: a contact sheet every 0.5 s reviewed by eye. Anything amateurish, generic or artificial → fix and re-render.
 A Reel is not done because it rendered.

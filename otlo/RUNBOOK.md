@@ -1,4 +1,11 @@
 > **10 Dec 2026: OTLO STUDIO v4 is mandatory** (visual beat every 1.5–3 s, full-frame, one depth shot, characters, research desk). Read `otlo/toolkit/STUDIO.md` §v4 first.
+
+> **25 Dec 2026: OTLO STUDIO 4.0 is mandatory and overrides everything below where they differ. Read `otlo/toolkit/STUDIO4.md` FIRST.**
+> Free tools only, no AI video, no cartoon/code-drawn/paper-cut people (real footage and photos first, photoreal Canva illustrations labelled),
+> concept card + shot list before production, depth_cam.py camera moves, wordtime.py split check, QA report on the rendered file.
+> Rhythm from the week of 28 Dec 2026: 5 Reels + 2 carousels a week, ONE post a day at 19:30 IST (the 10:00 slot ends after 27 Dec).
+> Approval: only news/trend topics need Saumya's concept-card approval. The Kankaria 3D/2D-map rules, otlo-char.js and AniDoodle are retired.
+
 > **8 Dec 2026: OTLO STUDIO v3 is mandatory for every Reel from 9 Dec 10:00.** Read `otlo/toolkit/STUDIO.md` §v3 first (scene plan, scene-type library, variety rule, maps/timelines/objects, gate additions).
 
 # Otlo runbook: one post per run
@@ -153,7 +160,7 @@ Every post must also meet all of these; the review in Step 6 checks each one.
    the caption); events → official event artwork; food/places → Commons photos (licensed) or AniDoodle/AI
    illustrations; stories/explainers → illustration, motion graphics, 3D. Never a fake AI poster when the real
    one exists, never AI images of real people, no clip art. Art and images end above y 1,366.
-7. **Cover**: the designed thumbnail is frame one only (Instagram uses it as the cover); frame two is the hook.
+7. **Cover** (replaced 26 Dec 2026): the cover is a separate designed image (STUDIO4.md §5b), set explicitly at publish time. The video's first frame is the hook, never a cover card.
 8. **Shareability test** before building: would a Gujarati viewer send this to their family group, save it, or
    comment? If none, change the angle (rivalry, surprise, nostalgia, a "that's my Ba" moment, a useful list).
 
@@ -184,7 +191,7 @@ Every post must also meet all of these; the review in Step 6 checks each one.
    in the first caption line ("Paid partnership with …" / #ad) and uses Instagram's paid-partnership label.
    Editorial posts never take money and say so when the subject could look promotional ("Not sponsored").
    Still no automated replies/DMs and no deleting posts.
-8. **Mandatory for every post: highest-quality export, a designed thumbnail/cover, the full caption formula v4 (detailed, one source per line, "Full story in the caption" cue in the Reel)
+8. **Mandatory for every post: highest-quality export, a designed thumbnail/cover, the full caption formula v5 (§7-v5: editorial, no production notes; detailed, one source per line, "Full story in the caption" cue in the Reel)
    (with the [keywords] block and exactly 5 hashtags), and the skills listed below.** A post missing any of these is not posted.
 9. **When in doubt, skip the topic, not the slot** (Saumya, 22 Nov), **but never post weak content** (28 Nov). If this
    slot's topic fails rule 2, 3 or 4, mark its row `Skipped` with the reason and make a **backup** from the weekly
@@ -323,6 +330,24 @@ Swipe-style Reels: same video settings; slides rendered 1080×1350 lossless.
   line, re-queue. Layout problems: fix the HTML, re-queue (voice is reused).
 - At most 2 rebuilds. Still failing → row `Skipped`, log, stop.
 
+### 7-v5. Caption formula v5 (Saumya, 26 Dec 2026: overrides v4 below where they differ; STRATEGY4.md §8)
+- **Audience-facing editorial only.** A caption NEVER mentions how the Reel was made: no tools or software (Blender,
+  Canva, HyperFrames, ffmpeg, Gemini, any AI), no "3D", "render", "CGI", "animation", "motion graphics", "AI-generated",
+  "stock", "footage", "template", "design reference", file names (.jpg, .mp4, ci012, cc015), asset labels, image-source
+  notes or editing instructions. Honesty labels ("3D reconstruction", "Illustration") live ON SCREEN in the Reel, not in
+  the caption. Photo credits stay, because the licences require them, written as plain credits:
+  `📷 Photos: <Author> / Wikimedia Commons (CC BY-SA 4.0) · …`; posters and logos: `<Title> poster © <owner>`. Pixabay and
+  Pexels need no credit, so they are not listed. Drop the "🖼️ Image & Design Credits" and "🎨 … design & score" lines.
+- **Search intent first.** Before writing, list what people would type to find this: Gujarati script, Gujlish (romanised
+  Gujarati), Hindi and English phrases, long-tail questions ("hum dil de chuke sanam shooting location"), the place, the
+  person, the year. Use the strongest 2-3 naturally in the first two lines and the headings; the rest go in the
+  [keywords] line (10-15, specific to this post; never a generic block reused from another post).
+- **Opening line**: the hook as a question or a surprising claim, ≤ 90 characters, with the main search phrase in it.
+- **Hashtags**: exactly 5, chosen for this topic (1 broad, 2 topic, 1 place, #Otlo); never the same set twice in a row.
+- **Ask**: one specific prompt that fits the post (send-to, save-for, a question with a real answer); no "like and follow" bait.
+- Spellings of Gujarati names, places and titles checked against two sources; Gujarati proofread word by word.
+- **Lint before READY**: `python3 otlo/toolkit/bin/caption_lint.py <dir>/caption.txt` must print OK.
+
 ### 7. Caption → `caption.txt` (≤ 2,200 characters) — the Otlo formula v4 (Saumya, 29 Nov 2026; replaces v3)
 Saumya's rules: the caption is **detailed and adds information the Reel doesn't have**, **every source on its own
 line**, and the Reel says **"more in the caption"** wherever the caption carries more. Her model caption is
@@ -387,7 +412,7 @@ Not sponsored.                              (when the subject could look promoti
 - **Your final reply is emailed to Saumya.** Make it exactly this package (plain text, no tool chatter):
   `OTLO READY: <title> · <date> <time> IST`
   1. Final Reel: https://raw.githubusercontent.com/saumyadshah/sutraverse-reels/main/otlo/work/<dir>/reel.mp4
-  2. Thumbnail / cover: https://raw.githubusercontent.com/saumyadshah/sutraverse-reels/main/otlo/work/<dir>/thumb.jpg
+  2. Cover (separate designed image, STUDIO4.md §5b): https://raw.githubusercontent.com/saumyadshah/sutraverse-reels/main/otlo/work/<dir>/cover.jpg
   3. Caption: the full caption text, including the [keywords] block and the 5 hashtags
   4. Scheduled: <date>, <time> IST, Instagram @otlo.gujarat
   5. Concept and objective: 2–3 lines (the idea, the hook, the action it aims for: share / save / comment)
@@ -414,6 +439,14 @@ Not sponsored.                              (when the subject could look promoti
   otlo/logs/<today>.md, push, and end the run's reply with "OTLO ACTION NEEDED: <slot> news Reel is ready but not
   approved. Open the Otlo chat and say 'Post it' (or what to change)." Only a chat session where Saumya approved adds
   `approved` to a news/trend Reel. A ready file with `"hold"` is never published.
+- **Cover rule (Saumya, 26 Dec 2026; STUDIO4.md §5b).** Every post carries its designed `cover.jpg`; never rely on the first
+  frame. vidIQ's Instagram destination has no cover field, Metricool does (`videoThumbnailUrl`). So: if Metricool
+  `getBrandSettings` shows Instagram connected for @otlo.gujarat, publish through Metricool as the PRIMARY path
+  (`createScheduledPost`, providers instagram, instagramData {"type":"REEL","showReelOnFeed":true}, media [raw URL of
+  reel.mp4], `videoThumbnailUrl` = raw URL of cover.jpg, text = caption, autoPublish true, date = slot time) and record
+  `metricool_post`. If Metricool is not connected, publish with vidIQ as below and end the run's reply with
+  "OTLO ACTION NEEDED: set the Reel cover to <raw URL of cover.jpg> in Instagram (Edit, then cover), and connect Instagram in
+  Metricool (https://app.metricool.com/brands/connections?blogId=7486477) so covers are set automatically."
 - At the slot time: reuse the ready file's `vidiq_upload` if it has one, else `vidiq_video_upload` with the raw URL of
   `reel.mp4`. Then `vidiq_social_post_draft_create` (text = the caption from `caption_file`; media = that uploadId as
   video; destination INSTAGRAM, platformAccountId `29167885212872260`; NO publishAt, so it goes out now).

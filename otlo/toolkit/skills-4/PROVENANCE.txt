@@ -23,3 +23,9 @@ blender-animation <- aminghaseminia/blender-animation-skill @ a49faba
 video-composition <- aminghaseminia/blender-animation-skill @ a49faba
 ref-cinematic-camera <- Liamrjohnston/remotion-motion-graphics-skill @ b860c79 (reference only)
 ref-motion-graphics <- Liamrjohnston/remotion-motion-graphics-skill @ b860c79 (reference only)
+# 26 Dec 2026 audit (Saumya's Studio 4.0 brief): the five repos above re-checked, no upstream changes since the pinned commits.
+skills-ref/video-director <- SallyRS/video-director @ bb47318 (MIT; knowledge only: SKILL.md + references, scripts not vendored)
+skills-ref/video-shotcraft <- Vincentwei1021/video-shotcraft @ ab34074 (Apache-2.0; knowledge only: SKILL.md + shot recipe references; Remotion code not used)
+# Not installed: mattypark/motion-graphics-skill (no licence), bradautomates/head-of-content (needs paid Apify scraping; vidIQ + content-research cover it),
+# a "Social Content Planner" repo (no canonical repo found; content-calendar, series-planner and content-pillar-builder account skills cover it).
+# Remotion Agent Skills: already present as account skills (remotion-*); OTLO renders with HyperFrames, Remotion kept for maps/reference.
