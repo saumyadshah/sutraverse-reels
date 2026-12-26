@@ -1,0 +1,49 @@
+{
+ "queries": [
+  {
+   "q": "Chorwad",
+   "kind": "commons_category",
+   "n": 12
+  },
+  {
+   "q": "Dhirubhai Ambani",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "Dhirubhai Ambani",
+   "kind": "commons_image",
+   "n": 6
+  },
+  {
+   "q": "Girnar",
+   "kind": "commons_category",
+   "n": 10
+  },
+  {
+   "q": "Aden harbour",
+   "kind": "commons_image",
+   "n": 6
+  },
+  {
+   "q": "Steamer Point Aden",
+   "kind": "commons_image",
+   "n": 4
+  },
+  {
+   "q": "Masjid Bunder",
+   "kind": "commons_category",
+   "n": 6
+  },
+  {
+   "q": "Indian bhajiya pakora frying",
+   "kind": "pixabay_photo",
+   "n": 4
+  },
+  {
+   "q": "vintage telephone",
+   "kind": "pixabay_photo",
+   "n": 3
+  }
+ ]
+}
