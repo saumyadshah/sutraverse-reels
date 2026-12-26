@@ -6,7 +6,7 @@
 - Rules that shape the build: original, unpublished, made for the competition; every visual, music and graphic original or properly licensed.
   So: **no third-party photos at all**. Everything is our own 3D (Blender, built from scratch) and motion graphics; textures are
   Poly Haven CC0 scans; music from the Otlo licensed bed or an original track; voice is synthetic (Gemini TTS) from our own script.
-  **Do not post on @otlo.gujarat before submission.**
+  **Saumya's PERSONAL entry (26 Dec): no Otlo branding anywhere (no corner mark, kicker, Otlo colours-as-brand, outro card, handle), and it is not posted on @otlo.gujarat at all.** Neutral, competition-only look; end card carries only the theme line.
 
 ## Idea
 One continuous upward journey: from the water at the bottom of a 1,000-year-old Gujarati stepwell, up through seven levels of
@@ -33,7 +33,7 @@ builds upward for the world."
 6. ત્યારે, પાણી માટે. આજે, દુનિયા માટે.  — *Then, for water. Today, for the world.*
 7. વિકસિત ગુજરાત. ધરતીના ઊંડાણથી, દુનિયાના ભવિષ્ય સુધી.  — *Viksit Gujarat. From the depths of the earth to the future of the world.*
 
-## Shots (one per line, slow camera)
+## Shots (one per line, slow camera; every 3D shot is a real animated camera move, rendered frame by frame)
 1. 3D: camera rises from the still water at the bottom of the well; ripples, a shaft of sun. Title chip "1,000 years ago".
 2. 3D: slow push up the steps through the stacked pillared pavilions (the approved still), dust in sun shafts; "7 levels · 500+ sculptures".
 3. 3D: camera clears ground level, the stepwell seen from above; motion graphics: UNESCO 2014 badge (text only, no logo) + an

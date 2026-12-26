@@ -13,9 +13,10 @@ import lookdev as ld
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 preview = "preview" in argv
+animtest = "animtest" in argv
 still = "still" in argv or preview
 ld.reset()
-ld.render_setup(res=(270, 480) if preview else (1080, 1920), samples=16 if preview else 128, noise=0.04 if preview else 0.015,
+ld.render_setup(res=(270, 480) if (preview or animtest) else (1080, 1920), samples=10 if animtest else (16 if preview else 128), noise=0.04 if preview else 0.015,
                 look="AgX - Medium High Contrast", exposure=0.3, motion_blur=False, bounces=(6, 3, 3, 6))
 res = "1k" if preview else "2k"
 stone = ld.pbr("large_sandstone_blocks_01", res=res, scale=2.6, disp=0.0)
@@ -116,3 +117,8 @@ ld.grade(bloom=0.45, vignette=0.38, gain=(1.1, 0.98, 0.8), gamma=(1.0, 1.0, 1.05
 if still:
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stepwell_preview.png" if preview else "stepwell_still.png")
     ld.render_still(out)
+
+if animtest:
+    S = bpy.context.scene; S.frame_start, S.frame_end = 1, 72
+    ld.move(cam[0] if isinstance(cam, tuple) else cam, [(1, (0.8, 18.5, -4.4)), (72, (0.2, 25.5, -4.0))])
+    ld.render_chunk(os.path.join(os.path.dirname(os.path.abspath(__file__)), "animtest"))
