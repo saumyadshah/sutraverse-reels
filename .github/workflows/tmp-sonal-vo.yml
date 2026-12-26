@@ -1,0 +1,21 @@
+name: tmp fetch voice-over
+on:
+  push:
+    branches: [tmp-sonal-vo]
+    paths: [".github/workflows/tmp-sonal-vo.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p tmpvo
+          curl -fsSL -o tmpvo/line0.mp3 https://assets.vidiq.com/voiceovers/267337a3-6952-4d76-ac71-fdbde0c1810f/91c2f324-6c01-4ba3-becd-672fa6a002a6.mp3
+          curl -fsSL -o tmpvo/line1.mp3 https://assets.vidiq.com/voiceovers/267337a3-6952-4d76-ac71-fdbde0c1810f/6fccdcc4-2491-4b9f-883b-f870b4d39a79.mp3
+          curl -fsSL -o tmpvo/line2.mp3 https://assets.vidiq.com/voiceovers/267337a3-6952-4d76-ac71-fdbde0c1810f/207fc7f1-8205-4a1c-a233-3a60ff750b60.mp3
+          curl -fsSL -o tmpvo/line3.mp3 https://assets.vidiq.com/voiceovers/267337a3-6952-4d76-ac71-fdbde0c1810f/488fd818-31d3-4b66-a886-967a89894542.mp3
+          ls -la tmpvo
+          git config user.name "Otlo bot"; git config user.email "saumyadshah@users.noreply.github.com"
+          git add tmpvo && git commit -m "tmp: voice-over files" && git push
