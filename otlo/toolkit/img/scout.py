@@ -31,7 +31,7 @@ for qi, q in enumerate(cfg['queries']):
             ims = requests.get('https://en.wikipedia.org/w/api.php', headers=UA, timeout=40, params={
                 'action': 'parse', 'format': 'json', 'page': q['q'], 'prop': 'images'}).json()['parse']['images']
             ims = [f for f in ims if f.lower().endswith(('.jpg', '.jpeg', '.png')) and 'logo' not in f.lower()]
-            ims.sort(key=lambda f: ('poster' not in f.lower(), ims.index(f)))
+            ims = [f for _, f in sorted(enumerate(ims), key=lambda t: ('poster' not in t[1].lower() and q['q'].replace(' ', '_').lower() not in t[1].lower(), t[0]))]
             for f in ims[:1]:
                 ii = requests.get('https://en.wikipedia.org/w/api.php', headers=UA, timeout=40, params={
                     'action': 'query', 'format': 'json', 'titles': 'File:' + f, 'prop': 'imageinfo', 'iiprop': 'url'}).json()
