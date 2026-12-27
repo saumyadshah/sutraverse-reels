@@ -16,10 +16,13 @@ Viksit Gujarat, from the depths of the earth to the future of the world.
 
 ## Originality statement
 All visuals in this Reel are original and were created specifically for this competition:
-- The stepwell and skyline are original 3D scenes modelled and animated from scratch in Blender (free, open-source software).
-  The stepwell is an artistic interpretation inspired by the layout of Rani ki Vav, not a copy of any photograph or existing
-  3D model; the skyline towers are invented. Surface textures are CC0 (public-domain) scans from Poly Haven.
-- All titles, graphics and animations are original.
+- The illustrations (the map animation, the architectural section of the stepwell, the skyline elevations, the globe and all
+  titles) are original vector graphics designed and animated for this Reel.
+- The stepwell shots are original 3D scenes modelled and animated from scratch in Blender (free, open-source software), an
+  artistic interpretation inspired by the layout of Rani ki Vav, not copied from any photograph or existing model. Surface
+  textures are CC0 (public-domain) scans from Poly Haven. The skyline towers are invented, not copies of real buildings.
+- The Gujarat map is drawn from open boundary data (DataMeet, Creative Commons licence).
+- Fonts: Noto Serif Gujarati, Cormorant Garamond, Inter, Mukta Vaani (SIL Open Font Licence).
 - The background music is an original composition made for this Reel.
 - The Gujarati narration is an original script, voiced with a synthetic (text-to-speech) voice.
 - No third-party photographs, video footage, logos or music are used. UNESCO and the ₹100 note are mentioned in words only.

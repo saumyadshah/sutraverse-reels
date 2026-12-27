@@ -26,4 +26,4 @@
 .num{position:absolute;font:700 150px/1 'NSG';color:var(--gold2)}
 .num small{font:600 italic 46px 'CG';color:var(--ivory);margin-left:14px}
 .tag{position:absolute;padding:12px 22px 10px;border:1.5px solid var(--gold);font:600 21px 'IN';letter-spacing:5px;color:var(--gold2);text-transform:uppercase;background:rgba(13,22,38,.6)}
-.foot{position:absolute;left:96px;right:96px;bottom:96px;display:flex;justify-content:space-between;font:600 18px 'IN';letter-spacing:4px;color:rgba(212,162,76,.7);text-transform:uppercase}
+.vgfoot{position:absolute;left:96px;right:96px;bottom:96px;display:flex;justify-content:space-between;font:600 18px 'IN';letter-spacing:4px;color:rgba(212,162,76,.7);text-transform:uppercase}

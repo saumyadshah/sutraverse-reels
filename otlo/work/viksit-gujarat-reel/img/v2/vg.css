@@ -1,0 +1,29 @@
+/* Viksit Gujarat entry v2 · "Heritage Blueprint" design system (Saumya Shah, personal entry; no Otlo branding)
+   ink indigo ground, ivory type, antique-gold line art, terracotta accent; Noto Serif Gujarati + Cormorant Garamond + Inter */
+@font-face{font-family:'NSG';font-weight:500;src:url(fonts/noto-serif-gujarati-gujarati-500-normal.woff2)}
+@font-face{font-family:'NSG';font-weight:700;src:url(fonts/noto-serif-gujarati-gujarati-700-normal.woff2)}
+@font-face{font-family:'MV';font-weight:500;src:url(fonts/mukta-vaani-gujarati-500-normal.woff2)}
+@font-face{font-family:'MV';font-weight:600;src:url(fonts/mukta-vaani-gujarati-600-normal.woff2)}
+@font-face{font-family:'CG';font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:'CG';font-weight:600;src:url(fonts/cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:'CG';font-weight:500;font-style:italic;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:'CG';font-weight:600;font-style:italic;src:url(fonts/cormorant-garamond-latin-600-italic.woff2)}
+@font-face{font-family:'IN';font-weight:500;src:url(fonts/inter-latin-500-normal.woff2)}
+@font-face{font-family:'IN';font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+:root{--ink:#0D1626;--ink2:#14213A;--ivory:#F3EADB;--gold:#D4A24C;--gold2:#E9C987;--terra:#C2573A;--mute:#8C93A3}
+.frame{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse 120% 80% at 50% 38%,#18284A 0%,var(--ink) 62%,#080E19 100%);color:var(--ivory)}
+.grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay;pointer-events:none}
+.grid{position:absolute;inset:0;opacity:.07;background-image:linear-gradient(var(--gold) 1px,transparent 1px),linear-gradient(90deg,var(--gold) 1px,transparent 1px);background-size:60px 60px}
+.border{position:absolute;left:44px;top:44px;right:44px;bottom:44px;border:1.5px solid rgba(212,162,76,.55)}
+.border:after{content:'';position:absolute;inset:8px;border:1px solid rgba(212,162,76,.25)}
+.corner{position:absolute;width:46px;height:46px}
+.eyebrow{position:absolute;left:96px;font:600 23px 'IN';letter-spacing:7px;color:var(--gold);text-transform:uppercase}
+.eyebrow:before{content:'';display:inline-block;width:54px;height:1.5px;background:var(--gold);vertical-align:middle;margin-right:18px}
+.h-gu{position:absolute;left:92px;font:700 104px/1.18 'NSG';color:var(--ivory);letter-spacing:-1px}
+.h-gu em{font-style:normal;color:var(--gold2)}
+.h-en{position:absolute;left:96px;font:500 italic 44px/1.2 'CG';color:#D8CDB8}
+.data{position:absolute;font:600 22px 'IN';letter-spacing:4px;color:var(--mute);text-transform:uppercase}
+.num{position:absolute;font:700 150px/1 'NSG';color:var(--gold2)}
+.num small{font:600 italic 46px 'CG';color:var(--ivory);margin-left:14px}
+.tag{position:absolute;padding:12px 22px 10px;border:1.5px solid var(--gold);font:600 21px 'IN';letter-spacing:5px;color:var(--gold2);text-transform:uppercase;background:rgba(13,22,38,.6)}
+.vgfoot{position:absolute;left:96px;right:96px;bottom:96px;display:flex;justify-content:space-between;font:600 18px 'IN';letter-spacing:4px;color:rgba(212,162,76,.7);text-transform:uppercase}

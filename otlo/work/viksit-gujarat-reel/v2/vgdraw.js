@@ -42,8 +42,8 @@ VG.pin = (svg, xy, label, sub, side = 'r', opt = {}) => { const [x, y] = xy, g =
   el('circle', {cx: x, cy: y, r: 9, fill: opt.color || '#C2573A', stroke: '#F3EADB', 'stroke-width': 3}, g);
   const dx = side === 'r' ? 1 : -1, lx = x + dx * (opt.reach || 90), ly = y - (opt.rise || 110);
   el('path', {d: `M${x + dx * 14} ${y - 14} L${lx} ${ly} H${lx + dx * 40}`, fill: 'none', stroke: '#E9C987', 'stroke-width': 1.5, pathLength: 1, class: 'leader'}, g);
-  const t = el('text', {x: lx + dx * 52, y: ly + 4, 'text-anchor': side === 'r' ? 'start' : 'end', fill: '#F3EADB', 'font-family': 'NSG', 'font-weight': 700, 'font-size': opt.size || 52}, g); t.textContent = label;
-  if (sub) { const u = el('text', {x: lx + dx * 54, y: ly + 50, 'text-anchor': side === 'r' ? 'start' : 'end', fill: '#D4A24C', 'font-family': 'IN', 'font-weight': 600, 'font-size': 19, 'letter-spacing': 4}, g); u.textContent = sub.toUpperCase(); }
+  const t = el('text', {x: lx + dx * 52, y: ly + 4, 'text-anchor': side === 'r' ? 'start' : 'end', fill: '#F3EADB', 'font-family': 'NSG', 'font-weight': 700, 'font-size': opt.size || 52, 'paint-order': 'stroke', stroke: '#0D1626', 'stroke-width': 10, 'stroke-linejoin': 'round'}, g); t.textContent = label;
+  if (sub) { const u = el('text', {x: lx + dx * 54, y: ly + 50, 'text-anchor': side === 'r' ? 'start' : 'end', fill: '#D4A24C', 'font-family': 'IN', 'font-weight': 600, 'font-size': 19, 'letter-spacing': 4, 'paint-order': 'stroke', stroke: '#0D1626', 'stroke-width': 8}, g); u.textContent = sub.toUpperCase(); }
   return g; };
 VG.arc = (svg, a, b, bend = .35, opt = {}) => { const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1];
   const cx = mx - dy * bend, cy = my + dx * bend;
@@ -63,7 +63,7 @@ VG.stepwell = (svg, o = {x: 90, y: 760, w: 900, h: 640}) => {
   for (let k = 0; k < L; k++) { d += ` L${X(k) + stepW * .45} ${Y(k)}`; const n = 6; for (let i = 1; i <= n; i++) { d += ` L${X(k) + stepW * (.45 + .55 * (i - 1) / n)} ${Y(k) + lvH * i / n} L${X(k) + stepW * (.45 + .55 * i / n)} ${Y(k) + lvH * i / n}`; } }
   const wx = X(L) + stepW * .4; d += ` L${wx} ${Y(L)}`;
   const earth = el('path', {d: d + ` L${wx} ${Y(L) + 60} L${o.x - 60} ${Y(L) + 60} Z`, fill: `url(#${id})`, stroke: 'none', class: 'earth'}, g);
-  el('path', {d, fill: 'none', stroke: gold, 'stroke-width': 2.6, 'stroke-linejoin': 'round', pathLength: 1, class: 'cut'}, g);
+  el('path', {d, fill: 'none', stroke: gold, 'stroke-width': 2.6, 'stroke-linejoin': 'round', pathLength: 1, class: 'sw-cut'}, g);
   // the far side wall seen in elevation: rows of small arched niches with a figure in each, faint, behind everything
   const nw = el('g', {class: 'niches', stroke: 'rgba(233,201,135,.28)', 'stroke-width': 1, fill: 'none'}, g);
   for (let r = 0; r < L; r++) for (let x = o.x + 16; x < wx - 20; x += 26) { const top = Y(r) + lvH * .22, bot = Y(r) + lvH * .86; if (bot > Y(Math.min(L, Math.max(0, Math.floor((x - o.x) / stepW + .3))))) continue;
@@ -90,13 +90,13 @@ VG.stepwell = (svg, o = {x: 90, y: 760, w: 900, h: 640}) => {
   return {g, X, Y, wx, wellW, lvH, stepW}; };
 
 // ---------- GIFT City style skyline (invented towers drawn as architectural elevations: setbacks, a curved tower, spires, cranes)
-VG.skyline = (svg, o = {x: 90, base: 1300, w: 900}) => {
+VG.skyline = (svg, o = {x: 90, base: 1300, w: 900}) => { const K = o.k || 1;
   const g = el('g', {class: 'sky'}, svg), gold = '#D4A24C', iv = 'rgba(243,234,219,.32)';
   el('path', {d: `M${o.x - 40} ${o.base} H${o.x + o.w + 40}`, stroke: '#F3EADB', 'stroke-width': 1.6, opacity: .7, pathLength: 1, class: 'base'}, g);
   // [x fraction, width fraction, height, type]
   const T = [[0.00, .075, 190, 'flat'], [0.08, .07, 270, 'step'], [0.16, .085, 360, 'slant'], [0.27, .09, 470, 'step'], [0.385, .095, 640, 'spire'],
              [0.50, .095, 600, 'twin'], [0.615, .1, 430, 'curve'], [0.735, .08, 330, 'step'], [0.83, .075, 250, 'slant'], [0.915, .07, 170, 'flat']];
-  T.forEach(([fx, fw, h, ty], i) => { const x = o.x + fx * o.w, w = fw * o.w, y = o.base - h, gt = el('g', {class: 'tw t' + i}, g);
+  T.forEach(([fx, fw, h0, ty], i) => { const h = h0 * K, x = o.x + fx * o.w, w = fw * o.w, y = o.base - h, gt = el('g', {class: 'tw t' + i}, g);
     let d;
     if (ty === 'step') d = `M${x} ${o.base} V${y + h * .28} H${x + w * .12} V${y + h * .1} H${x + w * .24} V${y} H${x + w * .76} V${y + h * .1} H${x + w * .88} V${y + h * .28} H${x + w} V${o.base}`;
     else if (ty === 'slant') d = `M${x} ${o.base} V${y + h * .12} L${x + w} ${y} V${o.base}`;
@@ -106,13 +106,13 @@ VG.skyline = (svg, o = {x: 90, base: 1300, w: 900}) => {
     else d = `M${x} ${o.base} V${y} H${x + w} V${o.base}`;
     el('path', {d, fill: 'rgba(212,162,76,.05)', stroke: gold, 'stroke-width': 2.2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', pathLength: 1, class: 'outline'}, gt);
     // glass facade: fine vertical mullions + a few floor bands
-    const wg = el('g', {stroke: iv, 'stroke-width': 1, class: 'win'}, gt), top = ty === 'step' ? y + h * .3 : y + 50;
+    const wg = el('g', {stroke: iv, 'stroke-width': 1, class: 'win', opacity: o.win === false ? 0 : 1}, gt), top = ty === 'step' ? y + h * .3 : y + 50;
     for (let xx = x + w / 6; xx < x + w - 3; xx += w / 6) el('line', {x1: xx, y1: top, x2: xx, y2: o.base}, wg);
     for (let yy = top + 60; yy < o.base - 20; yy += 90) el('line', {x1: x + 4, y1: yy, x2: x + w - 4, y2: yy, 'stroke-width': 1.6}, wg);
     const lit = el('g', {fill: '#E9C987', class: 'lit', opacity: 0}, gt);
     for (let yy = top + 16; yy < o.base - 12; yy += 18) for (let c = 0; c < 5; c++) if ((i * 11 + Math.floor(yy / 18) * 7 + c * 5) % 9 === 0) el('rect', {x: x + 4 + c * w / 6 + 3, y: yy, width: w / 6 - 6, height: 5}, lit); });
   // two cranes: still building
   const cr = el('g', {stroke: '#E9C987', 'stroke-width': 1.6, fill: 'none', class: 'cranes'}, g);
-  [[o.x + o.w * .21, 300], [o.x + o.w * .79, 360]].forEach(([cx, hh]) => { const t = o.base - hh;
-    el('path', {d: `M${cx} ${o.base - 150} V${t} M${cx - 40} ${t} H${cx + 110} M${cx} ${t - 26} L${cx - 40} ${t} M${cx} ${t - 26} L${cx + 110} ${t} M${cx + 90} ${t} V${t + 60}`, pathLength: 1}, cr); });
+  [[o.x + o.w * .21, 300 * K], [o.x + o.w * .79, 360 * K]].forEach(([cx, hh]) => { const t = o.base - hh;
+    el('path', {d: `M${cx} ${o.base - 150 * K} V${t} M${cx - 40} ${t} H${cx + 110} M${cx} ${t - 26} L${cx - 40} ${t} M${cx} ${t - 26} L${cx + 110} ${t} M${cx + 90} ${t} V${t + 60}`, pathLength: 1}, cr); });
   return g; };
