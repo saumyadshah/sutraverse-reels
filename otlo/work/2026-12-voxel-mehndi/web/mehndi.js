@@ -26,6 +26,7 @@ const LINES = [
   L(['કંઈ', 'લાવ્યો', 'મહેંદીનો', 'છોડ', 'રે'], [37.58, 42.18, 43.02, 44.48, 45.52], 45.9, { p: V(14.9, 16.5, -6.0), ry: -Math.PI / 2, s: .075, rows: [[0, 1], [2, 3, 4]] }),
   L(['મહેંદી', 'રંગ', 'લાગ્યો', 'રે'], [45.94, 46.8, 47.5, 48.6], 50.5, { p: V(3, 67, -18), ry: 0, s: .12, rows: [[0, 1], [2, 3]] }),
 ];
+const NOWORDS = new URLSearchParams(location.search).get('nowords');
 const DIM = new THREE.Color('#8A7466'), GOLD = new THREE.Color('#FFC35A'), WARM = new THREE.Color('#FFF2D6');
 const WORDS = [];
 LINES.forEach((ln, li) => {
@@ -44,6 +45,7 @@ LINES.forEach((ln, li) => {
   });
 });
 function lyrics(t) {
+  if (NOWORDS) { for (const w of WORDS) w.mesh.visible = false; return; }
   for (const w of WORDS) {
     const vis = t >= w.start && t < w.end + 1.2; w.mesh.visible = vis; if (!vis) continue;
     const pop = io(seg(t, w.start + w.i * .06, w.start + w.i * .06 + .45));            // spring pop in
