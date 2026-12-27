@@ -8,7 +8,7 @@ export const S = 0.34;
 const ell = (g, cx, cy, cz, rx, ry, rz, col, test) => { for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) for (let z = Math.floor(cz - rz); z <= Math.ceil(cz + rz); z++) {
   const d = ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 + ((z - cz) / rz) ** 2; if (d <= 1 && (!test || test(x, y, z, d))) g.set(x, y, z, typeof col === 'function' ? col(x, y, z, d) : col); } };
 const cyl = (g, cx, y0, y1, cz, r0, r1, col, rx = 1) => { for (let y = y0; y <= y1; y++) { const r = r0 + (r1 - r0) * (y - y0) / Math.max(1, y1 - y0); for (let x = Math.floor(cx - r * rx); x <= Math.ceil(cx + r * rx); x++) for (let z = Math.floor(cz - r); z <= Math.ceil(cz + r); z++) if (((x - cx) / (r * rx)) ** 2 + ((z - cz) / r) ** 2 <= 1) g.set(x, y, z, typeof col === 'function' ? col(x, y, z) : col); } };
-function part(fn) { const g = new Grid(); fn(g); const p = new THREE.Group(); p.add(build(g, { scale: S, ao: .22, jitterAmt: .6, emissiveBoost: 1.1 })); return p; }
+function part(fn) { const g = new Grid(); fn(g); const p = new THREE.Group(); p.add(build(g, { scale: S, ao: .06, jitterAmt: .5, emissiveBoost: 1.1 })); return p; }
 
 export function person(o) {
   const root = new THREE.Group();
@@ -42,11 +42,13 @@ export function person(o) {
   const head = new THREE.Group(); head.position.y = 17 * S; torso.add(head);
   // ---- head at a finer voxel (HS) for expressive faces
   const HS = 0.235, rx = 9.6, ry = 11, rz = 9.9, cy = 11;
-  const hpart = fn => { const g = new Grid(); fn(g); const p = new THREE.Group(); p.add(build(g, { scale: HS, ao: .18, jitterAmt: .45, emissiveBoost: 1.1 })); return p; };
-  const surf = (y, z) => Math.floor(rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2 - (z / rz) ** 2)));
+  const hpart = fn => { const g = new Grid(); fn(g); const p = new THREE.Group(); p.add(build(g, { scale: HS, ao: 0, jitterAmt: .35, emissiveBoost: 1.1 })); return p; };
+  const PW = 3.2;   // superellipse in the horizontal plane: a flatter face, fewer voxel terraces
+  const surf = (y, z) => { const a = Math.max(0, 1 - ((y - cy) / ry) ** 2); const b = Math.pow(a, PW / 2) - Math.pow(Math.abs(z / rz), PW); return Math.floor(rx * Math.pow(Math.max(0, b), 1 / PW)); };
+  const headFill = (g, col) => { for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) for (let z = -Math.ceil(rz); z <= Math.ceil(rz); z++) { const xs = surf(y, z); if (Math.pow(Math.max(0, 1 - ((y - cy) / ry) ** 2), PW / 2) - Math.pow(Math.abs(z / rz), PW) < 0) continue; for (let x = -xs; x <= xs; x++) g.set(x, y, z, col); } };
   const mix = (a, b, t) => '#' + new THREE.Color(a).lerp(new THREE.Color(b), t).getHexString();
   const skull = hpart(g => {
-    ell(g, 0, cy, 0, rx, ry, rz, o.skin);
+    headFill(g, o.skin);
     // ears
     [-1, 1].forEach(sd => ell(g, -0.5, cy - 0.5, sd * 9.6, 1.4, 2.4, 1.2, o.skinD));
     // nose
@@ -54,7 +56,7 @@ export function person(o) {
     // blush
     [-1, 1].forEach(sd => { for (let z = 5; z <= 6; z++) g.set(surf(8, sd * z), 8, sd * z, mix(o.skin, o.blush, .55)); });
     // hair
-    const hairTest = (x, y, z, d) => d > .6 && ((x < -1.5 && y > 3) || (x <= 2 && y > 13) || y > 17.5 || (Math.abs(z) > 8.2 && y > 9 && x < 1));
+    const hairTest = (x, y, z, d) => d > .55 && ((x < -1.5 && y > 3) || (x <= 2 && y > 13) || y > 17.5);
     ell(g, -0.6, cy + 0.8, 0, rx + 1.3, ry + 1.2, rz + 1.2, o.hair, hairTest);
     for (let z = -8; z <= 8; z++) { const fy = 18 - Math.round(Math.abs(z - (o.part || 0)) * 0.25); for (let y = fy; y <= 20; y++) g.set(surf(Math.min(y, 19), z) + 1, y, z, o.hair); }
     if (o.mustache) { for (let z = -3; z <= 3; z++) g.set(surf(7.6, z) + 1, 7, z, o.hair);  }
@@ -63,7 +65,7 @@ export function person(o) {
     if (o.bindi) g.set(surf(15, 0) + 1, 15, 0, '#D62828', true);
     if (o.nosering) g.set(surf(9, -2) + 1, 8, -2, '#F0C24A', true);
     if (o.earring) [-1, 1].forEach(sd => { g.set(-0.5, cy - 3, sd * 10.5, '#F0C24A', true); g.set(-0.5, cy - 4, sd * 10.5, '#F0C24A', true); });
-    if (o.dupattaHead) ell(g, -1.8, cy + 1.4, 0, rx + 2.3, ry + 2.4, rz + 2.4, (x, y) => (Math.abs(x + 0.5) < 1 && y > 20) ? o.dupattaB : o.dupatta, (x, y, z, d) => d > .82 && x < 2.2 && y > 4);
+    if (o.dupattaHead) ell(g, -1.8, cy + 1.4, 0, rx + 2.3, ry + 2.4, rz + 2.4, (x, y) => (Math.abs(x + 0.5) < 1 && y > 20) ? o.dupattaB : o.dupatta, (x, y, z, d) => d > .7 && x < -0.5 && y > 4);
   });
   skull.position.y = -1 * HS; head.add(skull);
   const eye = (closed) => hpart(g => { [-1, 1].forEach(sd => {

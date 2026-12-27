@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 
-export const GEO = new RoundedBoxGeometry(1, 1, 1, 2, 0.09);
+export const GEO = new RoundedBoxGeometry(1, 1, 1, 1, 0.08);
 let seed = 1234567;
 export const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 export const setSeed = s => { seed = s; };
@@ -34,7 +34,8 @@ export function jitter(hex, amt = 1) {
 // Build meshes from a grid. scale = world size of one voxel; offset = world position of voxel (0,0,0)
 export function build(grid, { scale = 1, offset = [0, 0, 0], rough = 0.82, ao = 0.28, emissiveBoost = 1.25, castShadow = true, jitterAmt = 1 } = {}) {
   const group = new THREE.Group();
-  const keys = [...grid.m.keys()];
+  const solid = (x, y, z) => grid.has(x, y, z);
+  const keys = [...grid.m.keys()].filter(k => { const [x, y, z] = k.split(',').map(Number); return !(solid(x + 1, y, z) && solid(x - 1, y, z) && solid(x, y + 1, z) && solid(x, y - 1, z) && solid(x, y, z + 1) && solid(x, y, z - 1)); });
   const mat = new THREE.MeshStandardMaterial({ roughness: rough, metalness: 0.0 });
   const mesh = new THREE.InstancedMesh(GEO, mat, Math.max(1, keys.length));
   const M = new THREE.Matrix4();

@@ -27,10 +27,23 @@ async def main():
         else:
             out, t0, t1 = sys.argv[2], float(sys.argv[3]), float(sys.argv[4]); fps = float(sys.argv[5]) if len(sys.argv) > 5 else 30
             os.makedirs(out, exist_ok=True); n0, n1 = round(t0 * fps), round(t1 * fps)
+            import io, numpy as np
+            from PIL import Image
+            async def grab(t):
+                await pg.evaluate(f'window.renderAtTime({t})')
+                return await pg.evaluate("document.querySelector('canvas').toDataURL('image/png')")
             for n in range(n0, n1):
-                await pg.evaluate(f'window.renderAtTime({n / fps})')
-                data = await pg.evaluate("document.querySelector('canvas').toDataURL('image/jpeg', 0.93)")
-                open(os.path.join(out, f'f_{n:05d}.jpg'), 'wb').write(base64.b64decode(data.split(',')[1]))
+                t = n / fps
+                blur = await pg.evaluate(f'window.BLUR ? window.BLUR({t}) : 0')
+                if blur:   # 5 sub-frames across the shutter, averaged = directional motion blur on whips
+                    acc = None
+                    for i in range(5):
+                        im = np.asarray(Image.open(io.BytesIO(base64.b64decode((await grab(t + (i - 2) / fps / 3)).split(',')[1]))).convert('RGB'), np.float32)
+                        acc = im if acc is None else acc + im
+                    Image.fromarray((acc / 5).astype(np.uint8)).save(os.path.join(out, f'f_{n:05d}.jpg'), quality=93)
+                else:
+                    data = await grab(t)
+                    Image.open(io.BytesIO(base64.b64decode(data.split(',')[1]))).convert('RGB').save(os.path.join(out, f'f_{n:05d}.jpg'), quality=93)
                 if n % 30 == 0: print('frame', n, flush=True)
         await b.close()
 asyncio.run(main())

@@ -86,7 +86,7 @@ export function buildWorld(scene) {
   [[-3, 1], [2, -3], [4, 3], [0, 0]].forEach(([x, z]) => { g.set(x, 32, cz + z, C.pigeon); g.set(x, 33, cz + z, C.pigeon); });
   // kite strings across the lane with caught kites
   const kites = [];
-  [[56, -8], [50, -24], [62, -36]].forEach(([y, z], i) => { for (let x = -15; x <= 15; x++) g.set(x, y + Math.round(Math.abs(x) * 0.15), z, '#E8E0D0');
+  [[50, -24], [62, -36]].forEach(([y, z], i) => { for (let x = -15; x <= 15; x++) g.set(x, y + Math.round(Math.abs(x) * 0.15), z, '#E8E0D0');
     const kx = -6 + i * 6, ky = y + Math.round(Math.abs(kx) * 0.15), col = C.kite[i];
     for (let a = -3; a <= 3; a++) for (let b = -3; b <= 3; b++) if (Math.abs(a) + Math.abs(b) <= 3) g.set(kx + a, ky - 4 + b, z, (a === 0 || b === 0) ? '#F4ECD8' : col);
     for (let t = 1; t < 5; t++) g.set(kx, ky - 8 - t, z, C.kite[(i + 2) % 5]); });

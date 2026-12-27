@@ -1,0 +1,55 @@
+name: Otlo voxel render
+# Parallel Three.js voxel renders (headless Chromium + SwiftShader). Trigger: push a change to otlo/toolkit/voxel_queue.txt with ONE line:
+#   <dir> <seconds> <chunks> <fps> [query]
+# Each chunk renders its slice of [0, seconds) with <dir>/capture.py into frames/, uploaded as artifact frames-<chunk>.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["otlo/toolkit/voxel_queue.txt"]
+permissions:
+  contents: read
+concurrency: { group: otlo-voxel, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      wd: ${{ steps.q.outputs.wd }}
+      secs: ${{ steps.q.outputs.secs }}
+      chunks: ${{ steps.q.outputs.chunks }}
+      fps: ${{ steps.q.outputs.fps }}
+      query: ${{ steps.q.outputs.query }}
+      list: ${{ steps.q.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: q
+        run: |
+          read -r wd secs n fps query < otlo/toolkit/voxel_queue.txt
+          echo "wd=$wd" >> $GITHUB_OUTPUT; echo "secs=$secs" >> $GITHUB_OUTPUT; echo "chunks=$n" >> $GITHUB_OUTPUT; echo "fps=$fps" >> $GITHUB_OUTPUT
+          echo "query=${query:-story=1}" >> $GITHUB_OUTPUT
+          echo "list=[$(seq -s, 0 $((n-1)))]" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Install
+        run: |
+          cd "${{ needs.plan.outputs.wd }}/web" && npm install --no-audit --no-fund >/dev/null
+          pip install playwright numpy pillow >/dev/null && python -m playwright install --with-deps chromium >/dev/null
+      - name: Render chunk
+        run: |
+          wd="${{ needs.plan.outputs.wd }}"; n=${{ needs.plan.outputs.chunks }}; c=${{ matrix.chunk }}; secs=${{ needs.plan.outputs.secs }}; fps=${{ needs.plan.outputs.fps }}
+          t0=$(python -c "print(round($secs*$c/$n*$fps)/$fps)"); t1=$(python -c "print(round($secs*($c+1)/$n*$fps)/$fps)")
+          cd "$wd" && python capture.py frames frames "$t0" "$t1" "$fps" "${{ needs.plan.outputs.query }}" 2>&1 | tail -5
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: ${{ needs.plan.outputs.wd }}/frames
