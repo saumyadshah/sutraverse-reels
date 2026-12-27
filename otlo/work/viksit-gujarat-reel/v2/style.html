@@ -1,0 +1,48 @@
+<!doctype html><html lang="gu"><head><meta charset="utf-8"><link rel="stylesheet" href="vg.css">
+<style>html,body{margin:0;width:1080px;height:1920px;background:#000}</style>
+<script src="gujarat.js"></script><script src="vgdraw.js"></script></head><body>
+<div class="frame" id="f"></div>
+<script>
+const F = +(new URLSearchParams(location.search).get('f') || 1), host = document.getElementById('f');
+VG.frame(host);
+const svg = el('svg', {width: 1080, height: 1920, style: 'position:absolute;left:0;top:0'}, host);
+const H = h => host.insertAdjacentHTML('beforeend', h);
+if (F === 1) {
+  H('<div class="eyebrow" style="top:150px">Patan · North Gujarat</div>');
+  H('<div class="h-gu" style="top:200px">રાણકી વાવ</div>');
+  H('<div class="h-en" style="top:338px">The Queen\'s Stepwell, 11th century</div>');
+  const m = VG.map(svg, {x: 70, y: 470, w: 940, h: 900});
+  ['Patan'].forEach(n => { m.districts[n].setAttribute('fill', 'rgba(194,87,58,.35)'); m.districts[n].setAttribute('stroke', '#E9C987'); });
+  VG.pin(svg, m.P([72.102, 23.859]), 'પાટણ', '23.86° N · 72.10° E', 'r', {reach: 110, rise: 150});
+  const sea = el('text', {x: 150, y: 1210, fill: 'rgba(212,162,76,.55)', 'font-family': 'CG', 'font-style': 'italic', 'font-weight': 500, 'font-size': 34, 'letter-spacing': 6}, svg); sea.textContent = 'Arabian Sea';
+  const nr = el('g', {transform: 'translate(930 1270)', stroke: '#D4A24C', fill: 'none', 'stroke-width': 1.5}, svg); el('circle', {r: 30}, nr); el('path', {d: 'M0 -44 L8 0 L0 44 L-8 0 Z', fill: 'rgba(212,162,76,.5)'}, nr); const nn = el('text', {y: -54, 'text-anchor': 'middle', fill: '#E9C987', 'font-family': 'IN', 'font-weight': 600, 'font-size': 20, stroke: 'none'}, nr); nn.textContent = 'N';
+  const a = m.P([72.10, 23.86]);
+  H('<div class="tag" style="left:96px;top:1430px">UNESCO World Heritage · 2014</div>');
+  H('<div class="foot"><span>Viksit Gujarat</span><span>01 / Heritage</span></div>');
+}
+if (F === 2) {
+  H('<div class="eyebrow" style="top:150px">An inverted temple for water</div>');
+  H('<div class="h-gu" style="top:200px">સાત માળ<br><em>ધરતીની અંદર</em></div>');
+  const s = VG.stepwell(svg, {x: 150, y: 700, w: 860, h: 600});
+  H('<div class="num" style="left:96px;top:1420px">૫૦૦+<small>sculptures</small></div>');
+  H('<div class="data" style="left:100px;top:1590px">Seven levels · Pillared pavilions · One well</div>');
+  H('<div class="foot"><span>Rani ki Vav · Section</span><span>02 / Heritage</span></div>');
+}
+if (F === 3) {
+  H('<div class="eyebrow" style="top:150px">Gandhinagar · Today</div>');
+  H('<div class="h-gu" style="top:200px">ગિફ્ટ સિટી</div>');
+  H('<div class="h-en" style="top:338px">India\'s first International Financial Services Centre</div>');
+  // inset map with the Patan -> Gandhinagar arc
+  const m = VG.map(svg, {x: 560, y: 440, w: 430, h: 400});
+  m.districts['Patan'].setAttribute('fill', 'rgba(194,87,58,.3)'); m.districts['Gandhinagar'].setAttribute('fill', 'rgba(212,162,76,.45)');
+  const p = m.P([72.10, 23.86]), q = m.P([72.68, 23.16]);
+  VG.arc(svg, p, q, .5, {w: 2.4});
+  el('circle', {cx: p[0], cy: p[1], r: 6, fill: '#C2573A', stroke: '#F3EADB', 'stroke-width': 2}, svg);
+  el('circle', {cx: q[0], cy: q[1], r: 7, fill: '#E9C987', stroke: '#F3EADB', 'stroke-width': 2}, svg);
+  const sk = VG.skyline(svg, {x: 110, base: 1420, w: 860});
+  sk.querySelectorAll('.lit').forEach(x => x.setAttribute('opacity', 1));
+  H('<div class="num" style="left:96px;top:1470px">૧,૦૦૦+<small>institutions</small></div>');
+  H('<div class="data" style="left:100px;top:1640px">Connected with the world</div>');
+  H('<div class="foot"><span>Viksit Gujarat</span><span>03 / Future</span></div>');
+}
+</script></body></html>
