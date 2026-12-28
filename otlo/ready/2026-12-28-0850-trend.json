@@ -34,5 +34,11 @@
  "caption_file": "otlo/work/2026-12-28-trend-pilot-smit/caption.txt",
  "cover": "otlo/work/2026-12-28-trend-pilot-smit/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 08:50 IST (08:00-09:00 window; nothing else posted today before 19:30)"
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 08:50 IST (08:00-09:00 window; nothing else posted today before 19:30)",
+ "metricool_post": {
+  "id": 489214873,
+  "uuid": "1848985724825519008",
+  "scheduled": "2026-12-28T08:50 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)"
+ }
 }
