@@ -30,5 +30,12 @@
  "caption_file": "otlo/work/2026-12-28-trend-jan1-rules/caption.txt",
  "cover": "otlo/work/2026-12-28-trend-jan1-rules/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post; second Trend Reel today, max two)"
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post; second Trend Reel today, max two)",
+ "metricool_post": {
+  "id": 489770763,
+  "uuid": "-4561459025500879516",
+  "scheduled": "2026-12-28T21:00 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }
