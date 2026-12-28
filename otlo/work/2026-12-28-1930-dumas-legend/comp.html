@@ -1,0 +1,142 @@
+<!-- OTLO STUDIO 4.0 · Dumas: Gujarat's "haunted" black-sand beach (28 Dec 19:30, Saumya: "one horror story or lokkatha")
+ One shot per voice line; real photos graded to night; legend told as legend, science twist at line 6.
+ 1 moonlit sea pushing in, Surat → 20 km pin · 2 black sand macro · 3 legend: rising embers · 4 whisper waveform over the waves ·
+ 5 dark lane, a dog, torch flicker · 6 lights up: magnet pulls the black grains, "no proof" stamp · 7 Dumas by day, dare share -->
+<!--STYLE-->
+:root{--accent:#7FA7FF}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.shot{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#1B2747 0%,#05070F 75%)}
+.plate{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 45%}
+.night{filter:grayscale(.55) brightness(.45) contrast(1.15) sepia(.25) hue-rotate(180deg) saturate(1.6)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,5,12,.85) 0%,rgba(3,5,12,.2) 30%,rgba(3,5,12,.25) 62%,rgba(3,5,12,.85) 100%)}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.75) 100%)}
+.fog{position:absolute;left:-200px;top:900px;width:1480px;height:520px;background:radial-gradient(ellipse at 50% 50%,rgba(190,205,235,.18),rgba(190,205,235,0) 70%);filter:blur(10px)}
+.moon{position:absolute;left:700px;top:470px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#F4F1E6,#C9CCD6 70%);box-shadow:0 0 90px 30px rgba(220,228,255,.28)}
+.hl{position:absolute;left:84px;right:84px;font:800 92px/1.14 'Anek Gujarati';font-stretch:84%;color:#EDEFF6;opacity:0;text-shadow:0 6px 30px rgba(0,0,0,.8)}
+.hl em{font-style:normal;color:#9FC0FF}
+.cr{position:absolute;left:84px;top:1385px;font:600 21px/1.3 'Inter';letter-spacing:1px;color:#C9CFDD;opacity:0;white-space:nowrap}
+.chip{position:absolute;padding:10px 28px 4px;border-radius:14px;font:800 52px/1.2 'Anek Gujarati';color:#EDEFF6;background:rgba(5,8,18,.72);border:3px solid rgba(159,192,255,.55);opacity:0;white-space:nowrap}
+.chip small{font:700 20px 'Inter';letter-spacing:3px;margin-left:12px;color:#C9D6F2}
+.lg{position:absolute;left:84px;top:1180px;padding:8px 22px 2px;border-radius:10px;background:#7A1E1E;color:#FFE9E0;font:800 40px/1.2 'Anek Gujarati';opacity:0}
+.lg small{font:700 18px Inter;letter-spacing:3px;margin-left:10px}
+.stamp{position:absolute;left:470px;top:1080px;padding:8px 26px 2px;border:8px solid #FF8A5B;border-radius:14px;color:#FF8A5B;font:800 66px/1.1 'Anek Gujarati';transform:rotate(-10deg);opacity:0;background:rgba(5,8,18,.55);white-space:nowrap}
+.share{position:absolute;left:84px;top:1240px;padding:16px 34px 8px;border-radius:60px;background:#F26A21;color:#fff;font:800 54px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.share svg{width:46px;height:46px;vertical-align:-6px;margin-left:14px}
+.frame{position:absolute;left:140px;top:560px;width:800px;height:560px;border-radius:20px;overflow:hidden;opacity:0;border:5px solid rgba(237,239,246,.7);box-shadow:0 30px 70px rgba(0,0,0,.7)}
+.frame img{width:100%;height:100%;object-fit:cover}
+svg.fx{position:absolute;left:0;top:0;opacity:0}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <div class="shot" id="v1"><img class="plate night" id="p1" src="img/nightsea.jpg"><div class="moon" id="mn"></div><div class="fog" id="fg1"></div><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v2"><img class="plate night" id="p2" src="img/blacksand.jpg" style="filter:grayscale(.6) brightness(.5) contrast(1.2)"><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v3"><img class="plate night" id="p3" src="img/dumas1.jpg"><div class="fog"></div><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v4"><img class="plate night" id="p4" src="img/nightsea.jpg" style="object-position:30% 50%"><div class="moon" style="left:160px;top:520px;width:120px;height:120px"></div><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v5"><img class="plate night" id="p5" src="img/dog.jpg"><div class="shade"></div><div class="vig" id="vg5"></div></div>
+ <div class="shot" id="v6" style="background:radial-gradient(ellipse at 50% 40%,#2C3A5E 0%,#0E1426 75%)"><img class="plate" id="p6" src="img/blacksand.jpg" style="filter:brightness(.38) blur(6px)"></div>
+ <div class="shot" id="v7"><img class="plate" id="p7" src="img/dumas2.jpg" style="filter:brightness(.6) saturate(.9)"><div class="shade"></div></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">લોકવાયકા</span>Dumas, Surat · a legend</div>
+<!-- 1 -->
+<div class="hl" id="h1" style="top:300px">રાત્રે અહીં<br><em>જતાં ડરે</em> છે લોકો</div>
+<svg class="fx" id="pin1" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <path id="rt1" d="M260 1180 C 420 1120, 600 1160, 800 1100" fill="none" stroke="#9FC0FF" stroke-width="7" stroke-dasharray="14 12" opacity=".9"/>
+ <circle cx="260" cy="1180" r="14" fill="#EDEFF6"/><text x="250" y="1240" font-family="Anek Gujarati" font-weight="800" font-size="44" fill="#EDEFF6">સુરત</text>
+ <circle cx="800" cy="1100" r="22" fill="#FF8A5B"/><text x="800" y="1050" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="50" fill="#FFD2BF">ડુમસ</text>
+ <text x="520" y="1110" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="40" fill="#9FC0FF">~૨૦ કિ.મી.</text>
+</svg>
+<!-- 2 -->
+<div class="hl" id="h2" style="top:300px">રેતી? <em>કાળી</em></div>
+<div class="chip" id="g2" style="left:84px;top:1250px">કાળી રેતી<small>BLACK SAND</small></div>
+<div class="cr" id="c2">CR2</div>
+<!-- 3 -->
+<div class="hl" id="h3" style="top:300px">ક્યારેક <em>સ્મશાન</em>?</div>
+<svg class="fx" id="emb" viewBox="0 0 1080 1920" width="1080" height="1920"><g id="embg"></g></svg>
+<div class="lg" id="t3" style="top:1250px">લોકવાયકા<small>LEGEND</small></div>
+<div class="cr" id="c3">CR3</div>
+<!-- 4 -->
+<div class="hl" id="h4" style="top:300px">મોજાંમાં<br>કોઈનો <em>અવાજ</em>…</div>
+<svg class="fx" id="wave" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <path id="wv" d="" fill="none" stroke="#CFE0FF" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+ <path id="wv2" d="" fill="none" stroke="#9FC0FF" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+</svg>
+<div class="lg" id="t4" style="top:1250px">લોકો કહે છે<small>PEOPLE SAY</small></div>
+<!-- 5 -->
+<div class="hl" id="h5" style="top:300px">કૂતરાં ભસે…<br><em>અંધારામાં</em></div>
+<div class="lg" id="t5" style="top:1250px">લોકો કહે છે<small>PEOPLE SAY</small></div>
+<div class="cr" id="c5">CR5</div>
+<!-- 6 -->
+<div class="hl" id="h6" style="top:300px">પણ <em>વિજ્ઞાન</em> કહે છે…</div>
+<svg class="fx" id="mag" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <g id="magnet" transform="translate(540 640)">
+  <path d="M-150 0 V-40 A150 150 0 0 1 150 -40 V0 H80 V-40 A80 80 0 0 0 -80 -40 V0 Z" fill="#D8463B"/>
+  <rect x="-150" y="0" width="70" height="60" fill="#E6E8EE"/><rect x="80" y="0" width="70" height="60" fill="#E6E8EE"/>
+ </g>
+ <g id="grains"></g>
+ <rect x="120" y="1080" width="840" height="10" rx="5" fill="rgba(237,239,246,.25)"/>
+</svg>
+<div class="chip" id="g6" style="left:84px;top:1130px">લોખંડવાળાં ખનિજ<small>IRON-RICH MINERALS</small></div>
+<div class="stamp" id="st6" style="left:300px;top:1250px">ભૂતની સાબિતી: ૦</div>
+<!-- 7 -->
+<div class="hl" id="h7" style="top:300px">તમે રાત્રે<br><em>ડુમસ</em> જાવ?</div>
+<div class="share" id="sh">ડરપોક મિત્રને મોકલો<svg viewBox="0 0 24 24"><path fill="#fff" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></div>
+<div class="cr" id="c7">CR7</div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, w = (id, t) => L[id].s + t, LE = id => L[id].e;
+const show = (sel, t, d = 1.0) => tl.fromTo(sel, {opacity: 0, y: 24}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const hide = (sel, t, d = .5) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.inOut'}, t);
+let cur = null; const shot = (id, t, d = .7) => { tl.fromTo('#' + id, {opacity: 0}, {opacity: 1, duration: d, immediateRender: false}, t); if (cur) tl.set('#' + cur, {opacity: 0}, t + d); cur = id; };
+const NS = 'http://www.w3.org/2000/svg', mk = (g, tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); g.appendChild(e); return e; };
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+kicker(.3);
+// 1 · frame 0: moonlit sea already pushing in, fog drifting; route Surat → Dumas
+tl.set('#v1', {opacity: 1}, 0); cur = 'v1';
+tl.fromTo('#p1', {scale: 1.22}, {scale: 1.06, duration: LE('s1') + .4, ease: 'power1.out', immediateRender: true}, 0); sfx('whoosh', .02);
+tl.fromTo('#fg1', {x: -120}, {x: 120, duration: LE('s1') + .4, ease: 'none', immediateRender: true}, 0);
+show('#h1', .4, 1.0);
+tl.fromTo('#pin1', {opacity: 0}, {opacity: 1, duration: .8, immediateRender: false}, 1.6);
+tl.fromTo('#rt1', {strokeDashoffset: 600}, {strokeDashoffset: 0, duration: 2.0, ease: 'power1.inOut', immediateRender: false}, 1.7);
+// 2 · black sand macro
+hide(['#h1', '#pin1'], s('s2') - .3, .4); shot('v2', s('s2'));
+tl.fromTo('#p2', {scale: 1.0}, {scale: 1.12, duration: LE('s2') - s('s2') + .6, ease: 'none', immediateRender: false}, s('s2'));
+show('#h2', s('s2') + .2); show('#g2', w('s2', 1.4), .8); show('#c2', s('s2') + .6, .5);
+// 3 · legend: embers rise from the sand
+hide(['#h2', '#g2', '#c2'], s('s3') - .3, .4); shot('v3', s('s3'));
+tl.fromTo('#p3', {scale: 1.12, x: 30}, {scale: 1.03, x: -30, duration: LE('s3') - s('s3') + .6, ease: 'none', immediateRender: false}, s('s3'));
+show('#h3', s('s3') + .2); show('#t3', w('s3', .8), .6); show('#c3', s('s3') + .6, .5);
+{ const g = document.querySelector('#embg'); for (let i = 0; i < 46; i++) mk(g, 'circle', {cx: (80 + rnd() * 920).toFixed(0), cy: (1000 + rnd() * 380).toFixed(0), r: (2 + rnd() * 5).toFixed(1), fill: rnd() > .5 ? '#FF9A5A' : '#FFC98A'}); }
+tl.set('#emb', {opacity: 1}, s('s3') + .6);
+tl.fromTo('#embg circle', {opacity: 0, y: 0}, {opacity: () => .4 + rnd() * .6, y: () => -(220 + rnd() * 420), duration: () => 2.4 + rnd() * 2, stagger: {each: .06, from: 'random'}, ease: 'sine.out', immediateRender: false}, s('s3') + .6);
+// 4 · whisper waveform along the waves
+hide(['#h3', '#emb', '#t3', '#c3'], s('s4') - .3, .4); shot('v4', s('s4'));
+tl.fromTo('#p4', {scale: 1.05}, {scale: 1.14, duration: LE('s4') - s('s4') + .6, ease: 'none', immediateRender: false}, s('s4'));
+show('#h4', s('s4') + .2); show('#t4', w('s4', .9), .6);
+tl.set('#wave', {opacity: 1}, s('s4') + .5);
+{ const a = document.querySelector('#wv'), b = document.querySelector('#wv2'), o = {t: 0};
+  const draw = () => { let d1 = '', d2 = ''; for (let x = 0; x <= 1080; x += 12) { const env = Math.exp(-((x - 540) / 260) ** 2) * (0.35 + 0.65 * Math.abs(Math.sin(o.t * 2.1)));
+    const y1 = 1060 + Math.sin(x * .045 + o.t * 7) * 70 * env + Math.sin(x * .11 + o.t * 11) * 22 * env, y2 = 1060 + Math.sin(x * .03 - o.t * 5) * 40 * env;
+    d1 += (x ? 'L' : 'M') + x + ' ' + y1.toFixed(1); d2 += (x ? 'L' : 'M') + x + ' ' + y2.toFixed(1); } a.setAttribute('d', d1); b.setAttribute('d', d2); };
+  tl.fromTo(o, {t: 0}, {t: LE('s4') - s('s4'), duration: LE('s4') - s('s4'), ease: 'none', immediateRender: false, onUpdate: draw}, s('s4') + .5); }
+// 5 · dark lane, a dog; torchlight flickers
+hide(['#h4', '#wave', '#t4'], s('s5') - .3, .4); shot('v5', s('s5'));
+tl.fromTo('#p5', {scale: 1.15}, {scale: 1.04, duration: LE('s5') - s('s5') + .6, ease: 'power1.out', immediateRender: false}, s('s5'));
+show('#h5', s('s5') + .2); show('#t5', w('s5', .9), .6); show('#c5', s('s5') + .6, .5);
+[1.2, 1.35, 2.6, 2.72].forEach((d, i) => tl.to('#p5', {opacity: i % 2 ? 1 : .45, duration: .08}, w('s5', d)));
+// 6 · the science: the lights come up, a magnet lifts the black grains
+hide(['#h5', '#t5', '#c5'], s('s6') - .3, .4); shot('v6', s('s6'), .5);
+show('#h6', s('s6') + .2);
+{ const g = document.querySelector('#grains'); const G = []; for (let i = 0; i < 90; i++) { const x = 160 + rnd() * 760, y = 1050 + rnd() * 30; G.push(mk(g, 'circle', {cx: x.toFixed(0), cy: y.toFixed(0), r: (4 + rnd() * 5).toFixed(1), fill: i % 5 ? '#1C1E24' : '#3A3D46', stroke: '#6D7280', 'stroke-width': 1})); }
+  tl.set('#mag', {opacity: 1}, s('s6') + .5);
+  tl.fromTo('#magnet', {y: -200, opacity: 0}, {y: 0, opacity: 1, duration: .9, ease: 'power2.out', immediateRender: false}, s('s6') + .5);
+  tl.to(G, {y: (i) => -(300 + rnd() * 100) + (i % 9) * 4, x: (i, el) => (540 + ((i % 2) ? 115 : -115) - +el.getAttribute('cx')) * (.6 + rnd() * .3), duration: 1.0, stagger: {each: .012, from: 'random'}, ease: 'power2.in'}, w('s6', 1.6)); sfx('pop', w('s6', 1.8)); }
+show('#g6', w('s6', 1.8), .8);
+tl.fromTo('#st6', {opacity: 0, scale: 2}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)', immediateRender: false}, Math.max(w('s6', 3.4), LE('s6') - 2.2)); sfx('stamp', Math.max(w('s6', 3.6), LE('s6') - 2.0));
+// 7 · Dumas by day: the dare
+hide(['#h6', '#mag', '#g6', '#st6'], s('s7') - .3, .4); shot('v7', s('s7'));
+tl.fromTo('#p7', {scale: 1.12}, {scale: 1.02, duration: LE('s7') - s('s7') + 1, ease: 'power1.out', immediateRender: false}, s('s7'));
+show('#h7', s('s7') + .2); show('#c7', s('s7') + .6, .5); show('#sh', w('s7', 1.6), .9);
+hide(['#h7', '#sh', '#c7'], LE('s7') + .9, .5);
+<!--/BUILD-->
