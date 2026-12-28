@@ -1,0 +1,87 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.3
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [],
+ "direction": "A warm, calm Gujarati storyteller talking to a friend over tea: unhurried, natural everyday speed, small pauses at the commas, a gentle smile. Light wonder on 'પીંછી અડતી જ નથી' and 'છપાઈ જાય'. No trailer voice, no whispering.",
+ "experiment": {
+  "treatment": "Studio 4.0 how-it's-made: real rogan photos, castor-oil clock ring, fold-mirror reveal, Kutch map to Nirona",
+  "structure": "impossible-craft hook -> paint -> rod -> fold twist -> family -> honours -> travel save",
+  "hook_type": "impossible craft",
+  "cta": "save for your Kutch trip",
+  "pace": "one idea per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આ ચિત્રમાં, પીંછી, અડતી જ નથી.",
+   "en": [
+    "No brush ever touches",
+    "this painting."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "રંગ બને છે, એરંડિયાના તેલમાંથી. બાર કલાકથી વધુ, ઉકાળીને.",
+   "en": [
+    "The paint is castor oil,",
+    "boiled for more than twelve hours."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સળીથી, હથેળી પરથી, રંગનો તાર ખેંચાય, ને કાપડ પર ઉતરે.",
+   "en": [
+    "A rod pulls a thread of paint",
+    "from the palm onto the cloth."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "અડધું જ ચિત્ર દોરાય. કાપડ વાળો, ને બીજું અડધું, છપાઈ જાય!",
+   "en": [
+    "Only half is painted. Fold the cloth,",
+    "and the other half prints itself!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "નિરોણાના ખત્રી પરિવારની, આઠ પેઢી, આ કળા સાચવે છે.",
+   "en": [
+    "Eight generations of the Khatri family",
+    "of Nirona have kept this art alive."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "૨૦૧૪માં, અમેરિકાના રાષ્ટ્રપતિને ભેટ, ને ૨૦૧૯માં, પદ્મશ્રી.",
+   "en": [
+    "A gift to a US President in 2014,",
+    "and a Padma Shri in 2019."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "કચ્છ જાવ, તો નિરોણા ભૂલતા નહીં. સેવ કરી લો!",
+   "en": [
+    "Going to Kutch? Don't miss Nirona.",
+    "Save this!"
+   ],
+   "tail": 2.6
+  }
+ ]
+}
