@@ -1,0 +1,23 @@
+[
+ {
+  "id": "dumas1",
+  "title": "Wikipedia",
+  "author": "Wikipedia",
+  "licence": "official promotional artwork, used with credit for news/commentary",
+  "url": "https://en.wikipedia.org/wiki/Dumas_Beach"
+ },
+ {
+  "id": "dumas2",
+  "title": "File:Vincent van Gogh - The Fish Drying Barn at Scheveningen - F945 JH160.jpg",
+  "author": "Vincent van Gogh",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Fish_Drying_Barn_at_Scheveningen_-_F945_JH160.jpg"
+ },
+ {
+  "id": "surat",
+  "title": "File:Botanical Garden Surat 07.jpg",
+  "author": "Santhemant",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Botanical_Garden_Surat_07.jpg"
+ }
+]
