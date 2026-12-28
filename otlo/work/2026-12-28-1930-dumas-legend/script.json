@@ -24,52 +24,52 @@
    "credit": "Wikipedia"
   },
   {
-   "id": "dumas1",
-   "source": "commons",
-   "query": "Dumas beach Surat",
-   "min_width": 800
-  },
-  {
-   "id": "dumas2",
-   "source": "commons",
-   "query": "Dumas beach black sand",
-   "min_width": 700
-  },
-  {
    "id": "dumas3",
    "source": "commons",
-   "query": "Dumas Surat sea shore evening",
+   "query": "Dumas Beach",
    "min_width": 700
   },
   {
    "id": "blacksand",
    "source": "commons",
-   "query": "black sand beach close up texture",
-   "min_width": 900
+   "query": "black sand beach",
+   "min_width": 800
   },
   {
-   "id": "magnetite",
+   "id": "blacksand",
    "source": "commons",
-   "query": "magnetite sand magnet",
-   "min_width": 700
+   "query": "volcanic black sand",
+   "min_width": 800
   },
   {
    "id": "nightsea",
    "source": "commons",
-   "query": "night sea waves moonlight beach",
+   "query": "moonlight over the sea",
+   "min_width": 900
+  },
+  {
+   "id": "nightsea",
+   "source": "commons",
+   "query": "Arabian Sea night",
    "min_width": 900
   },
   {
    "id": "dog",
    "source": "commons",
-   "query": "stray dog night India street",
+   "query": "dog at night",
    "min_width": 800
   },
   {
-   "id": "surat",
+   "id": "dog",
    "source": "commons",
-   "query": "Surat Tapi river city",
-   "min_width": 900
+   "query": "Indian pariah dog",
+   "min_width": 800
+  },
+  {
+   "id": "magnetite",
+   "source": "commons",
+   "query": "magnetite",
+   "min_width": 600
   }
  ],
  "direction": "A Gujarati storyteller telling a ghost story around a fire at night: low, warm, a little mysterious, natural everyday speed (not slow, never whispering), small pauses at the commas. Line 6 turns brighter and matter-of-fact. Line 7 playful, with a smile.",
