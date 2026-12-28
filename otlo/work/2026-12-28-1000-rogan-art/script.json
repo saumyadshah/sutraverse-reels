@@ -16,7 +16,68 @@
  },
  "max_duration": 60,
  "pace_target": 0,
- "images": [],
+ "images": [
+  {
+   "id": "rogan1",
+   "source": "wiki_poster",
+   "page": "Rogan painting",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "rogan1",
+   "source": "commons",
+   "query": "Rogan art painting Nirona",
+   "min_width": 700
+  },
+  {
+   "id": "rogan2",
+   "source": "commons",
+   "query": "Rogan painting Kutch artist",
+   "min_width": 700
+  },
+  {
+   "id": "rogan3",
+   "source": "commons",
+   "query": "Rogan art tree of life",
+   "min_width": 600
+  },
+  {
+   "id": "rogan4",
+   "source": "commons",
+   "query": "Rogan art Kutch cloth",
+   "min_width": 600
+  },
+  {
+   "id": "khatri",
+   "source": "wiki_poster",
+   "page": "Abdul Gafur Khatri",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "castor",
+   "source": "commons",
+   "query": "castor oil seeds Ricinus communis",
+   "min_width": 800
+  },
+  {
+   "id": "nirona",
+   "source": "commons",
+   "query": "Nirona village Kutch",
+   "min_width": 700
+  },
+  {
+   "id": "rann",
+   "source": "commons",
+   "query": "Great Rann of Kutch white desert",
+   "min_width": 900
+  },
+  {
+   "id": "fire",
+   "source": "commons",
+   "query": "cooking pot on wood fire India",
+   "min_width": 800
+  }
+ ],
  "direction": "A warm, calm Gujarati storyteller talking to a friend over tea: unhurried, natural everyday speed, small pauses at the commas, a gentle smile. Light wonder on 'પીંછી અડતી જ નથી' and 'છપાઈ જાય'. No trailer voice, no whispering.",
  "experiment": {
   "treatment": "Studio 4.0 how-it's-made: real rogan photos, castor-oil clock ring, fold-mirror reveal, Kutch map to Nirona",
