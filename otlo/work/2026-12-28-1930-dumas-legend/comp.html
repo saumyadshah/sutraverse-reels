@@ -25,16 +25,17 @@
 .frame{position:absolute;left:140px;top:560px;width:800px;height:560px;border-radius:20px;overflow:hidden;opacity:0;border:5px solid rgba(237,239,246,.7);box-shadow:0 30px 70px rgba(0,0,0,.7)}
 .frame img{width:100%;height:100%;object-fit:cover}
 svg.fx{position:absolute;left:0;top:0;opacity:0}
+#sandg ellipse{transform-box:fill-box;transform-origin:center}
 <!--/STYLE-->
 <!--WORLD-->
 <div id="world">
- <div class="shot" id="v1"><img class="plate night" id="p1" src="img/nightsea.jpg"><div class="moon" id="mn"></div><div class="fog" id="fg1"></div><div class="shade"></div><div class="vig"></div></div>
- <div class="shot" id="v2"><img class="plate night" id="p2" src="img/blacksand.jpg" style="filter:grayscale(.6) brightness(.5) contrast(1.2)"><div class="shade"></div><div class="vig"></div></div>
- <div class="shot" id="v3"><img class="plate night" id="p3" src="img/dumas1.jpg"><div class="fog"></div><div class="shade"></div><div class="vig"></div></div>
- <div class="shot" id="v4"><img class="plate night" id="p4" src="img/nightsea.jpg" style="object-position:30% 50%"><div class="moon" style="left:160px;top:520px;width:120px;height:120px"></div><div class="shade"></div><div class="vig"></div></div>
- <div class="shot" id="v5"><img class="plate night" id="p5" src="img/dog.jpg"><div class="shade"></div><div class="vig" id="vg5"></div></div>
- <div class="shot" id="v6" style="background:radial-gradient(ellipse at 50% 40%,#2C3A5E 0%,#0E1426 75%)"><img class="plate" id="p6" src="img/blacksand.jpg" style="filter:brightness(.38) blur(6px)"></div>
- <div class="shot" id="v7"><img class="plate" id="p7" src="img/dumas2.jpg" style="filter:brightness(.6) saturate(.9)"><div class="shade"></div></div>
+ <div class="shot" id="v1"><img class="plate night" id="p1" src="img/dumas3.jpg" style="object-position:60% 50%"><div class="moon" id="mn"></div><div class="fog" id="fg1"></div><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v2"><svg class="plate" id="p2" viewBox="0 0 1080 1920" width="1080" height="1920" style="opacity:1"><g id="sandg"></g></svg><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v3"><img class="plate night" id="p3" src="img/dumas3.jpg" style="object-position:20% 50%"><div class="fog"></div><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v4"><img class="plate night" id="p4" src="img/dumas3.jpg" style="object-position:85% 50%"><div class="moon" style="left:160px;top:520px;width:120px;height:120px"></div><div class="shade"></div><div class="vig"></div></div>
+ <div class="shot" id="v5"><img class="plate night" id="p5" src="img/dumas3.jpg" style="object-position:40% 50%;filter:grayscale(.7) brightness(.25) contrast(1.2) hue-rotate(180deg)"><div id="beam" style="position:absolute;left:-300px;top:700px;width:900px;height:420px;background:radial-gradient(ellipse at 50% 50%,rgba(255,246,214,.38),rgba(255,246,214,0) 65%);mix-blend-mode:screen"></div><div class="shade"></div><div class="vig" id="vg5"></div></div>
+ <div class="shot" id="v6" style="background:radial-gradient(ellipse at 50% 40%,#2C3A5E 0%,#0E1426 75%)"></div>
+ <div class="shot" id="v7"><img class="plate" id="p7" src="img/dumas3.jpg" style="filter:brightness(.6) saturate(.9)"><div class="shade"></div></div>
 </div>
 <!--/WORLD-->
 <!--HUD-->
@@ -50,12 +51,12 @@ svg.fx{position:absolute;left:0;top:0;opacity:0}
 <!-- 2 -->
 <div class="hl" id="h2" style="top:300px">રેતી? <em>કાળી</em></div>
 <div class="chip" id="g2" style="left:84px;top:1250px">કાળી રેતી<small>BLACK SAND</small></div>
-<div class="cr" id="c2">CR2</div>
+<div class="cr" id="c2">Illustration: grains of black sand</div>
 <!-- 3 -->
 <div class="hl" id="h3" style="top:300px">ક્યારેક <em>સ્મશાન</em>?</div>
 <svg class="fx" id="emb" viewBox="0 0 1080 1920" width="1080" height="1920"><g id="embg"></g></svg>
 <div class="lg" id="t3" style="top:1250px">લોકવાયકા<small>LEGEND</small></div>
-<div class="cr" id="c3">CR3</div>
+<div class="cr" id="c3">Dumas Beach · Marwada, CC BY-SA 3.0 · night grade</div>
 <!-- 4 -->
 <div class="hl" id="h4" style="top:300px">મોજાંમાં<br>કોઈનો <em>અવાજ</em>…</div>
 <svg class="fx" id="wave" viewBox="0 0 1080 1920" width="1080" height="1920">
@@ -66,23 +67,24 @@ svg.fx{position:absolute;left:0;top:0;opacity:0}
 <!-- 5 -->
 <div class="hl" id="h5" style="top:300px">કૂતરાં ભસે…<br><em>અંધારામાં</em></div>
 <div class="lg" id="t5" style="top:1250px">લોકો કહે છે<small>PEOPLE SAY</small></div>
-<div class="cr" id="c5">CR5</div>
+<div class="cr" id="c5">Dumas Beach at night (graded photo)</div>
 <!-- 6 -->
 <div class="hl" id="h6" style="top:300px">પણ <em>વિજ્ઞાન</em> કહે છે…</div>
 <svg class="fx" id="mag" viewBox="0 0 1080 1920" width="1080" height="1920">
- <g id="magnet" transform="translate(540 640)">
+ <g transform="translate(540 640)"><g id="magnet">
   <path d="M-150 0 V-40 A150 150 0 0 1 150 -40 V0 H80 V-40 A80 80 0 0 0 -80 -40 V0 Z" fill="#D8463B"/>
   <rect x="-150" y="0" width="70" height="60" fill="#E6E8EE"/><rect x="80" y="0" width="70" height="60" fill="#E6E8EE"/>
- </g>
+ </g></g>
  <g id="grains"></g>
  <rect x="120" y="1080" width="840" height="10" rx="5" fill="rgba(237,239,246,.25)"/>
 </svg>
+<div class="frame" id="fr6" style="left:640px;top:820px;width:300px;height:240px;border-width:4px"><img src="img/magnetite.jpg"></div><div class="cr" id="c6" style="left:560px;top:1070px;font-size:18px">Magnetite · Archaeodontosaurus, CC BY-SA</div>
 <div class="chip" id="g6" style="left:84px;top:1130px">લોખંડવાળાં ખનિજ<small>IRON-RICH MINERALS</small></div>
 <div class="stamp" id="st6" style="left:300px;top:1250px">ભૂતની સાબિતી: ૦</div>
 <!-- 7 -->
 <div class="hl" id="h7" style="top:300px">તમે રાત્રે<br><em>ડુમસ</em> જાવ?</div>
 <div class="share" id="sh">ડરપોક મિત્રને મોકલો<svg viewBox="0 0 24 24"><path fill="#fff" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></div>
-<div class="cr" id="c7">CR7</div>
+<div class="cr" id="c7">Dumas Beach by day · Marwada, CC BY-SA 3.0</div>
 <!--/HUD-->
 <!--BUILD-->
 const s = id => L[id].s, w = (id, t) => L[id].s + t, LE = id => L[id].e;
@@ -99,7 +101,9 @@ tl.fromTo('#fg1', {x: -120}, {x: 120, duration: LE('s1') + .4, ease: 'none', imm
 show('#h1', .4, 1.0);
 tl.fromTo('#pin1', {opacity: 0}, {opacity: 1, duration: .8, immediateRender: false}, 1.6);
 tl.fromTo('#rt1', {strokeDashoffset: 600}, {strokeDashoffset: 0, duration: 2.0, ease: 'power1.inOut', immediateRender: false}, 1.7);
-// 2 · black sand macro
+// 2 · black sand macro (drawn grains, glints)
+{ const g = document.querySelector('#sandg'); mk(g, 'rect', {x: 0, y: 0, width: 1080, height: 1920, fill: '#101116'}); for (let i = 0; i < 2600; i++) { const r = 8 + rnd() * 18; const c = ['#2A2D35', '#3A3E48', '#1E2027', '#4A4E58', '#33363F', '#5A5E68'][i % 6]; mk(g, 'ellipse', {cx: (rnd() * 1080).toFixed(0), cy: (rnd() * 1920).toFixed(0), rx: r.toFixed(1), ry: (r * (.6 + rnd() * .4)).toFixed(1), fill: c, transform: `rotate(${(rnd() * 180).toFixed(0)})`}); } for (let i = 0; i < 120; i++) mk(g, 'circle', {class: 'gl', cx: (rnd() * 1080).toFixed(0), cy: (rnd() * 1920).toFixed(0), r: (1.5 + rnd() * 2.5).toFixed(1), fill: '#DDE6FF'}); }
+tl.fromTo('#sandg .gl', {opacity: 0}, {opacity: () => rnd(), duration: .4, stagger: {each: .05, from: 'random', repeat: 1, yoyo: true}, immediateRender: false}, s('s2'));
 hide(['#h1', '#pin1'], s('s2') - .3, .4); shot('v2', s('s2'));
 tl.fromTo('#p2', {scale: 1.0}, {scale: 1.12, duration: LE('s2') - s('s2') + .6, ease: 'none', immediateRender: false}, s('s2'));
 show('#h2', s('s2') + .2); show('#g2', w('s2', 1.4), .8); show('#c2', s('s2') + .6, .5);
@@ -116,7 +120,7 @@ tl.fromTo('#p4', {scale: 1.05}, {scale: 1.14, duration: LE('s4') - s('s4') + .6,
 show('#h4', s('s4') + .2); show('#t4', w('s4', .9), .6);
 tl.set('#wave', {opacity: 1}, s('s4') + .5);
 { const a = document.querySelector('#wv'), b = document.querySelector('#wv2'), o = {t: 0};
-  const draw = () => { let d1 = '', d2 = ''; for (let x = 0; x <= 1080; x += 12) { const env = Math.exp(-((x - 540) / 260) ** 2) * (0.35 + 0.65 * Math.abs(Math.sin(o.t * 2.1)));
+  const draw = () => { let d1 = '', d2 = ''; for (let x = 0; x <= 1080; x += 12) { const env = Math.exp(-(((x - 540) / 260) ** 2)) * (0.35 + 0.65 * Math.abs(Math.sin(o.t * 2.1)));
     const y1 = 1060 + Math.sin(x * .045 + o.t * 7) * 70 * env + Math.sin(x * .11 + o.t * 11) * 22 * env, y2 = 1060 + Math.sin(x * .03 - o.t * 5) * 40 * env;
     d1 += (x ? 'L' : 'M') + x + ' ' + y1.toFixed(1); d2 += (x ? 'L' : 'M') + x + ' ' + y2.toFixed(1); } a.setAttribute('d', d1); b.setAttribute('d', d2); };
   tl.fromTo(o, {t: 0}, {t: LE('s4') - s('s4'), duration: LE('s4') - s('s4'), ease: 'none', immediateRender: false, onUpdate: draw}, s('s4') + .5); }
@@ -124,6 +128,7 @@ tl.set('#wave', {opacity: 1}, s('s4') + .5);
 hide(['#h4', '#wave', '#t4'], s('s5') - .3, .4); shot('v5', s('s5'));
 tl.fromTo('#p5', {scale: 1.15}, {scale: 1.04, duration: LE('s5') - s('s5') + .6, ease: 'power1.out', immediateRender: false}, s('s5'));
 show('#h5', s('s5') + .2); show('#t5', w('s5', .9), .6); show('#c5', s('s5') + .6, .5);
+tl.fromTo('#beam', {x: -200}, {x: 900, duration: LE('s5') - s('s5'), ease: 'sine.inOut', immediateRender: false}, s('s5'));
 [1.2, 1.35, 2.6, 2.72].forEach((d, i) => tl.to('#p5', {opacity: i % 2 ? 1 : .45, duration: .08}, w('s5', d)));
 // 6 · the science: the lights come up, a magnet lifts the black grains
 hide(['#h5', '#t5', '#c5'], s('s6') - .3, .4); shot('v6', s('s6'), .5);
@@ -132,10 +137,10 @@ show('#h6', s('s6') + .2);
   tl.set('#mag', {opacity: 1}, s('s6') + .5);
   tl.fromTo('#magnet', {y: -200, opacity: 0}, {y: 0, opacity: 1, duration: .9, ease: 'power2.out', immediateRender: false}, s('s6') + .5);
   tl.to(G, {y: (i) => -(300 + rnd() * 100) + (i % 9) * 4, x: (i, el) => (540 + ((i % 2) ? 115 : -115) - +el.getAttribute('cx')) * (.6 + rnd() * .3), duration: 1.0, stagger: {each: .012, from: 'random'}, ease: 'power2.in'}, w('s6', 1.6)); sfx('pop', w('s6', 1.8)); }
-show('#g6', w('s6', 1.8), .8);
+show('#g6', w('s6', 1.8), .8); show(['#fr6', '#c6'], w('s6', 2.4), .7);
 tl.fromTo('#st6', {opacity: 0, scale: 2}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(2)', immediateRender: false}, Math.max(w('s6', 3.4), LE('s6') - 2.2)); sfx('stamp', Math.max(w('s6', 3.6), LE('s6') - 2.0));
 // 7 · Dumas by day: the dare
-hide(['#h6', '#mag', '#g6', '#st6'], s('s7') - .3, .4); shot('v7', s('s7'));
+hide(['#h6', '#mag', '#g6', '#st6', '#fr6', '#c6'], s('s7') - .3, .4); shot('v7', s('s7'));
 tl.fromTo('#p7', {scale: 1.12}, {scale: 1.02, duration: LE('s7') - s('s7') + 1, ease: 'power1.out', immediateRender: false}, s('s7'));
 show('#h7', s('s7') + .2); show('#c7', s('s7') + .6, .5); show('#sh', w('s7', 1.6), .9);
 hide(['#h7', '#sh', '#c7'], LE('s7') + .9, .5);

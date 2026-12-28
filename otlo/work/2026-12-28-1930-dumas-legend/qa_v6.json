@@ -1,0 +1,156 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 57.76,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 9.8,
+   "gu": "સુરતથી ફક્ત વીસ કિલોમીટર દૂર, એક દરિયો છે, જ્યાં રાત્રે, લોકો જતાં ડરે છે.",
+   "en": [
+    "Just 20 km from Surat is a beach",
+    "people are afraid to visit at night."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 9.8,
+   "e": 14.47,
+   "gu": "ડુમસ. અહીંની રેતી, સફેદ નહીં, કાળી છે.",
+   "en": [
+    "Dumas. Its sand is not golden.",
+    "It is black."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 14.47,
+   "e": 23.53,
+   "gu": "લોકવાયકા કહે છે, અહીં ક્યારેક સ્મશાન હતું, ને રેતીમાં, રાખ ભળી ગઈ.",
+   "en": [
+    "Legend says it was once a cremation ground,",
+    "and the ash mixed into the sand."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 23.53,
+   "e": 31.99,
+   "gu": "રાત્રે, મોજાંના અવાજમાં, કોઈનો ધીમો અવાજ સંભળાય છે, એવું લોકો કહે છે.",
+   "en": [
+    "At night, people say,",
+    "a soft voice can be heard in the waves."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 31.99,
+   "e": 38.72,
+   "gu": "કોઈ કહે છે, કૂતરાં અંધારામાં ભસે, જાણે ત્યાં કોઈ ઊભું હોય.",
+   "en": [
+    "Some say dogs bark into the dark,",
+    "as if someone is standing there."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 38.72,
+   "e": 48.14,
+   "gu": "પણ વિજ્ઞાન કહે છે, રેતી કાળી છે, લોખંડવાળાં ખનિજથી. ને ભૂતની, કોઈ સાબિતી નથી.",
+   "en": [
+    "But science says the sand is black from iron-rich minerals.",
+    "And no ghost has ever been proven."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 48.14,
+   "e": 55.16,
+   "gu": "તો તમે, રાત્રે ડુમસ જાવ? ડરપોક મિત્રને, આ મોકલો.",
+   "en": [
+    "So, would you go to Dumas at night?",
+    "Send this to your most scared friend."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  7.6,
+  8.1,
+  7.3,
+  8.2,
+  8.6,
+  8.2,
+  6.8
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
