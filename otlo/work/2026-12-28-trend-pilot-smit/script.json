@@ -1,0 +1,41 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, steady Gujarati explainer presenter telling a friend a true story about a brave Gujarati pilot: conversational, clear, normal natural pace, calm and respectful on the attack line, a quiet lift of pride on 'સલામત ઊતર્યું' and on the honour, warm on the last line. Emphasis only on the numbers and his name. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-city-2", "gain": 0.4},
+ "max_duration": 36,
+ "pace_target": 9.9,
+ "proposal_id": "P1228A-1",
+ "thumb": {"gu": "છતાં દરવાજો ખોલ્યો", "en": "The Gujarati pilot who saved flight FZ1073"},
+ "images": [
+  {"id": "plane", "source": "commons", "query": "Flydubai Boeing 737-800", "min_width": 1400},
+  {"id": "plane", "source": "commons", "query": "flydubai Boeing 737 MAX", "min_width": 1200},
+  {"id": "cockpit", "source": "commons", "query": "Boeing 737-800 cockpit", "min_width": 1200},
+  {"id": "cockpit", "source": "commons", "query": "Boeing 737 flight deck", "min_width": 1000},
+  {"id": "tabuk", "source": "commons", "query": "Tabuk Regional Airport", "min_width": 900},
+  {"id": "tabuk", "source": "commons", "query": "Tabuk Saudi Arabia", "min_width": 1000},
+  {"id": "honour", "source": "og", "url": "https://deshgujarat.com/2026/12/27/captain-smit-machchhar-gets-gujarat-garima-samman-rs-25-lakh/", "credit": "Photo via DeshGujarat, 27 Dec 2026"},
+  {"id": "honour2", "source": "og", "url": "https://newsable.asianetnews.com/india/gujarat-government-honours-captain-smit-machhar-for-exceptional-bravery-articleshow-23dppck", "credit": "Photo via ANI / Asianet Newsable, 27 Dec 2026"}
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real flydubai 737 plate, drawn route map Dubai -> Tel Aviv with a diversion to Tabuk, 172 seat pictogram counter, cockpit plan diagram with numbered steps (attack, door, passengers+crew), Rs 25 lakh counter on the ceremony photo",
+  "structure": "hook -> flight + 172 -> alleged attack -> he opens the door -> safe landing at Tabuk -> Gujarat's honour -> share",
+  "hook_type": "conflict + defiance (attacked, still opened the door)",
+  "cta": "send to a friend who dreams of becoming a pilot"
+ },
+ "lines": [
+  {"id": "s1", "gu": "કોકપિટમાં હુમલો થયો, છતાં ગુજરાતના આ પાઈલટે હાર ન માની.", "en": ["He was attacked in the cockpit,", "and this Gujarati pilot didn't give up."]},
+  {"id": "s2", "gu": "ત્રીસ સપ્ટેમ્બર. દુબઈથી તેલ અવીવની ફ્લાઇટ, એકસો બોતેર મુસાફરો.", "en": ["30 September. A Dubai to Tel Aviv flight,", "172 passengers."]},
+  {"id": "s3", "gu": "આરોપ છે કે કો-પાઈલટે કેપ્ટન સ્મિત મચ્છર પર હુમલો કર્યો.", "en": ["The co-pilot allegedly attacked", "Captain Smit Machchhar."]},
+  {"id": "s4", "gu": "ઘાયલ થયા છતાં એમણે દરવાજો ખોલ્યો. મુસાફરો ને ક્રૂએ હુમલાખોરને પકડી લીધો.", "en": ["Injured, he still opened the door.", "Passengers and crew overpowered the attacker."]},
+  {"id": "s5", "gu": "વિમાન સાઉદી અરેબિયાના તબૂકમાં સલામત ઊતર્યું.", "en": ["The plane landed safely", "in Tabuk, Saudi Arabia."]},
+  {"id": "s6", "gu": "રવિવારે ગુજરાત સરકારે એમને વિશિષ્ટ ગુજરાત ગરિમા સન્માન આપ્યું, સાથે પચ્ચીસ લાખ રૂપિયા.", "en": ["On Sunday, Gujarat gave him the Vishisht", "Gujarat Garima Samman and ₹25 lakh."]},
+  {"id": "s7", "gu": "પાઈલટ બનવાનું સપનું જોતા મિત્રને, આ મોકલો.", "en": ["Send this to a friend", "who dreams of becoming a pilot."], "tail": 2.6}
+ ]
+}
