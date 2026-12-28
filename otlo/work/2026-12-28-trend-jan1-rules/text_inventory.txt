@@ -1,0 +1,94 @@
+# Text inventory · P1228P-1 (on-screen HUD, then subtitles)
+OTLO હમણાં
+1 January 2027 · India
+૧ જાન્યુઆરીથી /
+WhatsApp બદલાશે
+3 RULES THAT CHANGE ON 1 JANUARY
+1.1.2027
+૧
+ફોન
+PHONE
+૨
+આધાર
+AADHAAR
+૩
+ગાડી
+CAR
+FILE PHOTO · BwDraco, Wikimedia Commons, CC BY-SA 3.0
+૧
+૨
+૩
+સિમ-ચેક
+SIM BINDING · WHATSAPP, TELEGRAM
+આધારમાં ઈમેલ
+AADHAAR APP · EMAIL UPDATE
+ગાડી પાછી, ૧૦ દિવસમાં
+USED CAR · AUTHORISED DEALER
+SIM
+સિમ ફોનમાં ✓
+SIM IN THE PHONE
+નવાં ખાતાં
+NEW ACCOUNTS: SIM REQUIRED
+૧
+નોટિસ
+IN-APP NOTICE
+૨
+મર્યાદા
+PHASED LIMITS
+૩
+લૉગ-આઉટ
+LOGGED OUT, AFTER NOTICE
+ILLUSTRATIVE · DoT, via PTI, 12 Dec 2026 / WhatsApp Web still works when linked to the SIM phone
+ડિસેમ્બર
+DEC 2026
+૩૧
+LAST FREE DAY
+મફત
+FREE ON THE AADHAAR APP
+₹૭૫
+FROM 1 JANUARY
+UIDAI fee waiver, reported by The Week, 21 Dec 2026
+ફોર્મ 29C
+TO THE DEALER
+દિવસ ૧૦
+DAY 10
+૧૦ દિવસ
+10 DAYS TO CHANGE YOUR MIND
+પાછી લઈ શકો
+THE OWNER CAN TAKE IT BACK
+CMV (Eighteenth Amendment) Rules 2026 · MoRTH
++91 નંબર, ફોન વિદેશમાં?
+INDIAN NUMBER, LIVING ABROAD?
+📲 વિદેશમાં રહેતા સગાને મોકલો
+SEND THIS TO YOUR RELATIVE ABROAD
+FILE PHOTO · Jan Bockaert, Wikimedia Commons, CC BY-SA 2.0
+
+# Subtitles
+પહેલી જાન્યુઆરીથી, ફોન ને ગાડીના ત્રણ નિયમ બદલાય છે.
+From 1 January,
+three rules change for your phone and your car.
+એક: વોટ્સએપ ને ટેલિગ્રામ ચેક કરશે, એ નંબરનું સિમ ફોનમાં છે કે નહીં.
+1: WhatsApp and Telegram will check
+that the number's SIM is in your phone.
+સિમ નહીં હોય તો પહેલાં નોટિસ, પછી લૉગ-આઉટ થઈ શકે.
+No SIM? First a notice,
+then you may be logged out.
+બે: આધારમાં ઈમેલ, એપ પર એકત્રીસ ડિસેમ્બર સુધી જ મફત. પછી પંચોતેર રૂપિયા.
+2: Adding email to Aadhaar on the app
+is free only until 31 December.
+After that, ₹75.
+ત્રણ: ડીલરને ગાડી વેચવા આપી? દસ દિવસમાં પાછી લઈ શકો.
+3: Gave your car to a dealer to sell?
+You can take it back within 10 days.
+વિદેશમાં ઇન્ડિયન નંબરનું વોટ્સએપ ચલાવતા સગાને, આ મોકલો.
+Send this to the relative abroad
+who runs WhatsApp on an Indian number.
+
+# Cover
+class="now">
+OTLO હમણાં
+· 1 JAN 2027
+૧ જાન્યુઆરીથી
+નવા ૩ નિયમ
+WhatsApp SIM check · Aadhaar · used cars
+PHOTO · BWDRACO, WIKIMEDIA COMMONS, CC BY-SA 3.0

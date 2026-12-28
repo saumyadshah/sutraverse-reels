@@ -52,24 +52,6 @@
    "source": "commons",
    "query": "person using smartphone India",
    "min_width": 1000
-  },
-  {
-   "id": "cars",
-   "source": "commons",
-   "query": "used car dealer India",
-   "min_width": 1200
-  },
-  {
-   "id": "cars",
-   "source": "commons",
-   "query": "second hand cars India market",
-   "min_width": 1000
-  },
-  {
-   "id": "cars",
-   "source": "commons",
-   "query": "car parking lot Ahmedabad",
-   "min_width": 1000
   }
  ],
  "experiment": {

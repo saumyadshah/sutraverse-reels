@@ -1,0 +1,34 @@
+{
+ "dir": "otlo/work/2026-12-28-trend-jan1-rules",
+ "time": "2026-12-28T21:00+05:30",
+ "title": "From 1 January: your WhatsApp checks for its SIM, and 2 more rules that change this week",
+ "series": "OTLO Trend",
+ "proposal_id": "P1228P-1",
+ "needs_approval": true,
+ "approved": "Saumya in chat 28 Dec 2026 ~16:15 IST ('Approve', on the evening Trend Desk run that proposed only P1228P-1), hook A",
+ "facts_verified": [
+  "SIM binding for new WhatsApp/Telegram accounts from 1 Jan 2027; automatic checks for existing accounts; notices, phased restrictions, then logout after adequate opportunity; WhatsApp Web works when linked: DoT via PTI / The Hans India 12 Dec 2026; Business Standard 12 Dec 2026; Daily Jagran",
+  "Aadhaar email update free on the Aadhaar app until 31 Dec 2026, Rs 75 after: The Week 21 Dec 2026; Digit; The Hans India; DeshGujarat 28 Dec 2026",
+  "Used vehicles via an authorised dealer: owner can take it back within 10 days of submitting Form 29C; dealer can't transfer it in that window; pending challans/taxes block transfer; CMV (Eighteenth Amendment) Rules 2026, from 1 Jan 2027: DriveSpark 20 Dec 2026; OdishaBytes 15 Dec 2026",
+  "Kept off screen: the 6-month dealer deadline, Rs 200 Form 29CA fee, any claim that NRIs specifically will be logged out"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 30.0,
+  "loudness": "-14.2 LUFS, -1.4 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-28-trend-jan1-rules/qa_report.md",
+  "contact_sheet": "otlo/work/2026-12-28-trend-jan1-rules/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: frame 0 is a real SIM tray with hook A at full opacity and a 1.1.2027 stamp; every rule has one clear graphic (SIM into slot, notice-limits-logout ladder, 31 DEC calendar with FREE struck to Rs 75, Form 29C timeline with the car coming back); one share action aimed at NRI relatives. Weakest: no real used-car photo (Commons rate-limited), so beat 5 is a drawn car on a soft Ahmedabad street plate; beats 2-4 sit on dark plates; national topic with a Gujarati-family angle rather than a Gujarat number.",
+ "neutrality": "Government rules stated as reported, attributed on screen (DoT via PTI; UIDAI via The Week; MoRTH rules); no political framing; no app logos.",
+ "tags": "none",
+ "caption_file": "otlo/work/2026-12-28-trend-jan1-rules/caption.txt",
+ "cover": "otlo/work/2026-12-28-trend-jan1-rules/cover.jpg",
+ "show_me_first": false,
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post; second Trend Reel today, max two)"
+}
