@@ -1,0 +1,157 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 39.44,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 3.31,
+   "gu": "આ ચિત્રમાં, પીંછી, અડતી જ નથી.",
+   "en": [
+    "No brush ever touches",
+    "this painting."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 3.31,
+   "e": 9.46,
+   "gu": "રંગ બને છે, એરંડિયાના તેલમાંથી. બાર કલાકથી વધુ, ઉકાળીને.",
+   "en": [
+    "The paint is castor oil,",
+    "boiled for more than twelve hours."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 9.46,
+   "e": 13.65,
+   "gu": "સળીથી, હથેળી પરથી, રંગનો તાર ખેંચાય, ને કાપડ પર ઉતરે.",
+   "en": [
+    "A rod pulls a thread of paint",
+    "from the palm onto the cloth."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 13.65,
+   "e": 19.8,
+   "gu": "અડધું જ ચિત્ર દોરાય. કાપડ વાળો, ને બીજું અડધું, છપાઈ જાય!",
+   "en": [
+    "Only half is painted. Fold the cloth,",
+    "and the other half prints itself!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 19.8,
+   "e": 25.87,
+   "gu": "નિરોણાના ખત્રી પરિવારની, આઠ પેઢી, આ કળા સાચવે છે.",
+   "en": [
+    "Eight generations of the Khatri family",
+    "of Nirona have kept this art alive."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 25.87,
+   "e": 32.1,
+   "gu": "૨૦૧૪માં, અમેરિકાના રાષ્ટ્રપતિને ભેટ, ને ૨૦૧૯માં, પદ્મશ્રી.",
+   "en": [
+    "A gift to a US President in 2014,",
+    "and a Padma Shri in 2019."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 32.1,
+   "e": 36.84,
+   "gu": "કચ્છ જાવ, તો નિરોણા ભૂલતા નહીં. સેવ કરી લો!",
+   "en": [
+    "Going to Kutch? Don't miss Nirona.",
+    "Save this!"
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  9.1,
+  9.1,
+  12.6,
+  9.3,
+  8.1,
+  9.3,
+  9.1
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
