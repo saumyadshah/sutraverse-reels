@@ -1,0 +1,156 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 30.48,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.19,
+   "gu": "કોકપિટમાં હુમલો થયો, છતાં આ ગુજરાતી પાઈલટ ન હાર્યા.",
+   "en": [
+    "Attacked in the cockpit,",
+    "this Gujarati pilot didn't give up."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.19,
+   "e": 8.064,
+   "gu": "દુબઈથી તેલ અવીવની ફ્લાઇટ, એકસો બોતેર મુસાફરો.",
+   "en": [
+    "A Dubai to Tel Aviv flight,",
+    "172 passengers."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 8.064,
+   "e": 12.655,
+   "gu": "આરોપ છે, કો-પાઈલટે કેપ્ટન સ્મિત મચ્છર પર હુમલો કર્યો.",
+   "en": [
+    "The co-pilot allegedly attacked",
+    "Captain Smit Machchhar."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 12.655,
+   "e": 18.235,
+   "gu": "ઘાયલ થઈને પણ એમણે દરવાજો ખોલ્યો, ને મુસાફરો-ક્રૂએ હુમલાખોરને પકડ્યો.",
+   "en": [
+    "Injured, he still opened the door,",
+    "and passengers and crew overpowered the attacker."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 18.235,
+   "e": 20.451,
+   "gu": "વિમાન તબૂકમાં સલામત ઊતર્યું.",
+   "en": [
+    "The plane landed safely",
+    "in Tabuk."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 20.451,
+   "e": 25.451,
+   "gu": "રવિવારે ગુજરાત સરકારે એમને ગરિમા સન્માન ને પચ્ચીસ લાખ આપ્યા.",
+   "en": [
+    "On Sunday, the Gujarat government",
+    "gave him its Garima Samman and ₹25 lakh."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 25.451,
+   "e": 27.88,
+   "gu": "પાઈલટ બનવા માંગતા મિત્રને, આ મોકલો.",
+   "en": [
+    "Send this to a friend",
+    "who wants to be a pilot."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.2,
+  11.6,
+  11.5,
+  12.2,
+  12.6,
+  12.0,
+  14.4
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "Music: Lofy by macouno (CC BY, jamendo)",
+ "flash_frames_repaired": []
+}

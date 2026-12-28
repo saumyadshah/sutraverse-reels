@@ -1,0 +1,79 @@
+# On-screen text (HUD + diagrams)
+OTLO હમણાં
+flydubai FZ1073 · Gujarat
+હુમલો થયો, છતાં
+દરવાજો ખોલ્યો
+ATTACKED IN THE COCKPIT, HE STILL OPENED THE DOOR
+FILE PHOTO · a flydubai Boeing 737, not the incident aircraft
+Md Shaifuzzaman Ayon, Wikimedia Commons, CC BY-SA 4.0
+સાઉદી અરેબિયા
+SAUDI ARABIA
+દુબઈ
+DUBAI
+તેલ અવીવ
+TEL AVIV
+તબૂક
+TABUK
+ILLUSTRATIVE ROUTE · map: Natural Earth
+30 સપ્ટેમ્બર
+30 SEP 2026
+૦
+મુસાફરો
+PASSENGERS
+કેપ્ટન
+CAPTAIN
+કો-પાઈલટ
+CO-PILOT
+કોકપિટનો દરવાજો
+COCKPIT DOOR
+ILLUSTRATIVE DIAGRAM · not to scale
+આરોપ
+ALLEGED · AS REPORTED
+કેપ્ટન સ્મિત મચ્છર
+CAPT. SMIT MACHCHHAR · INJURED
+૧
+૨
+૩
+દરવાજો ખોલ્યો
+HE OPENED THE DOOR
+મુસાફરો + ક્રૂ
+PASSENGERS AND CREW RUSH IN
+હુમલાખોર કાબૂમાં
+ATTACKER OVERPOWERED
+સલામત ઉતરાણ
+LANDED SAFELY · DIVERTED
+રવિવાર · ગાંધીનગર
+27 DEC
+₹૨૫ લાખ
+વિશિષ્ટ ગુજરાત ગરિમા સન્માન
+VISHISHT GUJARAT GARIMA SAMMAN
+Photo: Gujarat CMO, via DeshGujarat, 27 Dec 2026
+✈️ પાઈલટ બનવા માંગતા મિત્રને મોકલો
+FILE PHOTO · Md Shaifuzzaman Ayon, Wikimedia Commons, CC BY-SA 4.0
+સાઉદી અરેબિયા
+tspan x="419.3" dy="30" font-family="Inter" font-size="17" letter-spacing="4" fill="#CFC9BD"
+SAUDI ARABIA
+/tspan
+દુબઈ
+DUBAI
+તેલ અવીવ
+TEL AVIV
+તબૂક
+TABUK
+કેપ્ટન
+CAPTAIN
+કો-પાઈલટ
+CO-PILOT
+કોકપિટનો દરવાજો
+tspan x="450" dy="26" font-family="Inter" font-size="16" letter-spacing="4" fill="#CFC9BD"
+COCKPIT DOOR
+/tspan
+
+# Subtitles
+કોકપિટમાં હુમલો થયો, છતાં આ ગુજરાતી પાઈલટ ન હાર્યા. | Attacked in the cockpit, / this Gujarati pilot didn't give up.
+દુબઈથી તેલ અવીવની ફ્લાઇટ, એકસો બોતેર મુસાફરો. | A Dubai to Tel Aviv flight, / 172 passengers.
+આરોપ છે, કો-પાઈલટે કેપ્ટન સ્મિત મચ્છર પર હુમલો કર્યો. | The co-pilot allegedly attacked / Captain Smit Machchhar.
+ઘાયલ થઈને પણ એમણે દરવાજો ખોલ્યો, ને મુસાફરો-ક્રૂએ હુમલાખોરને પકડ્યો. | Injured, he still opened the door, / and passengers and crew overpowered the attacker.
+વિમાન તબૂકમાં સલામત ઊતર્યું. | The plane landed safely / in Tabuk.
+રવિવારે ગુજરાત સરકારે એમને ગરિમા સન્માન ને પચ્ચીસ લાખ આપ્યા. | On Sunday, the Gujarat government / gave him its Garima Samman and ₹25 lakh.
+પાઈલટ બનવા માંગતા મિત્રને, આ મોકલો. | Send this to a friend / who wants to be a pilot.

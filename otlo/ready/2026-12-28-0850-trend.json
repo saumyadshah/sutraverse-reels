@@ -1,0 +1,38 @@
+{
+ "dir": "otlo/work/2026-12-28-trend-pilot-smit",
+ "time": "2026-12-28T08:50+05:30",
+ "title": "Attacked in the cockpit, he still opened the door: Gujarat's ₹25 lakh honour for Captain Smit Machchhar",
+ "series": "OTLO Trend",
+ "proposal_id": "P1228A-1",
+ "needs_approval": true,
+ "approved": "Saumya in chat 28 Dec 2026 ~07:40 IST ('Approve P1228A-1'), hook A",
+ "facts_verified": [
+  "Vishisht Gujarat Garima Samman + citation, memento, Rs 25 lakh, presented by CM Bhupendra Patel and Dy CM Harsh Sanghavi at the CM's residence, Gandhinagar, Sun 27 Dec: DeshGujarat 27 Dec; IANS/NationPress 27 Dec; ANI/Asianet Newsable 27 Dec",
+  "30 Sep, flydubai Dubai -> Tel Aviv: DeshGujarat 27 Dec; IANS 27 Dec; ANI 27 Dec; FZ1073: DeshGujarat; Drishti IAS 3 Oct",
+  "172 passengers: DeshGujarat 27 Dec (state govt); IANS/NationPress 27 Dec (ANI says 172 and 180; Drishti 174 in Oct)",
+  "Co-pilot allegedly attacked him, seriously injured: DeshGujarat; IANS; ANI",
+  "Helped open the cockpit door, passengers and crew overpowered the attacker: DeshGujarat 27 Dec; Drishti IAS 3 Oct",
+  "Diverted, landed safely in Tabuk, Saudi Arabia: DeshGujarat; Drishti IAS; ANI ('in Saudi Arabia')",
+  "Sachchidanand trust also gave Rs 25 lakh (caption only): DeshGujarat 27 Dec; ANI 27 Dec",
+  "Kept off screen: Wadhwan hometown (DeshGujarat only; Drishti says Rajkot district), 'stabbed' (DeshGujarat only), 9,750 flying hours, co-pilot's nationality"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 30.48,
+  "loudness": "-14.2 LUFS, -1.5 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-28-trend-pilot-smit/qa_report.md",
+  "contact_sheet": "otlo/work/2026-12-28-trend-pilot-smit/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: the real plane in frame 0 with the hook and his real face landing on 'ગુજરાતી પાઈલટ'; the cockpit plan makes the attack and the door legible without showing violence; ALLEGED on screen. Weakest: the ceremony photo is only 896 px wide, so it plays as a band; the cockpit plan is schematic; 30.5 s is at the top of the 30 s target.",
+ "neutrality": "Allegation attributed on screen and in the caption; co-pilot not named, shown or identified by nationality; no country borders drawn; no political framing of the CM photo.",
+ "tags": "none",
+ "caption_file": "otlo/work/2026-12-28-trend-pilot-smit/caption.txt",
+ "cover": "otlo/work/2026-12-28-trend-pilot-smit/cover.jpg",
+ "show_me_first": false,
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 08:50 IST (08:00-09:00 window; nothing else posted today before 19:30)"
+}

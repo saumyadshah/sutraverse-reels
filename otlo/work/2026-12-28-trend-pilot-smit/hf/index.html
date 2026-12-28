@@ -1,0 +1,541 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO 2.0 shell (approved by Saumya, 23 Dec 2026; STUDIO.md §10). Same helpers and slots as the v8 shell (scene3d / reveal / pop / ticks / footage / proof / maps). Brand: indigo night stage behind real footage, sandstone type, Anek Gujarati + Inter only, jharokha corner mark top right, two-step bar (brass over kesudo orange), series accent via --accent, sandstone end card with the window logo and the 2.0 sonic logo. The old ink-stage shell is kept as shell-v8.html. Layers: #bg > #cam > #fx > #hud (corner mark, kicker, subtitles, overlays) > #end. -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-gujarati.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0951-0952,U+0964-0965,U+0A80-0AFF,U+200C-200D,U+20B9,U+25CC,U+A830-A839}
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-latin.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-latext.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0100-02AF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';src:url('brand/fonts/inter600.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Inter';src:url('brand/fonts/inter700.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO 2.0 colours (one job each). Old names kept as aliases so v8 comps still render: haldi -> kesudo, kumkum -> madder, ivory -> sandstone, ink -> indigo night.
+   Series accent (--accent): lists/food kesudo · festivals madder · history teal · guides indigo-on-sandstone · now kesudo */
+:root{--indigo:#1B2F6B;--kesudo:#F26A21;--brass:#C8962E;--madder:#A8322D;--teal:#0F5C5F;--sand:#F6EEDF;--inkt:#1E1A17;
+  --ink:#0F1733;--ink2:#16204A;--ivory:var(--sand);--mute:#B9B4C8;--haldi:var(--kesudo);--kumkum:var(--madder);--accent:var(--kesudo)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';font-stretch:86%;color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1D2A5C 0,var(--ink) 78%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.06;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(242,106,33,.6),rgba(242,106,33,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(200,150,46,.5),rgba(200,150,46,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:240px;display:flex;gap:16px;align-items:center;line-height:1;font:700 24px 'Inter';letter-spacing:5px;text-transform:uppercase;color:var(--sand);opacity:0;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.kick .tag{display:inline-block;line-height:1.25;font:700 32px 'Anek Gujarati';font-stretch:100%;letter-spacing:0;text-transform:none;color:#fff;background:var(--accent);padding:6px 18px 3px;border-radius:8px;text-shadow:none}
+/* OTLO 2.0 corner mark: the jharokha window, top right, on every frame until the end card */
+.cmark{position:absolute;right:70px;top:226px;height:118px;width:auto;opacity:0;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+/* subtitles: own the band 1420-1640; Gujarati Anek 700 54 + English Inter 30, on a soft indigo-night plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:700 54px/1.3 'Anek Gujarati';font-stretch:100%;color:#fff;padding:4px 20px 0;background:rgba(15,23,51,.66);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Inter';color:#E6E2D8}
+.sub .e span{background:rgba(15,23,51,.58);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP (2.0): brass bar over a longer kesudo bar, the base of the logo */
+.step{position:absolute;height:28px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--kesudo);border-radius:2px;transform-origin:left center}
+.step b{position:absolute;left:4%;top:0;height:12px;width:84%;background:var(--brass);border-radius:2px;transform-origin:left center}
+/* OTLO 2.0 end card: sandstone, window logo rises, wordmark, two-step bar, tagline, handle, caption cue (timed to the sonic logo) */
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:var(--sand)}
+#end .sym{position:absolute;left:350px;top:372px;width:380px;height:auto}
+#end .mark{position:absolute;left:0;right:0;top:830px;text-align:center;font:760 208px/1 'Anek Gujarati';font-stretch:86%;color:var(--indigo)}
+#end .step{left:345px;top:1062px;width:390px}
+#end .tl{position:absolute;left:0;right:0;top:1140px;text-align:center;font:600 58px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--madder)}
+#end .hd{position:absolute;left:0;right:0;top:1236px;text-align:center;font:700 38px 'Inter';letter-spacing:6px;color:var(--indigo)}
+#end .cue{position:absolute;left:0;right:0;top:1360px;text-align:center;font:600 40px 'Anek Gujarati';font-stretch:100%;color:var(--indigo)}
+#end .cue small{font:600 30px 'Inter';color:#6B5E50}
+
+#world{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#1B2450 0%,#0F1733 72%)}
+.plate{position:absolute;inset:0;opacity:0;overflow:hidden}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.85) 0%,rgba(15,23,51,.3) 36%,rgba(15,23,51,.4) 62%,rgba(15,23,51,.88) 100%)}
+.hl{position:absolute;left:84px;font:800 100px/1.08 'Anek Gujarati';font-stretch:84%;color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:#F26A21}
+.hl small{display:block;margin-top:14px;font:700 25px/1.3 'Inter';letter-spacing:4px;color:#E6E2D8}
+.cr{position:absolute;left:84px;font:600 21px/1.3 'Inter';letter-spacing:1px;color:#CFC9BD;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.tagw{position:absolute;padding:10px 26px 4px;border-radius:14px;background:rgba(15,23,51,.82);border:5px solid #F26A21;color:#F6EEDF;font:800 60px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap}
+.tagw small{display:block;font:700 22px/1.4 'Inter';letter-spacing:4px;color:#E6E2D8;padding-bottom:6px}
+.tagw.g{border-color:#5FB36A}
+.tagw.y{border-color:#C8962E}
+.chip{position:absolute;padding:8px 22px 4px;border-radius:30px;background:#F26A21;color:#fff;font:800 40px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap}
+.chip small{font:700 20px 'Inter';letter-spacing:4px;margin-left:10px;opacity:.9}
+.chip.n{background:#1B2F6B;border:3px solid #C8962E}
+.map{position:absolute;left:90px;top:360px;width:900px;height:1000px;opacity:0}
+.map svg,.ck svg{width:100%;height:100%;overflow:visible}
+.ck{position:absolute;left:90px;top:540px;width:900px;height:900px;opacity:0}
+.card{position:absolute;padding:18px 34px 14px;border-radius:24px;background:rgba(15,23,51,.86);border:3px solid rgba(246,238,223,.2);opacity:0;white-space:nowrap;text-align:center}
+.card .n{font:800 150px/1 'Anek Gujarati';font-stretch:82%;color:#F26A21}
+.card .u{font:800 46px/1.2 'Anek Gujarati';color:#F6EEDF}
+.card .u small{display:block;font:700 21px/1.4 'Inter';letter-spacing:4px;color:#CFC9BD}
+.steps{position:absolute;left:84px;top:372px;display:flex;gap:18px;opacity:0}
+.steps b{display:block;width:74px;height:74px;border-radius:50%;background:rgba(15,23,51,.85);border:4px solid #C8962E;color:#C8962E;font:800 44px/72px 'Anek Gujarati';text-align:center}
+.stepname{position:absolute;left:84px;top:470px;font:800 64px/1.15 'Anek Gujarati';color:#F6EEDF;opacity:0;white-space:nowrap}
+.stepname small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD}
+.face{position:absolute;width:300px;height:300px;border-radius:50%;overflow:hidden;border:7px solid #F26A21;box-shadow:0 12px 40px rgba(0,0,0,.6);opacity:0}
+.face img{width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;left:84px;padding:16px 34px 8px;border:6px solid #F26A21;border-radius:18px;color:#F6EEDF;font:800 54px/1.2 'Anek Gujarati';background:rgba(15,23,51,.8);opacity:0;white-space:nowrap}
+
+/* v7 PROOF PAGE (15 Dec 2026, from the Square Explainer kit): a real public page, captured clean, with haldi marker sweeps landing on the
+   exact words the voice says. Clean window (.proof) or torn ivory clipping (.proof.torn) with washi tape; site + date chip under it. */
+.proof{position:absolute;opacity:0}
+.proof .win{position:relative;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 0 0 2px rgba(244,234,215,.22),0 30px 70px rgba(0,0,0,.6)}
+.proof .bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#24212B}
+.proof .bar i{width:13px;height:13px;border-radius:50%;background:#5A5463}
+.proof .bar u{flex:1;margin-left:18px;height:28px;border-radius:8px;background:#34303C;color:#CFC7B8;font:600 19px/28px 'Fira Sans';text-decoration:none;text-align:center;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.proof .vp{position:relative;overflow:hidden}
+.proof .pg{position:absolute;left:0;top:0;transform-origin:0 0}
+.proof .pg img{display:block;position:absolute;left:0;top:0}
+.proof .mk{position:absolute;border-radius:5px;background:rgba(242,106,33,.40);mix-blend-mode:multiply;transform-origin:left center;transform:scaleX(0)}
+.proof .ul{position:absolute;height:7px;border-radius:4px;background:#C7362B;transform-origin:left center;transform:scaleX(0)}
+.proof svg.loop{position:absolute;left:0;top:0;overflow:visible}
+.proof svg.loop path{fill:none;stroke:#C7362B;stroke-width:7;stroke-linecap:round}
+.proof .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%)}
+.proof.torn .win{border-radius:0;background:#F4EAD7;padding:16px;box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.proof.torn .bar{display:none}
+.proof .tp{position:absolute;width:160px;height:44px;background:rgba(232,215,170,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:3}
+.proof .src{margin-top:16px;display:inline-flex;gap:12px;align-items:center;padding:8px 20px 6px;border-radius:30px;background:rgba(14,13,18,.72);
+  font:600 22px 'Fira Sans';letter-spacing:2px;color:#D9D1C1;white-space:nowrap}
+.proof .src b{color:var(--haldi);font-weight:600}
+/* v8 (17 Dec 2026): 3D hosts and footage frames */
+.s3d{position:absolute;opacity:0;pointer-events:none}
+.s3d canvas{-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.s3d.full canvas{-webkit-mask-image:none;mask-image:none}
+.foot{position:absolute;overflow:hidden;border-radius:18px;opacity:0;box-shadow:0 0 0 2px rgba(244,234,215,.18),0 28px 60px rgba(0,0,0,.55)}
+.foot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foot .src{position:absolute;right:14px;bottom:12px;font:600 18px 'Fira Sans';letter-spacing:1px;color:#D9D1C1;background:rgba(14,13,18,.6);padding:4px 12px;border-radius:14px}
+/* v9 (17 Dec 2026): map journey (otlo-map.js), time ribbon (otlo-time.js), characters (otlo-char.js: .st-char rigs, .st-pup image puppets) */
+.st-char,.st-pup{position:absolute;z-index:6}
+.st-pup img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.st-map{position:absolute;z-index:5}
+.st-map>.zoom,.st-map>.pin,.st-map>.route,.st-time>.ev{display:none}
+.mp-svg{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.mp-nb{fill:none;stroke:rgba(244,234,215,.18);stroke-width:1.2}
+.mp-fill{fill:rgba(232,163,23,.10)}
+.mp-dist{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1}
+.mp-line{fill:none;stroke:var(--accent,#E8A317);stroke-width:4;stroke-linejoin:round}
+.mp-route{fill:none;stroke:#F4EAD7;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mp-layer{position:absolute;inset:0;pointer-events:none}
+.mp-pin{position:absolute;width:0;height:0}
+.mp-pin b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 8px rgba(199,54,43,.25),0 6px 18px rgba(0,0,0,.5)}
+.mp-pin span{position:absolute;top:-30px;white-space:nowrap;font:800 46px/1.1 'Anek Gujarati';color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.8)}
+.mp-pin.r span{left:30px}.mp-pin.l span{right:30px;text-align:right}
+.mp-pin small{display:block;font:600 22px 'Fira Sans';letter-spacing:4px;color:#D9CFBD;text-transform:uppercase}
+.st-time{position:absolute;overflow:hidden;opacity:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.tm-axis{position:absolute;height:4px;margin-top:-2px;background:linear-gradient(90deg,rgba(244,234,215,.25),rgba(244,234,215,.6),rgba(244,234,215,.25));transform-origin:left center}
+.tm-tick{position:absolute;width:2px;height:22px;margin-left:-1px;background:rgba(244,234,215,.35)}
+.tm-tick.big{height:44px;background:rgba(244,234,215,.6)}
+.tm-yr{position:absolute;transform:translateX(-50%);font:600 24px 'Fira Sans';letter-spacing:2px;color:var(--mute)}
+.tm-ev{position:absolute;width:0;height:0}
+.tm-dot{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 7px rgba(199,54,43,.25)}
+.tm-stem{position:absolute;left:-1px;width:2px;height:70px;background:rgba(244,234,215,.55)}
+.tm-ev.up .tm-stem{top:-84px;transform-origin:50% 100%}.tm-ev.dn .tm-stem{top:14px;transform-origin:50% 0}
+.tm-card{position:absolute;left:-170px;width:340px;text-align:center}
+.tm-ev.up .tm-card{bottom:90px}.tm-ev.dn .tm-card{top:90px}
+.tm-card img{display:block;width:260px;height:170px;margin:0 auto 12px;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px rgba(244,234,215,.2),0 16px 34px rgba(0,0,0,.55)}
+.tm-card b{display:block;font:800 54px/1 'Anek Gujarati';color:var(--haldi)}
+.tm-card span{display:block;margin-top:6px;font:800 40px/1.15 'Anek Gujarati';color:var(--ivory)}
+.tm-card small{display:block;margin-top:4px;font:600 22px 'Fira Sans';letter-spacing:3px;text-transform:uppercase;color:#D9CFBD}
+.tm-head{position:absolute;width:0;height:0;z-index:3}
+.tm-head i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;background:var(--haldi);transform:rotate(45deg);box-shadow:0 0 30px rgba(232,163,23,.6)}
+.tm-now{position:absolute;left:0;right:0;top:0;text-align:center;font:800 96px/1 'Anek Gujarati';color:var(--ivory);text-shadow:0 4px 16px rgba(0,0,0,.7)}
+/* ==== OTLO STUDIO 3.0 (23 Dec 2026): signature transitions, karaoke subtitles, speaker colours, archival look, lower thirds ==== */
+#xf{position:absolute;inset:0;z-index:45;pointer-events:none;opacity:0;overflow:hidden}
+#xf svg.arch{position:absolute;left:-660px;top:-840px;width:2400px;height:3600px;transform-origin:50% 50%;transform:scale(0)}
+#xf .bw{position:absolute;top:-400px;height:2720px;width:1900px;transform:skewX(-14deg) translateX(-2600px)}
+#xf .bw.b1{background:var(--brass)}#xf .bw.b2{background:var(--kesudo)}#xf .bw.b3{background:var(--indigo)}
+#xf .flash{position:absolute;inset:0;background:#fff;opacity:0}
+.sub .g .kw{display:inline;opacity:.5}
+.sub[data-who="M"] .g{box-shadow:inset 8px 0 0 var(--brass)}
+.sub[data-who="F"] .g{box-shadow:inset 8px 0 0 var(--kesudo)}
+.arch{filter:sepia(.55) contrast(1.08) brightness(.95)}
+.archfx{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.35;
+  background:repeating-linear-gradient(90deg,transparent 0 140px,rgba(255,255,255,.18) 140px 141px,transparent 141px 400px,rgba(255,255,255,.10) 400px 402px,transparent 402px 760px)}
+.lt3{position:absolute;opacity:0;white-space:nowrap;padding:14px 26px 8px 34px;background:rgba(15,23,51,.88);border-radius:0 12px 12px 0}
+.lt3::before{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--accent)}
+.lt3 b{display:block;font:700 50px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--sand)}
+.lt3 small{display:block;font:600 22px/1.5 'Inter';letter-spacing:5px;color:#D9D3C6;text-transform:uppercase}
+.slam{display:inline-block}
+/* STUDIO 3.0 drawings (24 Dec 2026, Saumya: "more drawings, animations, explainer stuff; images not always in frames, cut-outs when required") */
+.sk{position:absolute;pointer-events:none;overflow:visible}
+.sk path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hw{position:absolute;overflow:visible}
+.hw text{font-family:'Anek Gujarati';font-weight:760;font-stretch:86%;fill-opacity:0;stroke-linejoin:round}
+.cut{position:absolute;opacity:0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.cut img{display:block;width:100%}
+.cut.fadeb img{-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.polar{position:absolute;opacity:0;background:#F3E8D2;padding:18px 18px 64px;box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.polar img{display:block;width:100%;height:100%;object-fit:cover}
+.polar i{position:absolute;left:50%;top:-22px;width:150px;height:44px;margin-left:-75px;background:rgba(233,196,106,.75);transform:rotate(-4deg)}
+.polar b{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 34px 'Anek Gujarati';font-stretch:100%;color:#1E1A17}
+.paper{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#F3E8D2 0,#E5D4B4 70%,#CDB68E 100%);opacity:0}
+.paper::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(15,92,95,.10) 0 2px,transparent 2px 64px),repeating-linear-gradient(90deg,rgba(15,92,95,.10) 0 2px,transparent 2px 64px)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30.48" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world">
+ <div class="plate" id="pl1"><img src="img/plane.jpg" alt="" style="filter:blur(18px) brightness(.45) saturate(.8);transform:scale(1.1)"><div class="veil"></div><img id="pln1" src="img/plane.jpg" alt="" style="top:676px;height:610px;width:1080px;object-fit:cover;object-position:60% 50%;transform-origin:62% 55%;box-shadow:0 20px 60px rgba(0,0,0,.6)"></div>
+ <div class="plate" id="pl2"><img src="img/plane.jpg" alt="" style="filter:blur(14px) brightness(.35) saturate(.6)"><div class="veil"></div></div>
+ <div class="plate" id="pl3"><img src="img/cockpit.jpg" alt="" style="filter:blur(12px) brightness(.32) saturate(.7)"><div class="veil"></div></div>
+ <div class="plate" id="pl6"><img id="hon6" src="img/honour.jpg" alt="" style="top:390px;height:700px;object-position:50% 30%;transform-origin:62% 30%"><div class="veil" style="background:linear-gradient(180deg,rgba(15,23,51,1) 0%,rgba(15,23,51,1) 19%,rgba(15,23,51,0) 27%,rgba(15,23,51,0) 50%,rgba(15,23,51,1) 58%,rgba(15,23,51,1) 100%)"></div></div>
+ <div class="plate" id="pl7"><img src="img/plane.jpg" alt="" style="filter:blur(18px) brightness(.45) saturate(.8);transform:scale(1.1)"><div class="veil"></div><img id="pln7" src="img/plane.jpg" alt="" style="top:480px;height:610px;width:1080px;object-fit:cover;object-position:60% 50%;transform-origin:62% 55%;box-shadow:0 20px 60px rgba(0,0,0,.6)"></div>
+</div>
+</div>
+ <div id="xf"><svg class="arch" viewBox="0 0 2400 3600"><path d="M0 3600 L0 1500 C0 900 700 520 1200 160 C1700 520 2400 900 2400 1500 L2400 3600 Z" fill="#1B2F6B"/><path d="M120 3600 L120 1540 C120 1000 760 660 1200 330 C1640 660 2280 1000 2280 1540 L2280 3600" fill="none" stroke="#C8962E" stroke-width="40"/></svg><i class="bw b1"></i><i class="bw b2"></i><i class="bw b3"></i><div class="flash"></div></div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><img class="cmark" src="brand/otlo-corner-mark.svg" alt=""><div id="subs"><div class="sub clip" id="sub0" data-who="" data-start="0.0" data-duration="1.676" data-track-index="20"><div class="g">કોકપિટમાં હુમલો થયો,</div><div class="e"><span>Attacked in the cockpit,</span></div></div><div class="sub clip" id="sub1" data-who="" data-start="1.676" data-duration="2.514" data-track-index="21"><div class="g">છતાં આ ગુજરાતી પાઈલટ ન હાર્યા.</div><div class="e"><span>this Gujarati pilot didn&#x27;t give up.</span></div></div><div class="sub clip" id="sub2" data-who="" data-start="4.19" data-duration="2.201" data-track-index="20"><div class="g">દુબઈથી તેલ અવીવની ફ્લાઇટ,</div><div class="e"><span>A Dubai to Tel Aviv flight,</span></div></div><div class="sub clip" id="sub3" data-who="" data-start="6.391" data-duration="1.673" data-track-index="21"><div class="g">એકસો બોતેર મુસાફરો.</div><div class="e"><span>172 passengers.</span></div></div><div class="sub clip" id="sub4" data-who="" data-start="8.064" data-duration="0.706" data-track-index="20"><div class="g">આરોપ છે,</div><div class="e"><span>The co-pilot allegedly attacked</span></div></div><div class="sub clip" id="sub5" data-who="" data-start="8.77" data-duration="3.885" data-track-index="21"><div class="g">કો-પાઈલટે કેપ્ટન સ્મિત મચ્છર પર હુમલો કર્યો.</div><div class="e"><span>Captain Smit Machchhar.</span></div></div><div class="sub clip" id="sub6" data-who="" data-start="12.655" data-duration="2.665" data-track-index="20"><div class="g">ઘાયલ થઈને પણ એમણે દરવાજો ખોલ્યો,</div><div class="e"><span>Injured, he still opened the door,</span></div></div><div class="sub clip" id="sub7" data-who="" data-start="15.32" data-duration="2.915" data-track-index="21"><div class="g">ને મુસાફરો-ક્રૂએ હુમલાખોરને પકડ્યો.</div><div class="e"><span>and passengers and crew overpowered the attacker.</span></div></div><div class="sub clip" id="sub8" data-who="" data-start="18.235" data-duration="1.067" data-track-index="20"><div class="g">વિમાન તબૂકમાં</div><div class="e"><span>The plane landed safely</span></div></div><div class="sub clip" id="sub9" data-who="" data-start="19.302" data-duration="1.149" data-track-index="21"><div class="g">સલામત ઊતર્યું.</div><div class="e"><span>in Tabuk.</span></div></div><div class="sub clip" id="sub10" data-who="" data-start="20.451" data-duration="2.712" data-track-index="20"><div class="g">રવિવારે ગુજરાત સરકારે એમને ગરિમા</div><div class="e"><span>On Sunday, the Gujarat government</span></div></div><div class="sub clip" id="sub11" data-who="" data-start="23.163" data-duration="2.288" data-track-index="21"><div class="g">સન્માન ને પચ્ચીસ લાખ આપ્યા.</div><div class="e"><span>gave him its Garima Samman and ₹25 lakh.</span></div></div><div class="sub clip" id="sub12" data-who="" data-start="25.451" data-duration="1.857" data-track-index="20"><div class="g">પાઈલટ બનવા માંગતા મિત્રને,</div><div class="e"><span>Send this to a friend</span></div></div><div class="sub clip" id="sub13" data-who="" data-start="27.308" data-duration="0.572" data-track-index="21"><div class="g">આ મોકલો.</div><div class="e"><span>who wants to be a pilot.</span></div></div></div>
+<div class="kick"><span class="tag">OTLO હમણાં</span>flydubai FZ1073 · Gujarat</div>
+<!-- 1 · hook -->
+<div class="hl" id="h1" style="top:372px">હુમલો થયો, છતાં<br><em>દરવાજો ખોલ્યો</em><small>ATTACKED IN THE COCKPIT, HE STILL OPENED THE DOOR</small></div>
+<div class="face" id="f1" style="left:720px;top:1100px;width:270px;height:270px"><img src="img/face.jpg" alt=""></div>
+<div class="cr" id="c1" style="top:1372px">FILE PHOTO · a flydubai Boeing 737, not the incident aircraft<br>Md Shaifuzzaman Ayon, Wikimedia Commons, CC BY-SA 4.0</div>
+<!-- 2 + 5 · the map -->
+<div class="map" id="map"><svg viewBox="0 0 900 1000">
+ <defs><filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity=".55"/></filter>
+  <clipPath id="mclip"><rect x="0" y="0" width="900" height="1000" rx="28"/></clipPath></defs>
+ <g clip-path="url(#mclip)">
+  <rect x="0" y="0" width="900" height="1000" fill="rgba(40,80,140,.22)"/>
+  <path d="M142.014,449.203L139.913,451.899L138.255,453.491L134.716,459.181L131.067,477.228L125.87,491.251L125.318,499.966L124.433,503.108L121.89,507.515L118.904,511.856L113.486,509.626L104.751,502.021L99.665,494.764L94.247,490.1L89.05,483.852L87.612,479.417L87.723,476.499L85.401,469.496L83.742,466.142L77.44,458.63L75.671,454.654L74.233,452.879L72.906,450.368L70.584,440.55L68.041,434.339L65.277,436.062L65.719,438.706L63.286,442.332L61.738,446.505L62.955,449.939L68.041,455.144L69.147,457.408L70.363,462.297L70.142,469.008L70.916,471.263L74.786,476.194L76.223,479.113L76.997,481.666L78.324,483.973L82.084,488.281L87.612,496.398L92.809,501.9L96.679,504.558L98.227,507.213L98.559,514.024L98.338,517.335L101.655,523.408L102.871,526.53L106.078,529.05L107.515,531.929L108.842,536.601L110.833,550.406L113.707,553.746L122.222,571.766L129.519,583.142L133.058,591.654L138.365,601.915L148.87,624.413L155.062,631.32L157.494,635.179L162.028,638.158L166.893,642.477L162.249,642.069L161.143,642.36L159.484,643.06L158.71,645.684L158.379,647.841L158.932,659.13L160.148,664.822L164.239,675.72L167.335,678.962L168.883,681.044L170.873,682.605L180.604,686.246L186.354,694.096L199.069,703.889L200.286,706.593L200.286,707.226L200.728,714.811L202.055,720.835L206.81,729.429L210.79,734.063L212.228,736.578L212.338,737.779L212.228,738.864L211.011,737.607L208.91,736.75L208.579,740.749L209.132,743.604L209.574,748.966L211.232,754.72L210.016,760.014L210.237,768.994L212.338,779.772L211.896,786.567L215.434,802.559L218.751,811.354L220.631,813.551L222.732,814.677L226.713,815.465L232.573,819.91L237.328,824.689L238.986,827.161L241.198,829.856L242.746,829.351L243.741,828.677L245.178,830.867L252.587,835.58L253.692,837.767L262.98,856.407L266.74,867.35L270.057,878.83L272.6,895.955L274.922,904.666L278.682,908.989L281.225,917.074L283.547,917.406L285.095,919.619L287.859,927.249L289.85,930.067L290.845,927.636L290.734,926.254L289.96,923.878L290.734,920.891L292.282,919.066L295.71,921.5L297.7,923.38L298.253,927.138L299.027,929.183L302.676,933.601L305.772,934.87L309.863,935.201L313.18,936.139L315.945,937.74L321.031,942.207L332.531,946.12L341.929,958.013L347.347,966.315L365.371,978.778L368.467,984.809L370.125,990.617L373.885,990.343L380.408,996.749L382.288,1001.618L387.596,1003.368L388.591,1000.524L391.134,1002.876L392.129,1006.539L388.701,1007.96L384.942,1009.271L384.5,1009.217L383.173,1010.91L381.404,1015.498L379.524,1016.863L378.418,1016.972L372.558,1012.658L371.673,1012.44L370.457,1013.259L369.462,1014.133L366.808,1010.856L364.818,1008.015L361.943,1004.571L359.289,1002.985L356.414,1001.071L353.539,996.53L350.664,991.548L346.352,987.44L338.28,981.575L330.872,974.113L325.233,966.315L321.584,962.248L320.036,961.203L312.517,958.618L307.32,955.042L303.229,952.124L300.796,951.298L298.364,951.188L293.167,951.794L288.965,949.922L287.196,949.922L284.321,949.426L281.999,948.765L279.456,949.536L274.038,950.858L271.826,950.583L270.61,948.71L269.836,947.333L267.956,945.845L266.408,945.845L265.634,947.167L259.995,950.472L250.486,952.289L248.274,952.179L246.616,950.858L241.75,945.184L240.424,944.247L239.318,944.136L237.106,943.475L235.116,942.372L233.236,940.056L231.467,938.733L229.477,943.31L226.049,951.243L224.169,955.537L221.847,961.038L221.073,961.203L219.857,960.818L215.102,953.941L212.228,951.353L210.016,951.629L208.358,952.895L207.362,955.152L206.257,956.583L205.04,957.133L202.497,956.858L198.517,955.757L194.425,956.032L190.224,957.573L189.671,957.628L187.238,966.15L187.349,970.764L185.58,977.571L184.253,980.752L183.036,982.616L181.931,984.535L180.051,988.809L178.503,994.395L177.729,1000.141L177.729,1003.477L177.397,1005.008L176.844,1005.938L173.195,1006.594L168.109,1007.249L165.345,1008.015L163.465,1009.217L161.143,1011.894L156.72,1019.374L154.288,1023.902L150.639,1030.172L146.326,1034.586L145.442,1036.71L144.668,1040.685L143.12,1046.997L141.682,1051.511L141.903,1055.098L140.577,1061.346L140.798,1064.387L139.25,1066.07L137.259,1067.699L135.822,1068.078L132.837,1066.233L130.625,1064.387L129.74,1063.899L127.75,1065.039L125.428,1066.776L122.664,1070.846L120.563,1074.914L121.779,1083.533L121.669,1085.43L121.116,1087.488L117.799,1093.932L117.025,1095.934L115.808,1099.83L114.592,1106.536L114.592,1108.158L114.481,1108.158L108.842,1108.158L108.732,1108.104L108.621,1107.996L108.511,1107.888L108.4,1107.671L108.179,1106.752L108.068,1105.401L108.289,1103.021L108.953,1100.209L110.943,1096.205L110.943,1095.88L111.054,1095.718L111.054,1095.501L110.833,1094.798L110.611,1094.148L110.501,1093.228L110.833,1091.171L110.833,1090.521L110.833,1089.709L110.611,1089.167L109.285,1085.701L108.842,1085.159L95.574,1074.209L93.141,1071.226L92.809,1071.009L92.478,1070.846L85.733,1068.35L85.401,1068.078L85.511,1067.753L85.622,1067.264L86.507,1065.799L86.617,1065.419L86.728,1064.822L83.632,1041.61L83.632,1041.174L83.853,1040.848L83.963,1040.685L84.295,1040.195L84.737,1039.65L85.069,1038.779L85.18,1038.452L85.622,1034.259L85.622,1030.663L87.391,1024.556L87.502,1021.993L72.906,1021.774L72.796,1021.938L72.796,1022.102L72.796,1022.265L72.796,1022.484L72.796,1022.866L72.685,1023.629L72.685,1024.011L72.685,1024.447L72.906,1025.865L73.348,1026.956L73.348,1027.337L73.348,1027.719L73.348,1028.482L52.893,1028.591L60.964,1037.745L61.075,1037.908L61.296,1038.398L61.296,1038.779L61.407,1041.991L61.075,1047.051L61.075,1050.314L61.628,1052.435L63.729,1056.566L63.618,1057.381L63.176,1058.359L48.691,1070.683L48.249,1071.28L46.258,1076.433L44.378,1079.415L43.494,1080.282L40.066,1084.509L26.908,1097.666L24.697,1098.532L18.173,1098.91L14.634,1098.964L14.303,1099.073L13.75,1099.289L13.308,1099.668L12.865,1099.884L12.534,1099.776L11.981,1099.397L3.909,1092.037L-10.576,1082.721L-12.014,1083.588L-20.196,1087.597L-21.854,1088.626L-22.85,1089.384L-22.85,1093.823L-24.287,1096.097L-26.941,1098.586L-34.017,1100.155L-37.666,1101.507L-41.426,1103.562L-42.089,1104.049L-43.527,1105.455L-46.402,1108.266L-46.623,1110.428L-46.18,1112.373L-70.617,1112.319L-72.276,1110.752L-75.703,1103.887L-75.814,1103.778L-78.246,1104.211L-100.582,1103.4L-103.789,1104.157L-110.091,1106.968L-113.298,1107.455L-116.615,1106.158L-128.336,1092.47L-130.879,1090.792L-131.874,1089.925L-133.533,1087.542L-136.076,1086.08L-136.85,1085.051L-137.182,1083.588L-137.071,1080.607L-137.956,1078.71L-139.725,1078.276L-155.537,1081.474L-157.748,1081.095L-161.065,1081.637L-162.282,1082.233L-163.608,1084.021L-163.83,1085.917L-163.83,1087.813L-164.161,1089.654L-165.378,1091.712L-169.911,1096.367L-170.906,1098.423L-170.685,1103.508L-171.017,1106.103L-171.68,1107.293L-173.56,1109.293L-174.334,1110.428L-174.666,1111.995L-174.776,1115.399L-175.108,1116.965L-177.541,1120.907L-178.093,1122.311L-178.315,1125.172L-178.646,1126.036L-185.834,1128.302L-188.487,1129.759L-190.035,1131.97L-190.478,1132.941L-193.574,1132.132L-197.444,1131.539L-204.852,1130.838L-207.837,1129.813L-209.164,1128.248L-208.722,1124.308L-209.496,1123.445L-210.712,1122.743L-211.486,1121.015L-211.376,1118.963L-207.395,1114.372L-206.621,1111.941L-205.958,1103.4L-205.515,1100.425L-205.847,1096.908L-208.943,1090.467L-211.708,1085.971L-216.13,1079.306L-217.9,1077.083L-226.856,1067.916L-227.851,1066.559L-230.063,1062.65L-228.957,1059.228L-227.63,1054.12L-227.519,1051.783L-228.072,1049.336L-230.394,1047.541L-232.385,1047.323L-233.269,1046.399L-235.038,1045.038L-236.697,1044.005L-238.245,1041.991L-239.351,1039.16L-238.577,1029.136L-239.129,1027.774L-241.341,1027.392L-241.894,1026.683L-241.783,1024.72L-243.11,1018.992L-244.437,1014.242L-243.663,1011.621L-245.653,1008.015L-249.302,1006.484L-252.73,1006.976L-256.379,1007.687L-258.59,1007.468L-260.138,1006.812L-261.244,1005.5L-261.797,1003.97L-261.244,1001.618L-259.254,997.296L-256.711,993.793L-251.624,990.562L-250.187,988.864L-249.413,986.947L-249.302,984.754L-249.634,982.452L-250.187,980.368L-251.735,977.571L-253.172,974.278L-253.172,972.082L-252.509,970.49L-251.071,968.567L-248.418,966.425L-247.754,965.985L-245.985,964.831L-244.548,964.007L-240.788,961.698L-239.904,960.653L-240.235,959.333L-241.12,958.233L-242.668,956.748L-242.889,954.932L-243.331,951.794L-244.105,949.756L-244.658,948.324L-243.663,947.222L-242.115,945.68L-240.125,944.743L-237.029,943.916L-235.812,942.869L-235.481,940.773L-235.591,938.733L-234.485,937.243L-232.937,934.097L-231.832,932.607L-229.841,930.95L-227.741,928.851L-226.856,926.475L-226.635,924.099L-227.741,917.074L-225.419,914.085L-222.433,911.648L-218.231,911.815L-211.597,911.316L-207.174,910.264L-203.967,910.319L-196.67,911.648L-196.117,911.316L-195.896,911.039L-195.564,909.155L-195.564,904.444L-195.564,890.178L-195.564,875.878L-195.564,861.546L-195.564,847.178L-195.564,832.775L-195.564,818.335L-195.564,803.913L-195.564,789.396L-195.564,785.322L-195.564,781.245L-195.564,777.164L-195.564,773.081L-188.045,773.081L-180.415,773.081L-172.897,773.081L-165.267,773.081L-165.156,773.024L-165.156,772.967L-165.046,772.91L-164.935,772.854L-164.935,756.542L-164.935,740.178L-164.935,723.759L-164.935,707.283L-164.935,699.859L-164.935,692.365L-164.935,684.917L-164.935,677.457L-164.935,669.926L-164.935,662.441L-164.935,654.885L-164.935,647.375L-164.935,639.851L-164.935,632.256L-164.935,624.706L-164.935,617.142L-164.935,609.506L-164.935,601.915L-164.935,594.31L-164.935,586.632L-164.935,578.998L-164.935,571.35L-164.935,563.628L-164.935,555.951L-164.935,548.199L-164.935,540.491L-164.935,532.768L-164.935,524.969L-164.935,517.215L-164.935,509.445L-164.935,501.598L-164.935,493.795L-164.935,485.976L-164.935,478.08L-164.935,470.227L-164.935,462.358L-165.156,460.831L-166.815,455.511L-168.363,448.652L-170.132,440.182L-170.353,437.477L-173.118,428.795L-173.449,426.266L-172.675,424.538L-168.031,417.185L-166.704,413.596L-165.488,409.259L-165.046,405.785L-166.483,400.444L-168.031,395.592L-168.584,390.671L-168.805,385.743L-166.483,382.433L-163.608,379.307L-162.503,377.43L-160.844,375.239L-159.628,374.237L-157.306,378.619L-152.551,379.37L-136.85,375.49L-119.49,379.37L-109.981,380.87L-95.275,384.245L-86.318,390.172L-83.775,390.92L-77.362,390.796L-73.16,394.285L-56.353,395.965L-47.397,399.822L-42.31,402.929L-39.214,403.861L-36.561,403.736L-32.912,402.556L-28.268,400.382L-23.292,397.397L-12.898,389.611L-9.249,388.239L-6.817,388.613L-3.831,388.489L-2.615,386.43L-1.067,384.994L-0.182,383.308L1.476,381.37L6.784,380.808L17.62,377.43L16.404,378.994L6.563,382.808L10.764,383.308L15.077,381.995L20.053,381.183L20.937,379.557L21.601,376.491L22.596,376.116L25.913,376.679L36.086,381.308L38.629,381.433L45.816,378.869L47.253,378.306L49.575,379.745L54.883,385.556L53.003,385.431L47.364,380.433L46.922,382.933L43.715,387.303L47.696,389.175L51.013,389.861L52.782,392.291L53.888,394.471L57.094,393.537L59.416,390.609L58.2,388.925L57.315,387.241L58.421,387.179L60.633,388.613L67.046,394.16L69.257,395.343L71.69,395.156L76.997,393.537L78.435,393.786L85.401,391.731L86.285,393.288L87.391,394.783L93.03,393.101L101.876,393.101L109.174,391.294L117.577,386.867L118.241,386.18L123.991,380.433L126.755,376.742L126.976,376.491L132.947,365.519L136.817,354.636L140.466,339.416L143.009,331.684L145.221,326.54L146.216,322.279L147.653,319.478L149.091,315.845L150.528,310.932L153.182,306.842L158.6,292.936L161.696,287.343L162.802,279.29L167.556,272.251L171.205,270.182L172.864,268.176L172.864,265.132L170.431,256.761L170.099,253.185L170.21,248.954L171.869,242.825L171.095,240.017L170.984,238.056L170.542,235.44L166.34,229.743L168.662,219.236L170.321,216.669L172.2,213.573L170.099,207.438L167.777,201.753L169.989,198.045L174.522,193.603L179.388,188.357L179.388,185.164L179.056,182.701L177.729,181.036L175.075,178.77L170.652,181.169L167.446,183.833L165.455,184.366L163.133,185.896L162.028,188.623L159.374,190.749L154.951,191.612L148.317,189.287L141.129,185.83L137.038,183.034L133.721,182.368L130.625,183.567L121.337,190.483L112.823,200.561L110.722,202.282L102.761,206.579L97.453,208.032L95.021,207.702L84.516,209.616L79.209,209.88L75.118,212.123L67.156,209.682L62.291,206.513L59.416,203.34L54.772,196.388L51.345,193.138L43.936,190.151L30.778,182.968L27.35,182.169L18.505,181.103L9.106,180.436L7.116,183.101L6.452,193.47L4.794,196.322L4.13,201.687L3.024,203.274L1.145,204.266L-1.62,202.547L-3.61,201.819L-8.143,204.002L-17.21,207.108L-20.306,207.57L-30.7,203.671L-34.57,201.157L-37.003,198.376L-37.887,193.669L-39.436,191.014L-39.657,189.154L-40.21,187.094L-42.31,186.229L-44.632,187.825L-47.065,187.758L-50.05,186.761L-57.238,182.835L-62.766,182.502L-66.083,187.359L-68.737,188.888L-71.502,189.354L-71.723,187.958L-69.511,184.832L-78.136,185.431L-82.669,187.758L-86.208,187.426L-88.861,186.362L-88.53,185.031L-85.765,184.566L-83.443,183.501L-74.155,182.635L-71.944,181.769L-69.622,178.37L-65.199,175.434L-64.646,174.165L-68.074,174.165L-82.338,175.033L-92.179,174.566L-93.284,175.968L-94.832,176.235L-95.164,172.227L-93.616,170.422L-91.515,170.623L-86.429,169.017L-86.871,165.737L-90.52,163.459L-91.294,162.185L-93.948,161.849L-96.159,160.306L-96.602,156.344L-98.26,151.973L-100.803,149.886L-100.472,148.741L-95.938,147.258L-95.053,141.184L-95.717,137.399L-97.928,137.128L-104.563,134.15L-106.553,134.421L-108.764,131.169L-112.635,128.863L-114.514,129.677L-115.731,130.762L-117.5,130.287L-120.375,128.252L-123.36,127.098L-124.687,125.74L-123.028,122.138L-120.817,122.206L-120.375,119.348L-122.144,114.579L-121.923,112.123L-120.043,111.509L-117.831,111.918L-115.509,114.783L-114.846,117.578L-115.288,120.233L-113.851,122.818L-112.856,123.498L-112.192,120.709L-111.197,120.233L-109.87,121.39L-107.106,122.002L-99.808,120.369L-98.481,118.94L-103.789,119.076L-105.668,117.782L-107.88,114.783L-109.096,112.055L-109.428,110.758L-110.091,108.777L-109.317,107.751L-105.668,106.179L-102.462,101.798L-103.789,100.565L-105.337,99.948L-106.995,100.359L-108.543,98.851L-108.764,96.793L-107.438,95.077L-107.327,92.741L-111.529,87.032L-112.635,85.792L-111.75,83.862L-108.543,80.758L-105.558,76.821L-106,75.507L-108.212,75.023L-118.716,76.683L-122.807,78.134L-130.105,78.825L-130.658,76.683L-130.437,74.747L-128.778,71.286L-128.999,62.615L-128.004,57.956L-123.913,56.564L-118.937,49.592L-110.865,41.413L-102.462,41.623L-99.145,39.311L-94.169,39.171L-93.174,40.852L-92.621,42.393L-88.198,44.701L-80.458,44.352L-78.578,43.442L-76.809,42.183L-80.347,38.19L-79.242,36.998L-76.035,36.858L-72.497,37.839L-72.276,38.751L-73.271,40.012L-74.376,42.253L-73.271,42.673L-63.319,41.343L-52.815,42.393L-49.498,41.833L-41.205,41.833L-39.767,40.502L-42.2,38.751L-44.632,38.12L-46.291,37.278L-47.95,36.016L-42.753,32.155L-39.767,31.382L-25.835,28.991L-15.441,27.795L-15.331,26.88L-16.879,26.88L-30.258,24.908L-33.465,23.358L-37.887,19.69L-38.883,18.631L-39.988,16.865L-39.325,12.977L-38.551,9.932L-36.892,8.161L-31.585,7.877L-13.23,10.995L-0.072,9.082L14.192,13.684L27.793,12.764L30.667,10.711L34.095,4.117L53.335,-6.981L60.08,-12.691L67.378,-15.908L79.762,-19.415L90.156,-24.075L93.141,-24.578L118.02,-22.354L135.159,-22.067L143.009,-26.516L147.653,-25.008L147.211,-23.43L146.326,-22.067L146.658,-19.344L149.312,-15.407L151.966,-12.691L160.037,-8.764L171.095,-12.048L172.864,-11.691L175.186,-10.763L179.056,-0.288L182.152,3.407L186.022,5.962L189.228,6.459L191.551,3.833L193.43,2.768L197.411,2.341L204.045,5.891L206.367,9.649L217.535,12.481L227.818,13.896L232.241,17.077L246.726,20.184L252.144,19.69L261.211,16.441L278.792,12.835L290.513,17.854L293.72,18.49L296.484,18.066L300.354,19.479L304.556,18.702L317.493,12.764L321.584,9.365L325.896,8.515L329.656,6.459L339.828,-0.146L342.814,-3.989L344.804,-3.206L348.674,-2.138L351.107,-0.857L352.434,-0.502L355.53,-3.134L360.284,-3.063L364.375,-2.707L366.476,-2.28L369.019,-1.426L372.226,-0.786L373.442,-2.067L375.322,-5.698L375.986,-6.197L376.538,-6.554L378.86,-6.839L381.072,-6.554L382.067,-5.912L383.062,-2.992L385.716,-1.925L390.36,2.768L393.124,4.614L393.788,5.394L392.903,6.317L393.235,7.522L394.893,9.011L397.105,9.578L399.648,9.365L400.975,9.932L401.859,10.782L402.081,11.986L402.081,12.764L402.523,14.533L404.513,16.936L406.725,18.419L407.941,20.043L409.931,25.472L410.816,28.499L410.484,31.452L409.047,34.402L406.061,38.12L406.835,39.662L407.499,41.693L407.278,43.232L409.378,47.916L410.374,50.849L409.6,51.546L409.047,52.453L412.917,54.683L417.45,56.634L419.441,56.982L424.748,56.077L428.176,55.937L431.603,57.678L436.469,62.059L441.776,67.682L442.882,69.415L443.324,70.178L444.43,71.494L444.983,72.394L449.959,80.551L452.17,82.966L453.497,84.965L454.381,87.238L455.819,88.821L457.809,89.647L460.352,91.848L462.011,93.566L464.775,97.068L467.65,98.44L478.265,100.976L484.236,102.141L485.895,102.483L490.428,100.77L495.736,101.045L497.726,101.113L504.803,93.909L506.903,91.435L511.105,90.198L513.427,87.307L517.187,83.862L521.831,80.551L526.032,77.581L529.35,75.784L535.21,71.563L538.859,70.108L542.065,70.178L546.82,75.092L550.801,79.584L552.017,81.517L550.027,83.241L546.267,84.965L545.604,86.205L545.383,87.789L545.493,89.303L546.046,90.541L550.58,93.429L551.132,95.008L551.132,96.587L550.58,97.617L549.584,98.165L546.378,98.988L543.724,99.88L542.729,100.839L541.955,101.935L542.065,103.099L542.839,104.468L548.479,108.23L549.032,109.596L550.137,111.44L551.575,112.601L553.897,112.873L555.002,113.624L560.31,120.505L561.637,120.981L567.939,119.484L568.824,119.552L568.935,121.254L569.819,130.965L570.593,135.978L571.588,140.846L573.357,145.302L575.348,149.482L578.112,152.108L584.304,155.269L587.29,156.143L595.14,156.747L602.991,158.158L607.524,159.635L608.962,160.642L610.178,162.185L613.938,169.553L619.909,174.766L632.071,182.568L637.932,185.164L657.724,190.084L670.882,189.819L707.15,180.37L719.313,177.969L723.847,177.969L721.082,179.836L716.549,180.969L719.313,182.302L723.515,182.502L725.505,182.302L726.943,181.103L727.164,179.103L726.943,177.102L724.952,168.281L723.847,162.051L732.361,162.52L735.678,161.648L740.543,159.568L744.192,158.292L746.072,158.158L747.952,157.151L749.278,155.941L752.485,147.393L754.033,145.235L759.451,140.374L764.095,137.331L768.85,134.624L774.931,132.727L783.003,132.863L789.416,133.54L793.065,133.54L794.834,133.744L796.161,133.473L796.935,132.863L797.82,129.134L799.147,127.913L801.358,126.827L804.565,126.827L808.435,126.555L811.641,126.827L815.732,128.252L821.04,128.388L824.468,128.116L826.569,129.609L828.006,131.507L828.78,133.134L828.891,135.301L828.891,136.993L829.443,137.602L831.544,138.616L834.53,139.36L840.39,140.306L845.808,141.995L848.683,143.21L852.664,145.032L857.308,149.616L859.077,150.29L861.178,150.761L862.615,150.627L866.154,148.741L869.25,150.155L870.798,149.953L874.336,148.875L878.095,150.223L887.383,155.202L888.379,155.067L889.263,155.605L890.037,156.747L890.59,158.158L891.254,162.453L894.018,165.536L897.224,168.415L901.094,169.954L909.166,173.697L912.594,176.702L916.243,181.836L920.555,188.623L921.219,189.221L932.497,189.021L945.102,189.021L946.65,191.678L946.319,197.051L946.761,202.481L947.977,206.249L947.977,209.748L947.093,211.529L946.319,213.507L946.097,214.364L947.756,215.682L949.194,218.512L949.415,222.523L948.641,224.691L948.751,226.398L949.525,227.907L950.078,230.398L949.968,231.905L948.972,233.411L948.309,235.309L947.535,237.664L947.203,239.494L945.766,240.409L944.549,240.997L944.66,243.347L945.323,245.369L945.987,247.716L945.213,249.345L944.66,251.168L943.554,254.161L943.886,256.631L942.67,258.775L941.122,260.592L940.127,262.084L939.905,264.224L938.8,264.937L936.699,266.686L935.372,267.917L933.382,268.24L933.05,269.276L933.271,270.246L934.156,270.829L935.372,272.962L938.026,276.644L930.507,277.096L928.185,280.387L925.642,285.026L926.858,294.348L925.642,299.159L926.416,301.85L928.295,303.707L930.838,304.731L935.483,304.795L938.579,305.563L938.91,306.778L937.141,308.568L934.266,312.017L932.718,313.485L927.964,320.306L927.964,323.17L928.406,325.523L930.507,332.889L932.497,339.985L936.146,352.745L936.146,355.644L934.93,362.252L934.93,366.21L935.372,371.355L935.04,374.049L935.925,379.995L936.92,380.433L944.881,381.558L952.068,382.62L961.688,384.057L964.674,387.553L966.443,395.156L966.332,400.879L965.558,403.799L958.592,412.109L951.626,420.524L944.66,428.856L936.588,438.46L942.449,445.34L946.097,449.632L951.184,455.634L951.847,457.041L951.847,459.425L957.044,468.521L958.924,473.273L960.582,476.012L964.674,480.39L968.765,484.641L973.188,486.583L976.173,487.008L983.029,489.191L985.461,491.009L989.442,495.49L994.197,494.885L995.192,494.885L995.413,495.188L995.523,496.64L994.86,503.591L996.187,510.59L997.071,521.124L996.74,522.927L995.634,525.99L995.523,527.911L995.302,529.11L995.523,529.65L997.071,530.37L1000.278,530.79L1008.018,529.59L1008.903,529.89L1010.782,531.149L1012.109,533.067L1012.22,534.026L1010.34,535.643L1010.008,538.337L1010.561,542.464L1010.23,542.942L1008.571,543.898L1008.018,549.81L1007.686,550.347L1005.696,550.943L996.297,550.585L995.192,550.705L991.653,552.255L985.682,553.388L984.024,554.044L981.702,555.832L980.154,557.976L979.822,560L979.49,560.416L976.063,560L974.846,561.725L968.101,564.342L967.327,564.877L966.332,566.956L965.448,572.774L964.563,577.991L964.121,578.702L962.02,580.538L961.799,581.13L962.02,583.142L961.135,586.809L960.361,596.964L959.477,599.794L957.818,600.03L956.491,601.444L954.059,603.21L948.862,601.856L944.771,600.442L931.06,597.082L929.622,595.431L928.738,592.598L926.416,591.831L922.988,596.08L911.488,593.602L907.508,594.369L905.186,593.07L898.883,592.952L894.018,590.295L886.941,592.126L881.413,592.48L873.783,587.814L865.601,586.513L858.966,586.927L855.539,586.572L850.01,584.858L847.356,583.142L843.044,584.444L841.054,582.018L828.891,579.768L826.569,575.383L824.91,571.35L824.799,567.194L821.814,559.881L820.819,549.332L819.713,545.153L818.055,541.567L815.843,538.517L812.858,535.224L810.204,533.906L798.815,531.389L796.603,531.749L791.517,533.367L786.099,537.02L777.143,539.055L775.263,540.61L773.051,544.137L770.177,546.228L766.196,545.691L761.884,547.781L753.922,553.567L749.721,555.295L746.182,555.176L742.423,552.434L734.019,548.736L728.601,547.542L720.972,548.378L717.433,547.721L711.241,543.42L709.693,540.252L706.155,538.158L695.208,533.427L686.252,527.13L684.593,524.789L683.488,521.244L679.618,516.974L670.882,513.482L665.907,509.806L660.157,508.962L654.739,509.083L652.417,508.42L650.205,506.791L642.797,499.12L642.797,496.035L638.264,488.524L637.158,485.794L636.163,478.323L634.946,476.377L630.192,473.273L629.418,471.263L630.523,468.582L630.523,466.508L627.98,464.617L624.331,463.579L623.447,461.258L624.11,456.796L623.557,453.92L620.24,449.449L615.486,444.787L610.62,437.969L608.741,436.246L607.524,431.753L605.755,426.39L603.101,426.019L589.943,432.43L586.073,428.795L574.574,422.501L573.689,421.574L572.915,420.153L574.353,419.288L575.79,418.979L578.665,420.091L580.434,418.793L579.771,416.628L576.896,415.329L572.915,415.453L574.021,417.433L570.261,419.288L569.487,421.821L570.04,424.847L570.372,429.165L568.824,431.198L567.718,432.184L562.743,432.43L560.42,434.339L558.872,434.77L556.108,435.631L553.012,434.954L546.488,431.999L544.387,431.876L541.623,433.046L541.513,434.031L541.291,435.324L542.287,439.26L544.498,443.498L546.378,446.935L546.599,448.59L544.94,448.345L543.613,447.671L541.181,446.996L536.537,451.593L533.662,454.042L533.662,454.899L537.421,455.878L540.186,455.817L542.065,455.144L543.724,456.245L544.83,459.058L545.272,461.319L547.815,469.435L549.916,472.177L552.57,477.046L553.565,479.539L554.118,481.666L555.776,484.763L557.435,488.039L558.209,491.312L561.416,499.059L565.949,505.101L566.944,507.273L567.718,510.59L566.944,511.856L566.613,513.241L569.93,516.553L575.569,519.32L577.67,520.042L580.102,521.304L578.223,523.167L581.54,527.611L585.299,532.049L589.391,533.067L594.919,539.833L603.101,544.197L608.188,549.929L607.746,550.048L606.198,549.452L604.428,548.676L603.876,549.392L603.876,551.778L604.428,554.58L606.972,557.023L609.294,558.75L610.178,562.082L608.298,569.213L607.746,569.154L606.529,568.56L605.202,568.441L604.539,568.857L606.087,573.96L607.524,577.873L609.404,580.952L610.952,585.508L612.168,587.4L617.586,592.244L619.135,596.257L620.683,603.74L624,607.859L625.879,611.093L628.312,613.796L629.197,611.739L629.528,610.446L627.427,600.619L626.764,593.07L626.985,591.536L628.201,589.764L630.302,585.863L631.297,582.018L634.394,573.249L637.6,569.866L642.355,567.372L646.225,572.24L650.979,575.976L651.864,580.123L650.427,583.497L649.21,588.818L649.984,591.299L650.205,593.425L651.532,597.023L652.749,601.62L652.97,604.859L652.306,607.859L650.648,610.329L647.441,617.905L646.446,618.667L642.465,619.958L644.677,621.365L646.888,621.189L647.109,622.538L645.672,624.354L643.792,628.921L646.446,629.682L648.879,630.033L650.758,630.794L651.753,630.794L652.859,629.038L653.412,630.267L654.739,631.963L656.84,631.554L657.835,631.846L658.609,637.866L660.157,640.026L662.147,640.902L668.671,641.368L672.652,640.551L680.723,636.639L684.925,635.179L696.535,635.471L705.823,637.107L720.308,638.041L723.183,637.807L730.923,634.653L735.789,631.846L738.663,631.027L740.543,628.336L741.759,624.823L742.865,622.538L744.303,621.424L745.629,619.489L746.625,616.262L749.389,613.091L760.114,605.271L766.417,598.615L766.97,596.493L770.508,593.248L773.162,589.764L786.099,579.65L788.642,575.502L790.19,570.816L790.301,570.46L792.955,565.53L793.95,564.758L794.834,565.114L797.267,564.579L798.483,561.903L799.478,560.416L800.584,560.595L801.026,561.428L800.695,565.53L800.695,568.916L799.368,579.294L797.93,581.071L797.267,582.55L797.046,584.562L799.036,587.282L799.257,606.036L799.81,607.33L802.906,616.262L807.55,624.588L811.641,629.155L815.843,635.354L822.367,641.077L825.352,643.002L837.294,647.025L843.928,648.482L852.995,649.938L859.298,653.023L861.399,653.198L864.606,652.325L867.038,652.383L873.009,656.63L874.778,660.641L877.321,662.732L879.533,666.04L880.97,669.521L885.946,674.852L889.595,680.813L893.244,685.206L896.45,687.921L901.316,689.018L905.296,690.23L905.739,693.173L905.296,697.036L904.522,699.859L900.873,705.385L899.989,708.778L895.898,714.351L891.364,723.701L889.374,725.821L882.076,730.631L876.769,736.464L870.466,746.513L865.711,756.428L863.832,759.615L859.961,760.298L857.418,760.014L855.76,759.046L856.423,756.372L856.865,753.297L854.543,753.638L852.443,754.265L847.688,761.72L845.034,764.96L844.481,769.107L843.154,774.442L841.385,779.318L840.501,783.454L840.501,785.775L841.938,791.489L842.049,797.309L842.823,800.81L843.486,804.985L841.275,806.282L839.284,806.902L831.765,807.353L824.025,808.706L817.28,811.129L813.189,813.551L807.992,818.897L804.786,832.55L799.589,838.328L796.161,839.505L787.758,840.009L776.037,841.578L771.835,842.979L764.98,851.263L764.427,853.891L765.754,855.792L766.196,857.859L765.643,859.815L762.437,865.062L759.119,868.856L750.163,871.253L746.846,869.86L743.86,869.135L738,869.023L728.491,869.971L725.063,872.758L719.534,874.764L714.448,877.828L704.828,878.997L698.304,881.391L682.824,887.12L678.733,889.622L675.084,892.789L672.32,896.676L670.33,903.557L671.767,909.82L671.656,913.144L667.676,915.358L663.916,916.963L659.825,919.398L657.282,920.006L655.181,921.942L652.859,923.325L644.234,926.807L634.725,929.569L619.798,932.828L613.938,936.36L608.741,938.788L600.669,939.505L589.722,942.869L583.641,945.514L576.011,949.922L574.353,951.298L573.026,954.491L570.704,957.298L566.06,961.863L562.632,964.172L560.42,964.282L555.887,965.546L550.69,965.82L541.844,964.227L539.522,965.326L537.643,967.139L530.898,970.215L523.932,976.473L518.845,978.119L510.663,980.094L504.913,982.671L501.043,983.713L496.178,984.261L487,983.987L478.265,984.919L470.193,986.673L466.434,989.96L462.122,995.216L455.045,997.406L453.386,999.266L451.175,1003.149L446.641,1004.134L442.44,1004.79L438.238,1003.095L430.277,1007.741L427.291,1008.561L422.758,1008.725L419.441,1009.709L417.118,1009.435L414.244,1007.577L408.052,1005.391L403.518,1006.812L403.186,1002.438L395.667,988.919L397.215,977.132L397.215,975.485L395.778,970.215L391.355,965.436L391.466,959.333L389.918,954.932L388.812,950.472L389.144,949.261L389.254,948.159L386.932,941.27L386.158,939.836L385.937,938.402L386.6,937.298L386.6,935.974L385.384,933.877L384.168,929.79L378.086,926.641L379.303,923.656L380.519,924.707L382.067,925.591L382.399,923.656L382.399,922.219L379.856,913.199L383.615,901.116L382.399,890.289L382.067,887.732L380.298,883.95L380.187,881.224L379.303,878.552L377.755,876.491L374.88,874.374L374.548,871.421L372.447,868.521L369.683,866.178L368.024,861.881L366.919,856.127L359.51,848.577L350.222,841.634L347.347,837.655L342.703,829.632L340.381,823.283L334.189,815.971L333.968,813.156L332.973,809.72L331.535,805.887L330.761,802.841L324.459,789.566L322.468,787.473L320.699,784.473L320.257,782.208L319.704,780.962L315.392,778.752L311.19,773.137L298.916,764.221L292.835,763.369L288.08,760.184L284.542,755.973L280.783,748.794L274.148,741.035L268.62,729.944L270.389,725.879L270.278,723.071L268.509,718.254L266.629,714.581L265.302,711.077L266.408,706.018L266.74,700.377L267.846,697.382L268.62,694.096L267.624,687.459L265.745,683.935L265.966,681.565L263.865,680.408L262.096,677.804L263.865,677.862L260.658,674.273L259.442,672.303L258.226,667.433L256.678,663.719L251.702,655.234L249.269,650.054L243.851,643.41L237.991,638.45L234.342,636.23L232.573,634.185L229.477,634.068L226.16,631.144L223.838,631.086L220.963,630.618L217.535,624.94L214.66,619.665L209.795,612.738L211.011,610.917L212.449,607.977L211.785,604.152L211.011,601.561L208.91,596.787L201.834,584.858L199.954,583.142L196.969,581.13L195.199,575.917L194.315,571.291L189.45,569.035L181.267,552.255L176.402,546.348L174.522,542.404L168.994,535.883L166.34,529.35L160.701,523.348L155.836,512.94L148.427,502.444L145.221,500.631L137.591,499.906L134.274,499.12L131.288,501.417L131.067,498.515L133.168,494.461L136.043,485.976L136.707,478.505L141.351,456.307L142.346,451.654ZM375.986,924.375L374.99,925.094L374.769,923.822L375.322,921.057L376.317,920.283L377.091,922.329L376.649,923.435ZM381.072,975.101L379.082,976.089L380.408,973.564L381.846,973.07L382.288,973.18ZM382.067,966.645L381.625,967.359L381.072,967.194L379.192,965.491L381.293,963.622L382.399,965.381ZM719.203,1008.78L721.082,1009.162L723.957,1008.069L732.14,1007.905L742.091,1011.457L740.211,1012.331L739.106,1013.641L734.793,1014.788L730.37,1017.463L717.765,1018.773L714.116,1018.064L711.02,1015.443L705.381,1012.058L707.593,1009.872L708.145,1008.889L708.919,1007.96L712.126,1006.32L715.333,1006.539ZM705.934,631.729L703.612,631.905L701.622,630.618L705.934,628.921L707.15,628.16L708.367,626.58L709.362,627.926L708.256,630.033L707.482,630.969ZM683.93,630.677L683.377,630.911L682.935,629.097L682.935,628.57L684.372,627.692L685.146,629.214ZM724.178,634.419L724.178,635.588L721.082,635.237L720.308,635.821L717.655,635.529L715.222,634.711L716.881,633.308L721.304,631.671L723.183,633.191ZM740.764,625.467L740.433,626.17L739.548,626.111L737.447,625.467L736.673,624.53L738.111,623.417L738.663,623.358L739.548,624.53ZM-134.528,52.034L-141.605,53.29L-143.705,52.104L-141.494,49.662L-137.403,48.126L-136.076,47.986L-134.307,50.36ZM-71.723,-22.569L-72.497,-17.912L-70.617,-12.691L-66.083,-5.556L-61.55,-1.925L-43.084,7.026L-39.657,7.806L-40.431,11.419L-41.536,14.674L-42.753,16.795L-48.171,18.208L-63.098,14.25L-66.857,13.825L-69.511,14.674L-74.487,17.501L-79.905,16.583L-87.535,18.208L-89.635,23.64L-94.943,29.835L-103.678,34.823L-109.87,37.489L-119.158,47.008L-123.471,52.592L-125.24,53.638L-127.341,54.544L-126.677,51.825L-125.572,49.383L-125.793,47.567L-125.793,44.911L-122.697,41.833L-119.822,39.662L-111.418,35.595L-109.207,32.295L-115.841,32.365L-122.475,33.138L-126.677,32.646L-130.326,32.927L-131.542,29.976L-132.427,28.217L-131.432,27.725L-130.216,27.302L-128.115,24.204L-126.124,21.877L-123.36,18.984L-122.697,17.289L-122.697,15.664L-123.36,14.533L-123.471,13.189L-123.581,11.278L-123.36,7.381L-117.057,3.123L-115.067,2.697L-114.404,0.707L-114.846,-3.775L-115.731,-7.409L-116.836,-7.694L-118.384,-8.764L-119.379,-9.977L-120.927,-11.334L-123.692,-12.191L-123.802,-13.334L-123.471,-14.478L-122.475,-15.693L-117.831,-16.695L-117.279,-17.554L-116.726,-19.63L-115.731,-21.708L-114.625,-22.425L-112.745,-22.354L-108.986,-22.856L-106.442,-23.501L-103.789,-25.008L-102.462,-26.301L-96.933,-27.091L-95.385,-27.737L-93.837,-27.163L-91.736,-24.937L-88.309,-21.708L-86.429,-20.633L-84.991,-21.063L-82.559,-22.282L-80.126,-22.282L-78.246,-22.067L-77.251,-23.071L-75.814,-23.286ZM201.281,593.661L200.507,593.661L198.295,591.358L197.079,589.646L195.752,588.523L189.892,586.218L189.007,584.739L190.003,583.26L190.555,584.739L191.661,585.567L196.526,587.696L201.944,592.185L202.939,592.598ZM357.52,879.275L359.842,879.442L358.847,878.385L358.626,877.883L359.731,876.436L363.049,879.498L362.938,883.06L362.717,883.895L361.832,883.116L361.169,882.392L360.948,881.558L360.063,880.667L356.746,881.224L354.756,880.277L351.77,877.215L350.996,875.043L352.212,874.597L353.539,873.539L354.313,871.811L353.539,870.027L355.308,870.306L356.304,872.145L356.414,876.324L356.746,877.215L356.193,878.162ZM191.882,582.432L191.551,582.905L190.224,581.663L190.334,579.057L191.44,577.576L191.329,579.59L191.882,581.663ZM871.461,765.813L869.581,766.267L868.918,766.04L869.028,761.89L873.451,756.713L876.437,750.676L878.538,756.03L874.889,759.046L873.009,764.221ZM550.58,446.751L548.81,447.548L547.705,447.18L546.488,445.278L544.609,440.55L545.714,438.768L545.604,438.03L545.825,437.477L546.378,437.108L547.041,434.893L547.815,434.154L549.142,435.693L552.791,441.103L552.791,443.376L552.57,444.235ZM793.618,541.029L790.743,545.153L786.431,548.616L784.551,547.542L783.224,547.542L780.128,548.915L777.917,549.094L773.825,551.48L770.177,552.673L767.633,552.554L766.749,552.315L766.196,550.705L766.196,550.108L767.855,550.406L773.494,548.258L780.57,544.795L781.234,543.241L780.128,540.67L780.46,540.132L784.993,541.388L790.08,538.876L794.392,538.217L796.493,539.953ZM298.806,899.507L299.801,902.614L296.816,901.449L296.263,900.783L297.59,899.563L297.921,898.841ZM300.796,911.87L302.012,913.531L302.897,913.365L303.671,912.811L304.113,911.648L308.979,913.974L308.647,915.58L305.772,915.635L302.455,914.971L299.359,915.192L295.71,914.528L294.825,911.87L297.147,913.144L298.364,912.811L298.585,912.479L296.926,910.651L294.604,910.319L294.715,908.878L295.82,908.324L296.484,907.659L295.046,905.664L297.7,906.163L299.359,907.327L300.464,908.712ZM72.574,244.848L72.796,245.761L74.786,246.869L77.44,247.912L78.988,247.977L80.978,246.869L83.853,245.761L87.281,244.717L89.05,245.369L91.482,245.5L93.252,245.108L94.468,245.956L95.463,247.456L95.684,251.038L96.016,251.233L97.564,249.801L100.328,250.387L102.208,250.582L103.756,249.866L104.641,249.736L105.746,249.41L106.963,248.694L108.068,247.716L109.174,248.042L111.054,249.084L112.27,248.824L112.823,249.54L113.707,251.689L110.169,252.34L106.741,252.535L104.751,252.275L102.871,252.34L97.232,258.515L94.136,260.592L90.487,261.825L86.838,262.538L84.959,262.603L83.3,263.381L82.194,264.807L82.194,266.233L81.641,267.334L79.651,267.075L78.767,264.872L77.329,263.9L73.791,264.419L72.022,264.354L66.272,262.214L64.503,261.371L63.397,259.554L60.411,252.99L59.969,248.107L62.734,249.345L65.277,247.847L67.82,245.369L70.805,244.391ZM622.231,576.628L621.235,579.235L620.24,578.287L617.918,573.782L618.582,570.638L617.476,566.125L618.029,564.817L620.904,564.163L621.567,564.401L620.683,565.827L622.341,568.382L622.562,572.537Z" fill="#2A3563" stroke="rgba(246,238,223,.35)" stroke-width="2"/>
+  <path id="sa" d="M201.281,593.661L200.507,593.661L198.295,591.358L197.079,589.646L195.752,588.523L189.892,586.218L189.007,584.739L190.003,583.26L190.555,584.739L191.661,585.567L196.526,587.696L201.944,592.185L202.939,592.598ZM357.52,879.275L359.842,879.442L358.847,878.385L358.626,877.883L359.731,876.436L363.049,879.498L362.938,883.06L362.717,883.895L361.832,883.116L361.169,882.392L360.948,881.558L360.063,880.667L356.746,881.224L354.756,880.277L351.77,877.215L350.996,875.043L352.212,874.597L353.539,873.539L354.313,871.811L353.539,870.027L355.308,870.306L356.304,872.145L356.414,876.324L356.746,877.215L356.193,878.162ZM664.359,805.662L657.061,806.676L650.095,807.691L642.244,808.818L632.735,810.171L625.327,811.185L614.49,812.762L604.76,814.114L595.693,815.408L586.516,816.703L578.776,817.828L574.131,819.122L568.713,821.878L560.31,826.206L551.796,830.586L547.484,832.831L542.839,838.664L540.517,841.578L536.205,846.898L532.999,850.927L529.239,855.68L527.58,859.982L525.037,866.513L522.826,868.187L519.177,870.306L515.86,871.811L510.663,871.644L507.788,867.573L504.581,863.332L503.033,861.602L501.706,861.49L496.51,862.048L490.207,862.718L482.909,861.992L474.395,861.155L466.434,860.429L462.453,859.87L457.256,857.077L455.929,856.518L454.492,856.407L448.411,856.295L442.218,856.239L436.026,857.133L430.166,856.798L424.085,857.301L421.873,858.362L419.551,858.306L418.003,859.256L416.787,859.703L415.128,858.865L413.248,859.088L410.484,858.362L408.604,856.574L406.946,854.953L405.177,854.059L403.186,853.556L401.417,853.5L399.206,854.506L397.879,855.456L394.451,858.586L394.341,859.703L395.889,861.546L395.336,862.439L393.345,863.555L392.793,866.513L392.461,868.131L392.129,871.978L393.014,875.043L394.23,876.157L394.341,877.494L393.677,880.11L391.797,880.89L390.471,883.394L389.586,884.562L388.148,885.897L382.399,890.289L382.067,887.732L380.298,883.95L380.187,881.224L379.303,878.552L377.755,876.491L374.88,874.374L374.548,871.421L372.447,868.521L369.683,866.178L368.024,861.881L366.919,856.127L359.51,848.577L350.222,841.634L347.347,837.655L342.703,829.632L340.381,823.283L334.189,815.971L333.968,813.156L332.973,809.72L331.535,805.887L330.761,802.841L324.459,789.566L322.468,787.473L320.699,784.473L320.257,782.208L319.704,780.962L315.392,778.752L311.19,773.137L298.916,764.221L292.835,763.369L288.08,760.184L284.542,755.973L280.783,748.794L274.148,741.035L268.62,729.944L270.389,725.879L270.278,723.071L268.509,718.254L266.629,714.581L265.302,711.077L266.408,706.018L266.74,700.377L267.846,697.382L268.62,694.096L267.624,687.459L265.745,683.935L265.966,681.565L263.865,680.408L262.096,677.804L263.865,677.862L260.658,674.273L259.442,672.303L258.226,667.433L256.678,663.719L251.702,655.234L249.269,650.054L243.851,643.41L237.991,638.45L234.342,636.23L232.573,634.185L229.477,634.068L226.16,631.144L223.838,631.086L220.963,630.618L217.535,624.94L214.66,619.665L209.795,612.738L211.011,610.917L212.449,607.977L211.785,604.152L211.011,601.561L208.91,596.787L201.834,584.858L199.954,583.142L196.969,581.13L195.199,575.917L194.315,571.291L189.45,569.035L181.267,552.255L176.402,546.348L174.522,542.404L168.994,535.883L166.34,529.35L160.701,523.348L155.836,512.94L148.427,502.444L145.221,500.631L137.591,499.906L134.274,499.12L131.288,501.417L131.067,498.515L133.168,494.461L136.043,485.976L136.707,478.505L141.351,456.307L147.874,457.408L153.292,458.386L161.143,459.792L169.325,461.197L174.08,462.052L175.628,461.686L182.262,456.245L188.233,451.287L191.772,445.278L195.199,439.383L196.747,438.153L202.055,437.108L210.458,435.324L218.751,433.6L219.304,433.046L221.295,428.301L223.727,422.315L224.28,421.698L224.833,421.08L230.804,417.68L234.342,415.638L229.256,409.631L224.391,403.923L218.973,397.521L214.439,392.541L207.473,385.056L203.05,380.12L210.901,377.806L219.415,375.302L228.039,372.733L238.433,369.661L246.505,367.277L258.668,363.697L264.528,361.937L265.634,361.497L270.168,357.219L277.023,358.415L287.306,360.239L297.258,361.937L307.762,363.948L311.19,365.645L321.252,371.668L327.886,375.615L335.516,380.245L345.136,385.93L351.66,389.861L360.174,394.907L366.697,400.63L375.101,407.894L384.168,415.824L391.687,422.007L402.081,430.459L412.364,438.768L422.315,446.935L430.387,453.43L440.449,461.625L441.334,461.93L451.507,462.846L465.328,464.128L479.15,465.349L491.644,466.508L497.062,465.349L502.923,466.081L510.884,467.118L515.639,467.789L524.706,469.069L527.47,474.43L528.465,478.141L529.35,481.787L532.003,485.066L538.195,485.005L543.613,484.945L550.358,484.823L555.776,484.763L557.435,488.039L558.209,491.312L561.416,499.059L565.949,505.101L566.944,507.273L567.718,510.59L566.944,511.856L566.613,513.241L569.93,516.553L575.569,519.32L577.67,520.042L580.102,521.304L578.223,523.167L581.54,527.611L585.299,532.049L589.391,533.067L594.919,539.833L603.101,544.197L608.188,549.929L607.746,550.048L606.198,549.452L604.428,548.676L603.876,549.392L603.876,551.778L604.428,554.58L606.972,557.023L609.294,558.75L610.178,562.082L608.298,569.213L607.746,569.154L606.529,568.56L605.202,568.441L604.539,568.857L606.087,573.96L607.524,577.873L609.404,580.952L610.952,585.508L612.168,587.4L617.586,592.244L619.135,596.257L620.683,603.74L624,607.859L625.879,611.093L628.312,613.796L629.86,617.494L632.071,620.368L633.288,621.072L634.946,621.365L637.158,621.365L639.701,620.662L642.465,619.958L644.677,621.365L646.888,621.189L647.109,622.538L645.672,624.354L643.792,628.921L646.446,629.682L648.879,630.033L650.758,630.794L651.753,630.794L651.753,631.729L651.864,636.113L652.527,637.749L653.633,639.209L655.292,641.427L656.95,643.644L658.719,645.859L660.378,648.016L662.037,650.229L663.806,652.441L665.464,654.594L667.123,656.805L668.782,659.014L670.551,661.222L672.209,663.37L673.868,665.576L675.637,667.781L677.296,669.984L678.954,672.129L680.613,674.331L682.05,676.126L684.593,676.473L685.478,676.589L687.8,676.878L691.338,677.399L696.093,677.978L701.622,678.73L707.814,679.54L714.448,680.408L721.304,681.333L728.159,682.258L734.683,683.126L740.875,683.935L746.514,684.686L751.158,685.322L754.807,685.784L757.129,686.073L757.903,686.188L760.336,686.535L760.778,686.419L762.879,683.762L765.09,687.517L766.97,690.634L769.513,694.961L772.277,699.514L774.931,703.832L776.811,707.111L775.816,710.445L774.71,714.122L773.604,717.738L772.388,721.409L771.282,725.077L770.177,728.742L769.071,732.404L767.965,736.007L766.749,739.664L765.643,743.318L764.537,746.97L763.432,750.562L762.326,754.208L761.22,757.851L760.004,761.492L758.898,765.074L757.792,768.71L756.466,773.081L753.148,774.215L747.952,776.087L742.644,777.958L737.337,779.828L732.029,781.755L726.722,783.624L721.525,785.492L716.217,787.36L710.91,789.227L705.602,791.093L700.295,792.958L695.098,794.823L689.79,796.688L684.483,798.552L679.175,800.415L673.978,802.277L668.671,804.139ZM191.882,582.432L191.551,582.905L190.224,581.663L190.334,579.057L191.44,577.576L191.329,579.59L191.882,581.663Z" fill="rgba(200,150,46,.0)" stroke="rgba(200,150,46,0)" stroke-width="3"/>
+ </g>
+ <rect x="0" y="0" width="900" height="1000" rx="28" fill="none" stroke="rgba(246,238,223,.18)" stroke-width="3"/>
+ <text id="saL" x="419.3" y="657.2" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="40" fill="#E9C77A" opacity="0">સાઉદી અરેબિયા<tspan x="419.3" dy="30" font-family="Inter" font-size="17" letter-spacing="4" fill="#CFC9BD">SAUDI ARABIA</tspan></text>
+ <path id="route" d="M768.2 598.2 Q 470 330 139.5 361.4" fill="none" stroke="#F6EEDF" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/>
+ <path id="div" d="M302 364 Q 220 400 192.6 490.8" fill="none" stroke="#5FB36A" stroke-width="8" stroke-linecap="round"/>
+ <g id="pD" filter="url(#sh)"><circle cx="768.2" cy="598.2" r="15" fill="#F26A21" stroke="#0F1733" stroke-width="5"/><text x="768.2" y="598.2" dx="-4" dy="62" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="44" fill="#F6EEDF">દુબઈ</text><text x="768.2" y="598.2" dy="100" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="4" fill="#CFC9BD">DUBAI</text></g>
+ <g id="pT" filter="url(#sh)"><circle cx="139.5" cy="361.4" r="15" fill="#F26A21" stroke="#0F1733" stroke-width="5"/><text x="139.5" y="361.4" dx="20" dy="-76" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="44" fill="#F6EEDF">તેલ અવીવ</text><text x="139.5" y="361.4" dx="20" dy="-36" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="4" fill="#CFC9BD">TEL AVIV</text></g>
+ <g id="pK" opacity="0" filter="url(#sh)"><circle cx="192.6" cy="490.8" r="18" fill="#5FB36A" stroke="#0F1733" stroke-width="5"/><text x="192.6" y="490.8" dx="-80" dy="-50" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="48" fill="#F6EEDF">તબૂક</text><text x="192.6" y="490.8" dx="-80" dy="-6" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="4" fill="#CFC9BD">TABUK</text></g>
+ <g id="plane"><path d="M-30 0 L-10 -4 L6 -30 L14 -30 L6 -4 L26 -3 L32 -12 L38 -12 L35 0 L38 12 L32 12 L26 3 L6 4 L14 30 L6 30 L-10 4 Z" transform="rotate(180) scale(1.25)" fill="#F6EEDF" stroke="#0F1733" stroke-width="2"/></g>
+</svg></div>
+<div class="cr" id="c2" style="top:1372px">ILLUSTRATIVE ROUTE · map: Natural Earth</div>
+<div class="chip" id="k2" style="left:84px;top:372px">30 સપ્ટેમ્બર<small>30 SEP 2026</small></div>
+<div class="card" id="m2" style="left:84px;top:1060px"><div class="n" id="n172">૦</div><div class="u">મુસાફરો<small>PASSENGERS</small></div></div>
+<!-- 3 + 4 · the cockpit -->
+<div class="ck" id="ck"><svg viewBox="0 0 900 900">
+ <path d="M150 560 L150 300 C 150 150, 300 40, 450 30 C 600 40, 750 150, 750 300 L750 560 Z" fill="rgba(15,23,51,.75)" stroke="#F6EEDF" stroke-width="6"/>
+ <path d="M240 230 C 300 130, 600 130, 660 230" fill="none" stroke="rgba(120,180,230,.6)" stroke-width="14" stroke-linecap="round"/>
+ <rect x="410" y="250" width="80" height="210" rx="12" fill="rgba(246,238,223,.12)" stroke="rgba(246,238,223,.4)" stroke-width="3"/>
+ <g id="seatC"><rect x="230" y="300" width="130" height="150" rx="26" fill="#1B2F6B" stroke="#C8962E" stroke-width="5"/><text x="295" y="505" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="40" fill="#F6EEDF">કેપ્ટન</text><text x="295" y="532" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="4" fill="#CFC9BD">CAPTAIN</text></g>
+ <g id="seatF"><rect x="540" y="300" width="130" height="150" rx="26" fill="#1B2F6B" stroke="rgba(246,238,223,.45)" stroke-width="5"/><text x="605" y="505" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="40" fill="#F6EEDF">કો-પાઈલટ</text><text x="605" y="532" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="4" fill="#CFC9BD">CO-PILOT</text></g>
+ <circle id="hit" cx="295" cy="375" r="40" fill="none" stroke="#E0453A" stroke-width="8" opacity="0"/>
+ <path id="arrowF" d="M560 360 C 480 330, 420 340, 360 370" fill="none" stroke="#E0453A" stroke-width="8" stroke-linecap="round" opacity="0"/>
+ <line x1="150" y1="560" x2="750" y2="560" stroke="#F6EEDF" stroke-width="6"/>
+ <rect x="390" y="552" width="120" height="16" fill="#0F1733"/>
+ <g id="door"><rect x="390" y="552" width="120" height="16" rx="4" fill="#F26A21"/></g>
+ <text id="doorL" opacity="0" x="450" y="610" text-anchor="middle" font-family="Anek Gujarati" font-weight="800" font-size="36" fill="#F26A21">કોકપિટનો દરવાજો<tspan x="450" dy="26" font-family="Inter" font-size="16" letter-spacing="4" fill="#CFC9BD">COCKPIT DOOR</tspan></text>
+ <g id="crowd" opacity="0"></g>
+ <g id="held" opacity="0"><rect x="520" y="290" width="170" height="170" rx="30" fill="none" stroke="#5FB36A" stroke-width="8"/></g>
+</svg></div>
+<div class="cr" id="c3" style="top:1400px">ILLUSTRATIVE DIAGRAM · not to scale</div>
+<div class="tagw y" id="t3" style="left:84px;top:372px">આરોપ<small>ALLEGED · AS REPORTED</small></div>
+<div class="face" id="f3" style="left:84px;top:1200px;width:160px;height:160px;border-width:5px"><img src="img/face.jpg" alt=""></div>
+<div class="tagw" id="t3b" style="left:270px;top:1215px">કેપ્ટન સ્મિત મચ્છર<small>CAPT. SMIT MACHCHHAR · INJURED</small></div>
+<div class="steps" id="st"><b id="b1">૧</b><b id="b2">૨</b><b id="b3">૩</b></div>
+<div class="stepname" id="sn1">દરવાજો ખોલ્યો<small>HE OPENED THE DOOR</small></div>
+<div class="stepname" id="sn2">મુસાફરો + ક્રૂ<small>PASSENGERS AND CREW RUSH IN</small></div>
+<div class="stepname" id="sn3">હુમલાખોર કાબૂમાં<small>ATTACKER OVERPOWERED</small></div>
+<!-- 5 · landed -->
+<div class="tagw g" id="t5" style="left:84px;top:372px">સલામત ઉતરાણ<small>LANDED SAFELY · DIVERTED</small></div>
+<!-- 6 · the honour -->
+<div class="chip n" id="k6" style="left:84px;top:372px">રવિવાર · ગાંધીનગર<small>27 DEC</small></div>
+<div class="card" id="m6" style="left:84px;top:1040px;text-align:left"><div class="n" id="n25" style="font-size:132px">₹૨૫ લાખ</div><div class="u">વિશિષ્ટ ગુજરાત ગરિમા સન્માન<small>VISHISHT GUJARAT GARIMA SAMMAN</small></div></div>
+<div class="cr" id="c6" style="top:1350px">Photo: Gujarat CMO, via DeshGujarat, 27 Dec 2026</div>
+<!-- 7 · share -->
+<div class="seal" id="cta" style="top:1180px">✈️ પાઈલટ બનવા માંગતા મિત્રને મોકલો</div>
+<div class="cr" id="c7" style="top:1100px">FILE PHOTO · Md Shaifuzzaman Ayon, Wikimedia Commons, CC BY-SA 4.0</div>
+</div>
+ <div id="end"><img class="sym" src="brand/otlo-symbol-indigo.svg" alt=""><div class="mark">ઓટલો</div><div class="step"><b></b><i></i></div>
+  <div class="tl">ગુજરાતની વાતો, ઓટલા પર</div><div class="hd">@OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script><script src="vendor/otlo-map.js"></script><script src="vendor/otlo-time.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- v7 PROOF PAGE helper (15 Dec 2026). Markup in WORLD: <div class="proof [torn]" id="pf1" style="left:..;top:.."></div>
+// proof('#pf1', at, {page:'sacnilk', crop:[x,y,w,h] (still px), w:900 (on-screen width), site:'sacnilk.com', date:'15 DEC 2026',
+//   marks:[{p:'exact phrase', at:secs, style:'marker'|'underline'|'loop', rect:[x,y,w,h] (optional override, still px)}], zoom:true|false, tilt:-1.6,
+//   out: secs (optional fade-out time)}). Page stills + phrase boxes come from img/page_<name>.png/.json (capture_pages.py) via window.PAGES.
+const proof = (sel, at, o) => {
+  const box = document.querySelector(sel), P = (window.PAGES || {})[o.page];
+  if (!P) throw new Error('proof: no captured page ' + o.page);
+  const [cx, cy, cw, ch] = o.crop || [0, 0, P.size[0], Math.min(P.size[1], 1200)], W = o.w || 900, k = W / cw, H = ch * k;
+  const torn = box.classList.contains('torn');
+  box.innerHTML = `<div class="win"><div class="bar"><i></i><i></i><i></i><u>🔒 ${o.site || ''}</u></div><div class="vp" style="width:${W}px;height:${H}px">
+    <div class="pg"><img src="img/page_${o.page}.png" style="width:${P.size[0] * k}px;height:${P.size[1] * k}px;left:${-cx * k}px;top:${-cy * k}px"></div></div>
+    <div class="sweep"></div></div><div class="src">${o.site || ''}${o.date ? ' · <b>' + o.date + '</b>' : ''}</div>`;
+  const pg = box.querySelector('.pg');
+  if (torn) {
+    let r = 11, pts = []; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= 30; i++) pts.push(`${i / 30 * 100}% ${rnd() * 1.6}%`); for (let i = 0; i <= 30; i++) pts.push(`${100 - rnd() * 1}% ${i / 30 * 100}%`);
+    for (let i = 30; i >= 0; i--) pts.push(`${i / 30 * 100}% ${100 - rnd() * 1.8}%`); for (let i = 30; i >= 0; i--) pts.push(`${rnd() * 1}% ${i / 30 * 100}%`);
+    box.querySelector('.win').style.clipPath = `polygon(${pts.join(',')})`;
+    box.insertAdjacentHTML('afterbegin', `<div class="tp" style="left:40px;top:-18px;transform:rotate(-6deg)"></div><div class="tp" style="right:40px;top:-14px;transform:rotate(5deg)"></div>`);
+  }
+  const ms = (o.marks || []).map((m, i) => {
+    const rc = m.rect || P.rects[m.p]; if (!rc) throw new Error('proof: phrase not captured: ' + m.p);
+    const x = (rc[0] - cx) * k, y = (rc[1] - cy) * k, w = rc[2] * k, h = rc[3] * k, st = m.style || 'marker';
+    let el;
+    if (st === 'underline') { el = document.createElement('div'); el.className = 'ul'; Object.assign(el.style, {left: x + 'px', top: y + h + 2 + 'px', width: w + 'px'}); }
+    else if (st === 'loop') {
+      const rx = w / 2 + 24, ry = h / 2 + 20, c1 = x + w / 2, c2 = y + h / 2;
+      el = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); el.setAttribute('class', 'loop'); el.setAttribute('width', W); el.setAttribute('height', H);
+      el.innerHTML = `<path id="${box.id}_lp${i}" d="M ${c1 - rx * .2} ${c2 - ry} C ${c1 + rx * 1.1} ${c2 - ry * 1.15}, ${c1 + rx * 1.05} ${c2 + ry * 1.1}, ${c1} ${c2 + ry} S ${c1 - rx * 1.12} ${c2 + ry * .2}, ${c1 - rx * .95} ${c2 - ry * .35} S ${c1 + rx * .1} ${c2 - ry * 1.3}, ${c1 + rx * .45} ${c2 - ry * .98}"/>`;
+    } else { el = document.createElement('div'); el.className = 'mk'; Object.assign(el.style, {left: x - 4 + 'px', top: y - 2 + 'px', width: w + 8 + 'px', height: h + 4 + 'px'}); }
+    pg.appendChild(el); return {el, st, x, y, w, h, at: m.at, i};
+  });
+  // entrance: rise + settle (clipping lands with a small tilt); light sweep across the window
+  tl.fromTo(box, {opacity: 0, y: 70, rotation: torn ? (o.tilt ?? -1.6) + 3 : 0, scale: .96}, {opacity: 1, y: 0, rotation: torn ? (o.tilt ?? -1.6) : 0, scale: 1, duration: .55, ease: E}, at);
+  tl.fromTo(box.querySelector('.sweep'), {x: '-120%'}, {x: '120%', duration: .8, ease: 'power2.inOut'}, at + .25);
+  sfx(torn ? 'paper' : 'whoosh', at);
+  // marks land on their words (0-0.1 s before)
+  ms.forEach(m => {
+    if (m.st === 'loop') { const path = '#' + box.id + '_lp' + m.i; tl.fromTo(path, {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.out'}, m.at - .05); }
+    else tl.to(m.el, {scaleX: 1, duration: m.st === 'underline' ? .35 : .4, ease: 'expo.out'}, m.at - .05);
+    sfx('marker', m.at - .05);
+  });
+  // optional camera inside the page: one eased move per group of marks (within .7 s), capped 1.4x, never past the crop edge
+  if (o.zoom && ms.length) {
+    const groups = []; ms.slice().sort((a, b) => a.at - b.at).forEach(m => {
+      const g = groups[groups.length - 1];
+      if (g && m.at - g.last < .7) Object.assign(g, {x0: Math.min(g.x0, m.x), y0: Math.min(g.y0, m.y), x1: Math.max(g.x1, m.x + m.w), y1: Math.max(g.y1, m.y + m.h), last: m.at});
+      else groups.push({at: m.at, last: m.at, x0: m.x, y0: m.y, x1: m.x + m.w, y1: m.y + m.h}); });
+    groups.forEach(g => {
+      const z = Math.max(1.12, Math.min(1.4, (W * .78) / Math.max(1, g.x1 - g.x0)));
+      const fx = Math.min(Math.max((g.x0 + g.x1) / 2, W / (2 * z)), W - W / (2 * z)), fy = Math.min(Math.max((g.y0 + g.y1) / 2, H / (2 * z)), H - H / (2 * z));
+      tl.to(pg, {x: W / 2 - fx * z, y: H / 2 - fy * z, scale: z, duration: 1.1, ease: 'power3.inOut'}, g.at - .3);
+    });
+  } else tl.fromTo(pg, {scale: 1}, {scale: 1.035, duration: 4, ease: 'none', transformOrigin: '50% 30%'}, at);
+  if (o.out !== undefined) tl.to(box, {opacity: 0, y: -30, duration: .35, ease: I}, o.out);
+};
+// ---- v8 helpers (17 Dec 2026). All deterministic, all with a reason on screen.
+// reveal: a photo or panel uncovers along a direction (l, r, u, d) like a page turned over; the content holds still
+const reveal = (sel, at, dir = 'l', dur = .7) => { const from = {l: 'inset(0 100% 0 0)', r: 'inset(0 0 0 100%)', u: 'inset(100% 0 0 0)', d: 'inset(0 0 100% 0)'}[dir];
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel, {clipPath: from}, {clipPath: 'inset(0 0 0 0)', duration: dur, ease: 'power3.inOut'}, at); sfx('paper', at); };
+// pop: a small object (badge, icon, price tag) lands with a little overshoot and a pop sound
+const pop = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, scale: .4, rotation: o.r ?? 0}, {opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'back.out(2.2)', stagger: o.st ?? .12}, at);
+  const n = document.querySelectorAll(sel).length; for (let i = 0; i < n; i++) sfx('pop', at + i * (o.st ?? .12) + .05); };
+// ticks: a checklist where each item gets its tick on the word that names it (times = [secs per item])
+const ticks = (sel, times) => document.querySelectorAll(sel).forEach((el, i) => { const at = times[i]; if (at === undefined) return;
+  enter(el, at - .15, {y: 24, d: .4}); const t = el.querySelector('.tk'); if (t) { tl.fromTo(t, {scale: 0}, {scale: 1, duration: .35, ease: 'back.out(3)'}, at); sfx('tick', at); } });
+// footage: a framed, muted real clip (<div class="foot" id="f1"><video class="clip" muted playsinline data-start=".." data-duration=".." ...></video></div>)
+// rises into place; the video's own data-start/data-duration time it (never play/pause/seek it)
+const footage = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, y: 50, scale: .97}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: E}, at); sfx('shutter', at);
+  if (o.out !== undefined) tl.to(sel, {opacity: 0, duration: .3, ease: I}, o.out); };
+// scene3d: a Three.js shot inside a host div (<div class="s3d" id="m3" style="left:0;top:210px;width:1080px;height:1180px"></div>)
+// types: card3d {img}, diorama {layers}, map3d {to:[lon,lat]}, stack3d {n, kind, color}, petals {n}. See runtime/otlo-3d8.js.
+const scene3d = (sel, at, dur, o = {}) => {
+  if (!window.__otlo3dDone) { window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady.otlo3d = new Promise(r => window.__otlo3dDone = r); }
+  (window.OTLO_3D = window.OTLO_3D || []).push({...o, host: sel, start: at, dur});
+  tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: o.fade ?? .3, ease: 'power2.out'}, at);
+  if (o.out !== false) tl.to(sel, {opacity: 0, duration: .3, ease: I}, at + dur - .3);
+  const s = {card3d: 'whoosh', map3d: 'whoosh', stack3d: 'coin', diorama: 'whoosh'}[o.type]; if (s && o.sfx !== false) sfx(s, at); };
+// ==== OTLO STUDIO 3.0 helpers (23 Dec 2026). Transitions carry the story from one beat to the next; never decoration.
+// jwipe: the jharokha window (brand mark) rises to fill the frame, the camera cuts behind it, the window opens out. Use for chapter turns (max 2 a Reel).
+const jwipe = (at, x, y, z = 1, dur = .9) => { tl.set('#xf', {opacity: 1}, at);
+  tl.fromTo('#xf svg.arch', {scale: .04, opacity: 1}, {scale: 1.05, duration: dur * .5, ease: 'power3.in'}, at); cut(at + dur * .5, x, y, z);
+  tl.to('#xf svg.arch', {scale: 1.6, opacity: 0, duration: dur * .5, ease: 'power2.out'}, at + dur * .5); tl.set('#xf', {opacity: 0}, at + dur + .02);
+  sfx('whoosh', at + dur * .3); };
+// barwipe: the OTLA two-step (brass, kesudo, indigo) sweeps across, the camera cuts behind it. Use for a "but…" turn or a time jump.
+const barwipe = (at, x, y, z = 1, dur = .8) => { tl.set('#xf', {opacity: 1}, at);
+  ['.b1', '.b2', '.b3'].forEach((b, k) => { tl.fromTo('#xf ' + b, {x: -2600}, {x: -200, duration: dur * .45, ease: 'power3.in'}, at + k * .05);
+    tl.to('#xf ' + b, {x: 2200, duration: dur * .45, ease: 'power3.out'}, at + dur * .5 + k * .05); });
+  cut(at + dur * .5 + .1, x, y, z); tl.set('#xf', {opacity: 0}, at + dur + .2); sfx('whoosh', at + dur * .25); };
+// whip: fast camera move with motion blur (a whip pan) for quick "meanwhile" cuts inside one world.
+const whip = (at, x, y, z = 1, dur = .5) => { look(at, x, y, z, dur, 'expo.inOut');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(16px)', duration: dur * .5, ease: 'power2.in'}, at);
+  tl.to('#cam', {filter: 'blur(0px)', duration: dur * .5, ease: 'power2.out'}, at + dur * .5); sfx('whoosh', at + dur * .2); };
+// zoomthru: push the camera INTO a detail (a window, an eye, a photo) and come out in the next zone.
+const zoomthru = (at, fx, fy, x, y, z = 1, dur = .8) => { look(at, fx, fy, 3.2, dur * .55, 'power3.in');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(10px)', duration: dur * .25, ease: 'power2.in'}, at + dur * .3);
+  cut(at + dur * .55, x, y, z * 1.4); look(at + dur * .55, x, y, z, dur * .45, 'power3.out'); tl.to('#cam', {filter: 'blur(0px)', duration: dur * .3}, at + dur * .55);
+  sfx('whoosh', at + dur * .2); };
+// slam: a number or word hits the frame with a white flash and a low impact (the payoff beat only, once or twice a Reel).
+const slam = (sel, at) => { tl.fromTo(sel, {opacity: 0, scale: 2.3}, {opacity: 1, scale: 1, duration: .24, ease: 'power4.in'}, at);
+  tl.fromTo('#xf', {opacity: 0}, {opacity: 1, duration: .01}, at + .24); tl.fromTo('#xf .flash', {opacity: .22}, {opacity: 0, duration: .3}, at + .24); tl.set('#xf', {opacity: 0}, at + .56);
+  sfx('impact', at + .22); };
+// lt3: lower third (name + role) for a person or a place; slides in on the accent bar.
+const lt3 = (sel, at, out) => { tl.fromTo(sel, {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: .5, ease: E}, at); if (out !== undefined) tl.to(sel, {opacity: 0, x: -30, duration: .3, ease: I}, out); };
+// oldfilm: archival flicker on an element holding .arch photos + an .archfx overlay (history reconstructions), from a to b.
+const oldfilm = (sel, a, b) => { for (let t = a, k = 0; t < b; t += 1 / 12, k++) tl.set(sel + ' .archfx', {x: ((k * 53) % 90) - 45, opacity: .22 + ((k * 7) % 5) * .04}, t); };
+// hush: the music bed drops away for a beat (0.3-0.5 s) right before a reveal; pair with slam() or a held image.
+const hush = (at, dur = .45) => sfx('hush:' + dur, at);
+// karaoke subtitles: each word of the Gujarati line lights up as it is spoken (timed by character share inside the subtitle).
+const karaoke = () => document.querySelectorAll('#subs .sub').forEach(d => { const g = d.querySelector('.g'); if (!g || g.dataset.k) return; g.dataset.k = 1;
+  const ws = g.textContent.split(/\s+/).filter(Boolean); g.innerHTML = ws.map(w => `<span class="kw">${w}</span>`).join(' ');
+  const a = +d.dataset.start, D = +d.dataset.duration * .94, tot = ws.reduce((n, w) => n + w.length, 0); let t = a;
+  g.querySelectorAll('.kw').forEach((s, i) => { tl.set(s, {opacity: 1, color: '#FFC08F'}, t); tl.set(s, {color: '#FFFFFF'}, t + Math.max(.18, D * ws[i].length / tot)); t += D * ws[i].length / tot; }); });
+if (window.SUBSTYLE === 'karaoke') karaoke();
+// ---- STUDIO 3.0 drawings (24 Dec 2026): hand-drawn marks, line-art doodles and handwriting, all deterministic (seeded wobble)
+const _rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)(42);
+const _wob = (pts, a = 6) => pts.map(([x, y]) => [x + (_rnd() - .5) * a, y + (_rnd() - .5) * a]);
+const _path = pts => 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L');
+const _curve = pts => { let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`; for (let i = 1; i < pts.length - 1; i++) { const mx = (pts[i][0] + pts[i + 1][0]) / 2, my = (pts[i][1] + pts[i + 1][1]) / 2; d += ` Q${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`; } const l = pts[pts.length - 1]; return d + ` L${l[0].toFixed(1)} ${l[1].toFixed(1)}`; };
+const SHAPES = {
+  circle: (w, h) => { const p = []; for (let i = 0; i <= 26; i++) { const a = -1.2 + i / 24 * Math.PI * 2.08; p.push([w / 2 + Math.cos(a) * w / 2 * (1 + (_rnd() - .5) * .06), h / 2 + Math.sin(a) * h / 2 * (1 + (_rnd() - .5) * .06)]); } return [_curve(p)]; },
+  underline: (w, h) => [_curve(_wob([[0, h * .6], [w * .3, h * .45], [w * .65, h * .58], [w, h * .4]], 8))],
+  double: (w, h) => [_curve(_wob([[0, h * .35], [w * .5, h * .25], [w, h * .3]], 6)), _curve(_wob([[w * .05, h * .8], [w * .55, h * .7], [w * .95, h * .78]], 6))],
+  arrow: (w, h) => [_curve(_wob([[0, h], [w * .35, h * .35], [w * .92, h * .08]], 6)), _path(_wob([[w * .68, h * .02], [w * .95, h * .07], [w * .86, h * .32]], 5))],
+  arrowdown: (w, h) => [_curve(_wob([[w * .5, 0], [w * .45, h * .5], [w * .5, h * .92]], 6)), _path(_wob([[w * .3, h * .72], [w * .5, h * .96], [w * .7, h * .72]], 5))],
+  bracket: (w, h) => [_path(_wob([[0, 0], [0, h * .5], [w * .5, h * .5], [w * .5, h], [w * .5, h * .5], [w, h * .5], [w, 0]], 4))],
+  box: (w, h) => [_path(_wob([[4, 4], [w, 0], [w - 4, h], [0, h - 4], [6, 2]], 7))],
+  cross: (w, h) => [_path(_wob([[0, 0], [w, h]], 8)), _path(_wob([[w, 0], [0, h]], 8))],
+  tick: (w, h) => [_path(_wob([[0, h * .55], [w * .35, h], [w, 0]], 6))],
+  star: (w, h) => { const p = []; for (let i = 0; i <= 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? .42 : 1; p.push([w / 2 + Math.cos(a) * w / 2 * r, h / 2 + Math.sin(a) * h / 2 * r]); } return [_path(_wob(p, 4))]; },
+  sparkle: (w, h) => [_path(_wob([[w / 2, 0], [w / 2, h]], 3)), _path(_wob([[0, h / 2], [w, h / 2]], 3)), _path(_wob([[w * .2, h * .2], [w * .8, h * .8]], 3)), _path(_wob([[w * .8, h * .2], [w * .2, h * .8]], 3))],
+  heart: (w, h) => [_curve([[w / 2, h], [w * .05, h * .5], [w * .1, h * .1], [w * .45, h * .12], [w / 2, h * .32], [w * .55, h * .12], [w * .9, h * .1], [w * .95, h * .5], [w / 2, h]])],
+  book: (w, h) => [_path(_wob([[w * .5, h * .15], [w * .05, h * .05], [w * .05, h * .85], [w * .5, h * .95], [w * .95, h * .85], [w * .95, h * .05], [w * .5, h * .15], [w * .5, h * .95]], 4)),
+    _path(_wob([[w * .14, h * .3], [w * .4, h * .35]], 3)), _path(_wob([[w * .14, h * .45], [w * .4, h * .5]], 3)), _path(_wob([[w * .6, h * .35], [w * .86, h * .3]], 3)), _path(_wob([[w * .6, h * .5], [w * .86, h * .45]], 3))],
+  ship: (w, h) => [_path(_wob([[0, h * .62], [w, h * .62], [w * .82, h * .92], [w * .14, h * .92], [0, h * .62]], 4)), _path(_wob([[w * .48, h * .62], [w * .48, 0]], 3)),
+    _path(_wob([[w * .48, h * .05], [w * .82, h * .5], [w * .48, h * .5]], 4)), _path(_wob([[w * .44, h * .1], [w * .16, h * .5], [w * .44, h * .5]], 4))],
+  pen: (w, h) => [_path(_wob([[w * .1, h * .9], [w * .2, h * .6], [w * .85, h * .05], [w * .95, h * .15], [w * .4, h * .8], [w * .1, h * .9]], 3)), _path(_wob([[w * .2, h * .6], [w * .4, h * .8]], 3))],
+  school: (w, h) => [_path(_wob([[0, h * .45], [w * .5, 0], [w, h * .45]], 4)), _path(_wob([[w * .1, h * .4], [w * .1, h], [w * .9, h], [w * .9, h * .4]], 4)), _path(_wob([[w * .42, h], [w * .42, h * .65], [w * .58, h * .65], [w * .58, h]], 3))],
+  wave: (w, h) => [_curve(_wob([[0, h / 2], [w * .125, 0], [w * .25, h / 2], [w * .375, h], [w * .5, h / 2], [w * .625, 0], [w * .75, h / 2], [w * .875, h], [w, h / 2]], 4))],
+  // 24 Dec v3 additions: a cooking pot with handles, rising steam, a speech bubble, a map pin, a medal, a question mark
+  pot: (w, h) => [_curve(_wob([[w * .08, h * .38], [w * .1, h * .8], [w * .3, h * .97], [w * .7, h * .97], [w * .9, h * .8], [w * .92, h * .38]], 4)), _path(_wob([[w * .02, h * .38], [w * .98, h * .38]], 3)),
+    _curve(_wob([[w * .08, h * .5], [0, h * .52], [w * .08, h * .62]], 2)), _curve(_wob([[w * .92, h * .5], [w, h * .52], [w * .92, h * .62]], 2)), _curve(_wob([[w * .35, h * .38], [w * .5, h * .28], [w * .65, h * .38]], 3))],
+  steam: (w, h) => [0, 1, 2].map(i => _curve(_wob([[w * (.2 + i * .3), h], [w * (.12 + i * .3), h * .7], [w * (.26 + i * .3), h * .45], [w * (.14 + i * .3), h * .2], [w * (.22 + i * .3), 0]], 3))),
+  bubble: (w, h) => [_curve(_wob([[w * .2, h * .78], [w * .02, h * .55], [w * .06, h * .15], [w * .5, h * .02], [w * .94, h * .15], [w * .98, h * .55], [w * .8, h * .78], [w * .4, h * .8], [w * .22, h], [w * .26, h * .78]], 5))],
+  pin: (w, h) => [_curve(_wob([[w / 2, h], [w * .12, h * .45], [w * .2, h * .1], [w / 2, 0], [w * .8, h * .1], [w * .88, h * .45], [w / 2, h]], 3)), SHAPES_circ(w * .5, h * .35, w * .16)],
+  medal: (w, h) => [_path(_wob([[w * .3, 0], [w * .45, h * .42]], 3)), _path(_wob([[w * .7, 0], [w * .55, h * .42]], 3)), SHAPES_circ(w / 2, h * .68, Math.min(w, h) * .3)],
+  leaf: (w, h) => [_curve(_wob([[w * .05, h * .95], [w * .2, h * .35], [w * .6, h * .05], [w * .95, h * .05], [w * .85, h * .5], [w * .45, h * .9], [w * .05, h * .95]], 4)), _path(_wob([[w * .08, h * .92], [w * .7, h * .3]], 3))],
+  car: (w, h) => [_curve(_wob([[w * .04, h * .72], [w * .06, h * .45], [w * .26, h * .4], [w * .36, h * .12], [w * .7, h * .12], [w * .82, h * .4], [w * .96, h * .48], [w * .96, h * .72], [w * .04, h * .72]], 3)), SHAPES_circ(w * .26, h * .76, h * .14), SHAPES_circ(w * .76, h * .76, h * .14)],
+  question: (w, h) => [_curve(_wob([[w * .2, h * .28], [w * .3, h * .05], [w * .7, h * .02], [w * .8, h * .3], [w * .5, h * .5], [w * .5, h * .72]], 4)), _path(_wob([[w * .5, h * .88], [w * .5, h * .95]], 2))]
+};
+function SHAPES_circ(cx, cy, r) { const p = []; for (let i = 0; i <= 22; i++) { const a = i / 20 * Math.PI * 2.05; p.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } return _curve(p); }
+// sketch(sel, shape, at, {dur, col, w}): draws a hand-drawn mark or line-art doodle inside an absolutely placed box (left/top/width/height)
+const sketch = (sel, shape, at, o = {}) => { const el = document.querySelector(sel); const W = el.offsetWidth || parseFloat(el.style.width), H = el.offsetHeight || parseFloat(el.style.height);
+  el.innerHTML = `<svg class="sk" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">` + SHAPES[shape](W, H).map(d => `<path d="${d}" stroke="${o.col || '#F26A21'}" stroke-width="${o.w || 8}"/>`).join('') + '</svg>';
+  gsap.set(el, {opacity: 1}); const ps = el.querySelectorAll('path');
+  tl.fromTo(ps, {drawSVG: '0%'}, {drawSVG: '100%', duration: o.dur || .6, ease: 'power2.inOut', stagger: (o.dur || .6) * .35}, at); if (o.sfx !== false) sfx('marker', at); };
+// handwrite(sel, at, dur): a Gujarati word written stroke by stroke, then filled (an <svg class="hw"><text>…</text></svg>)
+const handwrite = (sel, at, dur = 1.2, col = '#F6EEDF') => { const t = document.querySelector(sel + ' text'); gsap.set(sel, {opacity: 1});
+  t.setAttribute('stroke', col); t.setAttribute('fill', col); t.setAttribute('stroke-width', 3); t.style.strokeDasharray = 2600; t.style.strokeDashoffset = 2600;
+  tl.to(t, {strokeDashoffset: 0, duration: dur, ease: 'power1.inOut'}, at); tl.to(t, {fillOpacity: 1, duration: .4}, at + dur * .75); sfx('marker', at); };
+// cutin(sel, at, from): a cut-out subject (no frame) rises into the scene with a soft shadow
+const cutin = (sel, at, from = {y: 120}) => tl.fromTo(sel, {opacity: 0, ...from}, {opacity: 1, x: 0, y: 0, duration: .7, ease: E}, at);
+// ---- the film
+
+const s = id => L[id].s, w = (id, t) => L[id].s + t, e = id => L[id].e;
+const show = (sel, t, d = .6) => tl.fromTo(sel, {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const fade = (sel, t, d = .5, to = 1) => tl.fromTo(sel, {opacity: 0}, {opacity: to, duration: d, ease: 'power1.out', immediateRender: false}, t);
+const hide = (sel, t, d = .4) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.out'}, t);
+const GU = n => String(n).replace(/[0-9]/g, c => '૦૧૨૩૪૫૬૭૮૯'[c]);
+// crowd pictograms behind the door (passengers + crew)
+let C = ''; [[330, 650], [400, 690], [470, 650], [540, 690], [610, 650], [260, 690]].forEach(([x, y], i) => {
+  C += `<g transform="translate(${x},${y - 10})"><g class="pp"><circle cx="0" cy="-34" r="16" fill="${i === 2 ? '#C8962E' : '#F6EEDF'}"/><path d="M-22 22 C -22 -6, 22 -6, 22 22 Z" fill="${i === 2 ? '#C8962E' : '#F6EEDF'}"/></g></g>`; });
+document.querySelector('#crowd').innerHTML = C;
+gsap.set('#plane', {opacity: 0});
+kicker(.3);
+
+// 1 · frame 0: the real 737 already pushing in, hook on screen
+tl.set('#pl1', {opacity: 1}, 0); tl.fromTo('#pln1', {scale: 1.0}, {scale: 1.12, duration: e('s1') + .3, ease: 'none'}, 0);
+show('#h1', .05, .45); sfx('whoosh', .02); fade('#c1', .5, .4);
+tl.fromTo('#f1', {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(1.8)', immediateRender: false}, w('s1', 1.75)); sfx('pop', w('s1', 1.75));
+// 2 · the flight: map, route draws Dubai -> Tel Aviv with the plane on it; 30 Sep; 172 passengers count up
+hide(['#h1', '#c1', '#f1'], s('s2') - .2, .3); hide('#pl1', s('s2') - .15, .45); fade('#pl2', s('s2') - .15, .5);
+tl.fromTo('#map', {opacity: 0, scale: 1.05}, {opacity: 1, scale: 1, duration: .7, ease: 'power2.out', immediateRender: false}, s('s2'));
+fade('#c2', s('s2') + .3, .4, .9); show('#k2', s('s2') + .1, .4);
+draw('#route', w('s2', .3), 1.6, 'power1.inOut'); sfx('whoosh', w('s2', .3));
+tl.set('#plane', {opacity: 1}, w('s2', .3));
+tl.fromTo('#plane', {motionPath: {path: '#route', align: '#route', alignOrigin: [.5, .5], autoRotate: true, start: 0, end: 0}},
+  {motionPath: {path: '#route', align: '#route', alignOrigin: [.5, .5], autoRotate: true, start: 0, end: .75}, duration: 2.6, ease: 'power1.inOut', immediateRender: false}, w('s2', .3));
+const nT = w('s2', 2.35); show('#m2', nT - .2, .4); count('#n172', nT, 172, 1.1); sfx('tick', nT); sfx('pop', nT + 1.1);
+// 3 · the cockpit: two seats; ALLEGED; the co-pilot's arrow to the captain, captain hit
+hide(['#map', '#k2', '#m2', '#c2'], s('s3') - .2, .35); hide('#pl2', s('s3') - .2, .4); fade('#pl3', s('s3') - .2, .5);
+tl.fromTo('#ck', {opacity: 0, scale: 1.05}, {opacity: 1, scale: 1, duration: .6, ease: 'power2.out', immediateRender: false}, s('s3') - .1);
+fade('#c3', s('s3') + .3, .4, .9); stamp('#t3', w('s3', .15), -2);
+tl.fromTo('#arrowF', {opacity: 0}, {opacity: 1, duration: .01, immediateRender: false}, w('s3', 1.0)); draw('#arrowF', w('s3', 1.0), .5);
+tl.fromTo('#hit', {opacity: 0, scale: .4, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)', immediateRender: false}, w('s3', 1.5)); sfx('impact', w('s3', 1.5));
+show('#f3', w('s3', 1.75), .45); show('#t3b', w('s3', 1.85), .5);
+const k2 = Math.max(w('s4', 2.2), e('s4') - 2.6);
+// 4 · steps: 1 the door opens, 2 passengers + crew rush in, 3 attacker overpowered
+hide(['#t3', '#t3b', '#f3', '#arrowF'], s('s4') - .2, .3);
+show('#st', s('s4'), .4); fade('#doorL', s('s4') + .2, .4); hide('#doorL', k2 - .2, .25); tl.to('#b1', {background: '#F26A21', color: '#fff', borderColor: '#F26A21', duration: .2}, w('s4', .5));
+show('#sn1', w('s4', .5), .4);
+tl.to('#door', {rotation: 80, svgOrigin: '390 560', duration: .6, ease: 'power2.inOut'}, w('s4', 1.7)); sfx('whoosh', w('s4', 1.7));
+hide('#sn1', k2 - .15, .2); show('#sn2', k2, .35);
+tl.to('#b2', {background: '#F26A21', color: '#fff', borderColor: '#F26A21', duration: .2}, k2);
+tl.set('#crowd', {opacity: 1}, k2); tl.fromTo('#crowd .pp', {opacity: 0, y: 140}, {opacity: 1, y: 0, duration: .9, stagger: .07, ease: 'power2.out', immediateRender: false}, k2 + .1);
+const k3 = Math.max(k2 + 1.1, e('s4') - 1.1); hide('#sn2', k3 - .15, .2); show('#sn3', k3, .35);
+tl.to('#b3', {background: '#5FB36A', color: '#fff', borderColor: '#5FB36A', duration: .2}, k3);
+tl.fromTo('#held', {opacity: 0, scale: 1.3, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, ease: 'power3.out', immediateRender: false}, k3); sfx('stamp', k3 + .1);
+tl.to('#hit', {stroke: '#C8962E', duration: .3}, k3);
+// 5 · back to the map: the diversion to Tabuk, landed safely
+hide(['#ck', '#st', '#sn3', '#c3'], s('s5') - .2, .35); hide('#pl3', s('s5') - .2, .4); fade('#pl2', s('s5') - .2, .5);
+tl.set('#m2', {opacity: 0}, s('s5') - .3); tl.set('#k2', {opacity: 0}, s('s5') - .3);
+fade('#map', s('s5') - .1, .45); fade('#c2', s('s5') + .2, .4, .9);
+tl.to('#route', {opacity: .35, duration: .4}, s('s5'));
+tl.to('#sa', {attr: {fill: 'rgba(200,150,46,.18)', stroke: 'rgba(200,150,46,.8)'}, duration: .5}, w('s5', .1)); fade('#saL', w('s5', .2), .4);
+draw('#div', w('s5', .15), .8, 'power2.inOut');
+tl.to('#plane', {motionPath: {path: '#div', align: '#div', alignOrigin: [.5, .5], autoRotate: true, start: 0, end: 1}, duration: .8, ease: 'power2.inOut'}, w('s5', .15));
+tl.fromTo('#pK', {opacity: 0, scale: .5, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)', immediateRender: false}, w('s5', .9)); sfx('pop', w('s5', .9));
+stamp('#t5', w('s5', 1.25), -2);
+// 6 · the honour: ceremony photo, Rs 25 lakh, award name
+hide(['#map', '#t5', '#c2', '#saL'], s('s6') - .2, .35); hide('#pl2', s('s6') - .15, .4);
+fade('#pl6', s('s6') - .15, .6); tl.fromTo('#hon6', {scale: 1.0}, {scale: 1.07, duration: e('s6') - s('s6') + .6, ease: 'none'}, s('s6') - .15);
+show('#k6', w('s6', .2), .4); fade('#c6', w('s6', .5), .4);
+slam('#m6', Math.max(w('s6', 2.0), e('s6') - 1.9));
+// 7 · the real plane again, share
+hide(['#k6', '#m6', '#c6'], s('s7') - .2, .35); hide('#pl6', s('s7') - .1, .4);
+fade('#pl7', s('s7') - .1, .6); tl.fromTo('#pln7', {scale: 1.1}, {scale: 1.0, duration: e('s7') - s('s7') + 2, ease: 'none'}, s('s7') - .1);
+fade('#c7', w('s7', .4), .4); show('#cta', w('s7', .3), .6);
+hide(['#cta', '#c7'], e('s7') + .9, .4);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters, puppets, maps, time ribbons (otlo-char/map/time.js)
+// ---- corner mark: in with the first frame's settle, out as the end card comes up
+tl.fromTo('.cmark', {opacity: 0}, {opacity: 1, duration: .6, ease: 'power2.out'}, .35);
+tl.to('.cmark', {opacity: 0, duration: .3, ease: I}, window.END_AT);
+// ---- OTLO 2.0 end card, timed to the sonic logo (knock at +0.05 s, notes at +0.78 s and +1.28 s): the window rises, the wordmark
+// settles on the first note, the two-step draws on the second, then tagline, handle and caption cue. Needs a "tail" of 2.6 s or more.
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .35, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .sym', {clipPath: 'inset(100% 0 0 0)', y: 24, opacity: 0}, {clipPath: 'inset(0% 0 0 0)', y: 0, opacity: 1, duration: .8, ease: 'power3.out'}, window.END_AT + .05);
+tl.fromTo('#end .mark', {y: 26, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .62);
+step('#end .step', window.END_AT + 1.1);
+tl.fromTo(['#end .tl', '#end .hd', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .5, stagger: .18, ease: E}, window.END_AT + 1.35);
+sfx('sting', window.END_AT);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script>
+<script type="module">if ((window.OTLO_3D || []).length) import('./vendor/otlo-3d8.js');</script></body></html>
