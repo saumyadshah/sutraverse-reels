@@ -1,0 +1,133 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, steady Gujarati explainer presenter giving a friend three useful updates before New Year: conversational, clear, normal natural pace, helpful not alarming. Count 'એક', 'બે', 'ત્રણ' clearly with a short beat after each. Emphasis only on the dates, the numbers and 'સિમ'. Warm on the last line. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 32,
+ "pace_target": 9.9,
+ "proposal_id": "P1228P-1",
+ "thumb": {
+  "gu": "૧ જાન્યુઆરીથી નવા નિયમ",
+  "en": "3 rules that change on 1 January"
+ },
+ "images": [
+  {
+   "id": "sim",
+   "source": "commons",
+   "query": "SIM card tray smartphone",
+   "min_width": 1200
+  },
+  {
+   "id": "sim",
+   "source": "commons",
+   "query": "SIM card ejector tray phone",
+   "min_width": 1000
+  },
+  {
+   "id": "sim",
+   "source": "commons",
+   "query": "nano SIM card",
+   "min_width": 1000
+  },
+  {
+   "id": "phone",
+   "source": "commons",
+   "query": "smartphone in hand India",
+   "min_width": 1200
+  },
+  {
+   "id": "phone",
+   "source": "commons",
+   "query": "person using smartphone India",
+   "min_width": 1000
+  },
+  {
+   "id": "cars",
+   "source": "commons",
+   "query": "used car dealer India",
+   "min_width": 1200
+  },
+  {
+   "id": "cars",
+   "source": "commons",
+   "query": "second hand cars India market",
+   "min_width": 1000
+  },
+  {
+   "id": "cars",
+   "source": "commons",
+   "query": "car parking lot Ahmedabad",
+   "min_width": 1000
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real SIM-tray plate at frame 0 with a 1.1.2027 date slam and a 3-badge row; drawn phone + SIM slot with a check; 3-step ladder notice -> limits -> logout; Aadhaar calendar countdown 31 DEC with a price flip FREE -> Rs 75; dealer timeline Form 29C -> 10-day bracket -> car comes back; India -> abroad arc for the share",
+  "structure": "hook (date + 3) -> 1 SIM check -> what happens without SIM -> 2 Aadhaar deadline -> 3 used-car 10 days -> share to the NRI relative",
+  "hook_type": "date + personal (your phone and your car)",
+  "cta": "send to the relative abroad who uses an Indian number on WhatsApp"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "પહેલી જાન્યુઆરીથી, ફોન ને ગાડીના ત્રણ નિયમ બદલાય છે.",
+   "en": [
+    "From 1 January,",
+    "three rules change for your phone and your car."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "એક: વોટ્સએપ ને ટેલિગ્રામ ચેક કરશે, એ નંબરનું સિમ ફોનમાં છે કે નહીં.",
+   "en": [
+    "1: WhatsApp and Telegram will check",
+    "that the number's SIM is in your phone."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સિમ નહીં હોય તો પહેલાં નોટિસ, પછી લૉગ-આઉટ થઈ શકે.",
+   "en": [
+    "No SIM? First a notice,",
+    "then you may be logged out."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "બે: આધારમાં ઈમેલ, એપ પર એકત્રીસ ડિસેમ્બર સુધી જ મફત. પછી પંચોતેર રૂપિયા.",
+   "en": [
+    "2: Adding email to Aadhaar on the app",
+    "is free only until 31 December.",
+    "After that, ₹75."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ત્રણ: ડીલરને ગાડી વેચવા આપી? દસ દિવસમાં પાછી લઈ શકો.",
+   "en": [
+    "3: Gave your car to a dealer to sell?",
+    "You can take it back within 10 days."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "વિદેશમાં ઇન્ડિયન નંબરનું વોટ્સએપ ચલાવતા સગાને, આ મોકલો.",
+   "en": [
+    "Send this to the relative abroad",
+    "who runs WhatsApp on an Indian number."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
