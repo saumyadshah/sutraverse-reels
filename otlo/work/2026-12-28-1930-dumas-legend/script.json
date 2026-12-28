@@ -1,0 +1,142 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema",
+  "gain": 0.22
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "dumas1",
+   "source": "wiki_poster",
+   "page": "Dumas Beach",
+   "credit": "Wikipedia"
+  },
+  {
+   "id": "dumas1",
+   "source": "commons",
+   "query": "Dumas beach Surat",
+   "min_width": 800
+  },
+  {
+   "id": "dumas2",
+   "source": "commons",
+   "query": "Dumas beach black sand",
+   "min_width": 700
+  },
+  {
+   "id": "dumas3",
+   "source": "commons",
+   "query": "Dumas Surat sea shore evening",
+   "min_width": 700
+  },
+  {
+   "id": "blacksand",
+   "source": "commons",
+   "query": "black sand beach close up texture",
+   "min_width": 900
+  },
+  {
+   "id": "magnetite",
+   "source": "commons",
+   "query": "magnetite sand magnet",
+   "min_width": 700
+  },
+  {
+   "id": "nightsea",
+   "source": "commons",
+   "query": "night sea waves moonlight beach",
+   "min_width": 900
+  },
+  {
+   "id": "dog",
+   "source": "commons",
+   "query": "stray dog night India street",
+   "min_width": 800
+  },
+  {
+   "id": "surat",
+   "source": "commons",
+   "query": "Surat Tapi river city",
+   "min_width": 900
+  }
+ ],
+ "direction": "A Gujarati storyteller telling a ghost story around a fire at night: low, warm, a little mysterious, natural everyday speed (not slow, never whispering), small pauses at the commas. Line 6 turns brighter and matter-of-fact. Line 7 playful, with a smile.",
+ "experiment": {
+  "treatment": "Studio 4.0 night story: real Dumas photos graded to night, moonlit waves, sound-wave whisper graphic, magnet-and-sand science reveal",
+  "structure": "fear hook -> black sand -> legend -> whispers -> dogs -> science twist -> dare share",
+  "hook_type": "place people fear",
+  "cta": "send to your most scared friend",
+  "pace": "one idea per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "સુરતથી ફક્ત વીસ કિલોમીટર દૂર, એક દરિયો છે, જ્યાં રાત્રે, લોકો જતાં ડરે છે.",
+   "en": [
+    "Just 20 km from Surat is a beach",
+    "people are afraid to visit at night."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ડુમસ. અહીંની રેતી, સફેદ નહીં, કાળી છે.",
+   "en": [
+    "Dumas. Its sand is not golden.",
+    "It is black."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "લોકવાયકા કહે છે, અહીં ક્યારેક સ્મશાન હતું, ને રેતીમાં, રાખ ભળી ગઈ.",
+   "en": [
+    "Legend says it was once a cremation ground,",
+    "and the ash mixed into the sand."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "રાત્રે, મોજાંના અવાજમાં, કોઈનો ધીમો અવાજ સંભળાય છે, એવું લોકો કહે છે.",
+   "en": [
+    "At night, people say,",
+    "a soft voice can be heard in the waves."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "કોઈ કહે છે, કૂતરાં અંધારામાં ભસે, જાણે ત્યાં કોઈ ઊભું હોય.",
+   "en": [
+    "Some say dogs bark into the dark,",
+    "as if someone is standing there."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પણ વિજ્ઞાન કહે છે, રેતી કાળી છે, લોખંડવાળાં ખનિજથી. ને ભૂતની, કોઈ સાબિતી નથી.",
+   "en": [
+    "But science says the sand is black from iron-rich minerals.",
+    "And no ghost has ever been proven."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "તો તમે, રાત્રે ડુમસ જાવ? ડરપોક મિત્રને, આ મોકલો.",
+   "en": [
+    "So, would you go to Dumas at night?",
+    "Send this to your most scared friend."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
