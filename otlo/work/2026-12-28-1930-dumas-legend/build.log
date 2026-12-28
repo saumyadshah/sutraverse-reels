@@ -1,34 +1,25 @@
-dumas1 wiki page: Dumas Beach | infobox image: Dumasbeach1.jpg
-dumas1 ok wiki_poster https://upload.wikimedia.org/wikipedia/commons/8/8e/Dumasbeach1.jpg?utm_source=en.wikipedi
 dumas1 exists
-dumas2 COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-dumas2 COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-dumas2 ok File:Vincent van Gogh - The Fish Drying Barn at Scheveningen - F945 JH160.jpg Public domain
-dumas3 COMMONS: no freely licensed match
-blacksand COMMONS: no freely licensed match
-magnetite COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-magnetite COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-magnetite COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-magnetite COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-magnetite COMMONS: no freely licensed match
+dumas3 COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+dumas3 ok File:Dumasbeach1.jpg CC BY-SA 3.0
+blacksand COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+blacksand COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+blacksand COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+blacksand ok File:Green turtle Chelonia mydas is basking on Punaluu Beach Big Island of Hawaii.jpg CC BY-SA 3.0
+blacksand exists
 nightsea COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 nightsea COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 nightsea COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-nightsea COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-nightsea COMMONS: no freely licensed match
+nightsea ok File:(Barcelona) Three Studies of Coulds over the Sea, One by Moonlight - William Turner in Tate Britain.jpg Public domain
+nightsea exists
 dog COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 dog COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 dog COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+dog COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 dog COMMONS: no freely licensed match
-surat ok File:Botanical Garden Surat 07.jpg CC BY-SA 4.0
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 55.2 s, cuts [9.8, 14.47, 23.53, 31.99, 38.72, 48.14]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-s7 kept (existing clip)
-
+dog COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+dog COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+dog COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+dog COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+dog COMMONS: no freely licensed match
+magnetite ok File:Magnetite.jpg CC BY-SA 3.0
 ASSETS OK
