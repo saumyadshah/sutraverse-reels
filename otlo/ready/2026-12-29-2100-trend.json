@@ -1,0 +1,35 @@
+{
+ "dir": "otlo/work/2026-12-29-trend-amba",
+ "time": "2026-12-29T21:00+05:30",
+ "title": "Amba box office: ₹23 lakh on day one, ₹16 crore+ in 17 days; the 3rd weekend beat the 2nd in King's week",
+ "series": "OTLO Trend",
+ "proposal_id": "P1229P-1",
+ "needs_approval": true,
+ "approved": "Saumya in chat 29 Dec 2026 evening ('Approved', on the evening Trend Desk run that proposed only P1229P-1), hook A",
+ "facts_verified": [
+  "Released 11 Dec 2026: Bollywood Hungama 21 & 28 Dec; ScreenStat 28 Dec",
+  "₹23 lakh opening day: Bollywood Hungama 21 Dec; FlickOnClick",
+  "₹16 crore+ total: BH ₹16.80 cr in 17 days (28 Dec); ScreenStat ₹18.30 cr net (28 Dec)",
+  "Weekends 1.92 / 4.15 / 4.22 cr and shows 1,390 -> 598 on 24 Dec: Bollywood Hungama only, credited on screen",
+  "King released 24 Dec: Bollywood Hungama 28 Dec; Sandesh 29 Dec"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 27.4,
+  "loudness": "-14.3 LUFS, -1.5 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-29-trend-amba/qa_report.md",
+  "contact_sheet": "otlo/work/2026-12-29-trend-amba/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: frame 0 is the official poster with the number paradox already on screen, and every beat has one clear graphic that lands on its word (counter, weekend bars with ×2+, a shows counter with six screens going dark and −57%, then W3 edging past W2); 27.4 s; one comment action with two chips. Weakest: the poster is the only real image; the weekend and show figures rest on one trade source (credited on screen); the chart beat has empty space; it's the second Trend Reel today.",
+ "neutrality": "Trade figures attributed on screen and in the caption; no verdict; King is named only as a release, with no image and no comparison of its numbers.",
+ "tags": "none",
+ "caption_file": "otlo/work/2026-12-29-trend-amba/caption.txt",
+ "cover": "otlo/work/2026-12-29-trend-amba/cover.jpg",
+ "show_me_first": false,
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post)"
+}

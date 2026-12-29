@@ -1,0 +1,153 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 27.35,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.064,
+   "gu": "પહેલા દિવસે ફક્ત ત્રેવીસ લાખ. અને આજે, સોળ કરોડથી પણ વધુ.",
+   "en": [
+    "Day one: just ₹23 lakh.",
+    "Today: over ₹16 crore."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.064,
+   "e": 8.98,
+   "gu": "આ છે ગુજરાતી ફિલ્મ અંબા, અગિયાર ડિસેમ્બરે રિલીઝ થઈ.",
+   "en": [
+    "This is the Gujarati film Amba,",
+    "released on 11 December."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 8.98,
+   "e": 13.425,
+   "gu": "પહેલું વીકએન્ડ બે કરોડથી ઓછું. બીજું, બમણાથી પણ વધુ.",
+   "en": [
+    "First weekend: under ₹2 crore.",
+    "The second: more than double."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 13.425,
+   "e": 18.063,
+   "gu": "પછી આવી શાહરુખ ખાનની કિંગ, ને અંબાના શો અડધાથી વધુ ઘટી ગયા.",
+   "en": [
+    "Then came Shah Rukh Khan's King,",
+    "and Amba lost more than half its shows."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 18.063,
+   "e": 21.739,
+   "gu": "છતાં ત્રીજું વીકએન્ડ, બીજા કરતાં પણ મોટું નીકળ્યું.",
+   "en": [
+    "Still, the third weekend",
+    "beat the second."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 21.739,
+   "e": 24.753,
+   "gu": "તમે અંબા જોઈ? કમેન્ટમાં લખો, હા કે હજી બાકી.",
+   "en": [
+    "Have you seen Amba?",
+    "Comment: yes, or not yet?"
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.3,
+  13.0,
+  11.7,
+  12.7,
+  13.9,
+  14.6
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
