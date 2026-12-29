@@ -19,11 +19,13 @@ jobs:
       out: ${{ steps.q.outputs.out }}
       chunks: ${{ steps.q.outputs.chunks }}
       list: ${{ steps.q.outputs.list }}
+      fl: ${{ steps.q.outputs.fl }}
     steps:
       - uses: actions/checkout@v4
       - id: q
         run: |
-          read -r wd script out n < otlo/toolkit/blender_queue.txt
+          read -r wd script out n fl < otlo/toolkit/blender_queue.txt
+          echo "fl=$fl" >> $GITHUB_OUTPUT
           echo "wd=$wd" >> $GITHUB_OUTPUT; echo "script=$script" >> $GITHUB_OUTPUT; echo "out=$out" >> $GITHUB_OUTPUT
           echo "chunks=$n" >> $GITHUB_OUTPUT
           echo "list=[$(seq -s, 0 $((n-1)))]" >> $GITHUB_OUTPUT
@@ -46,6 +48,7 @@ jobs:
           CHUNK: ${{ matrix.chunk }}
           NCHUNK: ${{ needs.plan.outputs.chunks }}
           OUT: ${{ needs.plan.outputs.out }}
+          FRAME_LIST: ${{ needs.plan.outputs.fl }}
         run: |
           wd="${{ needs.plan.outputs.wd }}"
           ( cd "$wd" && timeout 6600 /tmp/blender/blender -b --factory-startup --python-exit-code 1 -P "${{ needs.plan.outputs.script }}" ) > log.txt 2>&1 && echo "BLENDER OK" >> log.txt || echo "BLENDER FAILED" >> log.txt

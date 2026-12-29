@@ -523,7 +523,13 @@ def render_chunk(out_dir, start=None, end=None):
     s = bpy.context.scene
     a = start or s.frame_start; b = end or s.frame_end
     k = int(os.environ.get("CHUNK", 0)); n = int(os.environ.get("NCHUNK", 1))
-    frames = list(range(a, b + 1)); per = math.ceil(len(frames) / n)
+    frames = list(range(a, b + 1))
+    fl = os.environ.get("FRAME_LIST", "").strip()   # e.g. "1-25,76-100": re-render only these (missing-chunk recovery)
+    if fl:
+        frames = []
+        for part in fl.split(","):
+            x, _, y = part.partition("-"); frames += list(range(int(x), int(y or x) + 1))
+    per = math.ceil(len(frames) / n)
     os.makedirs(out_dir, exist_ok=True)
     for f in frames[k * per:(k + 1) * per]:
         s.frame_set(f); s.render.filepath = os.path.abspath(os.path.join(out_dir, f"f_{f:04d}.png"))

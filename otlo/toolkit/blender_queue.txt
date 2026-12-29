@@ -1,1 +1,1 @@
-otlo/work/2026-12-31-1930-super-kaand-3d reel3d.py frames 48
+otlo/work/2026-12-31-1930-super-kaand-3d reel3d.py frames 20 1-25,76-100,501-525,851-875
