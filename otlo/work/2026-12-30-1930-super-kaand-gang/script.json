@@ -1,0 +1,100 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.25
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "poster",
+   "source": "og",
+   "url": "https://www.district.in/movies/super-kaand-movie-tickets-in-ahmedabad-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  },
+  {
+   "id": "poster",
+   "source": "og",
+   "url": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  }
+ ],
+ "direction": "A Gujarati friend telling a hilarious story at a chai tapri: warm, playful, natural everyday speed, small pauses at the commas, a grin in the voice. Each 'X કહે છે' slightly theatrical, building bigger each line. Line 5 a dramatic beat before 'અસલી કાંડ?'. Line 6 warm and clear. Line 7 cheeky.",
+ "experiment": {
+  "treatment": "Studio 4.0 comic-book: four drawn panels, each friend's version escalates (scooter -> blackout -> dhol + police -> Manju Masi), then the official poster and date",
+  "structure": "setup -> 4 escalating versions -> film tie-in -> tag-your-friend",
+  "hook_type": "four versions of one kaand",
+  "cta": "comment your gang's kaand + tag the friend",
+  "pace": "one panel per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "દસ વર્ષ પહેલાં, ચાર મિત્રોએ, એવો કાંડ કર્યો, કે આજે પણ, ચારેયની વાર્તા અલગ છે.",
+   "en": [
+    "Ten years ago, four friends pulled such a kaand",
+    "that even today, all four tell it differently."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "મિહિર કહે છે: નવરાત્રીમાં, અમે તો બસ, એક સ્કૂટર ઉધાર લીધું હતું.",
+   "en": [
+    "Mihir says: during Navratri,",
+    "we just borrowed a scooter."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ધ્રુવ કહે છે: સ્કૂટર, ગરબાના વાયર પર ચડ્યું, ને આખું ગ્રાઉન્ડ, અંધારું!",
+   "en": [
+    "Dhruv says: the scooter ran over the garba cable,",
+    "and the whole ground went dark!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "રિયા કહે છે: અંધારામાં, ઢોલી ભાગ્યો, ને પાછળ, પોલીસની જીપ!",
+   "en": [
+    "Riya says: in the dark, the dhol player ran,",
+    "and behind him, a police jeep!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને નીલ કહે છે: અસલી કાંડ? સોસાયટીનાં મંજુ માસીએ, અમને હજી, માફ નથી કર્યા!",
+   "en": [
+    "And Neel says: the real kaand?",
+    "Manju Masi from the society still hasn't forgiven us!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "દસ વર્ષ પછી, આવા જ જૂના મિત્રો, ફરી ભેગા થાય છે. ફિલ્મ, સુપર કાંડ, પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Ten years later, old friends just like these reunite.",
+    "Super Kaand, in theatres on 1 January."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "તમારા ગ્રુપનો સુપર કાંડ કયો? કમેન્ટમાં લખો, ને એ મિત્રને, ટેગ કરો!",
+   "en": [
+    "What's your gang's super kaand?",
+    "Write it in the comments and tag that friend!"
+   ],
+   "tail": 2.6
+  }
+ ]
+}
