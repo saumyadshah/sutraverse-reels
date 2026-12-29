@@ -1,6 +1,6 @@
 {
  "dir": "otlo/work/2026-12-29-trend-amba",
- "time": "2026-12-29T21:00+05:30",
+ "time": "2026-12-29T16:37+05:30",
  "title": "Amba box office: ₹23 lakh on day one, ₹16 crore+ in 17 days; the 3rd weekend beat the 2nd in King's week",
  "series": "OTLO Trend",
  "proposal_id": "P1229P-1",
@@ -31,12 +31,13 @@
  "caption_file": "otlo/work/2026-12-29-trend-amba/caption.txt",
  "cover": "otlo/work/2026-12-29-trend-amba/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post)",
+ "publish_plan": "Saumya in chat 29 Dec ~16:33: 'Post it right away'. Metricool post moved from 21:00 to 16:37 IST (11:00-18:30 window), cover.jpg as videoThumbnailUrl",
  "metricool_post": {
-  "id": 491843701,
+  "id": 491847323,
   "uuid": "1862495367766952736",
-  "scheduled": "2026-12-29T21:00 Asia/Calcutta",
+  "scheduled": "2026-12-29T16:37 Asia/Calcutta",
   "cover": "videoThumbnailUrl set (cover.jpg)",
-  "status": "PENDING"
- }
+  "status": "PUBLISHED"
+ },
+ "permalink": "https://www.instagram.com/reel/Dhh7zFPuGgc/"
 }
