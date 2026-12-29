@@ -31,5 +31,12 @@
  "caption_file": "otlo/work/2026-12-29-trend-amba/caption.txt",
  "cover": "otlo/work/2026-12-29-trend-amba/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post)"
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 21:00 IST (20:30-22:30 window; 90 min after the 19:30 calendar post)",
+ "metricool_post": {
+  "id": 491843701,
+  "uuid": "1862495367766952736",
+  "scheduled": "2026-12-29T21:00 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }
