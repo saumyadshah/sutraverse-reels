@@ -1,0 +1,14 @@
+poster ok url https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-573
+poster exists
+poster exists
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 43.3 s, cuts [6.63, 13.27, 19.37, 24.8, 30.49, 38.85]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+
+ASSETS OK
