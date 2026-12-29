@@ -1,0 +1,160 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 45.88,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 6.63,
+   "gu": "દરેક ગ્રુપમાં, કાંડ વખતે, આ ચાર લોકો, હોય જ. તમે કયા નંબર છો?",
+   "en": [
+    "Every gang has these four people",
+    "during a kaand. Which number are you?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 6.63,
+   "e": 13.27,
+   "gu": "નંબર એક: પ્લાનર. 'કંઈ નહીં થાય, મારા પર છોડ.' ને ત્યાંથી જ, કાંડ શરૂ થાય.",
+   "en": [
+    "Number 1: the Planner. 'Nothing will happen, leave it to me.'",
+    "And that's exactly where the kaand begins."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 13.27,
+   "e": 19.37,
+   "gu": "નંબર બે: ગભરુ. 'મમ્મીને ખબર પડશે તો?' આખી રાત, બસ આ એક જ સવાલ.",
+   "en": [
+    "Number 2: the Panicker. 'What if Mummy finds out?'",
+    "The same question, all night long."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 19.37,
+   "e": 24.8,
+   "gu": "નંબર ત્રણ: કેમેરામેન. કાંડ પૂરો થાય, એ પહેલાં, સ્ટોરી પર!",
+   "en": [
+    "Number 3: the Cameraman.",
+    "It's on his story before the kaand is even over!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 24.8,
+   "e": 30.49,
+   "gu": "નંબર ચાર: બહાનાબાજ. 'હું તો ઘરે જ હતો.' ને મમ્મી, માની પણ જાય!",
+   "en": [
+    "Number 4: the Alibi-maker. 'I was at home the whole time.'",
+    "And Mummy actually believes it!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 30.49,
+   "e": 38.85,
+   "gu": "દસ વર્ષ પછી, આવો જ એક જૂનો કાંડ, ફરી જાગે છે. સુપર કાંડ, પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Ten years later, one such old kaand wakes up again.",
+    "Super Kaand, in theatres on 1 January."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 38.85,
+   "e": 43.28,
+   "gu": "તમે કયા નંબર છો? કમેન્ટ કરો, ને આખા ગ્રુપને, ટેગ કરો!",
+   "en": [
+    "Which number are you?",
+    "Comment, and tag your whole gang!"
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  9.2,
+  11.0,
+  10.2,
+  10.5,
+  10.9,
+  10.2,
+  12.0
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
