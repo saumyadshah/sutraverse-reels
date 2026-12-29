@@ -1,0 +1,220 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.22
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "cast",
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Character reference sheet on a plain warm-grey studio background, full body, six characters standing in a row facing camera with friendly expressions, evenly lit: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie).  Wide 16:9 sheet.",
+   "aspect": "16:9",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ]
+  },
+  {
+   "id": "sc1",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Evening in the lane of an Ahmedabad housing society with marigold toran on doors and parked scooters: PAPA, beaming with pride, hands out pendas from a steel box to delighted neighbours (an aunty in a nightie with dupatta, an uncle in a vest). Golden hour light. Joyful, comic.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "sc2",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Night on a society terrace with water tanks and string lights: NIRAV holds a phone to his ear and a rolled newspaper like a microphone, speaking in a dramatic radio-jockey style with one hand raised; HARDIK, DHWANI and KUNAL crouch beside him, covering their mouths, trying not to laugh. Mischievous, comic.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "sc3",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Inside a Gujarati home living room (swing jhula, steel almirah, calendar of Shrinathji-style art without text, TV): PAPA on the sofa holding his phone to his ear, eyes wide and mouth open in disbelieving joy, reading glasses pushed up on his forehead, newspaper falling from his lap. MUMMY in the kitchen doorway looks curious. Close medium shot, comic.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "sc4",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Bedroom of the same home: PAPA proudly tries on brand-new black aviator sunglasses in front of a steel almirah mirror, striking a hero pose, a price sticker still on the lens; MUMMY happily packs a big old-fashioned suitcase on the bed with saris, a pressure cooker and thepla in steel dabbas. Comic, warm light.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "sc5",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Morning at the society gate: a crowd of cheerful neighbours garland PAPA with a marigold haar while he wears his new sunglasses and holds the suitcase; MUMMY smiles beside him. In the foreground, HARDIK, NIRAV, DHWANI and KUNAL stand frozen with guilty, horrified faces, NIRAV biting his nails. Comic.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "sc6",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Diu beach at sunset with the Arabian Sea and a Portuguese-style fort far in the background: PAPA lies relaxed in a beach chair in his sunglasses sipping coconut water, MUMMY beside him eating bhel; behind them HARDIK, NIRAV, DHWANI and KUNAL stand miserably holding long restaurant bills and empty open wallets. Comic, golden light.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "sc7",
+   "refs": [
+    "cast"
+   ],
+   "prompt": "High-end 3D animated feature film still, semi-realistic stylised characters with believable Gujarati Indian faces and skin tones, soft global illumination, subsurface skin, detailed fabric and hair, cinematic lighting, shallow depth of field, vertical 9:16 frame, rich warm colours. Setting details must look authentically Gujarati middle-class (Ahmedabad housing society, 2016). No text, no letters, no logos, no watermark, no famous or real people. Keep these exact characters, faces, hair, clothes and proportions from the reference sheet: PAPA (55, round gold-rimmed glasses, grey moustache, receding grey hair, cream half-sleeve shirt with a pen in the pocket, brown trousers); MUMMY (50, maroon cotton saree with Gujarati front pallu, red bindi, hair in a bun, gold bangles); HARDIK (22, the son, lean, curly black hair, mustard t-shirt); NIRAV (22, chubby, spiky hair, short stubble, blue checked shirt); DHWANI (22, ponytail, teal kurti); KUNAL (23, tall, backwards cap, grey hoodie). Today, ten years later (the four friends now 32, slightly older, NIRAV with a fuller beard): HARDIK, NIRAV, DHWANI and KUNAL laugh together at a roadside chai tapri at night, cutting chai glasses in hand, NIRAV telling the story with his hands. Warm, nostalgic, happy.",
+   "source": "ai",
+   "style": "raw",
+   "models": [
+    "gemini-3-pro-image-preview",
+    "gemini-2.5-flash-image"
+   ],
+   "aspect": "9:16"
+  },
+  {
+   "id": "poster",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  }
+ ],
+ "direction": "A Gujarati young man telling his gang's most famous story at a chai tapri, ten years later: warm, amused, natural everyday speed (neutral pace, not fast), small pauses at the commas, a smile in the voice. Do Nirav's radio line with a playful RJ flourish. Slight disbelief on 'એ માની ગયા!'. Big laugh-in-the-voice payoff on 'નીરવની ટ્રીપ!'. Line 8 warm and clear. Line 9 cheeky.",
+ "experiment": {
+  "treatment": "Studio 4.0 story: consistent 3D-animated-film character stills (one cast sheet as reference), slow push-ins and parallax, comic sound design; official poster at the end",
+  "structure": "hook payoff-first -> setup -> prank -> twist (Papa believes) -> escalation x2 -> punchline -> film tie-in -> comment prompt",
+  "hook_type": "result-first story",
+  "cta": "comment your prank that backfired + tag",
+  "pace": "one scene per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "૨૦૧૬ની વાત છે. એક પ્રેંક કૉલ, ને મારા પપ્પાએ, આખી સોસાયટીમાં, પેંડા વહેંચી દીધા.",
+   "en": [
+    "Back in 2016, one prank call",
+    "made my Papa hand out pendas to the whole society."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "મારો ભાઈબંધ નીરવ, રેડિયો જોકીનો અવાજ, એકદમ સરસ કાઢે.",
+   "en": [
+    "My friend Nirav could do",
+    "a perfect radio-jockey voice."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "એણે પપ્પાને ફોન કર્યો: 'અભિનંદન! તમે ગોવાની, ફ્રી ટ્રીપ જીત્યા છો!'",
+   "en": [
+    "He called Papa:",
+    "'Congratulations! You've won a free trip to Goa!'"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને પપ્પા, જે પચાસ રૂપિયાની લોટરી પણ નથી લેતા, એ માની ગયા!",
+   "en": [
+    "And Papa, who won't even buy",
+    "a fifty-rupee lottery ticket, believed it!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "સાંજ સુધીમાં, નવા ગોગલ્સ આવી ગયા, ને મમ્મીની બેગ ભરાઈ ગઈ.",
+   "en": [
+    "By evening, new sunglasses had arrived,",
+    "and Mummy's suitcase was packed."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "અમે સાચું કહેવા ગયા, પણ દરવાજે, આખી સોસાયટી, હાર લઈને ઊભી હતી!",
+   "en": [
+    "We went to confess, but at the gate,",
+    "the whole society was waiting with garlands!"
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "છેલ્લે, અમારા ખર્ચે, પપ્પા આખા પરિવારને, દીવ ફેરવી લાવ્યા. આજે પણ, એ ટ્રીપનું નામ છે, નીરવની ટ્રીપ!",
+   "en": [
+    "In the end, Papa took the whole family to Diu, on our money.",
+    "To this day, it's called 'Nirav's trip'!"
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "દસ વર્ષ પછી, એક પ્રેંક, ફરી કાંડ બને છે. સુપર કાંડ, પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Ten years later, a prank becomes a kaand again.",
+    "Super Kaand, in theatres on 1 January."
+   ]
+  },
+  {
+   "id": "s9",
+   "gu": "તમારો કોઈ પ્રેંક, ઊંધો પડ્યો છે? કમેન્ટમાં લખો, ને એ મિત્રને ટેગ કરો!",
+   "en": [
+    "Has a prank of yours ever backfired?",
+    "Write it in the comments and tag that friend!"
+   ],
+   "tail": 2.6
+  }
+ ]
+}

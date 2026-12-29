@@ -41,11 +41,26 @@ for im in S.get('images', []):
     if src in ('gemini', 'ai'):
         if not key: print(iid, 'NO_KEY'); continue
         done = False
-        for m in MODELS:
+        # v9 (29 Dec 2026): "style": "raw" = no house prefix (the prompt carries its own look); "refs": [ids of images
+        # already in img/] are sent as reference pictures so characters stay the same across scenes; "aspect": "9:16";
+        # "models": [...] to override the model order (e.g. gemini-3-pro-image-preview first for quality).
+        pre = PHOTO if im.get('style') == 'photo' else ('' if im.get('style') == 'raw' else STYLE)
+        parts = []
+        for rid in im.get('refs', []):
+            rf = next(iter(sorted(out.glob(f'{rid}.*'))), None)
+            if rf and rf.suffix.lower() in ('.png', '.jpg', '.jpeg', '.webp'):
+                parts.append({"inlineData": {"mimeType": "image/png" if rf.suffix.lower() == '.png' else "image/jpeg", "data": base64.b64encode(rf.read_bytes()).decode()}})
+        parts.append({"text": pre + im['prompt']})
+        gcfg = {"responseModalities": ["TEXT", "IMAGE"]}
+        if im.get('aspect'): gcfg["imageConfig"] = {"aspectRatio": im['aspect']}
+        for m in im.get('models', MODELS):
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                               headers={"x-goog-api-key": key},
-                              json={"contents": [{"parts": [{"text": (PHOTO if im.get('style') == 'photo' else STYLE) + im['prompt']}]}],
-                                    "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}}, timeout=180)
+                              json={"contents": [{"parts": parts}], "generationConfig": gcfg}, timeout=240)
+            if r.status_code != 200 and 'imageConfig' in gcfg:
+                g2 = {"responseModalities": ["TEXT", "IMAGE"]}
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                  headers={"x-goog-api-key": key}, json={"contents": [{"parts": parts}], "generationConfig": g2}, timeout=240)
             if r.status_code != 200: print(iid, m, 'HTTP', r.status_code); continue
             for part in r.json().get('candidates', [{}])[0].get('content', {}).get('parts', []):
                 if 'inlineData' in part:
