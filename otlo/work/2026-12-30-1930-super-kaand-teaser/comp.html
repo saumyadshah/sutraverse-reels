@@ -46,7 +46,7 @@ kicker(.3);
 // 1 · the dolly runs from frame 0; the ON AIR sign flickers on at ~1.6 s
 show('#h1', .7, 1.0); sfx('whoosh', .02);
 // 2 · the lights stutter and die (render handles it); the line lands on કાંડ
-hide('#h1', s('s2') - .4); show('#h2', s('s2') + .3, .9);
+hide('#h1', s('s2') - .4); show('#h2', Math.max(w('s2', 2.4), LE('s2') - 2.0), .8);
 // 3 · dark last frame, the official poster and date
 tl.set('#still', {opacity: 1}, 12.6);
 hide('#h2', s('s3') - .3);
