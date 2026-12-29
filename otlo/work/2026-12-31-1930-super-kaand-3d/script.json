@@ -1,0 +1,103 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema",
+  "gain": 0.24
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "poster",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  }
+ ],
+ "direction": "A warm Gujarati film-trailer narrator: intriguing, natural everyday speed (neutral, not slow, not fast), clear pauses at commas and the ellipses. Lines 1-3 upbeat and nostalgic; line 4 quieter; line 5 a little warmer; line 6 suspense, landing on 'કાંડ'; line 7 confident; line 8 friendly and playful.",
+ "experiment": {
+  "treatment": "Studio 4.0 full Blender Reel: one radio studio across 10 years (bright 2016, dusty today), phone wall, newspaper + trophy, four chairs and four chai glasses, lights die, cinema hall with the official poster",
+  "structure": "2016 prank -> viral -> fame -> 10 years later -> reunion -> twist -> release -> comment",
+  "hook_type": "cinematic object story",
+  "cta": "comment your gang's biggest kaand",
+  "pace": "one scene per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "૨૦૧૬. એક રેડિયો સ્ટુડિયો, ને એક પ્રેંક કૉલ.",
+   "en": [
+    "2016. A radio studio,",
+    "and one prank call."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "ગણતરીના કલાકોમાં, આખું ગુજરાત, એ પ્રેંક સાંભળતું હતું.",
+   "en": [
+    "Within hours, all of Gujarat",
+    "was listening to that prank."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "રાતોરાત, એ ટીમ, ફેમસ થઈ ગઈ.",
+   "en": [
+    "Overnight,",
+    "that team became famous."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "દસ વર્ષ પછી. એ જ સ્ટુડિયો… ધૂળ, અંધારું, ને એક જૂની કેસેટ.",
+   "en": [
+    "Ten years later. The same studio…",
+    "dust, darkness, and an old cassette."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "જૂના મિત્રો, ફરી ભેગા થાય છે. એ જ પ્રેંક, ફરી એક વાર.",
+   "en": [
+    "Old friends get together again.",
+    "The same prank, one more time."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "પણ આ વખતે… રાત, કાંડ બની જાય છે.",
+   "en": [
+    "But this time…",
+    "the night turns into a kaand."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "સુપર કાંડ. પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Super Kaand.",
+    "In theatres on 1 January."
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "તમારા ગ્રુપનો, સૌથી મોટો કાંડ કયો? કમેન્ટમાં લખો!",
+   "en": [
+    "What's your gang's biggest kaand?",
+    "Write it in the comments!"
+   ],
+   "tail": 2.4
+  }
+ ]
+}
