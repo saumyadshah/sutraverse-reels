@@ -19,14 +19,16 @@
  "images": [
   {
    "id": "poster",
-   "source": "og",
-   "url": "https://www.district.in/movies/super-kaand-movie-tickets-in-ahmedabad-MV231030",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
    "credit": "Poster: Jalaram Films / Marrkat Bros"
   },
   {
    "id": "poster",
-   "source": "og",
-   "url": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-daa32a30-c622-11f1-a7c0-d533ddb95481.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
    "credit": "Poster: Jalaram Films / Marrkat Bros"
   }
  ],
