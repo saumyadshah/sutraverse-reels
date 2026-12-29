@@ -29,5 +29,12 @@
  "caption_file": "otlo/work/2026-12-29-trend-outage/caption.txt",
  "cover": "otlo/work/2026-12-29-trend-outage/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 12:30 IST (11:00-18:30 window; 7 h before the 19:30 calendar post)"
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 12:30 IST (11:00-18:30 window; 7 h before the 19:30 calendar post)",
+ "metricool_post": {
+  "id": 491361696,
+  "uuid": "-3118208715015239982",
+  "scheduled": "2026-12-29T12:30 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }
