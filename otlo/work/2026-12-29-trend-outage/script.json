@@ -1,0 +1,102 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, steady Gujarati explainer presenter telling a friend some good news about their phone: conversational, clear, normal natural pace, helpful and a little pleased. Emphasis only on 'પાછો', 'ચોવીસ કલાક', 'બાર કલાક' and 'આખો દિવસ'. Warm on the last line. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 32,
+ "pace_target": 9.9,
+ "proposal_id": "P1229A-1",
+ "thumb": {
+  "gu": "નેટવર્ક ગયું? દિવસ પાછો",
+  "en": "New TRAI rule from 1 January"
+ },
+ "images": [
+  {
+   "id": "tower",
+   "source": "commons",
+   "query": "mobile phone tower India",
+   "min_width": 1200
+  },
+  {
+   "id": "tower",
+   "source": "commons",
+   "query": "cell tower antenna India",
+   "min_width": 1000
+  },
+  {
+   "id": "tower",
+   "source": "commons",
+   "query": "telecommunication tower Gujarat",
+   "min_width": 1000
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real telecom-tower plate at frame 0 with signal bars dropping to an X and hook A; 1.1.2027 stamp + operator name chips; drawn phone with a 24-hour counter ring, then a validity bar 28 -> 31 days (labelled EXAMPLE); postpaid bill with a rebate line; a day clock filling past 12 h = 1 full day; real phone plate with a save seal and 'check validity in your app'",
+  "structure": "hook (lost day comes back) -> who (TRAI, all operators, 1 Jan) -> prepaid validity -> postpaid rebate -> 12-hour rule -> save + check your app",
+  "hook_type": "personal stakes (your recharge)",
+  "cta": "save for the next outage; comment your network"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "એક દિવસ નેટવર્ક ન આવ્યું? તો હવે એ દિવસ તમને પાછો મળશે.",
+   "en": [
+    "Network gone for a whole day?",
+    "Now you get that day back."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "પહેલી જાન્યુઆરીથી ટ્રાઈનો નવો નિયમ, જિયો, એરટેલ, વીઆઈ ને બીએસએનએલ, બધાને લાગુ.",
+   "en": [
+    "From 1 January, a new TRAI rule,",
+    "for Jio, Airtel, Vi and BSNL alike."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ચોવીસ કલાકથી વધુ નેટવર્ક બંધ રહે, તો પ્રીપેડમાં એટલા દિવસ વેલિડિટી વધશે.",
+   "en": [
+    "Network down for more than 24 hours?",
+    "Prepaid validity grows by those days."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પોસ્ટપેડ હોય, તો આગલું બિલ એ પ્રમાણમાં ઓછું આવશે.",
+   "en": [
+    "On postpaid?",
+    "Your next bill comes down in proportion."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "એક દિવસમાં બાર કલાકથી વધુ બંધ રહે, તો આખો દિવસ ગણાશે.",
+   "en": [
+    "Down for more than 12 hours in a day?",
+    "It counts as a full day."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "સેવ કરી લો, ને આગલી વાર નેટવર્ક જાય તો એપમાં વેલિડિટી ચેક કરજો.",
+   "en": [
+    "Save this, and next time the network goes,",
+    "check your validity in the app."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
