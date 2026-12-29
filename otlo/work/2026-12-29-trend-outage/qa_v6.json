@@ -1,0 +1,150 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 31.9,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.899,
+   "gu": "એક દિવસ નેટવર્ક ન આવ્યું? તો હવે એ દિવસ તમને પાછો મળશે.",
+   "en": [
+    "Network gone for a whole day?",
+    "Now you get that day back."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.899,
+   "e": 11.489,
+   "gu": "પહેલી જાન્યુઆરીથી ટ્રાઈનો નવો નિયમ, જિયો, એરટેલ, વીઆઈ ને બીએસએનએલ, બધાને લાગુ.",
+   "en": [
+    "From 1 January, a new TRAI rule,",
+    "for Jio, Airtel, Vi and BSNL alike."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 11.489,
+   "e": 17.118,
+   "gu": "ચોવીસ કલાકથી વધુ નેટવર્ક બંધ રહે, તો પ્રીપેડમાં એટલા દિવસ વેલિડિટી વધશે.",
+   "en": [
+    "Network down for more than 24 hours?",
+    "Prepaid validity grows by those days."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 17.118,
+   "e": 20.284,
+   "gu": "પોસ્ટપેડ હોય, તો આગલું બિલ એ પ્રમાણમાં ઓછું આવશે.",
+   "en": [
+    "On postpaid?",
+    "Your next bill comes down in proportion."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 20.284,
+   "e": 25.007,
+   "gu": "એક દિવસમાં બાર કલાકથી વધુ બંધ રહે, તો આખો દિવસ ગણાશે.",
+   "en": [
+    "Down for more than 12 hours in a day?",
+    "It counts as a full day."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 25.007,
+   "e": 29.296,
+   "gu": "સેવ કરી લો, ને આગલી વાર નેટવર્ક જાય તો એપમાં વેલિડિટી ચેક કરજો.",
+   "en": [
+    "Save this, and next time the network goes,",
+    "check your validity in the app."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.2,
+  11.8,
+  12.8,
+  15.5,
+  11.2,
+  14.7
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

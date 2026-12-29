@@ -1,0 +1,10 @@
+On-screen text by scene (proofread word by word, 29 Dec 2026; HyperFrames comp, inventory written from comp.html + timings.js):
+kicker: OTLO હમણાં · 1 January 2027 · India
+s1: નેટવર્ક ગયું? / દિવસ પાછો મળશે / NEW TRAI RULE FROM 1 JANUARY · signal bars → X · FILE PHOTO · Sristhid, Wikimedia Commons, CC BY 4.0
+s2: 1.1.2027 · ટ્રાઈનો નવો નિયમ / TRAI · AMENDED QUALITY OF SERVICE RULES · Jio · Airtel · Vi · BSNL · બધાને લાગુ ✓ / APPLIES TO EVERY OPERATOR
+s3: પ્રીપેડ / PREPAID · OUTAGE OVER 24 HOURS · NO SERVICE · 0→24+ કલાક બંધ / HOURS WITHOUT NETWORK · વેલિડિટી EXAMPLE · 28-DAY PLAN, 3 DAYS DOWN · ૨૮ દિવસ · +૩ · = ૩૧ દિવસ
+s4: પોસ્ટપેડ / POSTPAID · PROPORTIONAL REBATE · આગલું બિલ NEXT BILL · ભાડું MONTHLY RENT · રિબેટ OUTAGE DAYS − · કુલ TOTAL · ILLUSTRATIVE · NO REAL AMOUNTS · ↓
+s5: ૧૨ કલાક = ૧ દિવસ / MORE THAN 12 HOURS IN A DAY = A FULL DAY · 0→13 h OUT OF 24 · = આખો દિવસ / COUNTS AS ONE FULL DAY · Natural disasters (force majeure) are excluded · TRAI QoS rules
+s6: 📌 સેવ કરી લો / SAVE IT FOR THE NEXT OUTAGE · એપમાં વેલિડિટી ચેક કરજો / AFTER AN OUTAGE, CHECK YOUR APP · FILE PHOTO · Jan Bockaert, Wikimedia Commons, CC BY-SA 2.0 · Source: TRAI rules, reported by DeshGujarat 28 Dec · Gizbot 14 Dec 2026
+subtitles: script.json lines s1–s6 (Gujarati + English), checked: નેટવર્ક, જાન્યુઆરીથી, ટ્રાઈનો, બીએસએનએલ, પ્રીપેડમાં, વેલિડિટી, પ્રમાણમાં, ગણાશે, કરજો.
+end card: ઓટલો · ગુજરાતની વાતો, ઓટલા પર · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption

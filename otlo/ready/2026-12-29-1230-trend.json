@@ -1,0 +1,33 @@
+{
+ "dir": "otlo/work/2026-12-29-trend-outage",
+ "time": "2026-12-29T12:30+05:30",
+ "title": "Network gone for a day? From 1 January, Jio/Airtel/Vi/BSNL owe you that day back (TRAI)",
+ "series": "OTLO Trend",
+ "proposal_id": "P1229A-1",
+ "needs_approval": true,
+ "approved": "Saumya in chat 29 Dec 2026 morning ('Approve', on the morning Trend Desk run that proposed only P1229A-1), hook A",
+ "facts_verified": [
+  "TRAI amended QoS rules from 1 Jan 2027: compensation for mobile outages over 24 hours; prepaid validity extended by affected days; postpaid proportional rebate: DeshGujarat 28 Dec 2026; Gizbot 14 Dec 2026",
+  "More than 12 hours in a calendar day counts as a full day; significant outage now also >10% of a circle's cells down >4 h; force majeure excluded; some broadband rules from 1 Apr 2027: DeshGujarat 28 Dec 2026; Gizbot 14 Dec 2026",
+  "Kept off screen: whether credit is automatic (not in either source), any operator penalties"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 31.9,
+  "loudness": "-14.2 LUFS, -1.4 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-29-trend-outage/qa_report.md",
+  "contact_sheet": "otlo/work/2026-12-29-trend-outage/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: frame 0 is a real photo of mobile towers under storm clouds with hook A and signal bars dropping to an X, then coming back on 'paachho malshe'; every point has one clear graphic (date stamp + four operator chips, 24+ counter and a 28+3 validity bar, a bill with a rebate row, a 24-hour clock filling past 12); one save action plus a 'check your app' payoff. Weakest: 31.9 s; beat 2 sits on a dark plate for ~2 s before the chips; second 'from 1 January' Reel in two days; no Gujarat-specific number.",
+ "neutrality": "Regulator rule stated as reported, attributed on screen (TRAI rules via DeshGujarat, Gizbot); operators named in text only, as covered parties; no political framing; no logos.",
+ "tags": "none",
+ "caption_file": "otlo/work/2026-12-29-trend-outage/caption.txt",
+ "cover": "otlo/work/2026-12-29-trend-outage/cover.jpg",
+ "show_me_first": false,
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 12:30 IST (11:00-18:30 window; 7 h before the 19:30 calendar post)"
+}
