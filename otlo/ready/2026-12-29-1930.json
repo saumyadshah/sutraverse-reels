@@ -1,0 +1,29 @@
+{
+ "dir": "otlo/work/2026-12-29-1930-three-new-years",
+ "time": "2026-12-29T19:30+05:30",
+ "title": "Gujarat has three New Years (Bestu Varas, 1 January, Parsi New Year)",
+ "series": "Aaj nu Gujarat · plan 2026-12-28 #2 · Studio 4.0 explainer",
+ "caption_file": "otlo/work/2026-12-29-1930-three-new-years/caption.txt",
+ "cover": "otlo/work/2026-12-29-1930-three-new-years/cover.jpg",
+ "row": null,
+ "facts_verified": [
+  "Bestu Varas 10 Nov 2026 began Vikram Samvat 2083: DeshGujarat 10 Nov 2026; GKToday; Free Press Journal",
+  "Parsi New Year 15 Aug 2026 on the Gujarat holiday list: Sakshi Post; officeholidays.com",
+  "Udvada: Iranshah Atash Behram, Valsad district: Wikipedia"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warnings",
+  "duration_s": 30.9,
+  "loudness": "-14.2 LUFS, -1.7 dBTP",
+  "pace": "9.9 letters/s",
+  "wordtime": "6 lines, 1 warning (s4, timed by hand from silences)",
+  "frame_review_0_5s": "done, 2 fixes, re-rendered",
+  "cover_check": "OK",
+  "caption_lint": "OK",
+  "qa_report": "otlo/work/2026-12-29-1930-three-new-years/qa_report.md"
+ },
+ "show_me_first": false,
+ "approved": "auto: planned Reel from the approved weekly plan 2026-12-28 (Saumya, 26 Dec 2026)"
+}

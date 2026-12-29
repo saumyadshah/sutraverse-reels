@@ -1,0 +1,151 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 30.88,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.19,
+   "gu": "ગુજરાતમાં નવું વર્ષ એક વાર નહીં, ત્રણ વાર આવે છે!",
+   "en": [
+    "In Gujarat, the New Year comes",
+    "not once, but three times!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.19,
+   "e": 9.941,
+   "gu": "પહેલું: બેસતું વર્ષ. દસમી નવેમ્બરે વિક્રમ સંવત બે હજાર ત્યાંસીનો પ્રારંભ થયો.",
+   "en": [
+    "One: Bestu Varas.",
+    "Vikram Samvat 2083 began on 10 November."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 9.941,
+   "e": 14.286,
+   "gu": "બીજું: પહેલી જાન્યુઆરી, ઓફિસ ને કેલેન્ડરનું નવું વર્ષ.",
+   "en": [
+    "Two: the first of January,",
+    "the New Year of offices and calendars."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 14.286,
+   "e": 20.216,
+   "gu": "ને ત્રીજું: ઓગસ્ટમાં પારસી નવું વર્ષ. ઉદવાડા ને નવસારીમાં 'નવરોઝ મુબારક'!",
+   "en": [
+    "And three: the Parsi New Year in August.",
+    "'Navroz Mubarak' in Udvada and Navsari!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 20.216,
+   "e": 23.896,
+   "gu": "એક રાજ્ય, ત્રણ કેલેન્ડર, ને શુભેચ્છા ત્રણેયમાં.",
+   "en": [
+    "One state, three calendars,",
+    "and greetings on all three."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 23.896,
+   "e": 28.276,
+   "gu": "તમારા ઘરમાં કયું નવું વર્ષ સૌથી મોટું? એક, બે કે ત્રણ?",
+   "en": [
+    "Which New Year is biggest at your home?",
+    "1, 2 or 3?"
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.7,
+  13.4,
+  12.4,
+  12.3,
+  12.8,
+  12.3
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
