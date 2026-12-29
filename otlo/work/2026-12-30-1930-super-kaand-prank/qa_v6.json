@@ -1,0 +1,176 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 59.12,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 8.3,
+   "gu": "૨૦૧૬ની વાત છે. એક પ્રેંક કૉલ, ને મારા પપ્પાએ, આખી સોસાયટીમાં, પેંડા વહેંચી દીધા.",
+   "en": [
+    "Back in 2016, one prank call",
+    "made my Papa hand out pendas to the whole society."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 8.3,
+   "e": 13.26,
+   "gu": "મારો ભાઈબંધ નીરવ, રેડિયો જોકીનો અવાજ, એકદમ સરસ કાઢે.",
+   "en": [
+    "My friend Nirav could do",
+    "a perfect radio-jockey voice."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 13.26,
+   "e": 18.9,
+   "gu": "એણે પપ્પાને ફોન કર્યો: 'અભિનંદન! તમે ગોવાની, ફ્રી ટ્રીપ જીત્યા છો!'",
+   "en": [
+    "He called Papa:",
+    "'Congratulations! You've won a free trip to Goa!'"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 18.9,
+   "e": 23.85,
+   "gu": "ને પપ્પા, જે પચાસ રૂપિયાની લોટરી પણ નથી લેતા, એ માની ગયા!",
+   "en": [
+    "And Papa, who won't even buy",
+    "a fifty-rupee lottery ticket, believed it!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 23.85,
+   "e": 28.47,
+   "gu": "સાંજ સુધીમાં, નવા ગોગલ્સ આવી ગયા, ને મમ્મીની બેગ ભરાઈ ગઈ.",
+   "en": [
+    "By evening, new sunglasses had arrived,",
+    "and Mummy's suitcase was packed."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 28.47,
+   "e": 34.09,
+   "gu": "અમે સાચું કહેવા ગયા, પણ દરવાજે, આખી સોસાયટી, હાર લઈને ઊભી હતી!",
+   "en": [
+    "We went to confess, but at the gate,",
+    "the whole society was waiting with garlands!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 34.09,
+   "e": 43.8,
+   "gu": "છેલ્લે, અમારા ખર્ચે, પપ્પા આખા પરિવારને, દીવ ફેરવી લાવ્યા. આજે પણ, એ ટ્રીપનું નામ છે, નીરવની ટ્રીપ!",
+   "en": [
+    "In the end, Papa took the whole family to Diu, on our money.",
+    "To this day, it's called 'Nirav's trip'!"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s8",
+   "s": 43.8,
+   "e": 50.09,
+   "gu": "દસ વર્ષ પછી, એક પ્રેંક, ફરી કાંડ બને છે. સુપર કાંડ, પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Ten years later, a prank becomes a kaand again.",
+    "Super Kaand, in theatres on 1 January."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s9",
+   "s": 50.09,
+   "e": 56.52,
+   "gu": "તમારો કોઈ પ્રેંક, ઊંધો પડ્યો છે? કમેન્ટમાં લખો, ને એ મિત્રને ટેગ કરો!",
+   "en": [
+    "Has a prank of yours ever backfired?",
+    "Write it in the comments and tag that friend!"
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  9.6,
+  10.5,
+  11.9,
+  11.5,
+  12.3,
+  11.0,
+  10.2,
+  12.7,
+  10.7
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
