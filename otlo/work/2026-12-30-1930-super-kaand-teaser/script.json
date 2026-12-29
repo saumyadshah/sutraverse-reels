@@ -1,0 +1,71 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema",
+  "gain": 0.24
+ },
+ "max_duration": 40,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "poster",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  }
+ ],
+ "direction": "A film-trailer narrator, but warm and Gujarati: low, intriguing, natural everyday speed (not slow, not fast), clear pauses at the commas and the ellipsis. Line 2 builds suspense and lands on 'કાંડ'. Line 3 confident and clear. Line 4 friendly and playful.",
+ "experiment": {
+  "treatment": "Studio 4.0 Blender teaser: a 3D night radio studio, vintage broadcast mic, ON AIR sign flickers on then dies, then the official poster and date",
+  "structure": "premise -> twist -> title + date -> comment prompt",
+  "hook_type": "cinematic object teaser",
+  "cta": "comment your gang's biggest kaand",
+  "pace": "one beat per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "દસ વર્ષ પહેલાં, એક પ્રેંકે, એમને ફેમસ કરી દીધા.",
+   "en": [
+    "Ten years ago,",
+    "one prank made them famous."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "આ વખતે, એ જ પ્રેંક, ફરી કર્યો… ને રાત, કાંડ બની ગઈ.",
+   "en": [
+    "This time, they tried the same prank again…",
+    "and the night turned into a kaand."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સુપર કાંડ. પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Super Kaand.",
+    "In theatres on 1 January."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "તમારા ગ્રુપનો, સૌથી મોટો કાંડ કયો? કમેન્ટમાં લખો!",
+   "en": [
+    "What's your gang's biggest kaand?",
+    "Write it in the comments!"
+   ],
+   "tail": 2.4
+  }
+ ]
+}
