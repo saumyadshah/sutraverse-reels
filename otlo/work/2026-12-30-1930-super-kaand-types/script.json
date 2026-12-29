@@ -1,0 +1,108 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.25
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "poster",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  },
+  {
+   "id": "poster",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-daa32a30-c622-11f1-a7c0-d533ddb95481.jpg",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  },
+  {
+   "id": "poster",
+   "source": "og",
+   "url": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Poster: Jalaram Films / Marrkat Bros"
+  }
+ ],
+ "direction": "A Gujarati friend roasting their own gang at a chai tapri: playful, warm, natural everyday speed, small pauses at the commas, a grin in the voice. Say each 'નંબર …' with a little punch. Quoted lines in character (the planner confident, the panicker worried, the alibi-maker innocent). Line 6 warm and clear. Line 7 cheeky.",
+ "experiment": {
+  "treatment": "Studio 4.0 comic tag-yourself: four big number cards with drawn characters and props (clipboard, 'Mummy calling', REC phone, innocent halo), then the official poster and date",
+  "structure": "hook question -> 1 planner -> 2 panicker -> 3 cameraman -> 4 alibi -> film tie-in -> comment number + tag gang",
+  "hook_type": "tag-yourself numbered types",
+  "cta": "comment your number, tag the gang",
+  "pace": "one type per line"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "દરેક ગ્રુપમાં, કાંડ વખતે, આ ચાર લોકો, હોય જ. તમે કયા નંબર છો?",
+   "en": [
+    "Every gang has these four people",
+    "during a kaand. Which number are you?"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "નંબર એક: પ્લાનર. 'કંઈ નહીં થાય, મારા પર છોડ.' ને ત્યાંથી જ, કાંડ શરૂ થાય.",
+   "en": [
+    "Number 1: the Planner. 'Nothing will happen, leave it to me.'",
+    "And that's exactly where the kaand begins."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "નંબર બે: ગભરુ. 'મમ્મીને ખબર પડશે તો?' આખી રાત, બસ આ એક જ સવાલ.",
+   "en": [
+    "Number 2: the Panicker. 'What if Mummy finds out?'",
+    "The same question, all night long."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "નંબર ત્રણ: કેમેરામેન. કાંડ પૂરો થાય, એ પહેલાં, સ્ટોરી પર!",
+   "en": [
+    "Number 3: the Cameraman.",
+    "It's on his story before the kaand is even over!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "નંબર ચાર: બહાનાબાજ. 'હું તો ઘરે જ હતો.' ને મમ્મી, માની પણ જાય!",
+   "en": [
+    "Number 4: the Alibi-maker. 'I was at home the whole time.'",
+    "And Mummy actually believes it!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "દસ વર્ષ પછી, આવો જ એક જૂનો કાંડ, ફરી જાગે છે. સુપર કાંડ, પહેલી જાન્યુઆરીએ, થિયેટરમાં.",
+   "en": [
+    "Ten years later, one such old kaand wakes up again.",
+    "Super Kaand, in theatres on 1 January."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "તમે કયા નંબર છો? કમેન્ટ કરો, ને આખા ગ્રુપને, ટેગ કરો!",
+   "en": [
+    "Which number are you?",
+    "Comment, and tag your whole gang!"
+   ],
+   "tail": 2.6
+  }
+ ]
+}
