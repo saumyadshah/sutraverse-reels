@@ -16,5 +16,6 @@
  "cover": "otlo/work/2026-12-31-1930-super-kaand-3d/cover.jpg",
  "show_me_first": true,
  "needs_approval": true,
- "hold": "Waiting for Saumya's yes. Do not publish or schedule until 'approved' is set."
+ "hold": "SELF-POST: Saumya is posting the full Reel herself (30 Dec 08:38 IST). Never schedule or publish this from automation.",
+ "self_post": true
 }
