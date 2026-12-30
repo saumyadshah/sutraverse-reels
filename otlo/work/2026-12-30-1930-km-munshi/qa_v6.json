@@ -1,0 +1,155 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 37.52,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.94,
+   "gu": "૧૯૧૬માં, 'ઘનશ્યામ' નામે એક નવલકથા આવી. લેખક કોણ હતા?",
+   "en": [
+    "In 1916, a novel came out under the name 'Ghanshyam'.",
+    "Who was the writer?"
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.94,
+   "e": 10.023,
+   "gu": "ભરૂચમાં, ૩૦ ડિસેમ્બર ૧૮૮૭એ જન્મેલા, કનૈયાલાલ મુનશી.",
+   "en": [
+    "Kanaiyalal Munshi,",
+    "born in Bharuch on 30 December 1887."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 10.023,
+   "e": 15.291,
+   "gu": "પાટણની પ્રભુતા, ગુજરાતનો નાથ, રાજાધિરાજ. સોલંકી યુગનું પાટણ, ઘેર ઘેર પહોંચ્યું.",
+   "en": [
+    "Patan ni Prabhuta, Gujarat no Nath, Rajadhiraj:",
+    "Solanki-era Patan reached every home."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 15.291,
+   "e": 20.618,
+   "gu": "પણ ટીકાકારો કહેતા, વાર્તા માટે, ઇતિહાસ સાથે છૂટ લીધી.",
+   "en": [
+    "But critics said",
+    "he bent history for the story."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 20.618,
+   "e": 27.15,
+   "gu": "એ જ મુનશીએ, ૧૯૩૮માં ભારતીય વિદ્યા ભવન સ્થાપ્યું, ને બંધારણની ડ્રાફ્ટિંગ કમિટીમાં બેઠા.",
+   "en": [
+    "The same Munshi founded Bharatiya Vidya Bhavan in 1938,",
+    "and sat on the Constitution's Drafting Committee."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 27.15,
+   "e": 30.443,
+   "gu": "આજે, એમનું પાટણ, અંગ્રેજીમાં પણ વંચાય છે.",
+   "en": [
+    "Today, his Patan is read in English too."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 30.443,
+   "e": 34.922,
+   "gu": "તમે મુનશીની કઈ નવલકથા વાંચી છે? કમેન્ટમાં લખો, ને વાંચવા માટે સેવ કરો.",
+   "en": [
+    "Which Munshi novel have you read?",
+    "Comment, and save this for your reading list."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "content_overlap",
+  "content_overlap",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.5,
+  10.0,
+  15.0,
+  9.9,
+  13.2,
+  12.5,
+  15.6
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
