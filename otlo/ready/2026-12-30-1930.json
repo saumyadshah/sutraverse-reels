@@ -11,7 +11,14 @@
   "studio": "4.0",
   "blender": "Cycles 56 spp, 380 frames, Poly Haven CC0 props + modelled mic and ON AIR sign",
   "hyperframes_check_errors": 0,
-  "duration_s": 23.92
+  "duration_s": 23.92,
+  "qa_report": "otlo/work/2026-12-30-1930-super-kaand-teaser/qa_report.md",
+  "verdict": "READY (held for approval)",
+  "loudness": "-14.0 LUFS / -1.5 dBFS",
+  "cover_check": "OK",
+  "caption_lint": "OK",
+  "contact_sheet": "otlo/work/2026-12-30-1930-super-kaand-teaser/contact_0p5s.jpg",
+  "recheck": "30 Dec 14:16 IST: release date + director re-verified on District listing"
  },
  "caption_file": "otlo/work/2026-12-30-1930-super-kaand-teaser/caption.txt",
  "cover": "otlo/work/2026-12-30-1930-super-kaand-teaser/cover.jpg",
