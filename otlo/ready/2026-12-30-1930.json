@@ -1,0 +1,28 @@
+{
+ "dir": "otlo/work/2026-12-30-1930-km-munshi",
+ "time": "2026-12-30T19:30+05:30",
+ "title": "K. M. Munshi's birthday: who was 'Ghanshyam'?",
+ "series": "Sahitya · planned week 28 Dec, row #3",
+ "caption_file": "otlo/work/2026-12-30-1930-km-munshi/caption.txt",
+ "cover": "otlo/work/2026-12-30-1930-km-munshi/cover.jpg",
+ "approved": "Saumya in chat, 30 Dec 2026 ~14:30 IST: 'make something else for evening that was already planned' (planned Reel, approved week plan)",
+ "facts_verified": [
+  "born Bharuch 30 Dec 1887; Bhavan 1938; Drafting Committee member; UP Governor 1952-57: Wikipedia K. M. Munshi (checked 30 Dec)",
+  "trilogy years, pen name Ghanshyam, critics Pancholi and Mehta, Kothari translations 2017-19: Wikipedia Patan trilogy (checked 30 Dec)",
+  "subjectivity in his history: Kothari introduction (Penguin) via Scroll.in"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "qa_report": "otlo/work/2026-12-30-1930-km-munshi/qa_report.md",
+  "verdict": "READY",
+  "duration_s": 37.5,
+  "hyperframes_check_errors": 0,
+  "platform_check": "13 checks, 0 failed",
+  "loudness": "-14.2 LUFS / -1.4 dBTP",
+  "voice_pace": "9.9 letters/s (pace.py)",
+  "cover_check": "OK",
+  "caption_lint": "OK",
+  "contact_sheet": "otlo/work/2026-12-30-1930-km-munshi/contact_0p5s.jpg"
+ },
+ "tags": []
+}
