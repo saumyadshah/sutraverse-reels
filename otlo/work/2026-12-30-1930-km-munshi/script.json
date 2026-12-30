@@ -1,0 +1,41 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, curious Gujarati presenter telling a friend a little literary mystery: conversational, clear, steady natural pace, a small intrigue on the first question, admiring on Patan, matter-of-fact on the critics, proud but calm on the Constitution, warm invitation at the end. No whispering, no trailer voice.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-culture", "gain": 0.35},
+ "max_duration": 60,
+ "pace_target": 9.9,
+ "images": [
+  {"id": "munshi", "source": "wiki_poster", "page": "K. M. Munshi", "credit": "Wikimedia Commons"},
+  {"id": "munshi", "source": "commons", "query": "incategory:\"Kanaiyalal Maneklal Munshi\"", "min_width": 300},
+  {"id": "munshi", "source": "commons", "query": "intitle:\"K. M. Munshi\"", "min_width": 300},
+  {"id": "vav", "source": "commons", "query": "Rani ki vav Patan stepwell", "min_width": 1400},
+  {"id": "talav", "source": "commons", "query": "Sahastralinga Talav Patan", "min_width": 1000},
+  {"id": "talav", "source": "commons", "query": "Sahasralinga tank Patan", "min_width": 1000},
+  {"id": "drafting", "source": "commons", "query": "intitle:\"Drafting Committee\" Constitution India", "min_width": 600},
+  {"id": "drafting", "source": "commons", "query": "Constituent Assembly of India Ambedkar drafting committee members", "min_width": 600},
+  {"id": "bhavan", "source": "commons", "query": "Bharatiya Vidya Bhavan Mumbai Chowpatty building", "min_width": 1000},
+  {"id": "paper", "source": "commons", "query": "old paper texture parchment", "min_width": 1400}
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: title-page reveal, Gujarat map Bharuch -> Patan, trilogy shelf over real Patan plates, critics stamp, 1938/1948 timeline with the real Drafting Committee photo, English shelf, reading-list CTA",
+  "structure": "pen-name mystery -> who -> Patan comes home -> doubt -> second life -> today -> question",
+  "hook_type": "hidden identity reveal",
+  "cta": "comment the novel you read + save"
+ },
+ "lines": [
+  {"id": "s1", "gu": "૧૯૧૬માં, 'ઘનશ્યામ' નામે એક નવલકથા આવી. લેખક કોણ હતા?", "en": ["In 1916, a novel came out under the name 'Ghanshyam'.", "Who was the writer?"]},
+  {"id": "s2", "gu": "ભરૂચમાં, ૩૦ ડિસેમ્બર ૧૮૮૭એ જન્મેલા, કનૈયાલાલ મુનશી.", "en": ["Kanaiyalal Munshi,", "born in Bharuch on 30 December 1887."]},
+  {"id": "s3", "gu": "પાટણની પ્રભુતા, ગુજરાતનો નાથ, રાજાધિરાજ. સોલંકી યુગનું પાટણ, ઘેર ઘેર પહોંચ્યું.", "en": ["Patan ni Prabhuta, Gujarat no Nath, Rajadhiraj:", "Solanki-era Patan reached every home."]},
+  {"id": "s4", "gu": "પણ ટીકાકારો કહેતા, વાર્તા માટે, ઇતિહાસ સાથે છૂટ લીધી.", "en": ["But critics said", "he bent history for the story."]},
+  {"id": "s5", "gu": "એ જ મુનશીએ, ૧૯૩૮માં ભારતીય વિદ્યા ભવન સ્થાપ્યું, ને બંધારણની ડ્રાફ્ટિંગ કમિટીમાં બેઠા.", "en": ["The same Munshi founded Bharatiya Vidya Bhavan in 1938,", "and sat on the Constitution's Drafting Committee."]},
+  {"id": "s6", "gu": "આજે, એમનું પાટણ, અંગ્રેજીમાં પણ વંચાય છે.", "en": ["Today, his Patan is read in English too."]},
+  {"id": "s7", "gu": "તમે મુનશીની કઈ નવલકથા વાંચી છે? કમેન્ટમાં લખો, ને વાંચવા માટે સેવ કરો.", "en": ["Which Munshi novel have you read?", "Comment, and save this for your reading list."], "tail": 2.6}
+ ]
+}
