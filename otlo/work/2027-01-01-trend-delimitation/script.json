@@ -1,0 +1,114 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, steady, neutral Gujarati explainer presenter: clear civic information told like a friend, conversational, normal natural pace, no opinion in the voice. Emphasis only on 'છવ્વીસથી ઓગણચાલીસ', 'એકસો બ્યાસીથી બસો તોંતેર' and 'બે વર્ષ'. Friendly on the last question. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.3
+ },
+ "max_duration": 32,
+ "pace_target": 9.9,
+ "proposal_id": "P1231A-2",
+ "thumb": {
+  "gu": "26 થી 39 બેઠકો?",
+  "en": "Delimitation Commission formed"
+ },
+ "images": [
+  {
+   "id": "parl",
+   "source": "commons",
+   "query": "Parliament House New Delhi",
+   "min_width": 1200
+  },
+  {
+   "id": "parl",
+   "source": "commons",
+   "query": "Sansad Bhavan",
+   "min_width": 1200
+  },
+  {
+   "id": "vidhan",
+   "source": "commons",
+   "query": "Gujarat Vidhan Sabha Gandhinagar",
+   "min_width": 1000
+  },
+  {
+   "id": "vidhan",
+   "source": "commons",
+   "query": "Gujarat Legislative Assembly building",
+   "min_width": 1000
+  },
+  {
+   "id": "voter",
+   "source": "commons",
+   "query": "Indian voter ink finger election",
+   "min_width": 1000
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real Parliament plate at frame 0 with a seat counter 26 -> 39? and hook A; 30.12.2026 notification stamp, commission chart (chair, CEC, 5 MPs + 5 MLAs per state, non-voting); a Gujarat map whose boundary lines redraw with a 'reserved seats' chip; Vidhan Sabha plate with 182 -> 273? counter labelled PROJECTION; a draft -> hearings -> final timeline with a 2-year ring; voter plate with the comment ask",
+  "structure": "hook (26 -> 39, panel set up) -> who (commission, chair, CEC) -> job (redraw, reserved seats) -> assembly 182 -> 273? -> process + 2 years -> your constituency?",
+  "hook_type": "big Gujarat number",
+  "cta": "comment your constituency"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ગુજરાતની લોકસભા બેઠકો છવ્વીસથી ઓગણચાલીસ થઈ શકે, ને નક્કી કરનાર પંચ બની ગયું.",
+   "en": [
+    "Gujarat's Lok Sabha seats could go from 26 to 39,",
+    "and the panel that decides is now set up."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "કેન્દ્રએ ડિલિમિટેશન કમિશન બનાવ્યું, અધ્યક્ષ નિવૃત્ત જજ સતીશચંદ્ર શર્મા.",
+   "en": [
+    "The Centre has formed the Delimitation Commission,",
+    "chaired by retired Supreme Court judge Satish Chandra Sharma."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "કામ: મતવિસ્તાર નવેસરથી દોરવા, ને અનામત બેઠકો નક્કી કરવી.",
+   "en": [
+    "Its job: redraw constituencies",
+    "and fix reserved seats."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "બેઠકો પચાસ ટકા વધે, તો વિધાનસભા એકસો બ્યાસીથી બસો તોંતેર થઈ શકે.",
+   "en": [
+    "If seats rise by 50%,",
+    "the Assembly could go from 182 to 273."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "પહેલાં ડ્રાફ્ટ, પછી જાહેર સુનાવણી, બે વર્ષમાં.",
+   "en": [
+    "First a draft, then public hearings,",
+    "within two years."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમારો મતવિસ્તાર કયો? કમેન્ટમાં લખો.",
+   "en": [
+    "Which constituency are you in?",
+    "Tell us in the comments."
+   ],
+   "tail": 2.6
+  }
+ ]
+}

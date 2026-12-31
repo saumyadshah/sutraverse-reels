@@ -1,0 +1,114 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, steady Gujarati explainer presenter giving a friend a useful heads-up about their daily train: conversational, clear, normal natural pace, helpful. Emphasis only on 'કાલથી', 'એકત્રીસ', 'નવ ને વીસે' and 'પાંચ ને પંદરે'. Warm and friendly on the last line. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 32,
+ "pace_target": 9.9,
+ "proposal_id": "P1231A-1",
+ "thumb": {
+  "gu": "કાલથી ટ્રેનનો ટાઇમ બદલાયો",
+  "en": "Ahmedabad division timetable from 1 January"
+ },
+ "images": [
+  {
+   "id": "station",
+   "source": "commons",
+   "query": "Ahmedabad Junction railway station",
+   "min_width": 1200
+  },
+  {
+   "id": "station",
+   "source": "commons",
+   "query": "Kalupur railway station Ahmedabad",
+   "min_width": 1000
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "MEMU train Gujarat",
+   "min_width": 1000
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "Western Railway MEMU",
+   "min_width": 1000
+  },
+  {
+   "id": "train",
+   "source": "commons",
+   "query": "Sabarmati railway station",
+   "min_width": 1000
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real Ahmedabad station plate at frame 0 with a flip departure board and hook A; 1.1.2027 stamp + counter to 31 with a stopwatch ring 'up to 30 min'; a line diagram with 14 new-stop pins and 7 lines extending; flip-board rows for the two MEMUs (9:00 -> 9:20, 4:40 -> 5:15) with +20 / +35 min chips; real train plate with enquiry site and a share seal",
+  "structure": "hook (your train may have changed) -> 31 faster, up to 30 min -> 14 new stops, 7 extended -> but MEMU 69186 later -> MEMU 69128 later -> check + share",
+  "hook_type": "personal stakes (your daily train)",
+  "cta": "share with the daily MEMU commuter"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "કાલથી અમદાવાદ ડિવિઝનનું નવું ટાઇમટેબલ. તમારી ટ્રેનનો ટાઇમ બદલાયો હોઈ શકે.",
+   "en": [
+    "From tomorrow, a new timetable in Ahmedabad division.",
+    "Your train's timing may have changed."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "એકત્રીસ ટ્રેન ઝડપી થશે, અમુકમાં ત્રીસ મિનિટ સુધી બચશે.",
+   "en": [
+    "31 trains get faster,",
+    "some save up to 30 minutes."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ચૌદ ટ્રેનને નવા સ્ટોપ, ને સાત ટ્રેન લંબાવાઈ.",
+   "en": [
+    "14 trains get new stops,",
+    "and 7 are extended."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પણ અમુક મેમુ મોડી છે. વિરમગામ મેમુ હવે સાબરમતી નવ ને વીસે પહોંચશે.",
+   "en": [
+    "But some MEMUs run later.",
+    "The Viramgam MEMU now reaches Sabarmati at 9:20."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "મહેસાણા-સાબરમતી મેમુ હવે ચાર ચાલીસને બદલે પાંચ ને પંદરે ઉપડશે.",
+   "en": [
+    "Mehsana–Sabarmati MEMU now leaves",
+    "at 5:15 instead of 4:40."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "નીકળતા પહેલાં ટાઇમ ચેક કરજો, ને રોજ મેમુ પકડનારને મોકલો.",
+   "en": [
+    "Check the time before you leave,",
+    "and send this to the daily MEMU commuter."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
