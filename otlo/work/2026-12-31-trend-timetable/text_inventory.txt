@@ -1,0 +1,11 @@
+On-screen text by scene (proofread word by word, 31 Dec 2026; HyperFrames comp, inventory written from comp.html + timings.js):
+kicker: OTLO હમણાં · 1 Jan 2027 · Ahmedabad
+s1: કાલથી ટ્રેનનો / ટાઇમ બદલાયો? / AHMEDABAD DIVISION · NEW TIMETABLE FROM 1 JAN · ARRIVAL · ARR 0:00 → 9:00 → 9:20 → 9:?? · FILE PHOTO · Ahmedabad Junction · Superfast1111, Wikimedia Commons, CC BY-SA 4.0
+s2: નવું ટાઇમટેબલ / WESTERN RAILWAY · 1.1.2027 · 0→૩૧ ટ્રેન ઝડપી / TRAINS RUN FASTER · 31 train pictograms · 0→30′ MINUTES SAVED
+s3: નવા સ્ટોપ, લાંબો રૂટ / NEW STOPPAGES · EXTENDED TRAINS · ૧૪ ટ્રેનને નવા સ્ટોપ / 14 TRAINS GET NEW STOPPAGES · 14 pins · ૭ ટ્રેન લંબાવાઈ / 7 TRAINS EXTENDED · SCHEMATIC · NOT A MAP
+s4: પણ અમુક મેમુ મોડી / BUT SOME MEMUS RUN LATER · 69186 MEMU · વિરમગામ → અમદાવાદ · ARRIVES SABARMATI · સાબરમતી · 9:00 → 9:20 AM · પહેલાં 9:00 (struck) · +૨૦ મિનિટ / LATER · Source: Western Railway, via DeshGujarat · Gujarat Samachar, 30 Dec 2026
+s5: 69128 MEMU · મહેસાણા → સાબરમતી · DEPARTS MEHSANA · મહેસાણાથી ઉપડે · 4:40 → 5:15 PM · પહેલાં 4:40 (struck) · +૩૫ મિનિટ / LATER
+s6: નીકળતા પહેલાં ટાઇમ ચેક / ENQUIRY.INDIANRAIL.GOV.IN · NTES · 📤 રોજ મેમુ પકડનારને મોકલો / SEND TO THE DAILY MEMU COMMUTER · FILE PHOTO · Sabarmati station · Vrajesh jani, Wikimedia Commons, CC BY-SA 3.0
+subtitles: script.json lines s1–s6 (Gujarati + English), checked: ડિવિઝનનું, ટાઇમટેબલ, એકત્રીસ, ચૌદ, લંબાવાઈ, વિરમગામ, સાબરમતી, મહેસાણા, ઉપડશે, પકડનારને.
+numbers checked against both sources: 31 faster, up to 30 min, 14 new stops, 7 extended; 69186 Sabarmati 9:00→9:20; 69128 Mehsana 4:40→5:15 (+35 = 5:15−4:40 ✓; +20 = 9:20−9:00 ✓).
+end card: ઓટલો · ગુજરાતની વાતો, ઓટલા પર · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption

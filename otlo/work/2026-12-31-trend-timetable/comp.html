@@ -1,0 +1,177 @@
+<!-- OTLO STUDIO 4.0 · Trend P1231A-1 · Ahmedabad division new train timetable from 1 January 2027 · motion-graphics explainer, real photo plates
+ Beats: 1 real Ahmedabad station plate pushing in + hook A + a split-flap board scrambling · 2 1.1.2027 stamp, counter to 31 with a train
+ pictogram grid, stopwatch ring "up to 30 min" · 3 schematic track: 14 new-stop pins, 7 lines extending (SCHEMATIC) · 4 departure board
+ 69186 Viramgam-Ahmedabad MEMU, Sabarmati 9:00 -> 9:20, +20 min · 5 board 69128 Mehsana-Sabarmati MEMU, departs Mehsana 4:40 -> 5:15,
+ +35 min · 6 real train plate, check enquiry site, share seal.
+ Facts: DeshGujarat 30 Dec 2026; Gujarat Samachar English 30 Dec 2026 (same figures and times). Rajkot division and WR-wide figures NOT used. -->
+<!--STYLE-->
+#world{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#1B2450 0%,#0F1733 72%)}
+.plate{position:absolute;inset:0;opacity:0;overflow:hidden}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,51,.86) 0%,rgba(15,23,51,.35) 36%,rgba(15,23,51,.45) 62%,rgba(15,23,51,.9) 100%)}
+.band{position:absolute;left:0;width:1080px;object-fit:cover;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.hl{position:absolute;left:84px;font:800 96px/1.1 'Anek Gujarati';font-stretch:84%;color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:#F26A21}
+.hl small{display:block;margin-top:14px;font:700 25px/1.3 'Inter';letter-spacing:4px;color:#E6E2D8}
+.cr{position:absolute;left:84px;font:600 21px/1.3 'Inter';letter-spacing:1px;color:#CFC9BD;opacity:0;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.tagw{position:absolute;padding:10px 26px 4px;border-radius:14px;background:rgba(15,23,51,.86);border:5px solid #F26A21;color:#F6EEDF;font:800 56px/1.2 'Anek Gujarati';opacity:0;white-space:nowrap}
+.tagw small{display:block;font:700 21px/1.4 'Inter';letter-spacing:4px;color:#E6E2D8;padding-bottom:6px}
+.tagw.g{border-color:#5FB36A}
+.tagw.y{border-color:#C8962E}
+.tagw.r{border-color:#E0453A}
+.datec{position:absolute;padding:12px 30px 6px;border-radius:18px;background:#F26A21;color:#fff;font:800 76px/1.1 'Inter';letter-spacing:2px;opacity:0;white-space:nowrap;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.stepname{position:absolute;left:84px;top:372px;font:800 72px/1.15 'Anek Gujarati';color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+.stepname small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD}
+.dia{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0}
+.dia svg{width:100%;height:100%;overflow:visible}
+/* split-flap board */
+.board{position:absolute;left:84px;width:912px;border-radius:24px;background:#0B0F22;border:4px solid rgba(246,238,223,.22);box-shadow:0 24px 60px rgba(0,0,0,.6);opacity:0;padding:26px 30px 30px;box-sizing:border-box}
+.board .bh{font:800 30px/1.3 'Inter';letter-spacing:3px;color:#F6C66B;white-space:nowrap}
+.board .bh b{color:#F6EEDF;margin-right:16px}
+.board .bg{font:800 46px/1.3 'Anek Gujarati';color:#F6EEDF;white-space:nowrap;margin-top:6px}
+.board .bs{font:700 22px/1.5 'Inter';letter-spacing:4px;color:#9FA6C4;margin-top:16px}
+.flaps{display:flex;gap:12px;margin-top:10px;align-items:center}
+.fl{position:relative;width:118px;height:168px;border-radius:14px;background:linear-gradient(180deg,#1E2648 0 49.4%,#0B0F22 49.4% 50.6%,#18203F 50.6% 100%);color:#F6EEDF;font:800 128px/168px 'Inter';text-align:center;box-shadow:inset 0 0 0 2px rgba(246,238,223,.12)}
+.fl.col{width:44px;background:none;box-shadow:none;font:800 110px/168px 'Inter';color:#F6EEDF}
+.fl span{display:inline-block;transform-origin:50% 50%}
+.chip{position:absolute;padding:12px 26px 6px;border-radius:16px;background:#E0453A;color:#fff;font:800 58px/1.15 'Anek Gujarati';opacity:0;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.chip small{display:block;font:700 20px/1.5 'Inter';letter-spacing:4px;color:#FFE3DD;padding-bottom:4px}
+.oldt{position:absolute;font:800 52px/1 'Inter';color:#9FA6C4;opacity:0;white-space:nowrap}
+.oldt s{text-decoration-thickness:5px;text-decoration-color:#E0453A}
+/* counter + pictograms + ring */
+.cnt{position:absolute;left:84px;top:560px;width:420px;opacity:0}
+.cnt .n{font:800 210px/1 'Inter';color:#F26A21;letter-spacing:-4px}
+.cnt .u{font:800 54px/1.2 'Anek Gujarati';color:#F6EEDF}
+.cnt small{display:block;font:700 20px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD}
+.picto{position:absolute;left:84px;top:1000px;width:912px;display:grid;grid-template-columns:repeat(11,1fr);gap:14px 10px;opacity:0}
+.pt{height:46px;opacity:.18}
+.pt svg{width:100%;height:100%}
+.ring{position:absolute;left:600px;top:540px;width:380px;height:380px;opacity:0}
+.ring svg{width:100%;height:100%;overflow:visible}
+.ringc{position:absolute;left:600px;top:640px;width:380px;text-align:center;opacity:0}
+.ringc .n{font:800 104px/1 'Inter';color:#F6EEDF}
+.ringc small{display:block;font:700 20px/1.6 'Inter';letter-spacing:4px;color:#CFC9BD}
+.lab{position:absolute;left:84px;font:800 60px/1.15 'Anek Gujarati';color:#F6EEDF;opacity:0;white-space:nowrap}
+.lab b{color:#F26A21;font-family:'Inter';font-weight:800}
+.lab small{display:block;font:700 21px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD}
+.seal{position:absolute;left:84px;padding:16px 30px 8px;border:6px solid #F26A21;border-radius:18px;color:#F6EEDF;font:800 54px/1.2 'Anek Gujarati';background:rgba(15,23,51,.84);opacity:0;white-space:nowrap}
+.seal small{display:block;font:700 21px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD;padding-bottom:4px}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <div class="plate" id="pl1"><img src="img/station.jpg" alt="" style="filter:blur(18px) brightness(.42) saturate(.8);transform:scale(1.1)"><div class="veil"></div><img class="band" id="st1" src="img/station.jpg" alt="" style="top:640px;height:500px;transform-origin:50% 45%"></div>
+ <div class="plate" id="pl2"><img src="img/station.jpg" alt="" style="filter:blur(20px) brightness(.28) saturate(.5);transform:scale(1.15)"><div class="veil"></div></div>
+ <div class="plate" id="pl4"><img src="img/train.jpg" alt="" style="filter:blur(18px) brightness(.3) saturate(.6);transform:scale(1.12)"><div class="veil"></div></div>
+ <div class="plate" id="pl6"><img src="img/train.jpg" alt="" style="filter:blur(18px) brightness(.42) saturate(.8);transform:scale(1.1)"><div class="veil"></div><img class="band" id="tr6" src="img/train.jpg" alt="" style="top:600px;height:500px;transform-origin:50% 45%"></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">OTLO હમણાં</span>1 Jan 2027 · Ahmedabad</div>
+<!-- 1 · hook over the real station; the board scrambles -->
+<div class="hl" id="h1" style="top:372px">કાલથી ટ્રેનનો<br><em>ટાઇમ બદલાયો?</em><small>AHMEDABAD DIVISION · NEW TIMETABLE FROM 1 JAN</small></div>
+<div class="board" id="b1" style="top:1160px;padding:18px 26px 20px;width:560px;left:436px"><div class="bs" style="margin-top:0">ARRIVAL · ARR</div>
+ <div class="flaps"><div class="fl"><span id="f10">0</span></div><div class="fl col">:</div><div class="fl"><span id="f11">0</span></div><div class="fl"><span id="f12">0</span></div></div></div>
+<div class="cr" id="c1" style="top:1120px">FILE PHOTO · Ahmedabad Junction · Superfast1111, Wikimedia Commons, CC BY-SA 4.0</div>
+<!-- 2 · 31 faster, up to 30 min -->
+<div class="stepname" id="sn2">નવું ટાઇમટેબલ<small>WESTERN RAILWAY</small></div>
+<div class="datec" id="d2" style="left:600px;top:380px">1.1.2027</div>
+<div class="cnt" id="cnt"><div class="n" id="n31">0</div><div class="u">ટ્રેન ઝડપી</div><small>TRAINS RUN FASTER</small></div>
+<div class="ring" id="ring"><svg viewBox="0 0 380 380"><circle cx="190" cy="190" r="150" fill="rgba(15,23,51,.86)" stroke="rgba(246,238,223,.18)" stroke-width="34"/><circle id="rarc" cx="190" cy="190" r="150" fill="none" stroke="#5FB36A" stroke-width="34" stroke-linecap="round" stroke-dasharray="942.5" stroke-dashoffset="942.5" transform="rotate(-90 190 190)"/><rect x="172" y="10" width="36" height="18" rx="5" fill="#F6EEDF"/></svg></div>
+<div class="ringc" id="ringc"><div class="n"><span id="mn">0</span>′</div><small style="letter-spacing:2px">MINUTES SAVED</small></div>
+<div class="picto" id="picto"></div>
+<!-- 3 · schematic: 14 new stops, 7 extended -->
+<div class="stepname" id="sn3">નવા સ્ટોપ, લાંબો રૂટ<small>NEW STOPPAGES · EXTENDED TRAINS</small></div>
+<div class="lab" id="l3a" style="top:560px"><b>૧૪</b> ટ્રેનને નવા સ્ટોપ<small>14 TRAINS GET NEW STOPPAGES</small></div>
+<div class="lab" id="l3b" style="top:930px"><b>૭</b> ટ્રેન લંબાવાઈ<small>7 TRAINS EXTENDED</small></div>
+<div class="dia" id="trk"><svg viewBox="0 0 1080 1920">
+ <line x1="84" y1="800" x2="996" y2="800" stroke="rgba(246,238,223,.35)" stroke-width="14" stroke-linecap="round"/>
+ <line x1="84" y1="800" x2="996" y2="800" stroke="rgba(15,23,51,.9)" stroke-width="4" stroke-dasharray="18 14"/>
+ <g id="pins"></g>
+ <g id="ext"></g>
+</svg></div>
+<div class="cr" id="c3" style="top:1300px">SCHEMATIC · NOT A MAP</div>
+<!-- 4 · MEMU 69186 later -->
+<div class="stepname" id="sn4">પણ અમુક મેમુ મોડી<small>BUT SOME MEMUS RUN LATER</small></div>
+<div class="board" id="b4" style="top:680px"><div class="bh"><b>69186</b>MEMU</div><div class="bg">વિરમગામ → અમદાવાદ</div><div class="bs">ARRIVES SABARMATI · સાબરમતી</div>
+ <div class="flaps"><div class="fl"><span id="f40">9</span></div><div class="fl col">:</div><div class="fl"><span id="f41">0</span></div><div class="fl"><span id="f42">0</span></div><div style="font:800 40px Inter;color:#9FA6C4;margin-left:14px">AM</div></div></div>
+<div class="oldt" id="o4" style="left:96px;top:1230px">પહેલાં <s>9:00</s></div>
+<div class="chip" id="k4" style="left:600px;top:1210px">+૨૦ મિનિટ<small>LATER</small></div>
+<!-- 5 · MEMU 69128 later -->
+<div class="board" id="b5" style="top:680px"><div class="bh"><b>69128</b>MEMU</div><div class="bg">મહેસાણા → સાબરમતી</div><div class="bs">DEPARTS MEHSANA · મહેસાણાથી ઉપડે</div>
+ <div class="flaps"><div class="fl"><span id="f50">4</span></div><div class="fl col">:</div><div class="fl"><span id="f51">4</span></div><div class="fl"><span id="f52">0</span></div><div style="font:800 40px Inter;color:#9FA6C4;margin-left:14px">PM</div></div></div>
+<div class="oldt" id="o5" style="left:96px;top:1230px">પહેલાં <s>4:40</s></div>
+<div class="chip" id="k5" style="left:600px;top:1210px">+૩૫ મિનિટ<small>LATER</small></div>
+<div class="cr" id="c45" style="top:1350px">Source: Western Railway, via DeshGujarat · Gujarat Samachar, 30 Dec 2026</div>
+<!-- 6 · check + share -->
+<div class="tagw y" id="t6" style="left:84px;top:372px">નીકળતા પહેલાં ટાઇમ ચેક<small>ENQUIRY.INDIANRAIL.GOV.IN · NTES</small></div>
+<div class="seal" id="cta" style="top:1170px">📤 રોજ મેમુ પકડનારને મોકલો<small>SEND TO THE DAILY MEMU COMMUTER</small></div>
+<div class="cr" id="c6" style="top:1120px">FILE PHOTO · Sabarmati station · Vrajesh jani, Wikimedia Commons, CC BY-SA 3.0</div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, w = (id, t) => L[id].s + t, e = id => L[id].e;
+const show = (sel, t, d = .6) => tl.fromTo(sel, {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const fade = (sel, t, d = .5, to = 1) => tl.fromTo(sel, {opacity: 0}, {opacity: to, duration: d, ease: 'power1.out', immediateRender: false}, t);
+const hide = (sel, t, d = .4) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.out'}, t);
+// one split-flap digit: scaleY folds to 0, the glyph swaps at the fold, unfolds (seek-safe via onUpdate)
+const flip = (id, from, to, at, d = .26) => { const el = document.querySelector('#' + id); const P = {v: 0};
+  tl.to(P, {v: 1, duration: d, ease: 'none', onUpdate: () => { el.textContent = P.v < .5 ? from : to; el.style.transform = `scaleY(${Math.abs(1 - 2 * P.v).toFixed(3)})`; }}, at); };
+// train pictogram grid: 33 slots, 31 light up
+const TR = '<svg viewBox="0 0 60 40"><rect x="2" y="4" width="56" height="26" rx="8" fill="#F6EEDF"/><rect x="8" y="9" width="12" height="9" rx="2" fill="#0F1733"/><rect x="24" y="9" width="12" height="9" rx="2" fill="#0F1733"/><rect x="40" y="9" width="12" height="9" rx="2" fill="#0F1733"/><circle cx="14" cy="34" r="4" fill="#F6EEDF"/><circle cx="46" cy="34" r="4" fill="#F6EEDF"/></svg>';
+let P = ''; for (let i = 0; i < 31; i++) P += `<div class="pt" id="pt${i}">${TR}</div>`; document.querySelector('#picto').innerHTML = P;
+// schematic: 14 pins, 7 extension bars
+let G = ''; for (let i = 0; i < 14; i++) { const x = 120 + i * 64; G += `<g class="pin" id="pn${i}" opacity="0"><path d="M${x} 770 c-16 -22 -22 -32 -22 -44 a22 22 0 0 1 44 0 c0 12 -6 22 -22 44z" fill="#F26A21" stroke="#0F1733" stroke-width="4"/><circle cx="${x}" cy="726" r="8" fill="#F6EEDF"/></g>`; }
+document.querySelector('#pins').innerHTML = G;
+let X = ''; for (let i = 0; i < 7; i++) { const y = 1060 + i * 30; X += `<line x1="84" y1="${y}" x2="560" y2="${y}" stroke="rgba(246,238,223,.4)" stroke-width="14" stroke-linecap="round"/><line class="ex" id="ex${i}" x1="560" y1="${y}" x2="560" y2="${y}" stroke="#5FB36A" stroke-width="14" stroke-linecap="round"/>`; }
+document.querySelector('#ext').innerHTML = X;
+kicker(.3);
+
+// 1 · frame 0: the real station pushing in, hook A, the arrival board scrambling (a time that won't settle)
+tl.set('#pl1', {opacity: 1}, 0); tl.fromTo('#st1', {scale: 1.0}, {scale: 1.12, duration: e('s1') + .4, ease: 'none'}, 0);
+tl.set('#h1', {opacity: 1}, 0); tl.fromTo('#h1', {y: 10}, {y: 0, duration: .5, ease: 'power2.out', immediateRender: false}, 0); sfx('whoosh', .02);
+tl.set('#b1', {opacity: 1}, 0); fade('#c1', .6, .4, .9);
+// 0:00 -> 9:00 -> 9:20 -> 9:?? (the time you knew no longer holds)
+flip('f10', '0', '9', .35); sfx('tick', .35);
+flip('f11', '0', '2', .9); sfx('tick', .9);
+flip('f11', '2', '?', 1.6); flip('f12', '0', '?', 1.68); sfx('pop', 1.64);
+// 2 · the date, counter to 31, pictograms light, stopwatch to 30
+hide(['#h1', '#b1', '#c1'], s('s2') - .25, .3); hide('#pl1', s('s2') - .2, .45); fade('#pl2', s('s2') - .2, .5);
+stamp('#d2', w('s2', -.1), -3); show('#sn2', w('s2', -.05), .45);
+fade('#cnt', w('s2', .05), .3); fade('#picto', w('s2', .05), .3);
+const N = {v: 0}; tl.to(N, {v: 31, duration: 1.3, ease: 'power2.out', onUpdate: () => { document.querySelector('#n31').textContent = new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(N.v)); }}, w('s2', .15));
+for (let i = 0; i < 31; i++) tl.to(`#pt${i}`, {opacity: 1, duration: .12}, w('s2', .15 + i * .04));
+sfx('tick', w('s2', 1.4));
+const rT = Math.max(w('s2', 1.5), e('s2') - 1.7);
+fade('#ring', rT, .3); fade('#ringc', rT, .3);
+tl.to('#rarc', {attr: {'stroke-dashoffset': 942.5 * (1 - 30 / 60)}, duration: 1.0, ease: 'power1.inOut'}, rT + .1);
+const M = {v: 0}; tl.to(M, {v: 30, duration: 1.0, ease: 'power1.inOut', onUpdate: () => { document.querySelector('#mn').textContent = Math.round(M.v); }}, rT + .1); sfx('chime', rT + 1.1);
+// 3 · schematic: pins pop along the line, then seven routes grow
+hide(['#sn2', '#d2', '#cnt', '#picto', '#ring', '#ringc'], s('s3') - .25, .3);
+show('#sn3', w('s3', -.05), .4); fade('#trk', w('s3', 0), .3); show('#l3a', w('s3', .1), .35); fade('#c3', w('s3', .3), .4, .9);
+for (let i = 0; i < 14; i++) { tl.fromTo(`#pn${i}`, {opacity: 0, y: -20}, {opacity: 1, y: 0, duration: .22, ease: 'back.out(2)', immediateRender: false}, w('s3', .25 + i * .07)); }
+sfx('pop', w('s3', .3)); sfx('pop', w('s3', .8));
+const xT = Math.max(w('s3', 1.4), e('s3') - 1.6);
+show('#l3b', xT, .35);
+for (let i = 0; i < 7; i++) tl.to(`#ex${i}`, {attr: {x2: 760 + (i % 3) * 70}, duration: .55, ease: 'power2.out'}, xT + .2 + i * .08);
+sfx('swish', xT + .2);
+// 4 · board 69186: Sabarmati 9:00 flips to 9:20, +20
+hide(['#sn3', '#trk', '#l3a', '#l3b', '#c3'], s('s4') - .25, .3); hide('#pl2', s('s4') - .2, .45); fade('#pl4', s('s4') - .2, .5);
+show('#sn4', w('s4', -.05), .4);
+tl.fromTo('#b4', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, ease: 'power2.out', immediateRender: false}, w('s4', .05)); sfx('whoosh', w('s4', .05));
+fade('#c45', w('s4', .6), .4, .9);
+const fT = Math.max(w('s4', 1.8), e('s4') - 1.7);
+flip('f41', '0', '1', fT); flip('f41', '1', '2', fT + .3); sfx('tick', fT); sfx('tick', fT + .3);
+fade('#o4', fT + .5, .3); tl.fromTo('#k4', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)', immediateRender: false}, fT + .7); sfx('pop', fT + .7);
+// 5 · board 69128: departs Mehsana 4:40 flips to 5:15, +35
+hide(['#b4', '#o4', '#k4'], s('s5') - .25, .3); tl.to('#sn4', {opacity: 0, duration: .3}, e('s5') + .1);
+tl.fromTo('#b5', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .5, ease: 'power2.out', immediateRender: false}, w('s5', -.05)); sfx('whoosh', w('s5', -.05));
+const gT = Math.max(w('s5', 1.2), e('s5') - 1.9);
+flip('f50', '4', '5', gT); flip('f51', '4', '1', gT + .08); flip('f52', '0', '5', gT + .16); sfx('tick', gT); sfx('tick', gT + .16);
+fade('#o5', gT + .5, .3); tl.fromTo('#k5', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)', immediateRender: false}, gT + .7); sfx('pop', gT + .7);
+// 6 · the real train; check the time; send it
+hide(['#b5', '#o5', '#k5', '#c45'], s('s6') - .25, .3); hide('#pl4', s('s6') - .2, .45);
+fade('#pl6', s('s6') - .2, .6); tl.fromTo('#tr6', {scale: 1.0}, {scale: 1.1, duration: e('s6') - s('s6') + 2.2, ease: 'none'}, s('s6') - .2);
+show('#t6', w('s6', .1), .5); sfx('chime', w('s6', .1)); fade('#c6', w('s6', .5), .4, .9);
+const cT = Math.max(w('s6', 1.4), e('s6') - 1.9);
+show('#cta', cT, .5); sfx('pop', cT);
+hide(['#cta', '#c6', '#t6'], e('s6') + .9, .4);
+<!--/BUILD-->
