@@ -1,0 +1,224 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-cinema",
+  "gain": 0.18
+ },
+ "max_duration": 80,
+ "pace_target": 0,
+ "images": [
+  {
+   "id": "poster",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-d5f2c180-c622-11f1-8470-57303c509cbb.jpg?im=Resize,width=1200",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "banner",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hori-d0ce6150-c622-11f1-8fc9-136fe66d629e.jpg?im=Resize,width=1200",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "still1",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super-hero-daa32a30-c622-11f1-a7c0-d533ddb95481.jpg?im=Resize,width=1200",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "still2",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super%20(1)-b1654690-9723-11f1-9ab2-4d86e40cee71.jpg?im=Resize,width=1200",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "teaserthumb",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super--43e16df0-f9da-11f1-9cad-39d43dd7264a.jpg?im=Resize,width=1200",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "trailerthumb",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/super--6adc8660-f9da-11f1-bbe6-ddfdad339af1.jpg?im=Resize,width=1200",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "parth",
+   "source": "url",
+   "url": "https://assetscdn1.paytm.com/images/cinema/Parth_Madhukrushna_cropped-d8fa3490-8587-11ef-a9f3-bb0df457e7e9.jpg?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "archan",
+   "source": "url",
+   "url": "https://assetscdn1.paytm.com/images/cinema/archan-65e66900-f7f2-11ef-aecf-15b19aa2669c.jpg?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "makarand",
+   "source": "url",
+   "url": "https://assetscdn1.paytm.com/images/cinema/images%20(1)%20(1)-b4747b40-36f7-11f0-b426-a50671acfc24.jpeg?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "sohni",
+   "source": "url",
+   "url": "https://assetscdn1.paytm.com/images/cinema/Sohni_Bhatt_kgljnz-c9177e20-5ee0-11ef-9f9d-4f719a5c0ab9.jpg?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "manin",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20(3)-9be22760-9b98-11f1-8bac-d9a032ce6d16.png?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "kandarp",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-08-19%20at%2012.10.00%E2%80%AFPM-f32887d0-9b98-11f1-8bac-d9a032ce6d16.jpg?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  },
+  {
+   "id": "rushabh",
+   "source": "url",
+   "url": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20(40)-ddd74720-9d25-11f1-b1a5-f995ce5eed8f.png?im=Resize,width=600",
+   "page": "https://www.district.in/movies/super-kaand-movie-tickets-MV231030",
+   "credit": "Jalaram Films / Marrkat Bros · District"
+  }
+ ],
+ "direction": "A confident, warm Gujarati film reviewer talking to friends on the otla: natural everyday speed (neutral, not slow, not fast), conversational and lightly playful, honest. Line 1 bright and excited; line 2 friendly; lines 3-5 storytelling; line 6-7 appreciative; line 8-9 warm praise, a smile on 'અર્ચન ત્રિવેદી'; line 10-11 fair and gentle; line 12 clear verdict, land 'પાંચમાંથી ત્રણ'; line 13 inviting.",
+ "experiment": {
+  "treatment": "Otlo film review: reused Super Kaand Blender studio/phone wall/cinema hall + new SUPER FM night-skyline 3D shot, premiere pass photo, official poster/stills/cast photos, infographic story curve, scorecards, rating meter, watch-if/skip-if",
+  "hook_type": "Karkhanu team reunion + withheld rating",
+  "cta": "comment your rating"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "કારખાનું બનાવનાર ટીમ, પાછી આવી છે!",
+   "en": [
+    "The team behind Karkhanu",
+    "is back!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "સુપર કાંડનો પ્રીમિયર જોયો… તો આ રહ્યો ઓટલાનો રિવ્યૂ, સ્પોઇલર વગર.",
+   "en": [
+    "We watched the Super Kaand premiere…",
+    "here's Otlo's spoiler-free review."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સુપર FMના રાજેશભાઈ, શહેરના બીજા FMને ટક્કર આપવા, પ્રેંક વીડિયો શરૂ કરે છે… ને ચેનલ સુપરહિટ!",
+   "en": [
+    "Super FM's Rajeshbhai starts prank videos",
+    "to beat the city's other FMs… and it's a superhit!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પણ એક પ્રેંક ખોટો પડે છે. RJ કરણ બને છે સ્ટાર એક્ટર, ને RJ વિનય, પોતાની NGO માટે એન્ટરટેઇનમેન્ટ કરે છે.",
+   "en": [
+    "But one prank goes wrong. RJ Karan becomes a star actor,",
+    "and RJ Vinay entertains for his NGO."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "દસ વર્ષ પછી, બંને ફરી ભેગા થાય છે, એ જ કાંડ કરવા… ને બધું ઊંધું પડવા લાગે છે!",
+   "en": [
+    "Ten years later, they reunite",
+    "for the same kaand… and it all goes wrong!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "વાર્તા એકદમ કારખાનું સ્ટાઇલ. શરૂઆતમાં સમજાય નહીં કે ક્યાં જાય છે, પછી ધીમે ધીમે જામે, ને ટ્વિસ્ટ એવા, કે ધાર્યા જ ન હોય.",
+   "en": [
+    "Pure Karkhanu style: confusing at first,",
+    "then it builds, with twists you never see coming."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "પાયામાં પ્રેંક છે, પણ સંદેશો છે: સંગત ખોટી, તો સજા મોટી. ને અંતે, સુપર કાંડ બની જાય છે, સુંદરકાંડ!",
+   "en": [
+    "Built on pranks, with a message: bad company, big punishment.",
+    "And in the end, Super Kaand becomes Sunder Kaand!"
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "પાર્થ મધુકૃષ્ણનું કૉમિક ટાઇમિંગ જબરદસ્ત, મકરંદ શુક્લ કમાલ, ને આપણા અર્ચન ત્રિવેદી? ફ્રેમમાં આવે, એટલે લાઇમલાઇટ એમની!",
+   "en": [
+    "Parth Madhukrushna's comic timing is superb, Makarand Shukla is brilliant,",
+    "and our Archan Trivedi steals every frame he's in!"
+   ]
+  },
+  {
+   "id": "s9",
+   "gu": "પોલીસ હિંમતસિંહ બનેલા મનિન ત્રિવેદીએ રોલ રૉક કર્યો, કંદર્પ જોશી સારા, ને કરણ પટેલનો નાનો પણ દમદાર રોલ.",
+   "en": [
+    "Manin Trivedi rocks as cop Himmatsinh, Kandarp Joshi is good,",
+    "and Karan Patel shines in a short role."
+   ]
+  },
+  {
+   "id": "s10",
+   "gu": "વકીલ સૌમ્યા બનેલાં સોહની ભટ્ટનું પાત્ર, થોડું વધુ મજબૂત બની શક્યું હોત.",
+   "en": [
+    "Sohni Bhatt's lawyer Saumya",
+    "could have been a stronger character."
+   ]
+  },
+  {
+   "id": "s11",
+   "gu": "શરૂઆત થોડી ધીમી, ને સિનેમેટોગ્રાફી, મ્યુઝિક, બેકગ્રાઉન્ડ સ્કોર, વધુ સારા હોઈ શકત.",
+   "en": [
+    "The start is a little slow, and the cinematography,",
+    "music and background score could be better."
+   ]
+  },
+  {
+   "id": "s12",
+   "gu": "ઓટલાનું રેટિંગ: પાંચમાંથી ત્રણ. કંઈક નવું ને સંદેશાવાળું જોવું હોય, તો પરિવાર સાથે જરૂર જુઓ!",
+   "en": [
+    "Otlo's rating: three out of five. For something new with a message,",
+    "watch it with your family!"
+   ]
+  },
+  {
+   "id": "s13",
+   "gu": "તમે જોયું? તમારું રેટિંગ કેટલું? કૉમેન્ટમાં લખો!",
+   "en": [
+    "Seen it? What's your rating?",
+    "Tell us in the comments!"
+   ]
+  }
+ ]
+}
