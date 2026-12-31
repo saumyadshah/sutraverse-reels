@@ -29,5 +29,12 @@
  "caption_file": "otlo/work/2027-01-01-trend-delimitation/caption.txt",
  "cover": "otlo/work/2027-01-01-trend-delimitation/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, Fri 1 Jan 12:30 IST (11:00-18:30 window; 7 h before the 19:30 calendar post)"
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, Fri 1 Jan 12:30 IST (11:00-18:30 window; 7 h before the 19:30 calendar post)",
+ "metricool_post": {
+  "id": 495469433,
+  "uuid": "5522117118691196935",
+  "scheduled": "2027-01-01T12:30 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }
