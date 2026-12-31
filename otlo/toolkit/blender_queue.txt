@@ -1,1 +1,1 @@
-otlo/work/2026-12-31-1930-super-kaand-3d reel3d.py frames 11 573-575,595-600,625-625,670-675,721-725,747-750,798-800,820-825,894-900,924-925,1175-1175
+otlo/work/2026-12-31-1930-super-kaand-review superfm.py frames_sf 27
