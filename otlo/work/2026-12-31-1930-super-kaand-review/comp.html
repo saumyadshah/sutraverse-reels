@@ -54,8 +54,13 @@
 #msg{position:absolute;left:60px;right:60px;top:520px;text-align:center;opacity:0}
 #msg .a{font:800 112px/1.15 'Anek Gujarati';color:var(--cream)}
 #msg .b{font:800 112px/1.15 'Anek Gujarati';color:var(--accent)}
-#morph{position:absolute;left:0;right:0;top:1060px;text-align:center;opacity:0;font:900 96px/1 Inter;letter-spacing:4px;color:var(--cream)}
-#morph .x{display:inline-block;color:var(--gold)}
+#hero{position:absolute;inset:0;opacity:0;background:radial-gradient(70% 45% at 50% 40%,rgba(60,30,10,.55) 0,rgba(6,5,6,.94) 70%)}
+#morph{position:absolute;left:0;right:0;top:470px;text-align:center;opacity:0}
+#morph .w1{display:block;font:900 196px/1 Inter;letter-spacing:4px;color:var(--cream)}
+#morph .w2{display:block;font:900 150px/1.05 Inter;letter-spacing:14px;color:var(--cream);margin-top:8px}
+#morph .gu{display:block;font:800 104px/1.3 'Anek Gujarati';color:#FFB39E;margin-top:34px}
+#morph .ln{display:block;width:0;height:6px;margin:30px auto 0;background:var(--gold);border-radius:3px}
+#burst{position:absolute;left:540px;top:700px;width:10px;height:10px;margin:-5px;border-radius:50%;opacity:0;background:radial-gradient(circle,rgba(255,200,61,.9) 0,rgba(255,200,61,.35) 30%,rgba(255,200,61,0) 70%)}
 /* board */
 #board{position:absolute;left:96px;right:96px;top:640px;display:flex;gap:22px;opacity:0}
 #board .col{flex:1;border-radius:26px;padding:26px 26px 22px;background:rgba(14,10,10,.86)}
@@ -85,6 +90,7 @@
  <div class="full" id="st1"><img class="ph" src="img/still1.jpg"></div>
  <div class="full" id="bnr"><img class="blur" src="img/banner.jpg"></div>
  <div class="full" id="bnr2"><img class="blur" src="img/still2.jpg"></div>
+ <div id="hero"></div><div id="burst"></div>
 </div>
 <!--/WORLD-->
 <!--HUD-->
@@ -128,7 +134,7 @@
 </svg>
 <!-- s8 -->
 <div id="msg"><div class="a">સંગત ખોટી,</div><div class="b">તો સજા મોટી</div></div>
-<div id="morph"><span id="m1">SUPER</span> KAAND</div>
+<div id="morph"><span class="w1" id="m1">SUPER</span><span class="w2">KAAND</span><span class="gu" id="mg">સુપર કાંડ</span><span class="ln" id="mln"></span></div>
 <!-- s9 -->
 <div class="hl" id="h9" style="top:280px"><small>Acting</small>એક્ટિંગ</div>
 <div class="card" id="a1" style="left:70px;top:470px;right:70px"><i style="background-image:url(img/parth.jpg)"></i><div><div class="n">Parth Madhukrushna</div><div class="r">કૉમિક ટાઇમિંગ</div><div class="t g">TOP</div></div></div>
@@ -196,15 +202,22 @@ fade('#cf', w('s7', .8), .5);
 const T7 = LE('s7') - s('s7');
 popIn('#tw1', w('s7', T7 * .55)); sfx('pop', w('s7', T7 * .55)); popIn('#tw2', w('s7', T7 * .72)); sfx('pop', w('s7', T7 * .72)); popIn('#tw3', w('s7', T7 * .86));
 hide(['#bnr', '#h7', '#curve'], LE('s7') + .05);
-// s8 · the message, then SUPER -> SUNDER
+// s8 · the message, then the hero frame: SUPER KAAND -> SUNDAR KAAND (Saumya 31 Dec: the key frame)
 show('#msg', w('s8', .4), .8);
-show('#morph', Math.max(w('s8', 3.5), LE('s8') - 3.0), .6);
-{ const el = document.querySelector('#m1'), A = 'SUPER', B = 'SUNDER', t0 = Math.max(w('s8', 4.6), LE('s8') - 1.4), o = {v: 0};
+hide('#msg', LE('s8') - 4.3, .4);
+fade('#hero', LE('s8') - 4.1, .6);
+tl.fromTo('#morph', {opacity: 0, scale: .8}, {opacity: 1, scale: 1, duration: .8, ease: 'power3.out', immediateRender: false}, LE('s8') - 3.9);
+{ const el = document.querySelector('#m1'), A = 'SUPER', B = 'SUNDAR', t0 = LE('s8') - 1.5, o = {v: 0};
+  tl.call(() => { document.querySelector('#mg').textContent = 'સુંદરકાંડ'; }, null, t0 + .45); tl.set('#mg', {color: '#FFC83D'}, t0 + .45);
+  tl.fromTo('#burst', {opacity: 0, scale: 1}, {opacity: 1, scale: 120, duration: .7, ease: 'power2.out', immediateRender: false}, t0 + .3); tl.to('#burst', {opacity: 0, duration: .9}, t0 + 1.0);
+  tl.fromTo('#morph', {scale: 1}, {scale: 1.07, duration: .35, yoyo: true, repeat: 1, ease: 'sine.inOut', immediateRender: false}, t0 + .5);
+  tl.to('#morph .w1, #morph .w2', {color: '#FFC83D', textShadow: '0 0 40px rgba(255,200,61,.75)', duration: .5}, t0 + .5);
+  tl.to('#mln', {width: 520, duration: .6, ease: 'power2.out'}, t0 + .8); sfx('stamp', t0 + .55);
   tl.fromTo(o, {v: 0}, {v: 1, duration: .9, ease: 'none', immediateRender: false, onUpdate: () => { const n = Math.round(o.v * B.length); el.textContent = B.slice(0, n) + A.slice(n); el.style.color = o.v > .5 ? '#FFC83D' : ''; }}, t0); sfx('whoosh', t0); }
-hide(['#msg', '#morph'], LE('s8') + .2);
+hide(['#morph', '#hero'], w('s9', .9), .5);
 // s9 · lead performances
-fade('#bnr2', s('s9') - .1, .4); show('#h9', w('s9', .1), .5);
-show('#a1', w('s9', .4), .55); show('#a2', Math.max(w('s9', 2.6), s('s9') + (LE('s9') - s('s9')) * .34), .55); show('#a3', s('s9') + (LE('s9') - s('s9')) * .6, .55); sfx('pop', s('s9') + (LE('s9') - s('s9')) * .6);
+fade('#bnr2', s('s9') - .1, .4); show('#h9', w('s9', 1.2), .5);
+show('#a1', w('s9', 1.4), .55); show('#a2', Math.max(w('s9', 2.6), s('s9') + (LE('s9') - s('s9')) * .34), .55); show('#a3', s('s9') + (LE('s9') - s('s9')) * .6, .55); sfx('pop', s('s9') + (LE('s9') - s('s9')) * .6);
 hide(['#a1', '#a2', '#a3'], LE('s9') + .05);
 // s10 · supporting cast
 const T10 = LE('s10') - s('s10');
