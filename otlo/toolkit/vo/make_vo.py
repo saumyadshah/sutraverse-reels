@@ -70,7 +70,9 @@ def single_take(cfg, out, key):
                               headers={"x-goog-api-key": key, "Content-Type": "application/json"}, json=body, timeout=300)
             print("take", rnd, m, r.status_code, flush=True)
             if r.status_code != 200: continue
-            part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]; raw = base64.b64decode(part["data"])
+            c0 = (r.json().get("candidates") or [{}])[0]
+            if "content" not in c0: print("take", rnd, m, "no audio:", c0.get("finishReason"), flush=True); continue   # 31 Dec: empty take -> retry
+            part = c0["content"]["parts"][0]["inlineData"]; raw = base64.b64decode(part["data"])
             rate = 24000
             for tok in part.get("mimeType", "").split(";"):
                 if tok.strip().startswith("rate="): rate = int(tok.split("=")[1])
