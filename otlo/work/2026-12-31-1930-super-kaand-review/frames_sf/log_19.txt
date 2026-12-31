@@ -1,0 +1,410 @@
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:32:49)
+RNA_float_get: NodeSocket.default_value not found.
+RNA_float_set: NodeSocket.default_value not found.
+Fra:96 Mem:26.78M (Peak 26.78M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Plane
+Fra:96 Mem:26.79M (Peak 26.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube
+Fra:96 Mem:26.79M (Peak 26.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.001
+Fra:96 Mem:26.79M (Peak 26.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.002
+Fra:96 Mem:26.80M (Peak 26.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.003
+Fra:96 Mem:26.80M (Peak 26.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.004
+Fra:96 Mem:26.80M (Peak 26.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.005
+Fra:96 Mem:26.80M (Peak 26.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.006
+Fra:96 Mem:26.80M (Peak 26.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.007
+Fra:96 Mem:26.81M (Peak 26.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.008
+Fra:96 Mem:26.81M (Peak 26.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.009
+Fra:96 Mem:26.81M (Peak 26.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.010
+Fra:96 Mem:26.81M (Peak 26.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.011
+Fra:96 Mem:26.81M (Peak 26.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.012
+Fra:96 Mem:26.81M (Peak 26.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Border
+Fra:96 Mem:26.82M (Peak 26.82M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.013
+Fra:96 Mem:26.85M (Peak 26.85M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.014
+Fra:96 Mem:26.86M (Peak 26.86M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.015
+Fra:96 Mem:26.86M (Peak 26.86M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.016
+Fra:96 Mem:26.87M (Peak 26.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.017
+Fra:96 Mem:26.87M (Peak 26.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T_SUPER
+Fra:96 Mem:26.87M (Peak 26.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.018
+Fra:96 Mem:26.90M (Peak 26.90M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.019
+Fra:96 Mem:26.90M (Peak 26.90M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.020
+Fra:96 Mem:26.99M (Peak 26.99M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.021
+Fra:96 Mem:26.99M (Peak 26.99M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.022
+Fra:96 Mem:27.03M (Peak 27.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.023
+Fra:96 Mem:27.03M (Peak 27.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.024
+Fra:96 Mem:27.08M (Peak 27.08M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.025
+Fra:96 Mem:27.09M (Peak 27.09M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.026
+Fra:96 Mem:27.09M (Peak 27.09M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.027
+Fra:96 Mem:27.13M (Peak 27.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.028
+Fra:96 Mem:27.13M (Peak 27.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.029
+Fra:96 Mem:27.14M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.030
+Fra:96 Mem:27.14M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.031
+Fra:96 Mem:27.14M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.032
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.033
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.034
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.035
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.036
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.037
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.038
+Fra:96 Mem:27.13M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.039
+Fra:96 Mem:27.14M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.040
+Fra:96 Mem:27.14M (Peak 27.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.041
+Fra:96 Mem:27.18M (Peak 27.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.042
+Fra:96 Mem:27.18M (Peak 27.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.043
+Fra:96 Mem:27.18M (Peak 27.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.044
+Fra:96 Mem:27.18M (Peak 27.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.045
+Fra:96 Mem:27.19M (Peak 27.19M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.046
+Fra:96 Mem:27.23M (Peak 27.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.047
+Fra:96 Mem:27.24M (Peak 27.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.048
+Fra:96 Mem:27.24M (Peak 27.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.049
+Fra:96 Mem:27.20M (Peak 27.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.050
+Fra:96 Mem:27.20M (Peak 27.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T_FM 98.6
+Fra:96 Mem:27.20M (Peak 27.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.051
+Fra:96 Mem:27.25M (Peak 27.25M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.052
+Fra:96 Mem:27.25M (Peak 27.25M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.053
+Fra:96 Mem:27.25M (Peak 27.25M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube.054
+Fra:96 Mem:27.68M (Peak 27.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ring
+Fra:96 Mem:27.75M (Peak 27.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere
+Fra:96 Mem:27.76M (Peak 27.76M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.001
+Fra:96 Mem:27.80M (Peak 27.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T_U
+Fra:96 Mem:27.94M (Peak 27.94M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.001
+Fra:96 Mem:27.96M (Peak 27.96M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder
+Fra:96 Mem:27.96M (Peak 27.96M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.002
+Fra:96 Mem:27.97M (Peak 27.97M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.003
+Fra:96 Mem:27.97M (Peak 27.97M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.005
+Fra:96 Mem:27.98M (Peak 27.98M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.006
+Fra:96 Mem:27.98M (Peak 27.98M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.007
+Fra:96 Mem:27.98M (Peak 27.98M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.008
+Fra:96 Mem:27.98M (Peak 27.98M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.009
+Fra:96 Mem:27.99M (Peak 27.99M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.010
+Fra:96 Mem:28.00M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.011
+Fra:96 Mem:27.99M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.012
+Fra:96 Mem:27.99M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.013
+Fra:96 Mem:28.00M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.014
+Fra:96 Mem:28.00M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.015
+Fra:96 Mem:28.00M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.016
+Fra:96 Mem:28.00M (Peak 28.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.017
+Fra:96 Mem:28.01M (Peak 28.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.018
+Fra:96 Mem:28.01M (Peak 28.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.019
+Fra:96 Mem:28.01M (Peak 28.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.020
+Fra:96 Mem:28.01M (Peak 28.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.021
+Fra:96 Mem:28.02M (Peak 28.02M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.022
+Fra:96 Mem:28.02M (Peak 28.02M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.023
+Fra:96 Mem:28.02M (Peak 28.02M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.024
+Fra:96 Mem:28.02M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.025
+Fra:96 Mem:28.03M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.026
+Fra:96 Mem:28.03M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.027
+Fra:96 Mem:28.03M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.028
+Fra:96 Mem:28.03M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.029
+Fra:96 Mem:28.04M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.030
+Fra:96 Mem:28.04M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.031
+Fra:96 Mem:28.04M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.032
+Fra:96 Mem:28.04M (Peak 28.04M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.033
+Fra:96 Mem:28.06M (Peak 28.06M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.034
+Fra:96 Mem:28.05M (Peak 28.06M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.035
+Fra:96 Mem:28.07M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.036
+Fra:96 Mem:28.05M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.037
+Fra:96 Mem:28.06M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.038
+Fra:96 Mem:28.06M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.039
+Fra:96 Mem:28.06M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.040
+Fra:96 Mem:28.07M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.041
+Fra:96 Mem:28.07M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.042
+Fra:96 Mem:28.07M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.043
+Fra:96 Mem:28.07M (Peak 28.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.044
+Fra:96 Mem:28.08M (Peak 28.08M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.045
+Fra:96 Mem:28.08M (Peak 28.08M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.046
+Fra:96 Mem:28.08M (Peak 28.08M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.047
+Fra:96 Mem:28.08M (Peak 28.08M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.048
+Fra:96 Mem:28.09M (Peak 28.09M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.049
+Fra:96 Mem:28.10M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.050
+Fra:96 Mem:28.09M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.051
+Fra:96 Mem:28.09M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.052
+Fra:96 Mem:28.10M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.053
+Fra:96 Mem:28.10M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.054
+Fra:96 Mem:28.10M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.055
+Fra:96 Mem:28.10M (Peak 28.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.002
+Fra:96 Mem:28.12M (Peak 28.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BeaconL
+Fra:96 Mem:28.15M (Peak 28.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.056
+Fra:96 Mem:28.17M (Peak 28.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.003
+Fra:96 Mem:28.18M (Peak 28.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Moon
+Fra:96 Mem:28.21M (Peak 28.21M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.009
+Fra:96 Mem:28.22M (Peak 28.22M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.012
+Fra:96 Mem:28.31M (Peak 28.31M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point
+Fra:96 Mem:28.31M (Peak 28.31M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.057
+Fra:96 Mem:28.33M (Peak 28.33M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.004
+Fra:96 Mem:28.34M (Peak 28.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.001
+Fra:96 Mem:28.35M (Peak 28.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.058
+Fra:96 Mem:28.38M (Peak 28.38M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.065
+Fra:96 Mem:28.39M (Peak 28.39M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.005
+Fra:96 Mem:28.41M (Peak 28.41M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.008
+Fra:96 Mem:28.43M (Peak 28.43M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.011
+Fra:96 Mem:28.53M (Peak 28.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.002
+Fra:96 Mem:28.54M (Peak 28.54M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.059
+Fra:96 Mem:28.56M (Peak 28.56M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.006
+Fra:96 Mem:28.56M (Peak 28.56M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.003
+Fra:96 Mem:28.60M (Peak 28.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.060
+Fra:96 Mem:28.62M (Peak 28.62M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.007
+Fra:96 Mem:28.62M (Peak 28.62M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.007
+Fra:96 Mem:28.62M (Peak 28.62M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.010
+Fra:96 Mem:28.76M (Peak 28.76M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.004
+Fra:96 Mem:28.76M (Peak 28.76M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.061
+Fra:96 Mem:28.77M (Peak 28.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.008
+Fra:96 Mem:28.80M (Peak 28.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.063
+Fra:96 Mem:28.83M (Peak 28.83M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.005
+Fra:96 Mem:28.84M (Peak 28.84M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cylinder.062
+Fra:96 Mem:28.85M (Peak 28.85M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Point.006
+Fra:96 Mem:28.85M (Peak 28.85M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sphere.009
+Fra:96 Mem:28.94M (Peak 28.94M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:96 Mem:28.93M (Peak 28.94M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:96 Mem:28.93M (Peak 28.94M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:96 Mem:28.93M (Peak 28.94M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:96 Mem:28.93M (Peak 28.94M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:96 Mem:29.06M (Peak 29.06M) | Time:00:00.03 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Procedurals
+Fra:96 Mem:29.06M (Peak 29.06M) | Time:00:00.03 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Background
+Fra:96 Mem:29.06M (Peak 29.06M) | Time:00:00.03 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Camera
+Fra:96 Mem:29.06M (Peak 29.06M) | Time:00:00.03 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Meshes Flags
+Fra:96 Mem:29.06M (Peak 29.06M) | Time:00:00.03 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects
+Fra:96 Mem:29.06M (Peak 29.06M) | Time:00:00.03 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:96 Mem:29.10M (Peak 29.10M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Particle Systems
+Fra:96 Mem:29.10M (Peak 29.10M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:96 Mem:29.10M (Peak 29.10M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Meshes
+Fra:96 Mem:29.10M (Peak 29.10M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:96 Mem:29.10M (Peak 29.10M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:96 Mem:29.31M (Peak 29.31M) | Time:00:00.03 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:96 Mem:29.29M (Peak 29.31M) | Time:00:00.03 | Mem:0.28M, Peak:0.28M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:96 Mem:29.30M (Peak 29.31M) | Time:00:00.03 | Mem:0.28M, Peak:0.28M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:96 Mem:29.30M (Peak 29.31M) | Time:00:00.03 | Mem:1.02M, Peak:1.02M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:96 Mem:29.30M (Peak 29.31M) | Time:00:00.04 | Mem:1.82M, Peak:2.56M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:96 Mem:29.30M (Peak 29.31M) | Time:00:00.04 | Mem:1.82M, Peak:2.56M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:1.82M, Peak:2.56M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Objects Flags
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Images
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Camera Volume
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Lookup Tables
+Fra:96 Mem:30.03M (Peak 30.03M) | Time:00:00.04 | Mem:2.64M, Peak:2.64M | Scene, ViewLayer | Updating Lights
+Fra:96 Mem:30.04M (Peak 30.04M) | Time:00:00.04 | Mem:2.65M, Peak:2.65M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:96 Mem:94.07M (Peak 382.04M) | Time:00:00.43 | Mem:66.68M, Peak:226.65M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:96 Mem:98.21M (Peak 382.04M) | Time:00:00.46 | Mem:70.82M, Peak:226.65M | Scene, ViewLayer | Updating Integrator
+Fra:96 Mem:98.21M (Peak 382.04M) | Time:00:00.46 | Mem:70.82M, Peak:226.65M | Scene, ViewLayer | Updating Film
+Fra:96 Mem:98.21M (Peak 382.04M) | Time:00:00.46 | Mem:70.74M, Peak:226.65M | Scene, ViewLayer | Updating Lookup Tables
+Fra:96 Mem:98.21M (Peak 382.04M) | Time:00:00.46 | Mem:70.82M, Peak:226.65M | Scene, ViewLayer | Updating Baking
+Fra:96 Mem:98.21M (Peak 382.04M) | Time:00:00.46 | Mem:70.82M, Peak:226.65M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:96 Mem:98.22M (Peak 382.04M) | Time:00:00.46 | Mem:70.82M, Peak:226.65M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:96 Mem:98.22M (Peak 382.04M) | Time:00:00.46 | Mem:70.82M, Peak:226.65M | Scene, ViewLayer | Sample 0/40
+Fra:96 Mem:248.55M (Peak 382.04M) | Time:00:02.54 | Remaining:01:21.04 | Mem:221.12M, Peak:226.65M | Scene, ViewLayer | Sample 1/40
+Fra:96 Mem:248.55M (Peak 382.04M) | Time:00:36.36 | Remaining:00:48.56 | Mem:221.12M, Peak:226.65M | Scene, ViewLayer | Sample 17/40
+Fra:96 Mem:248.55M (Peak 382.04M) | Time:01:09.18 | Remaining:00:14.57 | Mem:221.12M, Peak:226.65M | Scene, ViewLayer | Sample 33/40
+Fra:96 Mem:311.84M (Peak 406.76M) | Time:01:32.24 | Mem:221.12M, Peak:226.65M | Scene, ViewLayer | Sample 40/40
+Fra:96 Mem:311.84M (Peak 406.76M) | Time:01:32.24 | Mem:221.12M, Peak:226.65M | Scene, ViewLayer | Finished
+Fra:96 Mem:311.84M (Peak 406.76M) | Time:01:32.24 | Compositing
+Saved: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-31-1930-super-kaand-review/frames_sf/f_0096.png'
+Time: 01:34.14 (Saving: 00:00.22)
+
+Fra:97 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Border
+Fra:97 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_SUPER
+Fra:97 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_FM 98.6
+Fra:97 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Ring
+Fra:97 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere
+Fra:97 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_U
+Fra:97 Mem:250.59M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder.001
+Fra:97 Mem:250.61M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere.002
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | BeaconL
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Initializing
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Waiting for render to start
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Scene
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Shaders
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Background
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Meshes Flags
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Particle Systems
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Meshes
+Fra:97 Mem:249.64M (Peak 250.61M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:97 Mem:249.64M (Peak 250.61M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:97 Mem:249.85M (Peak 250.61M) | Time:00:00.00 | Mem:218.65M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:97 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:97 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:97 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:97 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:97 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Objects Flags
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Images
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera Volume
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:97 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lights
+Fra:97 Mem:246.43M (Peak 250.61M) | Time:00:00.00 | Mem:216.97M, Peak:221.12M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Integrator
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Film
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Baking
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 0/40
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:02.02 | Remaining:01:17.67 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 1/40
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:00:33.99 | Remaining:00:45.94 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 17/40
+Fra:97 Mem:250.57M (Peak 253.32M) | Time:01:05.84 | Remaining:00:13.95 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 33/40
+Fra:97 Mem:313.85M (Peak 408.78M) | Time:01:28.54 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 40/40
+Fra:97 Mem:313.85M (Peak 408.78M) | Time:01:28.54 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Finished
+Fra:97 Mem:313.86M (Peak 408.78M) | Time:01:28.54 | Compositing
+Saved: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-31-1930-super-kaand-review/frames_sf/f_0097.png'
+Time: 01:30.33 (Saving: 00:00.16)
+
+Fra:98 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Border
+Fra:98 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_SUPER
+Fra:98 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_FM 98.6
+Fra:98 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Ring
+Fra:98 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere
+Fra:98 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder.001
+Fra:98 Mem:250.58M (Peak 250.58M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_U
+Fra:98 Mem:250.59M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere.002
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | BeaconL
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Initializing
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Waiting for render to start
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Scene
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Shaders
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Background
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Meshes Flags
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Particle Systems
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Meshes
+Fra:98 Mem:249.64M (Peak 250.59M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:98 Mem:249.64M (Peak 250.59M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:98 Mem:249.85M (Peak 250.59M) | Time:00:00.00 | Mem:218.65M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:98 Mem:249.83M (Peak 250.59M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:98 Mem:249.83M (Peak 250.59M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:98 Mem:249.83M (Peak 250.59M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:98 Mem:249.83M (Peak 250.59M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:98 Mem:249.83M (Peak 250.59M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Objects Flags
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Images
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera Volume
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:98 Mem:250.57M (Peak 250.59M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lights
+Fra:98 Mem:246.43M (Peak 250.59M) | Time:00:00.00 | Mem:216.97M, Peak:221.12M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:00.04 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Integrator
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:00.04 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Film
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:00.04 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:00.04 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Baking
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:00.04 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:00.04 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 0/40
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:02.00 | Remaining:01:16.75 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 1/40
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:00:33.60 | Remaining:00:45.41 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 17/40
+Fra:98 Mem:250.57M (Peak 253.32M) | Time:01:05.39 | Remaining:00:13.86 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 33/40
+Fra:98 Mem:313.85M (Peak 408.78M) | Time:01:27.54 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 40/40
+Fra:98 Mem:313.85M (Peak 408.78M) | Time:01:27.54 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Finished
+Fra:98 Mem:313.86M (Peak 408.78M) | Time:01:27.54 | Compositing
+Saved: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-31-1930-super-kaand-review/frames_sf/f_0098.png'
+Time: 01:29.34 (Saving: 00:00.16)
+
+Fra:99 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Border
+Fra:99 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_SUPER
+Fra:99 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_FM 98.6
+Fra:99 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Ring
+Fra:99 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere
+Fra:99 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere.001
+Fra:99 Mem:250.61M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder.001
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere.002
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | BeaconL
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Initializing
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Waiting for render to start
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Scene
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Shaders
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Background
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Meshes Flags
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Particle Systems
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Meshes
+Fra:99 Mem:249.64M (Peak 250.61M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:99 Mem:249.64M (Peak 250.61M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:99 Mem:249.85M (Peak 250.61M) | Time:00:00.00 | Mem:218.65M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:99 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:99 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:99 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:99 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:99 Mem:249.83M (Peak 250.61M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Objects Flags
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Images
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera Volume
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:99 Mem:250.57M (Peak 250.61M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lights
+Fra:99 Mem:246.43M (Peak 250.61M) | Time:00:00.00 | Mem:216.97M, Peak:221.12M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Integrator
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Film
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Baking
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 0/40
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:01.99 | Remaining:01:16.34 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 1/40
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:00:33.50 | Remaining:00:45.28 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 17/40
+Fra:99 Mem:250.57M (Peak 253.32M) | Time:01:05.06 | Remaining:00:13.79 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 33/40
+Fra:99 Mem:313.85M (Peak 408.78M) | Time:01:27.46 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 40/40
+Fra:99 Mem:313.85M (Peak 408.78M) | Time:01:27.46 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Finished
+Fra:99 Mem:313.86M (Peak 408.78M) | Time:01:27.46 | Compositing
+Saved: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-31-1930-super-kaand-review/frames_sf/f_0099.png'
+Time: 01:29.29 (Saving: 00:00.16)
+
+Fra:100 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Border
+Fra:100 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_SUPER
+Fra:100 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_FM 98.6
+Fra:100 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Ring
+Fra:100 Mem:250.57M (Peak 250.57M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere
+Fra:100 Mem:250.60M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | T_U
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Cylinder
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | Sphere.002
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Synchronizing object | BeaconL
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Initializing
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Waiting for render to start
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Scene
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Shaders
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Background
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Meshes Flags
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Particle Systems
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Meshes
+Fra:100 Mem:249.64M (Peak 250.60M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:100 Mem:249.64M (Peak 250.60M) | Time:00:00.00 | Mem:218.64M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:100 Mem:249.85M (Peak 250.60M) | Time:00:00.00 | Mem:218.65M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:100 Mem:249.83M (Peak 250.60M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:100 Mem:249.83M (Peak 250.60M) | Time:00:00.00 | Mem:218.84M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:100 Mem:249.83M (Peak 250.60M) | Time:00:00.00 | Mem:219.57M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:100 Mem:249.83M (Peak 250.60M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:100 Mem:249.83M (Peak 250.60M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:220.38M, Peak:221.12M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Objects Flags
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Images
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Camera Volume
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:100 Mem:250.57M (Peak 250.60M) | Time:00:00.00 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lights
+Fra:100 Mem:246.43M (Peak 250.60M) | Time:00:00.00 | Mem:216.97M, Peak:221.12M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Integrator
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Film
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Baking
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:00.03 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 0/40
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:02.03 | Remaining:01:17.94 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 1/40
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:00:33.76 | Remaining:00:45.63 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 17/40
+Fra:100 Mem:250.57M (Peak 253.32M) | Time:01:05.25 | Remaining:00:13.83 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 33/40
+Fra:100 Mem:313.85M (Peak 408.78M) | Time:01:27.39 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Sample 40/40
+Fra:100 Mem:313.85M (Peak 408.78M) | Time:01:27.39 | Mem:221.12M, Peak:221.12M | Scene, ViewLayer | Finished
+Fra:100 Mem:313.86M (Peak 408.78M) | Time:01:27.39 | Compositing
+Saved: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-31-1930-super-kaand-review/frames_sf/f_0100.png'
+Time: 01:29.19 (Saving: 00:00.16)
+
+
+Blender quit
+BLENDER OK
