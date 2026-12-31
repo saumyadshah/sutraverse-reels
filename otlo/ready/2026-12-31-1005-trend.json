@@ -1,0 +1,41 @@
+{
+ "dir": "otlo/work/2026-12-31-trend-timetable",
+ "time": "2026-12-31T10:05+05:30",
+ "title": "From tomorrow your train may run on a new time: Ahmedabad division's new timetable (31 faster, some MEMUs later)",
+ "series": "OTLO Trend",
+ "proposal_id": "P1231A-1",
+ "needs_approval": true,
+ "approved": "Saumya in chat 31 Dec 2026 morning ('Approve', then 'Both' when asked which of P1231A-1 / P1231A-2), hook A",
+ "facts_verified": [
+  "From 1 Jan 2027, Ahmedabad division: 31 trains faster, 5-30 min saved in some; 14 new stoppages; 7 extended; 4 terminal changes: DeshGujarat 30 Dec 2026; Gujarat Samachar English 30 Dec 2026",
+  "69186 Viramgam-Ahmedabad MEMU: Sabarmati 9:00 -> 9:20 am; 69128 Mehsana-Sabarmati MEMU departs Mehsana 4:40 -> 5:15 pm; 19822 Kota-Asarva arrives 5:45 -> 5:30 am: both outlets",
+  "Kept off screen: Rajkot division '33 trains' (headline only), WR-wide '104 trains, up to 35 min' (FPJ, different scope)"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 31.5,
+  "loudness": "-14.4 LUFS, -1.8 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2026-12-31-trend-timetable/qa_report.md",
+  "contact_sheet": "otlo/work/2026-12-31-trend-timetable/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: frame 0 is the real Ahmedabad Junction with hook A and a split-flap arrival board already flipping to 9:?? (the time you knew no longer holds); the two MEMU boards are the viewer's own stake, each with a flip and a +20 / +35 chip; one share action aimed at a named person (the daily MEMU commuter). Weakest: 31.5 s; beats 2-3 leave the lower third empty; boards are our design, not official WR material; close is a station building, not a train.",
+ "neutrality": "Railway timetable as announced by Western Railway, attributed on screen and in the caption; no blame, no political framing; no logos.",
+ "tags": "none",
+ "caption_file": "otlo/work/2026-12-31-trend-timetable/caption.txt",
+ "cover": "otlo/work/2026-12-31-trend-timetable/cover.jpg",
+ "show_me_first": false,
+ "publish_plan": "Saumya in chat ~10:00 IST: 'Post the train reel now'. Metricool post moved from 12:30 to 10:05 IST, cover.jpg as videoThumbnailUrl",
+ "metricool_post": {
+  "id": 495510755,
+  "uuid": "7485873734274861354",
+  "scheduled": "2026-12-31T10:05 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING",
+  "previous_id": 495459737
+ }
+}
