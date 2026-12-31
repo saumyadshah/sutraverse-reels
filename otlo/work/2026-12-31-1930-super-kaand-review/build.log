@@ -1,0 +1,51 @@
+poster exists
+banner exists
+still1 exists
+still2 exists
+teaserthumb exists
+trailerthumb exists
+parth exists
+archan exists
+makarand exists
+sohni exists
+manin exists
+kandarp exists
+rushabh exists
+LEXICON WARN s3 Latin words still in the voice text: ['FM', 'FM'] -> add to vo/lexicon.json
+LEXICON WARN s5 Latin words still in the voice text: ['RJ', 'RJ', 'NGO'] -> add to vo/lexicon.json
+LEXICON WARN s10 Latin words still in the voice text: ['FM'] -> add to vo/lexicon.json
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 121.7 s, cuts [4.04, 10.91, 22.31, 25.88, 37.23, 40.9, 54.55, 65.16, 80.22, 92.7, 107.82, 110.66, 117.35]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+s8 kept (existing clip)
+s9 kept (existing clip)
+s10 kept (existing clip)
+s11 kept (existing clip)
+s12 kept (existing clip)
+s13 kept (existing clip)
+s14 kept (existing clip)
+
+Traceback (most recent call last):
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 489, in <module>
+    T = timing(d, S); print("scenes", T['starts'], T['ends'])
+        ^^^^^^^^^^^^
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 64, in timing
+    orig = orig_scenes(d); n = len(S['lines'])
+           ^^^^^^^^^^^^^^
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 27, in orig_scenes
+    html = (d/'reel.html').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2026-12-31-1930-super-kaand-review/reel.html'
+BUILD FAILED
