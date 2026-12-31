@@ -1,0 +1,157 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 30.9,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 6.679,
+   "gu": "ગુજરાતની લોકસભા બેઠકો છવ્વીસથી ઓગણચાલીસ થઈ શકે, ને નક્કી કરનાર પંચ બની ગયું.",
+   "en": [
+    "Gujarat's Lok Sabha seats could go from 26 to 39,",
+    "and the panel that decides is now set up."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 6.679,
+   "e": 12.318,
+   "gu": "કેન્દ્રએ ડિલિમિટેશન કમિશન બનાવ્યું, અધ્યક્ષ નિવૃત્ત જજ સતીશચંદ્ર શર્મા.",
+   "en": [
+    "The Centre has formed the Delimitation Commission,",
+    "chaired by retired Supreme Court judge Satish Chandra Sharma."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 12.318,
+   "e": 16.841,
+   "gu": "કામ: મતવિસ્તાર નવેસરથી દોરવા, ને અનામત બેઠકો નક્કી કરવી.",
+   "en": [
+    "Its job: redraw constituencies",
+    "and fix reserved seats."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 16.841,
+   "e": 22.7,
+   "gu": "બેઠકો પચાસ ટકા વધે, તો વિધાનસભા એકસો બ્યાસીથી બસો તોંતેર થઈ શકે.",
+   "en": [
+    "If seats rise by 50%,",
+    "the Assembly could go from 182 to 273."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 22.7,
+   "e": 25.99,
+   "gu": "પહેલાં ડ્રાફ્ટ, પછી જાહેર સુનાવણી, બે વર્ષમાં.",
+   "en": [
+    "First a draft, then public hearings,",
+    "within two years."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 25.99,
+   "e": 28.304,
+   "gu": "તમારો મતવિસ્તાર કયો? કમેન્ટમાં લખો.",
+   "en": [
+    "Which constituency are you in?",
+    "Tell us in the comments."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  11.4,
+  12.6,
+  12.4,
+  10.9,
+  14.0,
+  15.1
+ ],
+ "sfx_to_voice_peak": 0.4,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

@@ -1,0 +1,33 @@
+{
+ "dir": "otlo/work/2027-01-01-trend-delimitation",
+ "time": "2027-01-01T12:30+05:30",
+ "title": "The commission that decides if Gujarat gets 39 MPs is now set up: Delimitation Commission, two years",
+ "series": "OTLO Trend",
+ "proposal_id": "P1231A-2",
+ "needs_approval": true,
+ "approved": "Saumya in chat 31 Dec 2026 morning ('Approve', then 'Both' when asked which of P1231A-1 / P1231A-2), hook A; posts on 1 Jan (one Trend Reel a day)",
+ "facts_verified": [
+  "Centre constituted the Delimitation Commission under the Delimitation Act, 2026 (notification 30 Dec 2026); chair retired SC judge Satish Chandra Sharma; CEC Gyanesh Kumar ex officio; two-year term: DeshGujarat 31 Dec 2026; ANI 31 Dec 2026; LiveLaw; India TV",
+  "Mandate: redraw Lok Sabha and Assembly constituencies, fix SC/ST/women reserved seats; drafts, objections, public hearings, final orders; 5 MPs + 5 MLAs per state as non-voting associates: DeshGujarat; ANI; India TV",
+  "39 / 273 = 50% rise, said as 'could' and labelled PROJECTION (Gujarat Samachar English, Nov 2026); SC listing 6 Jan 2027 in caption only (DeshGujarat)"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 30.9,
+  "loudness": "-14.4 LUFS, -1.8 dBTP",
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2027-01-01-trend-delimitation/qa_report.md",
+  "contact_sheet": "otlo/work/2027-01-01-trend-delimitation/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: frame 0 is the real Parliament with hook A and a seat counter already running 26 -> 39; every beat has one clear graphic (commission cards, a seat grid redrawing with reserved cells, a worked 182 x 1.5 = 273, a draft -> hearings -> final timeline with a 2-year ring); one comment action. Weakest: abstract seat grid instead of a real map; old Parliament building as file photo; process topic with a projection, not a final number; 273 already covered 20 Dec.",
+ "neutrality": "Facts only, attributed; no party, no for/against; no faces; the Supreme Court challenge stated in the petitioner's framing in the caption; respectful-comments line.",
+ "tags": "none",
+ "caption_file": "otlo/work/2027-01-01-trend-delimitation/caption.txt",
+ "cover": "otlo/work/2027-01-01-trend-delimitation/cover.jpg",
+ "show_me_first": false,
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, Fri 1 Jan 12:30 IST (11:00-18:30 window; 7 h before the 19:30 calendar post)"
+}

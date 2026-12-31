@@ -1,0 +1,11 @@
+On-screen text by scene (proofread word by word, 31 Dec 2026; HyperFrames comp, inventory written from comp.html + timings.js):
+kicker: OTLO હમણાં · Delimitation · India
+s1: ગુજરાતની બેઠકો / ૨૬ → ૩૯? / THE PANEL THAT DECIDES IS NOW SET UP · 26 → 26…39 / GUJARAT · LOK SABHA SEATS · PROJECTION · FILE PHOTO · Sansad Bhavan · Nikhilb239, Wikimedia Commons, CC BY-SA 4.0
+s2: ડિલિમિટેશન કમિશન / DELIMITATION COMMISSION · DELIMITATION ACT, 2026 · 30.12.2026 NOTIFICATION · CHAIRPERSON · અધ્યક્ષ / નિવૃત્ત જજ સતીશચંદ્ર શર્મા / Justice Satish Chandra Sharma (retd.), Supreme Court · EX OFFICIO MEMBER / મુખ્ય ચૂંટણી કમિશનર / Gyanesh Kumar, Chief Election Commissioner · ASSOCIATE MEMBERS · NO VOTE / 5 MPs + 5 MLAs from each state
+s3: નવેસરથી નકશો / REDRAW CONSTITUENCIES · FIX RESERVED SEATS · seat grid · અનામત બેઠકો / RESERVED SEATS · SC / ST / WOMEN · ILLUSTRATIVE · NOT A REAL MAP
+s4: ગુજરાત વિધાનસભા / GUJARAT ASSEMBLY · IF SEATS RISE 50% · 182 × 1.5 = 273 / PROJECTION · ARITHMETIC OF A 50% RISE
+s5: કેવી રીતે? / HOW IT WORKS · ડ્રાફ્ટ / DRAFT PROPOSALS · જાહેર સુનાવણી / OBJECTIONS · HEARINGS · અંતિમ આદેશ / FINAL ORDERS · 2 વર્ષ
+s6: 💬 તમારો મતવિસ્તાર કયો? / WHICH CONSTITUENCY ARE YOU IN? COMMENT · FILE PHOTO · Gujarat Vidhan Sabha · Veekthedragon, Wikimedia Commons, CC0 · Source: DeshGujarat · ANI · LiveLaw, 31 Dec 2026
+subtitles: script.json lines s1–s6 (Gujarati + English), checked: છવ્વીસથી, ઓગણચાલીસ, ડિલિમિટેશન, સતીશચંદ્ર, મતવિસ્તાર, અનામત, બ્યાસીથી, તોંતેર, સુનાવણી.
+numbers checked: 26 × 1.5 = 39 ✓; 182 × 1.5 = 273 ✓; notification date 30 Dec 2026 (DeshGujarat, ANI); term two years (DeshGujarat).
+end card: ઓટલો · ગુજરાતની વાતો, ઓટલા પર · @OTLO.GUJARAT · 📖 પૂરી વાત કેપ્શનમાં · Full story in the caption

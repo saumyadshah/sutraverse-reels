@@ -29,5 +29,12 @@
  "caption_file": "otlo/work/2026-12-31-trend-timetable/caption.txt",
  "cover": "otlo/work/2026-12-31-trend-timetable/cover.jpg",
  "show_me_first": false,
- "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 12:30 IST (11:00-18:30 window; 7 h before the 19:30 Super Kaand calendar post)"
+ "publish_plan": "Metricool scheduled post with cover.jpg as videoThumbnailUrl, 12:30 IST (11:00-18:30 window; 7 h before the 19:30 Super Kaand calendar post)",
+ "metricool_post": {
+  "id": 495459737,
+  "uuid": "7485873734274861354",
+  "scheduled": "2026-12-31T12:30 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }
