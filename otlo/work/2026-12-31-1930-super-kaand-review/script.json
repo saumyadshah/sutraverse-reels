@@ -14,7 +14,7 @@
   "track": "otlo-cinema",
   "gain": 0.18
  },
- "max_duration": 80,
+ "max_duration": 90,
  "pace_target": 0,
  "images": [
   {
@@ -109,7 +109,7 @@
    "credit": "Jalaram Films / Marrkat Bros · District"
   }
  ],
- "direction": "A confident, warm Gujarati film reviewer talking to friends on the otla: natural everyday speed (neutral, not slow, not fast), conversational and lightly playful, honest. Line 1 bright and excited; line 2 friendly; lines 3-5 storytelling; line 6-7 appreciative; line 8-9 warm praise, a smile on 'અર્ચન ત્રિવેદી'; line 10-11 fair and gentle; line 12 clear verdict, land 'પાંચમાંથી ત્રણ'; line 13 inviting.",
+ "direction": "A friend telling friends about a film on the otla: warm, natural, conversational Gujarati at everyday speed (neutral, not slow, not fast), honest and lightly playful, never dramatic. Line 1 a curious smile; line 2 friendly invite; lines 3-5 easy storytelling; line 6 a playful tease; lines 7-8 appreciative, small pause before 'સુંદરકાંડ'; lines 9-10 warm praise, a smile on 'અર્ચન ત્રિવેદી'; line 11 fair and gentle; line 12 a short pause after 'પાંચમાંથી', then a clear 'ત્રણ સ્ટાર'; line 13 sincere; line 14 inviting.",
  "experiment": {
   "treatment": "Otlo film review: reused Super Kaand Blender studio/phone wall/cinema hall + new SUPER FM night-skyline 3D shot, premiere pass photo, official poster/stills/cast photos, infographic story curve, scorecards, rating meter, watch-if/skip-if",
   "hook_type": "Karkhanu team reunion + withheld rating",
@@ -118,105 +118,113 @@
  "lines": [
   {
    "id": "s1",
-   "gu": "કારખાનું બનાવનાર ટીમ, પાછી આવી છે!",
+   "gu": "કારખાનું યાદ છે? એ જ ટીમ… ફરી પાછી આવી છે!",
    "en": [
-    "The team behind Karkhanu",
-    "is back!"
+    "Remember Karkhanu?",
+    "The same team is back!"
    ]
   },
   {
    "id": "s2",
-   "gu": "સુપર કાંડનો પ્રીમિયર જોયો… તો આ રહ્યો ઓટલાનો રિવ્યૂ, સ્પોઇલર વગર.",
+   "gu": "કાલે રાત્રે સુપર કાંડનો પ્રીમિયર જોયો. તો ચાલો, ઓટલે બેસીને વાત કરીએ… સ્પોઇલર વગર!",
    "en": [
-    "We watched the Super Kaand premiere…",
-    "here's Otlo's spoiler-free review."
+    "Last night we watched the Super Kaand premiere.",
+    "Let's talk on the otla… spoiler-free!"
    ]
   },
   {
    "id": "s3",
-   "gu": "સુપર FMના રાજેશભાઈ, શહેરના બીજા FMને ટક્કર આપવા, પ્રેંક વીડિયો શરૂ કરે છે… ને ચેનલ સુપરહિટ!",
+   "gu": "વાર્તા શરૂ થાય છે સુપર FMથી. રાજેશભાઈને શહેરના બધા FMને પાછળ પાડવા છે… એટલે શરૂ થાય છે પ્રેંક વીડિયો, ને જોતજોતામાં ચેનલ હિટ!",
    "en": [
-    "Super FM's Rajeshbhai starts prank videos",
-    "to beat the city's other FMs… and it's a superhit!"
+    "It starts at Super FM. Rajeshbhai wants to beat every FM in the city…",
+    "so the prank videos begin, and the channel is a hit!"
    ]
   },
   {
    "id": "s4",
-   "gu": "પણ એક પ્રેંક ખોટો પડે છે. RJ કરણ બને છે સ્ટાર એક્ટર, ને RJ વિનય, પોતાની NGO માટે એન્ટરટેઇનમેન્ટ કરે છે.",
+   "gu": "પણ પછી એક પ્રેંક એવો ખોટો પડે છે, કે બધું બંધ કરવું પડે.",
    "en": [
-    "But one prank goes wrong. RJ Karan becomes a star actor,",
-    "and RJ Vinay entertains for his NGO."
+    "Then one prank goes so wrong",
+    "that everything has to stop."
    ]
   },
   {
    "id": "s5",
-   "gu": "દસ વર્ષ પછી, બંને ફરી ભેગા થાય છે, એ જ કાંડ કરવા… ને બધું ઊંધું પડવા લાગે છે!",
+   "gu": "દસ વર્ષ પછી, RJ કરણ મોટો સ્ટાર બની ગયો છે, ને RJ વિનય પોતાની NGOમાં લોકોને હસાવે છે. ત્યાં જ બંને ફરી ભેગા થાય છે… એ જ કાંડ ફરી કરવા!",
    "en": [
-    "Ten years later, they reunite",
-    "for the same kaand… and it all goes wrong!"
+    "Ten years later, RJ Karan is a big star and RJ Vinay makes people laugh at his NGO.",
+    "Then they reunite… to pull the same kaand again!"
    ]
   },
   {
    "id": "s6",
-   "gu": "વાર્તા એકદમ કારખાનું સ્ટાઇલ. શરૂઆતમાં સમજાય નહીં કે ક્યાં જાય છે, પછી ધીમે ધીમે જામે, ને ટ્વિસ્ટ એવા, કે ધાર્યા જ ન હોય.",
+   "gu": "હવે શું થાય છે, એ તો થિયેટરમાં જ જોજો!",
    "en": [
-    "Pure Karkhanu style: confusing at first,",
-    "then it builds, with twists you never see coming."
+    "What happens next?",
+    "Watch it in the theatre!"
    ]
   },
   {
    "id": "s7",
-   "gu": "પાયામાં પ્રેંક છે, પણ સંદેશો છે: સંગત ખોટી, તો સજા મોટી. ને અંતે, સુપર કાંડ બની જાય છે, સુંદરકાંડ!",
+   "gu": "સાચું કહું તો, શરૂઆતમાં થોડું સમજાતું નથી કે વાર્તા ક્યાં જાય છે. પણ કારખાનાની જેમ જ, ધીમે ધીમે બધું જામતું જાય… ને ટ્વિસ્ટ એવા આવે, કે આપણે વિચાર્યા પણ ન હોય!",
    "en": [
-    "Built on pranks, with a message: bad company, big punishment.",
-    "And in the end, Super Kaand becomes Sunder Kaand!"
+    "Honestly, at first you can't tell where it's going. But just like Karkhanu,",
+    "it slowly builds… with twists you never saw coming!"
    ]
   },
   {
    "id": "s8",
-   "gu": "પાર્થ મધુકૃષ્ણનું કૉમિક ટાઇમિંગ જબરદસ્ત, મકરંદ શુક્લ કમાલ, ને આપણા અર્ચન ત્રિવેદી? ફ્રેમમાં આવે, એટલે લાઇમલાઇટ એમની!",
+   "gu": "ને હા, પ્રેંકની મજા વચ્ચે એક વાત પણ છે: સંગત ખોટી, તો સજા મોટી. ને અંત સુધી પહોંચતાં, આ સુપર કાંડ બની જાય છે… સુંદરકાંડ!",
    "en": [
-    "Parth Madhukrushna's comic timing is superb, Makarand Shukla is brilliant,",
-    "and our Archan Trivedi steals every frame he's in!"
+    "Amid the prank fun, there's a message: bad company, big punishment.",
+    "And by the end, Super Kaand becomes… Sunder Kaand!"
    ]
   },
   {
    "id": "s9",
-   "gu": "પોલીસ હિંમતસિંહ બનેલા મનિન ત્રિવેદીએ રોલ રૉક કર્યો, કંદર્પ જોશી સારા, ને કરણ પટેલનો નાનો પણ દમદાર રોલ.",
+   "gu": "એક્ટિંગની વાત કરીએ તો, પાર્થ મધુકૃષ્ણનું કૉમિક ટાઇમિંગ એકદમ ટોપ. મકરંદ શુક્લ દરેક સીનમાં મજા કરાવે છે. ને આપણા અર્ચન ત્રિવેદી… એ ફ્રેમમાં હોય, એટલે બીજે નજર જ ન જાય!",
    "en": [
-    "Manin Trivedi rocks as cop Himmatsinh, Kandarp Joshi is good,",
-    "and Karan Patel shines in a short role."
+    "Parth Madhukrushna's comic timing is top. Makarand Shukla is fun in every scene.",
+    "And our Archan Trivedi… when he's in frame, you can't look anywhere else!"
    ]
   },
   {
    "id": "s10",
-   "gu": "વકીલ સૌમ્યા બનેલાં સોહની ભટ્ટનું પાત્ર, થોડું વધુ મજબૂત બની શક્યું હોત.",
+   "gu": "હિંમતસિંહ બનેલા મનિન ત્રિવેદી જામે છે, સુપર FMના ટેકી બનેલા કંદર્પ જોશી પણ સરસ. ને જેના પર પહેલો પ્રેંક થયો, એ છોકરો બનેલા કરણ પટેલ, નાના રોલમાં પણ યાદ રહી જાય છે.",
    "en": [
-    "Sohni Bhatt's lawyer Saumya",
-    "could have been a stronger character."
+    "Manin Trivedi shines as Himmatsinh, Kandarp Joshi is great as Super FM's techie,",
+    "and Karan Patel, the boy pranked first, is memorable in a short role."
    ]
   },
   {
    "id": "s11",
-   "gu": "શરૂઆત થોડી ધીમી, ને સિનેમેટોગ્રાફી, મ્યુઝિક, બેકગ્રાઉન્ડ સ્કોર, વધુ સારા હોઈ શકત.",
+   "gu": "હા, સોહની ભટ્ટે ભજવેલું વકીલ સૌમ્યાનું પાત્ર, થોડું વધુ મજબૂત લખાયું હોત તો મજા આવત. શરૂઆત થોડી ધીમી છે, ને કેમેરાવર્ક, મ્યુઝિક ને બેકગ્રાઉન્ડ સ્કોર, હજી સારા થઈ શક્યા હોત.",
    "en": [
-    "The start is a little slow, and the cinematography,",
-    "music and background score could be better."
+    "Sohni Bhatt's lawyer Saumya could have been written stronger. The start is slow,",
+    "and the camerawork, music and background score could be better."
    ]
   },
   {
    "id": "s12",
-   "gu": "ઓટલાનું રેટિંગ: પાંચમાંથી ત્રણ. કંઈક નવું ને સંદેશાવાળું જોવું હોય, તો પરિવાર સાથે જરૂર જુઓ!",
+   "gu": "તો ઓટલાનું રેટિંગ? પાંચમાંથી… ત્રણ સ્ટાર!",
    "en": [
-    "Otlo's rating: three out of five. For something new with a message,",
-    "watch it with your family!"
+    "So, Otlo's rating?",
+    "Three out of five stars!"
    ]
   },
   {
    "id": "s13",
-   "gu": "તમે જોયું? તમારું રેટિંગ કેટલું? કૉમેન્ટમાં લખો!",
+   "gu": "રૂટિનથી કંઈક અલગ, ને ઘરે લઈ જવા જેવો એક મેસેજ… પરિવાર સાથે એક વાર જરૂર જોજો.",
    "en": [
-    "Seen it? What's your rating?",
+    "Something different from the routine, with a message to take home…",
+    "watch it once with your family."
+   ]
+  },
+  {
+   "id": "s14",
+   "gu": "તમે જોયું? તો તમે કેટલા સ્ટાર આપો? કૉમેન્ટમાં કહો!",
+   "en": [
+    "Seen it? How many stars would you give?",
     "Tell us in the comments!"
    ]
   }
