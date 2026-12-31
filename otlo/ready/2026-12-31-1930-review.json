@@ -1,0 +1,20 @@
+{
+ "dir": "otlo/work/2026-12-31-1930-super-kaand-review",
+ "time": "2026-12-31 (Saumya posts herself, noon/evening)",
+ "title": "Super Kaand review: Karkhanu team is back, spoiler-free, Otlo rating 3/5",
+ "series": "Dhollywood File · review (Saumya's own premiere review, PVR Acropolis 30 Dec)",
+ "facts_verified": [
+  "cast and director: District listing",
+  "Karkhanu (2024): Rushabh Thanki, Marrkat Bros, Parth/Archan/Makrand in cast (Plex, Wikipedia list)",
+  "Karan Patel role and character names: Saumya"
+ ],
+ "quality_bar": {
+  "blender": "new SUPER FM night-city shot (135 f, Cycles 40 spp; frames 61-65 motion-interpolated) + reused Super Kaand studio/phone wall/dusty/reunion/cinema shots",
+  "hyperframes_check_errors": 0,
+  "duration_s": 124.1
+ },
+ "caption_file": "otlo/work/2026-12-31-1930-super-kaand-review/caption.txt",
+ "cover": "otlo/work/2026-12-31-1930-super-kaand-review/cover.jpg",
+ "self_post": true,
+ "hold": "SELF-POST: Saumya posts this herself. Never schedule or publish from automation."
+}

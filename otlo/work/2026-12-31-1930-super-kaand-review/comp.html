@@ -4,7 +4,7 @@
 <!--STYLE-->
 :root{--accent:#FF5A3C;--gold:#FFC83D;--cream:#FFF3E6}
 #world{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#060506}
-#bg{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#bgv{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 24%,rgba(0,0,0,0) 62%,rgba(0,0,0,.75) 100%)}
 .full{position:absolute;inset:0;opacity:0;overflow:hidden;background:#0b0809}
 .full img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -13,16 +13,16 @@
 .hl em{font-style:normal;color:var(--accent)}
 .hl small{display:block;font:700 30px/1.3 Inter;letter-spacing:4px;color:#FFB39E;margin-bottom:12px;text-transform:uppercase}
 /* hook: Karkhanu -> Super Kaand */
-#ttlK,#ttlS{position:absolute;left:0;right:0;top:330px;text-align:center;opacity:0}
+#ttlK,#ttlS{position:absolute;left:0;right:0;top:420px;text-align:center;opacity:0}
 #ttlK b{font:800 118px/1.1 'Anek Gujarati';color:#d8d0c4;letter-spacing:2px}
 #ttlS b{font:800 150px/1.05 'Anek Gujarati';color:var(--accent);text-shadow:0 8px 40px rgba(0,0,0,.8)}
-#ttlK small,#ttlS small{display:block;font:700 30px/1.4 Inter;letter-spacing:6px;color:var(--cream)}
-#faces{position:absolute;left:0;right:0;top:640px;display:flex;justify-content:center;gap:22px;opacity:0}
+#ttlK small,#ttlS small{display:block;font:700 30px/1.4 Inter;letter-spacing:6px;color:var(--cream);margin-bottom:34px}
+#faces{position:absolute;left:0;right:0;top:730px;display:flex;justify-content:center;gap:22px;opacity:0}
 .fc{width:200px;text-align:center}
 .fc i{display:block;width:190px;height:190px;margin:0 auto;border-radius:50%;background-size:cover;background-position:50% 25%;border:6px solid var(--cream);box-shadow:0 12px 30px rgba(0,0,0,.6)}
 .fc span{display:block;margin-top:12px;font:700 25px/1.2 Inter;color:var(--cream)}
 .fc em{display:block;font:600 19px/1.3 Inter;font-style:normal;color:#FFB39E;letter-spacing:1px}
-#same{position:absolute;left:0;right:0;top:960px;text-align:center;opacity:0}
+#same{position:absolute;left:0;right:0;top:1050px;text-align:center;opacity:0}
 #same span{display:inline-block;background:var(--accent);color:#fff;font:800 38px/1 Inter;padding:18px 32px 16px;border-radius:50px;letter-spacing:1px}
 /* premiere pass + rating meter */
 #pass .ph{object-position:50% 60%}
@@ -57,14 +57,14 @@
 #morph{position:absolute;left:0;right:0;top:1060px;text-align:center;opacity:0;font:900 96px/1 Inter;letter-spacing:4px;color:var(--cream)}
 #morph .x{display:inline-block;color:var(--gold)}
 /* board */
-#board{position:absolute;left:70px;right:70px;top:640px;display:flex;gap:22px;opacity:0}
+#board{position:absolute;left:96px;right:96px;top:640px;display:flex;gap:22px;opacity:0}
 #board .col{flex:1;border-radius:26px;padding:26px 26px 22px;background:rgba(14,10,10,.86)}
 #board .ok{border:3px solid #1DBF73}#board .bd{border:3px solid var(--gold)}
 #board h4{font:900 34px/1.1 Inter;margin:0 0 16px;letter-spacing:1px}
 #board .ok h4{color:#3ee08f}#board .bd h4{color:var(--gold)}
 #board li{list-style:none;font:700 38px/1.5 'Anek Gujarati';color:var(--cream)}
 /* watch if */
-#wi{position:absolute;left:70px;right:70px;top:560px;display:flex;flex-direction:column;gap:20px;opacity:0}
+#wi{position:absolute;left:96px;right:96px;top:590px;display:flex;flex-direction:column;gap:20px;opacity:0}
 #wi .col{border-radius:26px;padding:24px 30px;background:rgba(14,10,10,.88)}
 #wi .ok{border:3px solid #1DBF73}#wi .bd{border:3px solid #8a7f74}
 #wi h4{font:900 34px/1 Inter;margin:0 0 12px;letter-spacing:2px}
@@ -75,12 +75,16 @@
 .cm .q em{font-style:normal;color:var(--accent)}
 .cm .row{margin-top:22px;display:flex;gap:14px}
 .cm .row span{flex:1;text-align:center;background:#2a2220;border-radius:16px;padding:16px 0 12px;font:900 40px/1 Inter;color:var(--gold)}
-.cr{position:absolute;left:80px;top:1390px;font:600 21px/1.3 Inter;letter-spacing:1px;color:#D9CFC2;opacity:0;white-space:nowrap}
+.cr{position:absolute;right:96px;top:528px;font:600 21px/1.3 Inter;letter-spacing:1px;color:#D9CFC2;opacity:0;white-space:nowrap}
 <!--/STYLE-->
 <!--WORLD-->
 <div id="world">
- <video id="bg" muted playsinline src="img/bg.mp4" data-start="0" data-duration="BGDUR"></video>
+ <video id="bgv" muted playsinline src="img/bg.mp4" data-start="0" data-duration="124.1"></video>
  <div class="shade"></div>
+ <div class="full" id="pass"><img class="ph" src="img/pass.jpg"></div>
+ <div class="full" id="st1"><img class="ph" src="img/still1.jpg"></div>
+ <div class="full" id="bnr"><img class="blur" src="img/banner.jpg"></div>
+ <div class="full" id="bnr2"><img class="blur" src="img/still2.jpg"></div>
 </div>
 <!--/WORLD-->
 <!--HUD-->
@@ -89,14 +93,13 @@
 <div id="ttlK"><small>2024</small><b>કારખાનું</b></div>
 <div id="ttlS"><small>1 JAN 2027</small><b>સુપર કાંડ</b></div>
 <div id="faces">
- <div class="fc"><i style="background-image:url(img/rushabh.IMGX)"></i><span>Rushabh Thanki</span><em>DIRECTOR</em></div>
+ <div class="fc"><i style="background-image:url(img/rushabh.jpg)"></i><span>Rushabh Thanki</span><em>DIRECTOR</em></div>
  <div class="fc"><i style="background-image:url(img/parth.jpg)"></i><span>Parth</span><em>ACTOR</em></div>
  <div class="fc"><i style="background-image:url(img/archan.jpg)"></i><span>Archan</span><em>ACTOR</em></div>
  <div class="fc"><i style="background-image:url(img/makarand.jpg)"></i><span>Makarand</span><em>ACTOR</em></div>
 </div>
 <div id="same"><span>Same director · Same team</span></div>
 <!-- s2 -->
-<div class="full" id="pass"><img class="ph" src="img/pass.jpg"></div>
 <div class="badge" id="spf">SPOILER-FREE</div>
 <div id="meter"><div class="st" id="stars">★★★★★</div><div class="lb">રેટિંગ છેલ્લે…</div></div>
 <!-- s3 -->
@@ -110,11 +113,9 @@
 <div class="card" id="cArc" style="left:80px;top:820px"><i style="background-image:url(img/archan.jpg)"></i><div><div class="n">RJ Vinay</div><div class="r">અર્ચન ત્રિવેદી</div><div class="t">NGOમાં હસાવે</div></div></div>
 <div class="hl" id="h5" style="top:1110px">એ જ <em>કાંડ</em>,<br>ફરી એક વાર!</div>
 <!-- s6 -->
-<div class="full" id="st1"><img class="ph" src="img/still1.jpg"></div>
 <div id="qm">?</div>
 <div class="stamp" id="thS" style="left:150px;top:1120px">થિયેટરમાં જ જોજો!</div>
 <!-- s7 -->
-<div class="full" id="bnr"><img class="blur" src="img/banner.jpg"></div>
 <div class="hl" id="h7"><small>વાર્તા · Story</small>ધીમે ધીમે <em>જામે</em></div>
 <svg id="curve" viewBox="0 0 940 620">
  <line x1="40" y1="560" x2="920" y2="560" stroke="#6d6258" stroke-width="3"/><line x1="40" y1="60" x2="40" y2="560" stroke="#6d6258" stroke-width="3"/>
@@ -129,13 +130,12 @@
 <div id="msg"><div class="a">સંગત ખોટી,</div><div class="b">તો સજા મોટી</div></div>
 <div id="morph"><span id="m1">SUPER</span> KAAND</div>
 <!-- s9 -->
-<div class="full" id="bnr2"><img class="blur" src="img/still2.jpg"></div>
 <div class="hl" id="h9" style="top:280px"><small>Acting</small>એક્ટિંગ</div>
 <div class="card" id="a1" style="left:70px;top:470px;right:70px"><i style="background-image:url(img/parth.jpg)"></i><div><div class="n">Parth Madhukrushna</div><div class="r">કૉમિક ટાઇમિંગ</div><div class="t g">TOP</div></div></div>
 <div class="card" id="a2" style="left:70px;top:730px;right:70px"><i style="background-image:url(img/makarand.jpg)"></i><div><div class="n">Makarand Shukla</div><div class="r">દરેક સીનમાં મજા</div><div class="t g">KAMAAL</div></div></div>
 <div class="card" id="a3" style="left:70px;top:990px;right:70px"><i style="background-image:url(img/archan.jpg)"></i><div><div class="n">Archan Trivedi</div><div class="r">ફ્રેમનો હીરો</div><div class="t">STEALS THE FRAME</div></div></div>
 <!-- s10 -->
-<div class="card" id="b1" style="left:70px;top:470px;right:70px"><i style="background-image:url(img/manin.IMGX)"></i><div><div class="n">Manin Trivedi</div><div class="r">હિંમતસિંહ · પોલીસ</div><div class="t g">જામે છે</div></div></div>
+<div class="card" id="b1" style="left:70px;top:470px;right:70px"><i style="background-image:url(img/manin.jpg)"></i><div><div class="n">Manin Trivedi</div><div class="r">હિંમતસિંહ · પોલીસ</div><div class="t g">જામે છે</div></div></div>
 <div class="card" id="b2" style="left:70px;top:730px;right:70px"><i style="background-image:url(img/kandarp.jpg)"></i><div><div class="n">Kandarp Joshi</div><div class="r">સુપર FMનો ટેકી</div><div class="t g">સરસ</div></div></div>
 <div class="card" id="b3" style="left:70px;top:990px;right:70px"><div class="mono">KP</div><div><div class="n">Karan Patel</div><div class="r">પહેલા પ્રેંકનો છોકરો</div><div class="t">SPECIAL MENTION</div></div></div>
 <!-- s11 -->
@@ -143,12 +143,12 @@
 <div id="board"><div class="col ok"><h4>✓ WORKED</h4><ul><li>વાર્તા</li><li>ટ્વિસ્ટ</li><li>મેસેજ</li><li>એક્ટિંગ</li></ul></div>
  <div class="col bd"><h4>! COULD BE BETTER</h4><ul><li>ધીમી શરૂઆત</li><li>કેમેરાવર્ક</li><li>મ્યુઝિક</li><li>BG સ્કોર</li></ul></div></div>
 <!-- s12-13 -->
-<div id="meter2" class="badge" style="left:80px;right:80px;top:300px;text-align:center;background:rgba(10,8,8,.84);border:3px solid var(--gold);padding:24px 0 20px">
+<div id="meter2" class="badge" style="left:96px;right:96px;top:280px;text-align:center;background:rgba(10,8,8,.84);border:3px solid var(--gold);padding:24px 0 20px">
  <div style="font:900 120px/1 Inter;letter-spacing:12px;color:#4a4036"><b id="s1" style="color:#4a4036">★</b><b id="s2" style="color:#4a4036">★</b><b id="s3" style="color:#4a4036">★</b>★★</div>
  <div style="font:800 50px/1.3 'Anek Gujarati';color:var(--cream);margin-top:10px;letter-spacing:0">ઓટલાનું રેટિંગ · <span style="color:var(--gold)">3/5</span></div></div>
 <div id="wi"><div class="col ok"><h4>WATCH IF</h4><ul><li>કારખાનું ગમ્યું હતું</li><li>પરિવાર સાથે ફિલ્મ જોવી છે</li><li>ટ્વિસ્ટ ગમે છે</li></ul></div>
  <div class="col bd"><h4>SKIP IF</h4><ul><li>ફાસ્ટ શરૂઆત જોઈએ</li><li>મોટું મ્યુઝિક જોઈએ</li></ul></div></div>
-<div class="stamp" id="fam" style="left:200px;top:1200px;transform:rotate(5deg)">પરિવાર સાથે જુઓ</div>
+<div class="stamp" id="fam" style="left:220px;top:1130px;transform:rotate(5deg)">પરિવાર સાથે જુઓ</div>
 <div class="cr" id="crP">Official poster · Jalaram Films / Marrkat Bros</div>
 <!-- s14 -->
 <div class="cm" id="CM"><div class="q">તમે <em>કેટલા સ્ટાર</em><br>આપો?</div><div class="row"><span>★1</span><span>★2</span><span>★3</span><span>★4</span><span>★5</span></div></div>
@@ -162,8 +162,8 @@ const hide = (sel, t, d = .45) => tl.to(sel, {opacity: 0, duration: d, ease: 'po
 kicker(.3);
 // s1 · Karkhanu -> Super Kaand, same team
 show('#ttlK', .15, .5); sfx('whoosh', .2);
-tl.to('#ttlK', {rotationX: 90, opacity: 0, duration: .45, ease: 'power2.in'}, 1.25);
-tl.fromTo('#ttlS', {rotationX: -90, opacity: 0}, {rotationX: 0, opacity: 1, duration: .55, ease: 'back.out(1.6)', immediateRender: false}, 1.65); sfx('stamp', 1.75);
+tl.to('#ttlK', {rotationX: 90, opacity: 0, duration: .45, ease: 'power2.in'}, 1.25); tl.set('#ttlK', {visibility: 'hidden'}, 1.71);
+tl.fromTo('#ttlS', {rotationX: -90, opacity: 0}, {rotationX: 0, opacity: 1, duration: .55, ease: 'back.out(1.6)', immediateRender: false}, 1.75); sfx('stamp', 1.75);
 show('#faces', 1.9, .7); tl.from('#faces .fc', {y: 40, opacity: 0, duration: .5, stagger: .12, ease: 'power2.out', immediateRender: false}, 1.9);
 popIn('#same', Math.min(2.9, LE('s1') - .8));
 hide(['#ttlS', '#faces', '#same'], LE('s1') + .05);
