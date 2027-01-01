@@ -269,3 +269,16 @@ function overlay(t, gl) {
 }
 window.STORY = t => { actGirl(t); actLion(t); actCows(t); fx(t); words(t); cam(t); };
 window.OVERLAY = overlay;
+window.BLUR = t => (t > 18.35 && t < 19.6) || (t > 39.3 && t < 40.2) ? 1 : 0;
+// cover plate: same world, no words/subtitles; a low shot past the lion's mane up at the girl with her stick raised
+const CQ = new URLSearchParams(location.search);
+if (CQ.get('cover')) {
+  const ct = +(CQ.get('ct') || 33.9);
+  window.STORY = () => { const t = ct; actGirl(t); actLion(t); actCows(t); fx(t); for (const w of WORDS) w.grp.visible = false; ring.visible = false;
+    const L = lionAt(t), g = gp(t); const e = CQ.get('cam') || 'a';
+    const P0 = e === 'a' ? rel(L.p, L.ry, -(+(CQ.get('bk') || 13)), +(CQ.get('sd') || 9), +(CQ.get('ch') || 7)) : rel(g, girlRy(t), 30, 10, 6);
+    camera.fov = +(CQ.get('fov') || 38); camera.updateProjectionMatrix(); camera.position.copy(P0); camera.lookAt(g.clone().add(V(0, +(CQ.get('ly') || 14), 0))); };
+  const fill = new THREE.PointLight('#FFC890', 900, 80, 2); scene.add(fill);
+  const st = window.STORY; window.STORY = () => { st(); fill.position.copy(camera.position).add(V(0, 4, 0)); };
+  window.OVERLAY = (t, gl) => X.drawImage(gl, 0, 0);
+}
