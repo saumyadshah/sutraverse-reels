@@ -31,18 +31,6 @@
    "min_width": 1200
   },
   {
-   "id": "window",
-   "source": "commons",
-   "query": "morning sunlight window curtain",
-   "min_width": 1200
-  },
-  {
-   "id": "window",
-   "source": "commons",
-   "query": "sunlight through window",
-   "min_width": 1200
-  },
-  {
    "id": "drop",
    "source": "commons",
    "query": "water drop splash macro",
@@ -52,30 +40,6 @@
    "id": "drop",
    "source": "commons",
    "query": "water droplet ripple",
-   "min_width": 1200
-  },
-  {
-   "id": "mango",
-   "source": "commons",
-   "query": "raw mango tree Mangifera indica fruits",
-   "min_width": 1200
-  },
-  {
-   "id": "mango",
-   "source": "commons",
-   "query": "mango tree unripe fruit",
-   "min_width": 1200
-  },
-  {
-   "id": "walk",
-   "source": "commons",
-   "query": "Sabarmati Riverfront walkway morning",
-   "min_width": 1200
-  },
-  {
-   "id": "walk",
-   "source": "commons",
-   "query": "morning walk park India",
    "min_width": 1200
   },
   {
@@ -89,6 +53,66 @@
    "source": "commons",
    "query": "dewy spider web morning",
    "min_width": 1200
+  },
+  {
+   "id": "window",
+   "source": "commons",
+   "query": "alarm clock morning bedside",
+   "min_width": 1000
+  },
+  {
+   "id": "window",
+   "source": "commons",
+   "query": "curtains morning sunlight bedroom",
+   "min_width": 1000
+  },
+  {
+   "id": "window",
+   "source": "commons",
+   "query": "Sunrise through window",
+   "min_width": 1000
+  },
+  {
+   "id": "mango",
+   "source": "commons",
+   "query": "incategory:\"Unripe mangoes\"",
+   "min_width": 1000
+  },
+  {
+   "id": "mango",
+   "source": "commons",
+   "query": "Mangifera indica unripe fruits hanging tree",
+   "min_width": 1000
+  },
+  {
+   "id": "mango",
+   "source": "commons",
+   "query": "raw mangoes on tree India",
+   "min_width": 1000
+  },
+  {
+   "id": "walk",
+   "source": "commons",
+   "query": "Kankaria Lake walkway",
+   "min_width": 1000
+  },
+  {
+   "id": "walk",
+   "source": "commons",
+   "query": "Sabarmati Riverfront promenade",
+   "min_width": 1000
+  },
+  {
+   "id": "walk",
+   "source": "commons",
+   "query": "people walking park morning India",
+   "min_width": 1000
+  },
+  {
+   "id": "walk",
+   "source": "commons",
+   "query": "jogging track park sunrise",
+   "min_width": 1000
   }
  ],
  "lines": [
