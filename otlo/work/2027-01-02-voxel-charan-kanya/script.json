@@ -1,0 +1,87 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A rousing Gujarati folk-poetry recital, like a confident dayro reciter: strong rhythm, clear words, energetic but warm, never horror or shouting. Lines 2-7 are Zaverchand Meghani's poem: keep the beat of each 'ગરજે' and each 'ચારણ-કન્યા', building energy through lines 2-6; line 6 bold and proud; line 7 a short pause after 'ભાગ્યો…', then a proud smile. Lines 1 and 8 are the presenter speaking naturally at everyday pace.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.2
+ },
+ "max_duration": 75,
+ "pace_target": 0,
+ "images": [],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "૧૯૨૮, ગીરનું જંગલ. એક ચૌદ વરસની છોકરી… ને સામે, સાવજ!",
+   "en": [
+    "1928, the Gir forest. A fourteen-year-old girl…",
+    "and in front of her, a lion!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "સાવજ ગરજે! વનરાવનનો રાજા ગરજે, ગીરકાંઠાનો કેસરી ગરજે,",
+   "en": [
+    "The lion roars! The king of the forest roars,",
+    "the lion of the Gir's edge roars,"
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ઐરાવતકુળનો અરિ ગરજે, કડ્ય પાતળિયો જોદ્ધો ગરજે!",
+   "en": [
+    "the foe of the elephant clan roars,",
+    "the slim-waisted warrior roars!"
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ક્યાં ક્યાં ગરજે? બાવળના જાળામાં ગરજે, ડુંગરના ગાળામાં ગરજે!",
+   "en": [
+    "Where does it roar? In the babool thickets,",
+    "in the gaps between the hills!"
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ચૌદ વરસની ચારણ-કન્યા, ચૂંદડિયાળી ચારણ-કન્યા, શ્વેતસુંવાળી ચારણ-કન્યા, બાળી ભોળી ચારણ-કન્યા!",
+   "en": [
+    "The fourteen-year-old Charan girl, in her chundadi,",
+    "fair and gentle, a simple young Charan girl!"
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ડાંગ ઉઠાવે ચારણ-કન્યા, ત્રાડ ગજાવે ચારણ-કન્યા! ચોર-લૂંટારા ઊભો રે'જે! ગા-ગોઝારા ઊભો રે'જે!",
+   "en": [
+    "The Charan girl raises her stick, her shout thunders!",
+    "Stop right there, you thief! Stop, you cow-killer!"
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "ભયથી ભાગ્યો… નાનકડી છોડીથી ભાગ્યો!",
+   "en": [
+    "It ran in fear…",
+    "it ran from a little girl!"
+   ]
+  },
+  {
+   "id": "s8",
+   "gu": "ઝવેરચંદ મેઘાણીની ચારણ-કન્યા. તમે શાળામાં આ કવિતા ગાઈ છે? કોમેન્ટમાં લખો!",
+   "en": [
+    "Zaverchand Meghani's Charan Kanya.",
+    "Did you sing this poem in school? Tell us in the comments!"
+   ]
+  }
+ ]
+}
