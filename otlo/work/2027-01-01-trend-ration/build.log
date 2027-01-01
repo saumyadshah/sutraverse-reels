@@ -1,0 +1,17 @@
+grain COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+grain COMMONS: no freely licensed match
+grain ok File:A close-up image of wheat grains.jpg CC BY-SA 4.0
+city ok File:Birds eye view Ahmedabad old city.jpg CC BY-SA 4.0
+city exists
+jamnagar COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+jamnagar ok File:Lakhota Lake Museum.JPG CC BY-SA 3.0
+take 0 gemini-3.1-flash-tts-preview 200
+SINGLE TAKE OK gemini-3.1-flash-tts-preview 30.8 s, cuts [5.79, 11.7, 17.37, 22.81, 27.29]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+
+ASSETS OK
