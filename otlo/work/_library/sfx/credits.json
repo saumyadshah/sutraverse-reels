@@ -678,5 +678,133 @@
   "license": "cc0",
   "provider": "freesound",
   "page": "https://freesound.org/people/holidayparade/sounds/278154"
+ },
+ "amb_crowd.wav": {
+  "id": "9c31e792-2d11-4868-8089-279f05ac4f76",
+  "title": "Market environment.wav",
+  "creator": "Oscar de Ávila",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/Oscar%20de%20%C3%81vila/sounds/139981"
+ },
+ "amb_crowd_2.wav": {
+  "id": "665b96c6-bc68-4adc-b5bc-537e26ae124d",
+  "title": "Amsterdam Atmos - de Pijp - female & higher male voices, stereo, foreigners @ a terrace, store or market, medium wide, medium strong.flac",
+  "creator": "bubbled",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/bubbled/sounds/486616"
+ },
+ "amb_crowd_3.wav": {
+  "id": "93fc7f6c-a9d8-44b9-abe6-c8ff6634b727",
+  "title": "Crowd Murmuring",
+  "creator": "DigestContent",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/DigestContent/sounds/444900"
+ },
+ "amb_kitchen.wav": {
+  "id": "ceb6ba29-355c-4224-8556-d7f7fe25ed0b",
+  "title": "DinerKitchen.wav",
+  "creator": "ViaTorci",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/ViaTorci/sounds/66790"
+ },
+ "amb_kitchen_2.wav": {
+  "id": "f85d01ef-05b0-4d99-8a49-706de8accec8",
+  "title": "Water bubbling",
+  "creator": "chrisbeckstrom",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/chrisbeckstrom/sounds/138227"
+ },
+ "amb_kitchen_3.wav": {
+  "id": "507d56db-bfbd-42d2-9976-df820c9ceec0",
+  "title": "Kitchen Ambience Fizzy",
+  "creator": "lukabea",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/lukabea/sounds/660477"
+ },
+ "amb_night.wav": {
+  "id": "db6e694a-36c2-4255-b9db-6fcc9c4c9e33",
+  "title": "Soft Ambience",
+  "creator": "staticpony1",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/staticpony1/sounds/255232"
+ },
+ "amb_night_2.wav": {
+  "id": "7474924c-e840-413b-8b00-71d2b41a4c64",
+  "title": "Concrete Walking",
+  "creator": "Cornwallis89",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/Cornwallis89/sounds/244592"
+ },
+ "amb_night_3.wav": {
+  "id": "b776d4aa-339a-48ea-ba20-13035ccc25f0",
+  "title": "scary night ambience.ogg",
+  "creator": "DZ_Irhabi",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/DZ_Irhabi/sounds/201736"
+ },
+ "amb_temple.wav": {
+  "id": "992e6a69-a27f-4ede-a84a-bbfe6241d66a",
+  "title": "Temple Cave Myts Storm",
+  "creator": "szegvari",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/szegvari/sounds/540836"
+ },
+ "amb_temple_2.wav": {
+  "id": "cf510aeb-b433-48fc-b6f1-8a81a2631c97",
+  "title": "The Temple.mp3",
+  "creator": "deleted_user_6515881",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/deleted_user_6515881/sounds/352764"
+ },
+ "amb_temple_3.wav": {
+  "id": "a4468ee2-85bb-489c-8d39-44571d6368e8",
+  "title": "Crowd Walking on Gravel Towards Temple",
+  "creator": "timothyd4y",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/timothyd4y/sounds/473792"
+ },
+ "amb_room_3.wav": {
+  "id": "cb1a0293-a086-4125-a339-8325a50ea535",
+  "title": "Quiet Neighborhood Ambience (light wind, no people)",
+  "creator": "ahriik",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/ahriik/sounds/481964"
+ },
+ "roar.wav": {
+  "id": "14b0706d-eedf-414a-9089-f9ab4811e4c5",
+  "title": "lion roar",
+  "creator": "bkyte",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/bkyte/sounds/510476"
+ },
+ "roar_2.wav": {
+  "id": "05ecf566-4792-4434-854a-9208e5ad3a1e",
+  "title": "Lion roaring like Burping",
+  "creator": "Alexadiaz12",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/Alexadiaz12/sounds/547525"
+ },
+ "roar_3.wav": {
+  "id": "4b9c029d-c027-4553-ac81-eea97dbe8272",
+  "title": "Roar.m4a",
+  "creator": "tahirahg1991",
+  "license": "cc0",
+  "provider": "freesound",
+  "page": "https://freesound.org/people/tahirahg1991/sounds/420466"
  }
 }

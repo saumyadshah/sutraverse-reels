@@ -1,7 +1,7 @@
 whoosh: kept 3
 pop: kept 3
 paper: kept 3
-stamp: stamp.wav <- hits_bathroomStom3.wav (freesound, cc0)
+stamp: kept 3
 tick: kept 3
 marker: kept 3
 grain: kept 3
@@ -14,41 +14,37 @@ coin: kept 3
 pour: kept 3
 bell: kept 3
 crowd: kept 3
-clap: clap.wav <- Short Crowd Cheer.flac (freesound, cc0)
-clap: clap_2.wav <- Cheer 1 short.wav (freesound, cc0)
-clap: clap_3.wav <- Applause 1.wav (freesound, cc0)
+clap: kept 3
 firework: kept 3
 dhol: kept 3
 rise: kept 3
 thud: kept 3
-impact: impact.wav <- Cinematic Impact (freesound, cc0)
-impact: impact_2.wav <- Bass Impact - Ki_01.mp3 (freesound, cc0)
-impact: impact_3.wav <- kick12 (freesound, cc0)
-swish: swish.wav <- Knife Swish 2.wav (freesound, cc0)
-swish: swish_2.wav <- swish Bamboo pole w insect net 12.wav (freesound, cc0)
-swish: swish_3.wav <- Funny Swish (freesound, cc0)
-reverse: reverse.wav <- cymbal-reversed-glassy-resonance.wav (freesound, cc0)
-reverse: reverse_2.wav <- reverse cymbal.wav (freesound, cc0)
-reverse: reverse_3.wav <- Rpeople_RevCrash2.wav (freesound, cc0)
-typewriter: typewriter.wav <- Typewriter bell & carriage reset (freesound, cc0)
-typewriter: typewriter_2.wav <- Typewriter snippet 03 (freesound, cc0)
-typewriter: typewriter_3.wav <- MECH-KEYBOARD-01.wav (freesound, cc0)
-clock: clock.wav <- Clock ticking (freesound, cc0)
-clock: clock_2.wav <- Clock Tick (Tik Tak) (freesound, cc0)
-clock: clock_3.wav <- Clock Ticking (freesound, cc0)
-amb_street: amb_street.wav <- Street Ambience India (freesound, cc0)
-amb_street: amb_street_2.wav <- City Noise Inside Apartment.wav (freesound, cc0)
-amb_street: amb_street_3.wav <- Walking Across London Bridge (freesound, cc0)
-amb_crowd "market crowd ambience": HTTP 429
-amb_crowd "crowd murmur": HTTP 429
-amb_crowd: NONE FOUND (synth fallback stays)
-amb_kitchen "kitchen ambience cooking": HTTP 429
-amb_kitchen: NONE FOUND (synth fallback stays)
-amb_night "night crickets ambience": HTTP 429
-amb_night: NONE FOUND (synth fallback stays)
-amb_temple "temple bells ambience": HTTP 429
-amb_temple "temple ambience": HTTP 429
-amb_temple: NONE FOUND (synth fallback stays)
-amb_room "quiet room ambience": HTTP 429
-amb_room: amb_room.wav <- Room Tone Apartment Small Bachelor (freesound, cc0)
-amb_room: amb_room_2.wav <- Office Room Tone (freesound, cc0)
+impact: kept 3
+swish: kept 3
+reverse: kept 3
+typewriter: kept 3
+clock: kept 3
+amb_street: kept 3
+amb_crowd: amb_crowd.wav <- Market environment.wav (freesound, cc0)
+amb_crowd: amb_crowd_2.wav <- Amsterdam Atmos - de Pijp - female & higher male voices, stereo, foreigners @ a terrace, store or market, medium wide, medium strong.flac (freesound, cc0)
+amb_crowd: amb_crowd_3.wav <- Crowd Murmuring (freesound, cc0)
+amb_kitchen: amb_kitchen.wav <- DinerKitchen.wav (freesound, cc0)
+amb_kitchen: amb_kitchen_2.wav <- Water bubbling (freesound, cc0)
+amb_kitchen: amb_kitchen_3.wav <- Kitchen Ambience Fizzy (freesound, cc0)
+amb_night: amb_night.wav <- Soft Ambience (freesound, cc0)
+amb_night: amb_night_2.wav <- Concrete Walking (freesound, cc0)
+amb_night: amb_night_3.wav <- scary night ambience.ogg (freesound, cc0)
+amb_temple: amb_temple.wav <- Temple Cave Myts Storm (freesound, cc0)
+amb_temple: amb_temple_2.wav <- The Temple.mp3 (freesound, cc0)
+amb_temple: amb_temple_3.wav <- Crowd Walking on Gravel Towards Temple (freesound, cc0)
+amb_room: amb_room_3.wav <- Quiet Neighborhood Ambience (light wind, no people) (freesound, cc0)
+roar "lion roaring": HTTP 429
+roar "big cat roar": HTTP 429
+roar "tiger roar": HTTP 429
+roar: roar.wav <- lion roar (freesound, cc0)
+roar: roar_2.wav <- Lion roaring like Burping (freesound, cc0)
+roar: roar_3.wav <- Roar.m4a (freesound, cc0)
+cowbell "cow bell": HTTP 429
+cowbell "cowbell cattle": HTTP 429
+cowbell "cattle bells": HTTP 429
+cowbell: NONE FOUND (synth fallback stays)
