@@ -1,17 +1,41 @@
-sunrise PEXELS: no PEXELS_API_KEY secret, skipped
-window PEXELS: no PEXELS_API_KEY secret, skipped
-drop PEXELS: no PEXELS_API_KEY secret, skipped
-mango PEXELS: no PEXELS_API_KEY secret, skipped
-walk PEXELS: no PEXELS_API_KEY secret, skipped
-spider PEXELS: no PEXELS_API_KEY secret, skipped
-take 0 gemini-3.1-flash-tts-preview 200
-SINGLE TAKE OK gemini-3.1-flash-tts-preview 35.8 s, cuts [5.31, 10.61, 15.49, 18.51, 23.36, 31.23]
-s1 kept (existing clip)
-s2 kept (existing clip)
-s3 kept (existing clip)
-s4 kept (existing clip)
-s5 kept (existing clip)
-s6 kept (existing clip)
-s7 kept (existing clip)
-
-ASSETS OK
+sunrise ok File:Sunrise over paddy fields with palm trees in rural Telangana, India.jpg CC0
+sunrise exists
+window COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+window COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+window COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+window COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+window COMMONS: no freely licensed match
+window ok File:Sunlight in an old workshop.jpg CC BY-SA 4.0
+drop COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+drop COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+drop ok File:Water drop impact on a water-surface.jpg CC BY-SA 2.0
+drop exists
+mango COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+mango ok File:Tender leaves of Mango (Mangifera india) from India 01.jpg CC BY 4.0
+mango exists
+walk COMMONS: no freely licensed match
+walk COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+walk COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+walk COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+walk COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+walk COMMONS: no freely licensed match
+spider ok File:Dew drops LC0107.jpg CC BY-SA 3.0 de
+spider exists
+Traceback (most recent call last):
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 489, in <module>
+    T = timing(d, S); print("scenes", T['starts'], T['ends'])
+        ^^^^^^^^^^^^
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 64, in timing
+    orig = orig_scenes(d); n = len(S['lines'])
+           ^^^^^^^^^^^^^^
+  File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 27, in orig_scenes
+    html = (d/'reel.html').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/work/2027-01-01-1030-ba-resolutions/reel.html'
+BUILD FAILED
