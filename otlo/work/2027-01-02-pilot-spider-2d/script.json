@@ -1,0 +1,79 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm Gujarati storyteller at night on the otla, calm and clear, natural everyday pace (neutral, not slow, not fast). Line 1 with a small smile. Lines 2-6 are a well-known dohro by poet Dalpatram: recite them with a gentle, rhythmic poem cadence and a short pause at each semicolon, not sing-song, no drama. Line 5 lifts with quiet pride. Line 7 friendly and inviting.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-culture",
+  "gain": 0.22
+ },
+ "max_duration": 60,
+ "pace_target": 0,
+ "images": [],
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "ગુજરાતનો સૌથી જિદ્દી કરોળિયો… કવિ દલપતરામનો!",
+   "en": [
+    "Gujarat's most stubborn spider…",
+    "poet Dalpatram's!"
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "કરતાં જાળ કરોળિયો, ભોંય પડી ગભરાય; વણ તૂટેલે તાંતણે, ઉપર ચઢવા જાય.",
+   "en": [
+    "Weaving its web, the spider falls to the ground, afraid;",
+    "on the unbroken thread, it sets out to climb again."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "મહેનત તેણે શરૂ કરી, ઉપર ચડવા માટ; પણ પાછો હેઠો પડ્યો, ફાવ્યો નહિ કો ઘાટ.",
+   "en": [
+    "It began the hard climb upward;",
+    "but it fell back down, nothing worked."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "એ રીતે મંડી રહ્યો, ફરી ફરી બે ત્રણ વાર; પણ તેમાં નહિ ફાવતાં, ફરી થયો તૈયાર.",
+   "en": [
+    "It kept at it, again and again, two, three times;",
+    "and when that failed, it got ready once more."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હિંમત રાખી હોંશથી, ભીડ્યો છઠ્ઠી વાર; ધીરજથી જાળે જઈ, પહોંચ્યો તે નિર્ધાર.",
+   "en": [
+    "With courage and zeal it tried a sixth time;",
+    "patiently up the web, it reached its goal."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "એ રીતે જો માણસો, રાખી મનમાં ખંત; આળસ તજી મહેનત કરે, પામે લાભ અનંત.",
+   "en": [
+    "So if people keep that grit in their mind,",
+    "drop laziness and work, they gain without end."
+   ]
+  },
+  {
+   "id": "s7",
+   "gu": "તમારો સંકલ્પ પડે, તો આ કરોળિયાને યાદ કરજો. શાળામાં આ કવિતા કોણે ભણી હતી? કોમેન્ટ કરો!",
+   "en": [
+    "If your resolution slips, remember this spider.",
+    "Who learnt this poem in school? Comment below!"
+   ]
+  }
+ ]
+}
