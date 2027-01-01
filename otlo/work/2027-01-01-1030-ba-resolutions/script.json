@@ -20,39 +20,75 @@
  "images": [
   {
    "id": "sunrise",
-   "source": "pexels_video",
-   "query": "sunrise over fields golden",
-   "seconds": 8
+   "source": "commons",
+   "query": "sunrise over fields India",
+   "min_width": 1200
+  },
+  {
+   "id": "sunrise",
+   "source": "commons",
+   "query": "sunrise Gujarat",
+   "min_width": 1200
   },
   {
    "id": "window",
-   "source": "pexels_video",
-   "query": "morning sunlight through window curtains",
-   "seconds": 7
+   "source": "commons",
+   "query": "morning sunlight window curtain",
+   "min_width": 1200
+  },
+  {
+   "id": "window",
+   "source": "commons",
+   "query": "sunlight through window",
+   "min_width": 1200
   },
   {
    "id": "drop",
-   "source": "pexels_video",
-   "query": "water drop falling into water slow motion",
-   "seconds": 7
+   "source": "commons",
+   "query": "water drop splash macro",
+   "min_width": 1200
+  },
+  {
+   "id": "drop",
+   "source": "commons",
+   "query": "water droplet ripple",
+   "min_width": 1200
   },
   {
    "id": "mango",
-   "source": "pexels_video",
-   "query": "raw mango tree branch",
-   "seconds": 7
+   "source": "commons",
+   "query": "raw mango tree Mangifera indica fruits",
+   "min_width": 1200
+  },
+  {
+   "id": "mango",
+   "source": "commons",
+   "query": "mango tree unripe fruit",
+   "min_width": 1200
   },
   {
    "id": "walk",
-   "source": "pexels_video",
-   "query": "people morning walk park sunrise",
-   "seconds": 7
+   "source": "commons",
+   "query": "Sabarmati Riverfront walkway morning",
+   "min_width": 1200
+  },
+  {
+   "id": "walk",
+   "source": "commons",
+   "query": "morning walk park India",
+   "min_width": 1200
   },
   {
    "id": "spider",
-   "source": "pexels_video",
-   "query": "spider web dew morning",
-   "seconds": 7
+   "source": "commons",
+   "query": "spider web dew drops",
+   "min_width": 1200
+  },
+  {
+   "id": "spider",
+   "source": "commons",
+   "query": "dewy spider web morning",
+   "min_width": 1200
   }
  ],
  "lines": [
