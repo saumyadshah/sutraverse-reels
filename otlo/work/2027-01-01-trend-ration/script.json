@@ -1,0 +1,114 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, steady Gujarati explainer presenter giving a friend a useful heads-up about the family's monthly ration: calm, neutral, clear, normal natural pace, helpful, never alarmed. Emphasis only on 'આજથી', 'સત્તર હજાર' and 'પૂછી લેજો'. Neutral and even when giving both sides. Warm and friendly on the last line. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 32,
+ "pace_target": 9.9,
+ "proposal_id": "P0101A-1",
+ "thumb": {
+  "gu": "આજથી રેશન બંધ?",
+  "en": "Ration shop strike from 1 January"
+ },
+ "images": [
+  {
+   "id": "grain",
+   "source": "commons",
+   "query": "wheat grain sack India market",
+   "min_width": 1200
+  },
+  {
+   "id": "grain",
+   "source": "commons",
+   "query": "wheat grains close up",
+   "min_width": 1200
+  },
+  {
+   "id": "city",
+   "source": "commons",
+   "query": "Ahmedabad old city street",
+   "min_width": 1200
+  },
+  {
+   "id": "city",
+   "source": "commons",
+   "query": "Ahmedabad Ellis Bridge",
+   "min_width": 1200
+  },
+  {
+   "id": "jamnagar",
+   "source": "commons",
+   "query": "Jamnagar Lakhota lake",
+   "min_width": 1000
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: grain plate at frame 0 with hook A and a shop shutter graphic rolling down; 17,000 count-up on a Gujarat map; Ahmedabad 800+ and Jamnagar 350+ pins; a two-sided card (dealers say / department said) with CBDC = digital rupee icon; a checklist 'ask your shop before you go'; share seal",
+  "structure": "hook (strike from today) -> where (Ahmedabad, Jamnagar) -> dealers' side -> department's side -> what you do -> share",
+  "hook_type": "personal stakes (your monthly grain)",
+  "cta": "share with whoever collects the ration at home"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આજથી સત્તર હજારથી વધુ રેશન દુકાનદારોએ હડતાળ જાહેર કરી છે.",
+   "en": [
+    "From today, 17,000+ ration shop dealers",
+    "in Gujarat have called a strike."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "અમદાવાદમાં આઠસોથી વધુ, જામનગરમાં સાડા ત્રણસોથી વધુ જોડાયાના અહેવાલ છે.",
+   "en": [
+    "Reports say 800+ in Ahmedabad",
+    "and 350+ in Jamnagar have joined."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "દુકાનદારો કહે છે, ડિજિટલ રૂપિયાની સિસ્ટમમાં તકલીફ છે, ને કમિશન ઓછું છે.",
+   "en": [
+    "Dealers say the digital-rupee system has technical problems,",
+    "and the commission is too low."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "પુરવઠા વિભાગે અઠવાડિયામાં પરિપત્રની ખાતરી આપી, કમિશન પર નિર્ણય બાકી.",
+   "en": [
+    "The supply department promised a circular within a week;",
+    "no decision yet on commission."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "અનાજ લેવા જતા પહેલાં, દુકાન ખુલ્લી છે કે નહીં, પૂછી લેજો.",
+   "en": [
+    "Before you go for grain,",
+    "ask whether your shop is open."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "ને ઘરે જે રેશન લેવા જાય છે, એને આ મોકલો.",
+   "en": [
+    "And send this to whoever",
+    "collects the ration at home."
+   ],
+   "tail": 2.6
+  }
+ ]
+}

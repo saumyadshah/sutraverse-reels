@@ -1,1 +1,3 @@
 otlo/work/2026-12-31-1930-super-kaand-review assets  # retry voice
+otlo/work/2027-01-01-trend-ration assets
+otlo/work/2027-01-01-trend-modhera assets

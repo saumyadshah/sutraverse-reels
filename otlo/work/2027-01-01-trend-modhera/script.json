@@ -1,0 +1,120 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, proud but gentle Gujarati storyteller-presenter telling a friend about a place every Gujarati knows: conversational, clear, normal natural pace. Emphasis only on 'હજાર વર્ષ', 'ફરી બાંધ્યું' and 'પહેલું સોલર ગામ'. Warm and friendly on the last line. No whispering, no trailer voice, no drama, no chanting.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 32,
+ "pace_target": 9.9,
+ "proposal_id": "P0101A-2",
+ "thumb": {
+  "gu": "મોઢેરા: 1,000 વર્ષ",
+  "en": "Modhera Sun Temple turns 1,000"
+ },
+ "images": [
+  {
+   "id": "temple",
+   "source": "commons",
+   "query": "Sun Temple Modhera",
+   "min_width": 1600
+  },
+  {
+   "id": "kund",
+   "source": "commons",
+   "query": "Surya Kund Modhera stepwell",
+   "min_width": 1400
+  },
+  {
+   "id": "kund",
+   "source": "commons",
+   "query": "Modhera Sun Temple kund",
+   "min_width": 1200
+  },
+  {
+   "id": "pillars",
+   "source": "commons",
+   "query": "Modhera Sun Temple carvings pillars",
+   "min_width": 1200
+  },
+  {
+   "id": "solar",
+   "source": "commons",
+   "query": "Modhera solar village",
+   "min_width": 1000
+  },
+  {
+   "id": "solar",
+   "source": "commons",
+   "query": "rooftop solar panels India",
+   "min_width": 1200
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real temple plate at frame 0 with a 1025 -> 2027 counter and hook A; a timeline bar with three ticks (built · attacked, rebuilt · damaged again) drawn under the Kund photo; carvings plate; sun-ray diagram over the temple turning into rooftop panels; Mehsana pin on a Gujarat map; share seal",
+  "structure": "hook (1,000 years, broken twice, still standing) -> who built it -> attacked, rebuilt -> damaged again, still standing -> first solar village -> today's Suryotsav + share",
+  "hook_type": "number + survival",
+  "cta": "share with the friend from the Modhera school trip"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "હજાર વર્ષ પહેલાં બન્યું, બે વાર તૂટ્યું, ને આજે ઉત્સવ.",
+   "en": [
+    "Built 1,000 years ago, broken twice,",
+    "and today, a festival."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "મોઢેરાનું સૂર્ય મંદિર, સોલંકી રાજા ભીમદેવ પહેલાએ બંધાવ્યું.",
+   "en": [
+    "Modhera's Sun Temple,",
+    "built by Solanki king Bhimdev I."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "સોમનાથ જેવા જ સમયે એને પણ નુકસાન થયું, ને ભીમદેવે ફરી બાંધ્યું.",
+   "en": [
+    "Damaged in the same period as Somnath,",
+    "and rebuilt by Bhimdev."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "સદીઓ પછી ફરી નુકસાન, છતાં આજે પણ ઊભું છે.",
+   "en": [
+    "Damaged again centuries later,",
+    "yet it still stands."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "ને આજે મોઢેરા દેશનું પહેલું સોલર ગામ. સૂર્ય મંદિરનું ગામ, સૂર્યથી ચાલે છે.",
+   "en": [
+    "Today Modhera is India's first solar village.",
+    "The sun temple's village runs on the sun."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "આજે અહીં સ્વાભિમાન સૂર્યોત્સવ છે. મોઢેરા ગયેલા દોસ્તને આ મોકલો.",
+   "en": [
+    "Today it hosts the Swabhiman Suryotsav.",
+    "Send this to a friend who's been to Modhera."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
