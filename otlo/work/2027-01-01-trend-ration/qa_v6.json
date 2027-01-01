@@ -1,0 +1,146 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 32.04,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.402,
+   "gu": "આજથી સત્તર હજારથી વધુ રેશન દુકાનદારોએ હડતાળ જાહેર કરી છે.",
+   "en": [
+    "From today, 17,000+ ration shop dealers",
+    "in Gujarat have called a strike."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.402,
+   "e": 11.443,
+   "gu": "અમદાવાદમાં આઠસોથી વધુ, જામનગરમાં સાડા ત્રણસોથી વધુ જોડાયાના અહેવાલ છે.",
+   "en": [
+    "Reports say 800+ in Ahmedabad",
+    "and 350+ in Jamnagar have joined."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 11.443,
+   "e": 16.952,
+   "gu": "દુકાનદારો કહે છે, ડિજિટલ રૂપિયાની સિસ્ટમમાં તકલીફ છે, ને કમિશન ઓછું છે.",
+   "en": [
+    "Dealers say the digital-rupee system has technical problems,",
+    "and the commission is too low."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 16.952,
+   "e": 22.312,
+   "gu": "પુરવઠા વિભાગે અઠવાડિયામાં પરિપત્રની ખાતરી આપી, કમિશન પર નિર્ણય બાકી.",
+   "en": [
+    "The supply department promised a circular within a week;",
+    "no decision yet on commission."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 22.312,
+   "e": 26.438,
+   "gu": "અનાજ લેવા જતા પહેલાં, દુકાન ખુલ્લી છે કે નહીં, પૂછી લેજો.",
+   "en": [
+    "Before you go for grain,",
+    "ask whether your shop is open."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 26.438,
+   "e": 29.442,
+   "gu": "ને ઘરે જે રેશન લેવા જાય છે, એને આ મોકલો.",
+   "en": [
+    "And send this to whoever",
+    "collects the ration at home."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "gsap_callback_dom_measurement",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "container_overflow",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  10.6,
+  11.6,
+  12.9,
+  12.7,
+  13.8,
+  13.3
+ ],
+ "sfx_to_voice_peak": 0.37,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

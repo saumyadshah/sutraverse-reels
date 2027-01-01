@@ -1,0 +1,25 @@
+# on-screen text (HUD), in order
+map pin: મોઢેરા / Modhera · Mehsana district
+OTLO હમણાં | 1 Jan 2027 · Modhera
+1,000 વર્ષ. | હજી ઊભું છે. | MODHERA SUN TEMPLE · MEHSANA
+0 | વર્ષ | YEARS
+FILE PHOTO · | Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0
+સૂર્ય મંદિર | BUILT BY SOLANKI KING BHIMDEV I · 1020s
+બંધાયું | BUILT · 1020s
+નુકસાન, ફરી બાંધ્યું | DAMAGED IN THE SOMNATH PERIOD (1026) · REBUILT
+સદીઓ પછી ફરી નુકસાન | DAMAGED AGAIN, CENTURIES LATER
+આજે પણ ઊભું | STILL STANDING · 2027
+Source: Mann Ki Baat, via IANS · | Photos: B. Gagnon, VasuVR / Commons
+દેશનું | પહેલું | સોલર ગામ | INDIA'S FIRST SOLAR VILLAGE
+Source: IANS · Construction World · | Photo: Prof Ranga Sai / Commons
+આજે: સ્વાભિમાન સૂર્યોત્સવ | 1 JAN 2027 · MODHERA
+📤 મોઢેરા ગયેલા દોસ્તને મોકલો | SEND TO A FRIEND WHO'S BEEN THERE
+FILE PHOTO · | Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0
+
+# subtitles (script lines)
+s1: હજાર વર્ષ પહેલાં બન્યું, બે વાર તૂટ્યું, ને આજે ઉત્સવ.  //  Built 1,000 years ago, broken twice, and today, a festival.
+s2: મોઢેરાનું સૂર્ય મંદિર, સોલંકી રાજા ભીમદેવ પહેલાએ બંધાવ્યું.  //  Modhera's Sun Temple, built by Solanki king Bhimdev I.
+s3: સોમનાથ જેવા જ સમયે એને પણ નુકસાન થયું, ને ભીમદેવે ફરી બાંધ્યું.  //  Damaged in the same period as Somnath, and rebuilt by Bhimdev.
+s4: સદીઓ પછી ફરી નુકસાન, છતાં આજે પણ ઊભું છે.  //  Damaged again centuries later, yet it still stands.
+s5: ને આજે મોઢેરા દેશનું પહેલું સોલર ગામ. સૂર્ય મંદિરનું ગામ, સૂર્યથી ચાલે છે.  //  Today Modhera is India's first solar village. The sun temple's village runs on the sun.
+s6: આજે અહીં સ્વાભિમાન સૂર્યોત્સવ છે. મોઢેરા ગયેલા દોસ્તને આ મોકલો.  //  Today it hosts the Swabhiman Suryotsav. Send this to a friend who's been to Modhera.

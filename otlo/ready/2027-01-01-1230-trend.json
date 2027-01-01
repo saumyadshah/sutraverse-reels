@@ -1,0 +1,33 @@
+{
+ "series": "OTLO Trend",
+ "needs_approval": true,
+ "show_me_first": false,
+ "tags": "none",
+ "dir": "otlo/work/2027-01-01-trend-ration",
+ "time": "2027-01-01T12:30+05:30",
+ "title": "From today, 17,000+ ration shop dealers call a strike: what it means for your monthly grain",
+ "proposal_id": "P0101A-1",
+ "approved": "Saumya in chat 1 Jan 2027 morning ('Approve both'), hook A",
+ "facts_verified": [
+  "Indefinite strike from 1 Jan by fair price shop dealers' associations, 17,000+ shops: DeshGujarat 26 Dec 2026; Gujarat Samachar English 28 Dec; Gujarat Samachar 28 Dec; Sandesh",
+  "Ahmedabad 800+ shops (Sandesh 31 Dec) and Jamnagar 350+ dealers (Gujarat First 1 Jan), attributed on screen",
+  "CBDC technical problems + commission: GS, Sandesh, DeshGujarat, Gujarat First; circular within a week, commission undecided: Gujarat Samachar English + Gujarati 28 Dec",
+  "Kept off screen: Rs 300/quintal + Rs 30,000 demand; 72 lakh cardholders (single outlet)"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 32.04,
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2027-01-01-trend-ration/qa_report.md",
+  "contact_sheet": "otlo/work/2027-01-01-trend-ration/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: frame 0 is real grain with hook A and a ration-shop shutter rolling down, 17,000+ lands on it; both sides on their own cards; one practical action (ask before you go) and a share aimed at a named person. Weakest: 32 s; no real ration-shop photo; lower third empty on the card beats; dark map fill.",
+ "neutrality": "Dealers' claims and the department's response both shown and attributed; no party, no blame, no tags.",
+ "caption_file": "otlo/work/2027-01-01-trend-ration/caption.txt",
+ "cover": "otlo/work/2027-01-01-trend-ration/cover.jpg",
+ "publish_plan": "Metricool 12:30 IST with cover.jpg; strike status re-checked before it goes out"
+}

@@ -1,0 +1,14 @@
+# QA report: Trend P0101A-1 · Gujarat ration-shop dealers' indefinite strike from 1 January 2027 (Studio 4.0 explainer, 1 Jan 2027)
+- Approved by Saumya in the morning Trend Desk chat, 1 Jan 2027 ("Approve both"), hook A by default. Built inside "good until" (2 Jan 18:30). Strike status re-searched at ~07:55 IST: no call-off reported; Gujarat First (1 Jan 07:22) reports Jamnagar dealers beginning the strike today.
+- Facts on screen, each on 2+ outlets: indefinite strike from 1 Jan (DeshGujarat 26 Dec, Sandesh, Gujarat Samachar English 28 Dec, Gujarat Samachar 28 Dec); 17,000+ shops (Gujarat Samachar English + Gujarati, DeshGujarat, ETV Bharat); CBDC technical problems + commission (GS, Sandesh, DeshGujarat, Gujarat First); circular within a week / commission undecided (Gujarat Samachar English + Gujarati; same group, so phrased as the department's promise only). Day-one figures attributed on screen: Ahmedabad 800+ (Sandesh), Jamnagar 350+ (Gujarat First), "As reported".
+- Kept off screen: ₹300/quintal and ₹30,000 demand (one outlet group); "72 lakh cardholders" (one outlet).
+- Neutral: both sides on separate cards, "dealers say" / "supply department"; no party, no tags, no blame; ends on a practical action.
+- Duration 32.04 s (at the 32 s cap); HyperFrames check 0 errors; reels check 13 checks, 0 failed (warning: no subtitle track, subs burned in); loudness in range (-14 LUFS target).
+- Voice: single take Sadaltager, tightened 0.35, paced 10.5 → 9.9 letters/s; wordtime 6 lines, 0 warnings.
+- Graphics land on words: shutter rolls down under the hook, 17,000+ counts on "સત્તર હજાર"; map draws, Ahmedabad pin on "આઠસોથી", Jamnagar pin on "જામનગરમાં"; ₹ flips to e₹ on "ડિજિટલ રૂપિયા"; 7-day ring on "અઠવાડિયામાં"; door sign swings ખુલ્લું → બંધ → ખુલ્લું? on "પૂછી લેજો"; comment ask + share seal on s6.
+- Layers: R (real Commons photos: wheat grain, Ahmedabad old city plate), G (shop/shutter, counter, Gujarat map, cards, ring, sign), T (kinetic Gujarati + English, mild music, ticks). No AI images, no 3D, no characters.
+- Frame 0: real grain photo already pushing in + hook A + the shop front.
+- Text: text_inventory.txt proofread word by word.
+- Frame review every 0.5 s (contact_05s.jpg). Fixed after the first render: the shop graphic covered the subtitles in beat 1 (shrunk and moved up to end at y 1384); the hook's English line sat on the photo (photo moved down); the two map labels collided (both now to the right of their pins).
+- Cover: separate cover.jpg (real grain photo, "આજથી રેશન / બંધ?"), cover_check OK, readable at 150 px. Caption: caption_lint OK (v5).
+- Not perfect: 32 s; cards in beats 3-4 leave the lower third empty; no real ration-shop photo (none freely licensed from Gujarat), so the shop is our drawn graphic; the map fill is dark.

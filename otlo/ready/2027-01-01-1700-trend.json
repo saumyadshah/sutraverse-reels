@@ -1,0 +1,33 @@
+{
+ "series": "OTLO Trend",
+ "needs_approval": true,
+ "show_me_first": false,
+ "tags": "none",
+ "dir": "otlo/work/2027-01-01-trend-modhera",
+ "time": "2027-01-01T17:00+05:30",
+ "title": "Modhera's Sun Temple turns 1,000: built, broken twice, still standing; today's Swabhiman Suryotsav",
+ "proposal_id": "P0101A-2",
+ "approved": "Saumya in chat 1 Jan 2027 morning ('Approve both'), hook A",
+ "facts_verified": [
+  "1,000 years; built by Solanki king Bhimdev I; damaged in the Somnath period (1026) and rebuilt; damaged again later; India's first solar village: IANS via The Hans India 27 Sep 2026 (Mann Ki Baat); Construction World; NationPress",
+  "Year shown as 1020s (PM 1025, ASI 1026-27)",
+  "Swabhiman Suryotsav at Modhera 1 Jan 2027 with CM, Union Culture Minister, Deputy CM: Gujarat First 1 Jan; Garvi Gujarat 31 Dec",
+  "Kept off screen: 1,000+ Surya Namaskar participants (single outlet)"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+  "duration_s": 31.14,
+  "frame_review": "every 0.5 s",
+  "qa_report": "otlo/work/2027-01-01-trend-modhera/qa_report.md",
+  "contact_sheet": "otlo/work/2027-01-01-trend-modhera/contact_05s.jpg",
+  "caption_lint": "OK (v5)",
+  "cover_check": "OK"
+ },
+ "critical_review": "Strongest: real temple at frame 0 with a 0 -> 1,000 year counter; a clear timeline over real Kund and carvings photos; the solar payoff links the temple to today; share aimed at a friend who has been there. Weakest: no real solar-rooftop photo (diagram instead); dark map zoom crops Kutch.",
+ "neutrality": "History told with dates only, no raider names, no communal framing; state event mentioned as today's peg, no party angle.",
+ "caption_file": "otlo/work/2027-01-01-trend-modhera/caption.txt",
+ "cover": "otlo/work/2027-01-01-trend-modhera/cover.jpg",
+ "publish_plan": "Metricool 17:00 IST with cover.jpg, after the event"
+}

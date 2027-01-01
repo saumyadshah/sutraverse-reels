@@ -1,0 +1,13 @@
+# QA report: Trend P0101A-2 · Modhera Sun Temple turns 1,000: Swabhiman Suryotsav, 1 January 2027 (Studio 4.0 explainer, 1 Jan 2027)
+- Approved by Saumya in the morning Trend Desk chat, 1 Jan 2027 ("Approve both"), hook A by default. Built inside "good until" (2 Jan 18:30). Event re-checked ~07:55 IST: Garvi Gujarat (31 Dec) and Gujarat First (1 Jan) both list the Swabhiman Suryotsav at Modhera today with the CM, Union Culture Minister and Deputy CM; NationPress carries the 1,000-year story.
+- Facts on screen: 1,000 years, built by Solanki king Bhimdev I, damaged in the Somnath period (1026) and rebuilt, damaged again later, India's first solar village (IANS via The Hans India 27 Sep 2026 = PM's Mann Ki Baat; Construction World; NationPress). Year shown as "1020s" because the PM said 1025 and the ASI dates it 1026-27. Raiders not named on screen (dates and facts only).
+- Kept off screen: "1,000+ Surya Namaskar participants" (one outlet).
+- Duration 31.14 s; HyperFrames check 0 errors; reels check 13 checks, 0 failed (warning: no subtitle track, subs burned in); -14 LUFS target met.
+- Voice: single take Sadaltager, tightened 0.35, paced 9.1 → 9.9 letters/s; wordtime 6 lines, 0 warnings.
+- Graphics land on words: year counter 0 → 1,000 under the hook; Gujarat map, camera to north Gujarat, Modhera pin after "મોઢેરાનું"; timeline over the real Surya Kund: built, then "damaged, rebuilt" on "નુકસાન"; carvings plate: "damaged again" on "સદીઓ", "still standing" on "છતાં આજે પણ ઊભું"; sun rays light five rooftop panels on "સૂર્યથી ચાલે છે"; real temple + today's Suryotsav tag + share seal.
+- Layers: R (real Commons photos: Sabha Mandap, Surya Kund, shrine pillars, temple with pond), G (counter, map, timeline, sun/panel diagram), T (kinetic Gujarati + English, mild music). No AI images, no 3D, no characters.
+- Frame 0: real temple photo already pushing in + hook A + counter running.
+- Text: text_inventory.txt proofread word by word.
+- Frame review every 0.5 s (contact_05s.jpg). Fixed after the first render: hook's English line on the photo (photo moved down); year box overlapped its own label and the subtitles (resized); credit lines ran off the frame (shortened); map zoom cropped too much (eased); Kund and pillar plates brightened; "still standing" moved onto its spoken word.
+- Cover: separate cover.jpg (real Sabha Mandap, "મોઢેરા / 1,000 વર્ષ"), cover_check OK, readable at 150 px. Caption: caption_lint OK (v5).
+- Not perfect: no real photo of Modhera's solar rooftops (none freely licensed found), so the solar beat is a diagram over a blurred temple plate; map zoom still crops Kutch.

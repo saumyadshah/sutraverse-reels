@@ -1,0 +1,30 @@
+# on-screen text (HUD), in order
+map pin: અમદાવાદ · 800+ / shops in the city
+map pin: જામનગર · 350+ / dealers in the district
+OTLO હમણાં | 1 Jan 2027 · Gujarat
+આજથી રેશન | બંધ? | RATION SHOP DEALERS' STRIKE FROM 1 JAN
+સસ્તા અનાજની દુકાન
+0 | + | RATION SHOPS · GUJARAT
+FILE PHOTO · | Thamizhpparithi Maari, Wikimedia Commons, CC BY-SA 4.0
+પહેલા દિવસે | REPORTED JOINING ON DAY ONE
+As reported · Sandesh 31 Dec 2026 · Gujarat First 1 Jan 2027
+દુકાનદારો કહે છે | DEALERS SAY
+₹ | ડિજિટલ રૂપિયાની સિસ્ટમ | CBDC (e₹): TECHNICAL PROBLEMS
+% | કમિશન ઓછું | COMMISSION TOO LOW
+પુરવઠા વિભાગ | SUPPLY DEPARTMENT · 28 DEC MEETING
+0 | અઠવાડિયામાં પરિપત્ર | CIRCULAR ON CBDC ISSUES IN A WEEK
+? | કમિશન: નિર્ણય બાકી | COMMISSION: NO DECISION YET
+Source: Gujarat Samachar 28 Dec 2026 · Sandesh · DeshGujarat
+જતા પહેલાં પૂછો | ASK BEFORE YOU GO
+ખુલ્લું | OPEN
+તમારી દુકાન? 1 ખુલ્લી · 2 બંધ | TELL US IN THE COMMENTS
+📤 ઘરે રેશન લેનારને મોકલો | SEND TO WHOEVER COLLECTS THE RATION
+FILE PHOTO · | Thamizhpparithi Maari, Wikimedia Commons, CC BY-SA 4.0
+
+# subtitles (script lines)
+s1: આજથી સત્તર હજારથી વધુ રેશન દુકાનદારોએ હડતાળ જાહેર કરી છે.  //  From today, 17,000+ ration shop dealers in Gujarat have called a strike.
+s2: અમદાવાદમાં આઠસોથી વધુ, જામનગરમાં સાડા ત્રણસોથી વધુ જોડાયાના અહેવાલ છે.  //  Reports say 800+ in Ahmedabad and 350+ in Jamnagar have joined.
+s3: દુકાનદારો કહે છે, ડિજિટલ રૂપિયાની સિસ્ટમમાં તકલીફ છે, ને કમિશન ઓછું છે.  //  Dealers say the digital-rupee system has technical problems, and the commission is too low.
+s4: પુરવઠા વિભાગે અઠવાડિયામાં પરિપત્રની ખાતરી આપી, કમિશન પર નિર્ણય બાકી.  //  The supply department promised a circular within a week; no decision yet on commission.
+s5: અનાજ લેવા જતા પહેલાં, દુકાન ખુલ્લી છે કે નહીં, પૂછી લેજો.  //  Before you go for grain, ask whether your shop is open.
+s6: ને ઘરે જે રેશન લેવા જાય છે, એને આ મોકલો.  //  And send this to whoever collects the ration at home.

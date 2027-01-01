@@ -1,0 +1,143 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 31.14,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.502,
+   "gu": "હજાર વર્ષ પહેલાં બન્યું, બે વાર તૂટ્યું, ને આજે ઉત્સવ.",
+   "en": [
+    "Built 1,000 years ago, broken twice,",
+    "and today, a festival."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.502,
+   "e": 8.763,
+   "gu": "મોઢેરાનું સૂર્ય મંદિર, સોલંકી રાજા ભીમદેવ પહેલાએ બંધાવ્યું.",
+   "en": [
+    "Modhera's Sun Temple,",
+    "built by Solanki king Bhimdev I."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 8.763,
+   "e": 13.231,
+   "gu": "સોમનાથ જેવા જ સમયે એને પણ નુકસાન થયું, ને ભીમદેવે ફરી બાંધ્યું.",
+   "en": [
+    "Damaged in the same period as Somnath,",
+    "and rebuilt by Bhimdev."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 13.231,
+   "e": 16.787,
+   "gu": "સદીઓ પછી ફરી નુકસાન, છતાં આજે પણ ઊભું છે.",
+   "en": [
+    "Damaged again centuries later,",
+    "yet it still stands."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 16.787,
+   "e": 23.196,
+   "gu": "ને આજે મોઢેરા દેશનું પહેલું સોલર ગામ. સૂર્ય મંદિરનું ગામ, સૂર્યથી ચાલે છે.",
+   "en": [
+    "Today Modhera is India's first solar village.",
+    "The sun temple's village runs on the sun."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 23.196,
+   "e": 28.544,
+   "gu": "આજે અહીં સ્વાભિમાન સૂર્યોત્સવ છે. મોઢેરા ગયેલા દોસ્તને આ મોકલો.",
+   "en": [
+    "Today it hosts the Swabhiman Suryotsav.",
+    "Send this to a friend who's been to Modhera."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  12.0,
+  13.8,
+  14.1,
+  11.5,
+  11.5,
+  11.8
+ ],
+ "sfx_to_voice_peak": 0.37,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
