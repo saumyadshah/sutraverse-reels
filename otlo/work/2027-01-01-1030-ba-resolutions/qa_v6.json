@@ -1,0 +1,141 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 38.16,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 5.31,
+   "gu": "૨૦૨૭ના સંકલ્પ? બાએ પાંચ કહેવતમાં કહી દીધા છે.",
+   "en": [
+    "2027 resolutions?",
+    "Ba already said them in five sayings."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 5.31,
+   "e": 10.61,
+   "gu": "એક: જાગ્યા ત્યાંથી સવાર. સોમવારની રાહ નહીં, આજથી.",
+   "en": [
+    "One: it's morning whenever you wake.",
+    "Not Monday. Today."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 10.61,
+   "e": 15.49,
+   "gu": "બે: ટીપે ટીપે સરોવર ભરાય. રોજ થોડી બચત.",
+   "en": [
+    "Two: drop by drop, the lake fills.",
+    "Save a little every day."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 15.49,
+   "e": 18.51,
+   "gu": "ત્રણ: ઉતાવળે આંબા ન પાકે. શીખવામાં ધીરજ.",
+   "en": [
+    "Three: mangoes don't ripen in a hurry.",
+    "Patience while you learn."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 18.51,
+   "e": 23.36,
+   "gu": "ચાર: પહેલું સુખ તે જાતે નર્યા. સવારે ચાલવા નીકળો.",
+   "en": [
+    "Four: the first happiness is a healthy body.",
+    "Go for that morning walk."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 23.36,
+   "e": 31.23,
+   "gu": "પાંચ: દલપતરામનો કરોળિયો, પડે ને ફરી ચડે. ફેબ્રુઆરીમાં હાર નહીં.",
+   "en": [
+    "Five: Dalpatram's spider falls and climbs again.",
+    "Don't give up in February."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 31.23,
+   "e": 35.76,
+   "gu": "તમારો સંકલ્પ કયો? એકથી પાંચ કોમેન્ટ કરો, ને સેવ કરી લો.",
+   "en": [
+    "Which one is yours?",
+    "Comment one to five, and save this."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "clip_ends_past_root_duration",
+  "content_overlap",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  8.5,
+  9.2,
+  8.0,
+  13.2,
+  10.1,
+  8.0,
+  12.1
+ ],
+ "sfx_to_voice_peak": 0.37,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

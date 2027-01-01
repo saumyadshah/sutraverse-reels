@@ -8,7 +8,7 @@ bounds = C + [END]
 ins, fc = [], []
 for i, (ph, mv) in enumerate(segs):
     d = bounds[i + 1] - bounds[i]; n = max(2, round(d * 30))
-    ins += ["-loop", "1", "-t", f"{d:.3f}", "-i", f"img/{ph}.jpg"]
+    ins += ["-loop", "1", "-framerate", "30", "-t", f"{d:.3f}", "-i", f"img/{ph}.jpg"]
     # cover-fit into 2160x3840 then move a 1080x1920-equivalent window (zoompan works on the big frame)
     base = "scale=2376:4224:force_original_aspect_ratio=increase,crop=2376:4224,setsar=1"
     if mv == "in":   z, x, y = f"1.0+0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
