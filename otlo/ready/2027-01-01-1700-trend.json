@@ -12,7 +12,8 @@
   "1,000 years; built by Solanki king Bhimdev I; damaged in the Somnath period (1026) and rebuilt; damaged again later; India's first solar village: IANS via The Hans India 27 Sep 2026 (Mann Ki Baat); Construction World; NationPress",
   "Year shown as 1020s (PM 1025, ASI 1026-27)",
   "Swabhiman Suryotsav at Modhera 1 Jan 2027 with CM, Union Culture Minister, Deputy CM: Gujarat First 1 Jan; Garvi Gujarat 31 Dec",
-  "Kept off screen: 1,000+ Surya Namaskar participants (single outlet)"
+  "Kept off screen: 1,000+ Surya Namaskar participants (single outlet)",
+  "Event took place 1 Jan 2027: mass Surya Namaskar, Rs 100 coin and postal stamp released: DeshGujarat, ThePrint, Sandesh 1 Jan 2027"
  ],
  "quality_bar": {
   "studio": "4.0",
@@ -31,10 +32,12 @@
  "cover": "otlo/work/2027-01-01-trend-modhera/cover.jpg",
  "publish_plan": "Metricool 17:00 IST with cover.jpg, after the event",
  "metricool_post": {
-  "id": 497192334,
+  "id": 497541703,
   "uuid": "2704207482998573022",
   "scheduled": "2027-01-01T17:00 Asia/Calcutta",
   "cover": "videoThumbnailUrl set (cover.jpg)",
-  "status": "PENDING"
+  "status": "PENDING",
+  "previous_id": 497192334,
+  "note": "caption updated 16:21 IST to past tense after the event was confirmed (DeshGujarat, ThePrint, Sandesh 1 Jan): mass Surya Namaskar, Rs 100 coin and stamp released"
  }
 }
