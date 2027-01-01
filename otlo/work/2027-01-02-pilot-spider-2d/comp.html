@@ -1,0 +1,189 @@
+<!-- OTLO 2D PILOT · nightfall style · Dalpatram's "કરતાં જાળ કરોળિયો" (Saumya 1 Jan 19:35: cartoon allowed, pilot first; chose the spider)
+ Hand-drawn look built in SVG: flat colour, thin ink lines, one soft shadow, pale moon rim light, cold indigo, ONE warm thing (the diya).
+ A pol street at night -> the wall: the spider climbs, falls (attempts counted 1..6), the sixth climb reaches the beam ->
+ the jharokha sill: the web draws itself round the diya -> back to the street, window glowing brighter. -->
+<!--STYLE-->
+:root{--ind:#0d1630;--ind2:#16244a;--ink:#05070f;--moon:#dfe8ff;--warm:#ffb347;--cream:#FFF4E2}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;background:var(--ind);overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+.sc svg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#grain{position:absolute;inset:-40px;opacity:.16;mix-blend-mode:overlay;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(75% 60% at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,12,.75) 100%);pointer-events:none}
+#cnt{position:absolute;right:70px;top:300px;text-align:right;opacity:0}
+#cnt small{display:block;font:700 30px/1 'Anek Gujarati';color:#9fb4e8;letter-spacing:2px}
+#cnt b{display:block;font:800 190px/1 'Anek Gujarati';color:var(--cream);text-shadow:0 0 30px rgba(120,150,255,.35)}
+#cnt b.w{color:var(--warm);text-shadow:0 0 40px rgba(255,170,60,.6)}
+#ttl{position:absolute;left:0;right:0;top:300px;text-align:center;opacity:0}
+#ttl small{display:block;font:700 34px/1.2 Inter;letter-spacing:8px;color:#9fb4e8}
+#ttl b{display:block;margin-top:14px;font:800 118px/1.15 'Anek Gujarati';color:var(--cream);text-shadow:0 6px 30px rgba(0,0,0,.8)}
+#ttl em{display:block;margin-top:10px;font:700 44px/1.2 'Anek Gujarati';font-style:normal;color:var(--warm)}
+#moral{position:absolute;left:60px;right:60px;top:330px;text-align:center;opacity:0}
+#moral b{display:block;font:800 100px/1.2 'Anek Gujarati';color:var(--cream);text-shadow:0 6px 30px rgba(0,0,0,.9)}
+#moral b em{font-style:normal;color:var(--warm)}
+.cm{position:absolute;left:80px;right:80px;top:470px;text-align:center;opacity:0;background:rgba(8,12,30,.78);border:3px solid rgba(255,179,71,.8);border-radius:30px;padding:36px 30px}
+.cm .q{font:800 76px/1.25 'Anek Gujarati';color:var(--cream)}
+.cm .q em{font-style:normal;color:var(--warm)}
+.cm .s{margin-top:20px;font:700 40px/1.3 'Anek Gujarati';color:#9fb4e8}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <svg width="0" height="0" style="position:absolute"><defs>
+  <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 0"/></filter>
+  <filter id="plaster" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="4" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 .62  0 0 0 0 .68  0 0 0 0 .86  0 0 0 .55 -.05"/></filter>
+  <filter id="sketch"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="1" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3"/></filter>
+  <filter id="shade"><feColorMatrix values="0 0 0 0 0.02  0 0 0 0 0.03  0 0 0 0 0.08  0 0 0 1 0"/><feGaussianBlur stdDeviation="3"/></filter>
+  <linearGradient id="shaftG" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdcff" stop-opacity=".22"/><stop offset="1" stop-color="#cfdcff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="moonG"><stop offset="0" stop-color="#eef3ff"/><stop offset=".55" stop-color="#c9d6ff"/><stop offset="1" stop-color="#c9d6ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="warmG"><stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/><stop offset=".35" stop-color="#ff9a3c" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070d22"/><stop offset=".6" stop-color="#14224a"/><stop offset="1" stop-color="#22345f"/></linearGradient>
+  <linearGradient id="mistG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ea6de" stop-opacity="0"/><stop offset="1" stop-color="#8ea6de" stop-opacity=".45"/></linearGradient>
+ </defs></svg>
+
+ <!-- A · the pol street -->
+ <div class="sc" id="A"><svg viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="url(#skyG)"/>
+  <g id="Amoon"><circle cx="760" cy="300" r="240" fill="url(#moonG)" opacity=".35"/><circle cx="760" cy="300" r="86" fill="#eef3ff"/><circle cx="735" cy="285" r="14" fill="#cfd9f5"/><circle cx="785" cy="325" r="10" fill="#cfd9f5"/></g>
+  <g id="Afar" fill="#1b2a55" stroke="#0a1230" stroke-width="3">
+   <path d="M0 980 h120 v-90 l40 -40 l40 40 v-40 h140 v80 h90 l30 -50 l30 50 h110 v-120 h160 v90 h100 l50 -60 l50 60 h120 V1920 H0z"/></g>
+  <g id="Amid" stroke="#05070f" stroke-width="5" stroke-linejoin="round" filter="url(#sketch)">
+   <path d="M-10 420 h330 v1500 h-340z" fill="#101a3a"/>
+   <path d="M320 420 l-30 -40 h-300" fill="none"/>
+   <g fill="#0b1330"><rect x="40" y="520" width="200" height="230" rx="100"/><rect x="40" y="880" width="200" height="230" rx="100"/><rect x="40" y="1240" width="200" height="230" rx="100"/></g>
+   <g fill="none" stroke="#9fb4e8" stroke-width="3" opacity=".55"><path d="M320 430 V1920"/></g>
+   <path d="M620 560 h470 v1370 h-470z" fill="#13204a"/>
+   <path d="M600 560 h500 l-20 -60 h-460z" fill="#0b1330"/>
+   <g fill="#0b1330"><path d="M660 640 h160 v200 h-160z"/><path d="M880 640 h160 v200 h-160z"/><path d="M660 1000 h160 v200 h-160z"/><path d="M880 1000 h160 v200 h-160z"/></g>
+   <g stroke="#05070f" stroke-width="4" fill="none"><path d="M640 900 h440"/><path d="M640 930 h440"/><path d="M640 1260 h440"/></g>
+   <g fill="#05070f"><path d="M650 900 l20 40 h-30z"/><path d="M760 900 l20 40 h-30z"/><path d="M870 900 l20 40 h-30z"/><path d="M980 900 l20 40 h-30z"/></g>
+   <!-- the jharokha with the lamp -->
+   <g id="Awin"><path d="M880 640 h160 v200 h-160z" fill="#2a1a10"/><path d="M880 640 q80 -70 160 0" fill="#0b1330" stroke="#05070f"/><rect x="890" y="660" width="140" height="170" fill="#ffb347" opacity=".9"/><g stroke="#3a2412" stroke-width="6"><path d="M960 660 v170"/><path d="M890 745 h140"/></g></g>
+   <circle id="Aglow" cx="960" cy="745" r="260" fill="url(#warmG)" stroke="none" opacity=".8"/>
+   <g fill="none" stroke="#c9d6ff" stroke-width="3" opacity=".6"><path d="M1078 560 V1920"/><path d="M620 560 V1920" opacity=".3"/></g>
+  </g>
+  <path d="M0 1560 L1080 1560 L1080 1920 L0 1920z" fill="#0c1430"/>
+  <g stroke="#1e2d5c" stroke-width="3"><path d="M0 1640 h1080"/><path d="M0 1740 h1080"/><path d="M0 1850 h1080"/><path d="M200 1560 l-60 360"/><path d="M540 1560 v360"/><path d="M880 1560 l60 360"/></g>
+  <rect id="Amist" y="1200" width="1080" height="720" fill="url(#mistG)"/>
+ </svg></div>
+
+ <!-- B · the wall, the thread, the spider -->
+ <div class="sc" id="B"><svg viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#5d6c97"/>
+  <rect width="1080" height="1920" filter="url(#plaster)"/>
+  <rect width="1080" height="1920" fill="#0c1533" opacity=".45"/>
+  <g fill="none" stroke="#1a2346" stroke-width="3" stroke-linecap="round" filter="url(#sketch)"><path d="M120 700 l60 90 l-20 80 l70 110"/><path d="M180 790 l60 -20"/><path d="M820 1180 l-50 70 l30 90 l-60 120"/><path d="M770 1250 l-70 10"/><path d="M300 1500 l90 40 l40 -30"/></g>
+  <path d="M1080 0 L1080 700 L180 1920 L-200 1920 L760 0z" fill="url(#shaftG)"/>
+  <circle id="Bspill" cx="540" cy="120" r="520" fill="url(#warmG)" opacity=".55"/>
+  <g filter="url(#sketch)"><rect x="-10" y="40" width="1100" height="150" fill="#2b1b12" stroke="#05070f" stroke-width="6"/>
+   <g fill="#1c110a"><rect x="60" y="190" width="70" height="40"/><rect x="300" y="190" width="70" height="40"/><rect x="700" y="190" width="70" height="40"/><rect x="940" y="190" width="70" height="40"/></g>
+   <path d="M-10 60 h1100" stroke="#ffb347" stroke-width="4" opacity=".6"/></g>
+  <line id="Bthr" x1="540" y1="190" x2="540" y2="1800" stroke="#dfe8ff" stroke-width="2.5" opacity=".85"/>
+  <g id="Bspot"><ellipse cx="540" cy="1432" rx="70" ry="14" fill="#05070f" opacity=".45"/></g>
+  <g transform="translate(540 1340)"><g id="Bsp"><use href="#Bbody" transform="translate(95 70) scale(1.7)" filter="url(#shade)" opacity=".38"/><g id="Bbody">
+   <g id="legsL" stroke="#05070f" stroke-width="7" stroke-linecap="round" fill="none"><path class="lg" d="M-18 -14 l-52 -34 l-18 22"/><path class="lg" d="M-22 0 l-62 -6 l-22 30"/><path class="lg" d="M-20 14 l-50 28 l-6 36"/><path class="lg" d="M-14 26 l-34 40 l6 34"/></g>
+   <g id="legsR" stroke="#05070f" stroke-width="7" stroke-linecap="round" fill="none"><path class="lg" d="M18 -14 l52 -34 l18 22"/><path class="lg" d="M22 0 l62 -6 l22 30"/><path class="lg" d="M20 14 l50 28 l6 36"/><path class="lg" d="M14 26 l34 40 l-6 34"/></g>
+   <ellipse cx="0" cy="12" rx="30" ry="38" fill="#0b0d18" stroke="#c9d6ff" stroke-width="3"/>
+   <circle cx="0" cy="-30" r="19" fill="#0b0d18" stroke="#c9d6ff" stroke-width="3"/>
+   <circle cx="-7" cy="-34" r="4.5" fill="#ffd27a"/><circle cx="7" cy="-34" r="4.5" fill="#ffd27a"/>
+   <path d="M-12 4 q12 10 24 0" stroke="#2a3468" stroke-width="3" fill="none"/></g></g></g>
+  <g id="Bdust" fill="#c9d6ff" opacity="0"><circle cx="500" cy="1430" r="5"/><circle cx="580" cy="1426" r="4"/><circle cx="530" cy="1420" r="3"/><circle cx="560" cy="1435" r="4"/></g>
+  <rect y="1380" width="1080" height="540" fill="url(#mistG)"/><path d="M0 1450 h1080" stroke="#2a3766" stroke-width="4"/>
+ </svg></div>
+
+ <!-- C · the sill, the diya, the web -->
+ <div class="sc" id="C"><svg viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="url(#skyG)"/>
+  <circle cx="300" cy="420" r="70" fill="#eef3ff"/><circle cx="300" cy="420" r="200" fill="url(#moonG)" opacity=".3"/>
+  <g fill="#0f1a3c" stroke="#05070f" stroke-width="3"><path d="M0 1180 h160 v-80 h120 v60 h140 v-120 h160 v90 h180 v-50 h320 V1920 H0z"/></g>
+  <g filter="url(#sketch)" stroke="#05070f" stroke-width="6">
+   <path d="M0 0 h140 v1920 h-140z" fill="#2b1b12"/><path d="M940 0 h140 v1920 h-140z" fill="#2b1b12"/>
+   <path d="M0 0 h1080 v180 q-540 -160 -1080 0z" fill="#2b1b12"/>
+   <g fill="none" stroke="#1c110a" stroke-width="5"><path d="M40 300 v1300"/><path d="M100 300 v1300"/><path d="M980 300 v1300"/><path d="M1040 300 v1300"/></g>
+   <path d="M-10 1380 h1100 v90 h-1100z" fill="#3a2414"/><path d="M-10 1470 h1100 v460 h-1100z" fill="#1a0f08"/></g>
+  <g id="web" fill="none" stroke="#e8eeff" stroke-width="2.2" stroke-linecap="round" opacity=".9"></g>
+  <g id="dew" fill="#fff3d6"></g>
+  <circle id="Cglow" cx="540" cy="1300" r="430" fill="url(#warmG)"/>
+  <g transform="translate(540 1370)"><path d="M-90 0 q90 60 180 0 q-20 40 -90 44 q-70 -4 -90 -44z" fill="#b8742b" stroke="#05070f" stroke-width="5"/><path d="M-70 4 q70 30 140 0" stroke="#ffd27a" stroke-width="3" fill="none" opacity=".7"/>
+   <g id="flame"><path d="M0 -8 q-22 -40 0 -92 q22 52 0 92z" fill="#ffb347"/><path d="M0 -14 q-10 -26 0 -56 q10 30 0 56z" fill="#fff0b8"/></g></g>
+  <g id="Csp" transform="translate(540 860) scale(1.25)"><g stroke="#05070f" stroke-width="6" stroke-linecap="round" fill="none"><path d="M-18 -14 l-52 -34 l-18 22"/><path d="M-22 0 l-62 -6 l-22 30"/><path d="M-20 14 l-50 28 l-6 36"/><path d="M18 -14 l52 -34 l18 22"/><path d="M22 0 l62 -6 l22 30"/><path d="M20 14 l50 28 l6 36"/></g>
+   <ellipse cx="0" cy="12" rx="30" ry="38" fill="#0b0d18" stroke="#ffd27a" stroke-width="3"/><circle cx="0" cy="-30" r="19" fill="#0b0d18" stroke="#ffd27a" stroke-width="3"/><circle cx="-7" cy="-34" r="4.5" fill="#ffd27a"/><circle cx="7" cy="-34" r="4.5" fill="#ffd27a"/></g>
+ </svg></div>
+ <svg id="grain" viewBox="0 0 1160 2000"><rect width="1160" height="2000" filter="url(#paper)"/></svg>
+ <div id="vig"></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="lg">કવિતા</span>Dalpatram · Karoliyo</div>
+<div id="ttl"><small>KAVI DALPATRAM</small><b>કરોળિયો</b><em>૧૮૨૦–૧૮૯૮ · ગુજરાતી કવિતા</em></div>
+<div id="cnt"><small>પ્રયત્ન</small><b id="cn">૧</b></div>
+<div id="moral"><b>મનમાં <em>ખંત</em>,<br>લાભ <em>અનંત</em></b></div>
+<div class="cm" id="CM"><div class="q">શાળામાં આ કવિતા<br><em>કોણે ભણી હતી?</em></div><div class="s">કોમેન્ટમાં લખો · મિત્રોને મોકલો</div></div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, w = (id, t) => L[id].s + t, LE = id => L[id].e, END = LE('s7') + 2.2;
+const on = (sel, t, d = .6) => tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: d, ease: 'power1.inOut', immediateRender: false}, t);
+const off = (sel, t, d = .5) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.inOut'}, t);
+kicker(.3);
+// film finish lives the whole time: grain jitters every frame, mist drifts
+{ const o = {v: 0}; tl.fromTo(o, {v: 0}, {v: 1, duration: END, ease: 'none', immediateRender: false,
+    onUpdate: () => { const f = Math.floor(o.v * END * 30); gsap.set('#grain', {x: (f * 37) % 40 - 20, y: (f * 53) % 40 - 20}); }}, 0); }
+// A · the street: a slow crane up towards the lamp window (purposeful: it is where the story will end)
+tl.set('#A', {opacity: 1}, 0);
+tl.fromTo('#Amid', {y: 260}, {y: 0, duration: LE('s1') + .6, ease: 'sine.inOut', immediateRender: false}, 0);
+tl.fromTo('#Afar', {y: 120}, {y: 0, duration: LE('s1') + .6, ease: 'sine.inOut', immediateRender: false}, 0);
+tl.fromTo('#Amoon', {y: 60}, {y: 0, duration: LE('s1') + .6, ease: 'sine.inOut', immediateRender: false}, 0);
+tl.fromTo('#Aglow', {opacity: .55}, {opacity: .9, duration: .5, yoyo: true, repeat: Math.ceil((LE('s1') + .6) / .5), ease: 'sine.inOut', immediateRender: false}, 0);
+tl.fromTo('#ttl', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .8, ease: 'power3.out', immediateRender: false}, .5); sfx('chime', .6);
+off('#ttl', LE('s1') - .1, .4);
+// B · the wall
+tl.set('#A', {opacity: 0}, LE('s1') + .05); tl.set('#B', {opacity: 1}, LE('s1') + .05); sfx('whoosh', LE('s1'));
+// spider y on the wall: 1700 = ground, 300 = the beam. Climbing = legs cycle + small bob; falling = fast drop + bounce + dust
+const SP = '#Bsp', thr = '#Bthr', Y = v => 300 + (v - 300) * .743 - 1340;
+const legCycle = (t, d) => { tl.to('#legsL', {rotation: 10, transformOrigin: '0 0', duration: .14, yoyo: true, repeat: Math.max(1, Math.floor(d / .14)), ease: 'sine.inOut'}, t);
+  tl.to('#legsR', {rotation: -10, transformOrigin: '0 0', duration: .14, yoyo: true, repeat: Math.max(1, Math.floor(d / .14)), ease: 'sine.inOut'}, t + .07); };
+const climb = (t, y0, y1, d) => { tl.fromTo(SP, {y: Y(y0)}, {y: Y(y1), duration: d, ease: 'power1.inOut', immediateRender: false}, t); legCycle(t, d); };
+const fall = (t, yFrom) => { tl.fromTo(SP, {y: Y(yFrom)}, {y: 0, duration: .45, ease: 'power3.in', immediateRender: false}, t);
+  tl.to(SP, {y: -40, duration: .16, ease: 'power2.out'}, t + .45); tl.to(SP, {y: 0, duration: .16, ease: 'power2.in'}, t + .61);
+  tl.fromTo('#Bdust', {opacity: .9, y: 0}, {opacity: 0, y: -50, duration: .7, ease: 'power1.out', immediateRender: false}, t + .45);
+  tl.to('#Bbody', {rotation: 14, transformOrigin: '50% 50%', duration: .08, yoyo: true, repeat: 3}, t + .46); sfx('swish', t); sfx('pop', t + .45); };
+const tries = (n, t, warm) => { tl.call(() => { const b = document.querySelector('#cn'); b.textContent = '૦૧૨૩૪૫૬'[n]; b.className = warm ? 'w' : ''; }, null, t);
+  tl.fromTo('#cn', {scale: 1.5}, {scale: 1, duration: .35, ease: 'back.out(2)', immediateRender: false}, t); sfx('tick', t); };
+// s2: weaving high, it falls to the ground, frightened; then sets off up the unbroken thread (attempt 1)
+{ const T = LE('s2') - s('s2');
+  tl.set(SP, {y: Y(900)}, s('s2')); fall(w('s2', T * .22), 900);
+  tl.to('#Bbody', {scale: .85, duration: .25, yoyo: true, repeat: 3, transformOrigin: '50% 50%'}, w('s2', T * .22 + .9));
+  on('#cnt', w('s2', T * .55), .5); tries(1, w('s2', T * .55)); climb(w('s2', T * .58), 1700, 1350, T * .42); }
+// s3: the hard climb upward, then falls back down (attempt 2)
+{ const T = LE('s3') - s('s3');
+  climb(s('s3'), 1350, 700, T * .5); fall(w('s3', T * .55), 700); tries(2, w('s3', T * .75)); climb(w('s3', T * .8), 1700, 1550, T * .2); }
+// s4: again and again, 3, 4, 5: quicker tries, each fails; then "ready once more"
+{ const T = LE('s4') - s('s4'), k = T / 3.4;
+  [3, 4, 5].forEach((n, i) => { const t0 = w('s4', i * k); tries(n, t0); climb(t0, 1550 - (i ? 150 : 0), 900 + i * 60, k * .6); fall(t0 + k * .62, 900 + i * 60); });
+  tl.to('#Bbody', {scaleY: 1.12, transformOrigin: '50% 100%', duration: .3, yoyo: true, repeat: 1}, w('s4', T * .9)); }
+// s5: the sixth try, warm counter, a steady climb all the way to the beam; the camera follows up
+{ const T = LE('s5') - s('s5');
+  tries(6, s('s5'), true); climb(w('s5', .2), 1700, 300, T * .8);
+  tl.to('#B svg', {y: 260, duration: T * .8, ease: 'power1.inOut'}, w('s5', .2));
+  tl.to('#Bspill', {opacity: .95, duration: T * .8}, w('s5', .2)); sfx('chime', w('s5', T * .82)); off('#cnt', LE('s5') - .3, .4); }
+// C · the sill: the web draws itself around the spider, dew catches the lamp
+tl.set('#B', {opacity: 0}, LE('s5') + .05); tl.set('#C', {opacity: 1}, LE('s5') + .05); sfx('whoosh', LE('s5'));
+{ const g = document.querySelector('#web'), d = document.querySelector('#dew'), cx = 540, cy = 860, R = [90, 170, 250, 330, 410], N = 12; let h = '', dd = '';
+  for (let i = 0; i < N; i++) { const a = i / N * Math.PI * 2; h += `<path class="sp1" d="M${cx} ${cy} L${(cx + Math.cos(a) * 470).toFixed(1)} ${(cy + Math.sin(a) * 470).toFixed(1)}"/>`; }
+  R.forEach(r => { let p = ''; for (let i = 0; i <= N; i++) { const a = i / N * Math.PI * 2, rr = r * (1 + .06 * Math.sin(i * 1.7)); p += (i ? ' L' : 'M') + (cx + Math.cos(a) * rr).toFixed(1) + ' ' + (cy + Math.sin(a) * rr).toFixed(1); } h += `<path class="ring" d="${p}"/>`;
+    for (let i = 0; i < N; i += 2) { const a = (i + .5) / N * Math.PI * 2; dd += `<circle class="dw" cx="${(cx + Math.cos(a) * r).toFixed(1)}" cy="${(cy + Math.sin(a) * r).toFixed(1)}" r="4"/>`; } });
+  g.innerHTML = h; d.innerHTML = dd;
+  const T = LE('s6') - s('s6') + (LE('s5') - s('s5')) * .05;
+  document.querySelectorAll('#web path').forEach(p => { const L0 = p.getTotalLength(); p.style.strokeDasharray = L0; p.style.strokeDashoffset = L0; });
+  tl.to('#web .sp1', {strokeDashoffset: 0, duration: .5, stagger: .06, ease: 'power1.out'}, LE('s5') + .1);
+  tl.to('#web .ring', {strokeDashoffset: 0, duration: .9, stagger: T * .12, ease: 'power1.inOut'}, LE('s5') + .9);
+  tl.fromTo('#dew .dw', {opacity: 0, scale: 0, transformOrigin: '50% 50%'}, {opacity: 1, scale: 1, duration: .3, stagger: .04, ease: 'back.out(3)', immediateRender: false}, w('s6', T * .55));
+  tl.fromTo('#Csp', {scale: 1.25}, {scale: 1.32, duration: 1.2, yoyo: true, repeat: 5, ease: 'sine.inOut', immediateRender: false}, LE('s5') + .1); }
+tl.fromTo('#flame', {scaleY: 1}, {scaleY: 1.12, transformOrigin: '50% 100%', duration: .22, yoyo: true, repeat: 60, ease: 'sine.inOut', immediateRender: false}, LE('s5'));
+tl.fromTo('#Cglow', {opacity: .75}, {opacity: 1, duration: .5, yoyo: true, repeat: 28, ease: 'sine.inOut', immediateRender: false}, LE('s5'));
+tl.fromTo('#moral', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .8, ease: 'power3.out', immediateRender: false}, w('s6', (LE('s6') - s('s6')) * .45));
+off('#moral', LE('s6') + .05, .4);
+// D · back on the street: the window now shines brighter; the comment card
+tl.set('#C', {opacity: 0}, LE('s6') + .1); tl.set('#A', {opacity: 1}, LE('s6') + .1); tl.set('#Amid', {y: 0}, LE('s6') + .1);
+tl.to('#Aglow', {opacity: 1, scale: 1.25, transformOrigin: '50% 50%', duration: 1.2}, LE('s6') + .1);
+tl.fromTo('#CM', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .7, ease: 'power3.out', immediateRender: false}, w('s7', .3));
+off('#CM', LE('s7') + 1.4, .5);
+<!--/BUILD-->
