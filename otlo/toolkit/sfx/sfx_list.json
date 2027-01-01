@@ -257,6 +257,25 @@
    ],
    "min": 8,
    "max": 30
+  },
+  "roar": {
+   "q": [
+    "lion roar",
+    "lion roaring",
+    "big cat roar",
+    "tiger roar"
+   ],
+   "min": 1.0,
+   "max": 3.5
+  },
+  "cowbell": {
+   "q": [
+    "cow bell",
+    "cowbell cattle",
+    "cattle bells"
+   ],
+   "min": 0.5,
+   "max": 3.0
   }
  }
 }
