@@ -29,5 +29,12 @@
  "neutrality": "Dealers' claims and the department's response both shown and attributed; no party, no blame, no tags.",
  "caption_file": "otlo/work/2027-01-01-trend-ration/caption.txt",
  "cover": "otlo/work/2027-01-01-trend-ration/cover.jpg",
- "publish_plan": "Metricool 12:30 IST with cover.jpg; strike status re-checked before it goes out"
+ "publish_plan": "Metricool 12:30 IST with cover.jpg; strike status re-checked before it goes out",
+ "metricool_post": {
+  "id": 497192314,
+  "uuid": "517830515346984092",
+  "scheduled": "2027-01-01T12:30 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }

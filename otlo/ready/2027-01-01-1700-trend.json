@@ -29,5 +29,12 @@
  "neutrality": "History told with dates only, no raider names, no communal framing; state event mentioned as today's peg, no party angle.",
  "caption_file": "otlo/work/2027-01-01-trend-modhera/caption.txt",
  "cover": "otlo/work/2027-01-01-trend-modhera/cover.jpg",
- "publish_plan": "Metricool 17:00 IST with cover.jpg, after the event"
+ "publish_plan": "Metricool 17:00 IST with cover.jpg, after the event",
+ "metricool_post": {
+  "id": 497192334,
+  "uuid": "2704207482998573022",
+  "scheduled": "2027-01-01T17:00 Asia/Calcutta",
+  "cover": "videoThumbnailUrl set (cover.jpg)",
+  "status": "PENDING"
+ }
 }
