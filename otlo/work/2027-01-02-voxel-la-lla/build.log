@@ -1,0 +1,18 @@
+take 0 gemini-3.1-flash-tts-preview 200
+TAKE TOO LONG (instruction leak?) gemini-3.1-flash-tts-preview 60.0 s for 371 chars
+take 0 gemini-2.5-flash-preview-tts 200
+SINGLE TAKE OK gemini-2.5-flash-preview-tts 45.2 s, cuts [4.34, 5.51, 9.81, 13.51, 17.65, 21.56, 25.49, 28.92, 31.97, 36.97, 39.77]
+s1 kept (existing clip)
+s2 kept (existing clip)
+s3 kept (existing clip)
+s4 kept (existing clip)
+s5 kept (existing clip)
+s6 kept (existing clip)
+s7 kept (existing clip)
+s8 kept (existing clip)
+s9 kept (existing clip)
+s10 kept (existing clip)
+s11 kept (existing clip)
+s12 kept (existing clip)
+
+ASSETS OK
