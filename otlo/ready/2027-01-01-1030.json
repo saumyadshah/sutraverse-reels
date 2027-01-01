@@ -12,12 +12,13 @@
  "caption_file": "otlo/work/2027-01-01-1030-ba-resolutions/caption.txt",
  "cover": "otlo/work/2027-01-01-1030-ba-resolutions/cover.jpg",
  "metricool_post": {
-  "id": 497259913,
+  "id": 497261456,
   "uuid": "4259403381461503987",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7486477&openWithPostUuid=4259403381461503987",
   "publishAt": "2027-01-01T10:30+05:30",
   "cover": "designed cover.jpg set as videoThumbnailUrl",
-  "status": "DRAFT (Saumya disliked v1 at 10:04; v2 visual-led loaded, waiting for her go)"
+  "status": "PUBLISHED 10:22 IST (v2, Saumya: Post)"
  },
- "hold": "Draft in Metricool: publish only after Saumya approves v2."
+ "hold": "POSTED. Never publish again.",
+ "permalink": "https://www.instagram.com/reel/Dho_LOxqp-C/"
 }
