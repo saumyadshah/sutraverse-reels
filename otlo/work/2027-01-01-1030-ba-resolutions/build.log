@@ -1,26 +1,25 @@
-sunrise ok File:Sunrise over paddy fields with palm trees in rural Telangana, India.jpg CC0
 sunrise exists
+sunrise exists
+drop exists
+drop exists
+spider exists
+spider exists
 window COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 window COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 window COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-window COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
 window COMMONS: no freely licensed match
-window ok File:Sunlight in an old workshop.jpg CC BY-SA 4.0
-drop COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-drop COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-drop ok File:Water drop impact on a water-surface.jpg CC BY-SA 2.0
-drop exists
+window COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
+window COMMONS: no freely licensed match
+window ok File:Sunrise through a plane window.jpg CC BY-SA 3.0
+mango COMMONS: no freely licensed match
+mango COMMONS: no freely licensed match
 mango COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-mango ok File:Tender leaves of Mango (Mangifera india) from India 01.jpg CC BY 4.0
-mango exists
-walk COMMONS: no freely licensed match
+mango ok File:Raw mangoes (8723407886).jpg CC BY 2.0
 walk COMMONS retry 1 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-walk COMMONS retry 2 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-walk COMMONS retry 3 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-walk COMMONS retry 4 HTTP 200 {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. P
-walk COMMONS: no freely licensed match
-spider ok File:Dew drops LC0107.jpg CC BY-SA 3.0 de
-spider exists
+walk ok File:Sunrise at Kankaria Lake Ahmedabad.jpg CC BY-SA 4.0
+walk exists
+walk exists
+walk exists
 Traceback (most recent call last):
   File "/home/runner/work/sutraverse-reels/sutraverse-reels/otlo/toolkit/bin/build.py", line 489, in <module>
     T = timing(d, S); print("scenes", T['starts'], T['ends'])
