@@ -28,5 +28,8 @@
   "cover_check": "OK",
   "caption_lint": "OK (v5, 2,134 chars)"
  },
- "tags": "none (ISRO, IIM-A, PRL handles not in handles.md and not verified with vidiq_ig_profile this run)"
+ "tags": "none (ISRO, IIM-A, PRL handles not in handles.md and not verified with vidiq_ig_profile this run)",
+ "vidiq_upload": "4908f5f0-7de4-4a86-9306-a05926ccb8af",
+ "vidiq_post": "f67b043b-9464-470b-9c28-9bc8763d1c91",
+ "vidiq_revision": "f1b0c895"
 }
