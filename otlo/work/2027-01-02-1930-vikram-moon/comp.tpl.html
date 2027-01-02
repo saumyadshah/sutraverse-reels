@@ -1,0 +1,204 @@
+<!-- OTLO STUDIO 4.0 · planned week 28 Dec #6 · The "Vikram" on the Moon was from Ahmedabad · motion-graphics explainer, real photo plates
+ Beats: 1 a lander diagram settles on a real Moon horizon, VIKRAM; crane down, a dotted line falls to an Ahmedabad pin on Earth ·
+ 2 real portrait print, push in, 12.08.1919 · 3 four institution cards land on their spoken names (PRL, ATIRA, IIM-A, Darpana) ·
+ 4 India map: route Ahmedabad -> Thumba, a rocket diagram rises, the church plate · 5 portrait greys, 30.12.1971, 52 ·
+ 6 back to the Moon, crane up, stamp VIKRAM 23.08.2023 · 7 comment card.
+ Facts: ISRO former-chairman page; Wikipedia (Sarabhai, Chandrayaan-3); ISRO diamond jubilee page; The Better India; The News Minute; collectSPACE; Space.com. -->
+<!--STYLE-->
+:root{--accent:#0F5C5F}
+#world{position:absolute;inset:0;background:#070B1C}
+.plate{position:absolute;inset:0;opacity:0;overflow:hidden}
+.plate>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,32,.88) 0%,rgba(10,14,32,.35) 34%,rgba(10,14,32,.45) 64%,rgba(10,14,32,.92) 100%)}
+#sky{position:absolute;left:0;top:0;width:1080px;height:3000px}
+.stars{position:absolute;inset:0}
+.moon{position:absolute;left:-660px;top:1010px;width:2400px;height:2400px;border-radius:50%;overflow:hidden;box-shadow:0 -10px 90px rgba(210,220,255,.22)}
+.moon img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(1.05) contrast(1.15)}
+.moon i{position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(0,0,0,0) 40%,rgba(7,11,28,.55) 100%)}
+.earth{position:absolute;left:-440px;top:2340px;width:1960px;height:1960px;border-radius:50%;background:radial-gradient(70% 60% at 45% 20%,#2F6FB4 0%,#173E74 45%,#0B2147 80%);box-shadow:0 -14px 80px rgba(90,160,255,.45)}
+.lander{position:absolute;left:390px;top:780px;width:300px;height:240px}
+.lander svg{width:100%;height:100%;overflow:visible}
+.dust{position:absolute;left:340px;top:990px;width:400px;height:60px;border-radius:50%;background:radial-gradient(50% 50% at 50% 50%,rgba(235,235,240,.55),rgba(235,235,240,0) 70%);opacity:0}
+.vtag{position:absolute;left:0;width:1080px;text-align:center;top:700px;font:800 44px/1 'Inter';letter-spacing:12px;color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+.epin{position:absolute;left:540px;top:2330px;opacity:0}
+.epin b{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;background:#F26A21;box-shadow:0 0 0 12px rgba(242,106,33,.28),0 0 40px rgba(242,106,33,.6)}
+.epin span{position:absolute;left:40px;top:-46px;font:800 64px/1.05 'Anek Gujarati';color:#F6EEDF;white-space:nowrap;text-shadow:0 3px 14px rgba(0,0,0,.7)}
+.epin span small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD}
+#dline{position:absolute;left:0;top:0;width:1080px;height:3000px;overflow:visible}
+.hl{position:absolute;left:84px;font:800 100px/1.1 'Anek Gujarati';font-stretch:86%;color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:#F2A521}
+.hl small{display:block;margin-top:12px;font:700 24px/1.3 'Inter';letter-spacing:4px;color:#E6E2D8}
+.cr{position:absolute;left:84px;width:912px;font:600 20px/1.35 'Inter';letter-spacing:1px;color:#CFC9BD;opacity:0;white-space:normal;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.print{position:absolute;left:270px;top:560px;width:540px;height:660px;border:12px solid #EDE3CC;border-radius:6px;overflow:hidden;opacity:0;box-shadow:0 30px 80px rgba(0,0,0,.7);background:#222}
+.print img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.date{position:absolute;left:84px;padding:14px 26px 8px;border-radius:14px;background:rgba(11,15,34,.9);border:4px solid rgba(246,238,223,.25);font:800 64px/1.1 'Inter';color:#F2A521;opacity:0;white-space:nowrap}
+.date small{display:block;font:800 34px/1.35 'Anek Gujarati';color:#F6EEDF}
+.card{position:absolute;width:444px;height:430px;border-radius:22px;overflow:hidden;background:#F6EEDF;color:#0F1733;opacity:0;box-shadow:0 22px 60px rgba(0,0,0,.6)}
+.card .ph{position:absolute;left:0;top:0;width:100%;height:250px;object-fit:cover}
+.card .ty{position:absolute;left:0;top:0;width:100%;height:250px;background:#0F5C5F;display:flex;align-items:center;justify-content:center;font:800 88px/1 'Anek Gujarati';color:#F6EEDF}
+.card .nm{position:absolute;left:26px;top:266px;font:800 56px/1.05 'Anek Gujarati'}
+.card .nm small{display:block;margin-top:8px;font:700 19px/1.35 'Inter';letter-spacing:2px;color:#4A5068}
+.card .yr{position:absolute;right:22px;top:270px;font:800 34px/1 'Inter';color:#A8322D}
+.map{position:absolute;left:100px;top:430px;width:816px;height:928px;opacity:0}
+.map img,.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map img{filter:invert(1) brightness(.55) sepia(.3) hue-rotate(150deg);opacity:.55}
+.plab{font-family:'Anek Gujarati';font-weight:800;fill:#F6EEDF}
+.chplate{position:absolute;left:560px;top:800px;width:440px;height:330px;border:8px solid #EDE3CC;border-radius:6px;overflow:hidden;opacity:0;box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.chplate img{width:100%;height:100%;object-fit:cover}
+.chlab{position:absolute;left:560px;top:1150px;width:440px;font:800 40px/1.15 'Anek Gujarati';color:#F6EEDF;opacity:0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.chlab small{display:block;font:700 18px/1.45 'Inter';letter-spacing:2px;color:#CFC9BD}
+.stampv{position:absolute;left:215px;width:650px;box-sizing:border-box;top:430px;padding:18px 36px 10px;border:7px solid #F2A521;border-radius:18px;background:rgba(7,11,28,.82);color:#F6EEDF;font:800 64px/1.1 'Inter';letter-spacing:8px;opacity:0;white-space:nowrap;text-align:center}
+.stampv small{display:block;font:800 36px/1.4 'Anek Gujarati';letter-spacing:0;color:#F2A521}
+.ask{position:absolute;left:84px;top:470px;width:912px;border-radius:28px;background:#F6EEDF;color:#0F1733;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.55);overflow:hidden}
+.ask .hd{background:#0F5C5F;color:#F6EEDF;padding:26px 40px 16px;font:800 62px/1.15 'Anek Gujarati'}
+.ask .hd small{display:block;font:700 21px/1.5 'Inter';letter-spacing:3px;color:#CFE3E0}
+.ask .chips{display:flex;flex-wrap:wrap;gap:20px;padding:34px 40px 40px}
+.ask .chips span{padding:14px 28px 8px;border-radius:40px;border:4px solid #0F5C5F;font:800 48px/1.1 'Anek Gujarati';opacity:0}
+.ask .chips span small{font:700 20px 'Inter';letter-spacing:2px;color:#4A5068;margin-left:8px}
+<!--/STYLE-->
+<!--WORLD-->
+<div id="world">
+ <div class="plate" id="plM"><div id="sky">
+  <svg class="stars" viewBox="0 0 1080 3000" id="starsvg"></svg>
+  <div class="moon"><img src="img/moon.jpg" alt=""><i></i></div>
+  <div class="dust" id="dust"></div>
+  <div class="lander" id="ld"><svg viewBox="-150 -120 300 240">
+   <g stroke="#0B0F22" stroke-width="3" stroke-linejoin="round">
+    <path d="M-118 96 L-84 20 M118 96 L84 20 M-60 100 L-44 30 M60 100 L44 30" stroke="#C9CCD6" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-118" cy="100" rx="20" ry="6" fill="#C9CCD6"/><ellipse cx="118" cy="100" rx="20" ry="6" fill="#C9CCD6"/><ellipse cx="-60" cy="103" rx="16" ry="5" fill="#AEB2BE"/><ellipse cx="60" cy="103" rx="16" ry="5" fill="#AEB2BE"/>
+    <rect x="-92" y="-30" width="184" height="70" rx="4" fill="#D9A531"/>
+    <path d="M-92 -30 L-70 -60 H70 L92 -30 Z" fill="#E8BF55"/>
+    <path d="M-92 -12 H92 M-40 -30 V40 M40 -30 V40" stroke="#B3841F" stroke-width="2" fill="none"/>
+    <rect x="-62" y="-104" width="124" height="44" fill="#22315E"/><path d="M-62 -82 H62 M-31 -104 V-60 M0 -104 V-60 M31 -104 V-60" stroke="#4E6AB0" stroke-width="2"/>
+    <path d="M70 -60 L96 -92" stroke="#C9CCD6" stroke-width="4"/><path d="M84 -104 A18 18 0 0 0 112 -78 Z" fill="#E9EBF0"/>
+    <path d="M-30 40 L-22 62 H22 L30 40 Z" fill="#8C919E"/>
+   </g></svg></div>
+  <div class="vtag" id="vtag">VIKRAM</div>
+  <svg id="dline" viewBox="0 0 1080 3000"><path id="dl" d="M540 1030 C 560 1500, 520 1900, 540 2320" fill="none" stroke="#F2A521" stroke-width="6" stroke-dasharray="4 20" stroke-linecap="round" opacity="0"/></svg>
+  <div class="earth"></div>
+  <div class="epin" id="epin"><b></b><span>અમદાવાદ<small>AHMEDABAD, GUJARAT</small></span></div>
+ </div></div>
+ <div class="plate" id="plP"><img src="img/sarabhai.jpg" alt="" style="filter:blur(26px) brightness(.32) saturate(.6) sepia(.3);transform:scale(1.2)"><div class="veil"></div></div>
+ <div class="plate" id="plI"><img src="img/iim.jpg" alt="" id="iimbg" style="filter:blur(14px) brightness(.3) saturate(.7);transform:scale(1.1)"><div class="veil"></div></div>
+ <div class="plate" id="plT"><div style="position:absolute;inset:0;background:radial-gradient(90% 70% at 40% 45%,#123A4A 0%,#0A1428 75%)"></div></div>
+</div>
+<!--/WORLD-->
+<!--HUD-->
+<div class="kick"><span class="tag">ભૂલાયેલા નાયક</span>Vikram Sarabhai · 1919–1971</div>
+<!-- 1 · Moon -->
+<div class="hl" id="h1" style="top:372px">ચંદ્ર પર <em>'વિક્રમ'</em><small>CHANDRAYAAN-3 LANDER · 2023</small></div>
+<div class="hl" id="h1b" style="top:372px">એ વિક્રમ<br><em>અમદાવાદના</em></div>
+<div class="cr" id="c1" style="top:1340px">ચિત્રાંકન · ILLUSTRATION: LANDER, NOT TO SCALE · MOON PHOTO: LUC VIATOUR / COMMONS, CC BY-SA 3.0</div>
+<!-- 2 · portrait -->
+<div class="hl" id="h2" style="top:330px;font-size:96px">વિક્રમ <em>સારાભાઈ</em></div>
+<div class="print" id="pr"><img src="img/sarabhai.jpg" alt="" id="primg"></div>
+<div class="date" id="d2" style="top:1120px;left:560px">12.08.1919<small>જન્મ, અમદાવાદ</small></div>
+<div class="cr" id="c2" style="top:1350px">{{CR_PORTRAIT}}</div>
+<!-- 3 · four institutions -->
+<div class="hl" id="h3" style="top:300px;font-size:76px">એમનું <em>અમદાવાદ</em><small>HE WAS THERE AT THE START</small></div>
+<div class="card" id="k1" style="left:84px;top:500px">{{PH_PRL}}<div class="nm">PRL<small>PHYSICAL RESEARCH LAB</small></div><div class="yr">1947</div></div>
+<div class="card" id="k2" style="left:552px;top:500px">{{PH_ATIRA}}<div class="nm">અટીરા<small>TEXTILE RESEARCH (ATIRA)</small></div><div class="yr">1947</div></div>
+<div class="card" id="k3" style="left:84px;top:960px;height:410px">{{PH_IIM}}<div class="nm">IIM અમદાવાદ<small>MANAGEMENT INSTITUTE</small></div><div class="yr">1961</div></div>
+<div class="card" id="k4" style="left:552px;top:960px;height:410px">{{PH_DARPANA}}<div class="nm">દર્પણ<small>WITH MRINALINI SARABHAI</small></div></div>
+<div class="cr" id="c3" style="top:1378px;font-size:17px">{{CR_CARDS}}</div>
+<!-- 4 · Thumba -->
+<div class="hl" id="h4" style="top:300px;font-size:84px">પહેલું <em>રોકેટ</em><small>INDIA'S FIRST ROCKET LAUNCH</small></div>
+<div class="map" id="mp"><img src="img/india.svg" alt=""><svg viewBox="0 0 612 696">
+ {{PATHS}}
+ <path id="rt" d="M92 341 C 60 470, 110 600, 181 656" fill="none" stroke="#F2A521" stroke-width="3.5" stroke-dasharray="330" stroke-dashoffset="330" stroke-linecap="round"/>
+ <g id="pA" opacity="0"><circle cx="92" cy="341" r="7" fill="#F26A21" stroke="#0A1428" stroke-width="2.5"/><text x="104" y="334" class="plab" font-size="24">અમદાવાદ</text></g>
+ <g id="pT" opacity="0"><circle cx="181" cy="656" r="7" fill="#F26A21" stroke="#0A1428" stroke-width="2.5"/><text x="196" y="662" class="plab" font-size="26">થુમ્બા</text><text x="196" y="680" font-family="Inter" font-weight="700" font-size="11" letter-spacing="2" fill="#CFC9BD">THUMBA, KERALA</text></g>
+ <g id="rk" opacity="0"><path id="rtrail" d="M181 650 L181 650" stroke="#F6EEDF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <g id="rkb"><path d="M181 612 L187 626 V652 H175 V626 Z" fill="#F6EEDF"/><path d="M175 644 L169 656 H175 Z M187 644 L193 656 H187 Z" fill="#A8322D"/><path d="M178 654 L181 668 L184 654 Z" fill="#F2A521"/></g></g>
+</svg></div>
+<div class="date" id="d4" style="top:560px;left:560px;font-size:56px">21.11.1963<small>થુમ્બા, કેરળ</small></div>
+<div class="chplate" id="chp">{{CH_IMG}}</div>
+<div class="chlab" id="chl">એક ચર્ચમાં તૈયાર<small>ST MARY MAGDALENE CHURCH, THUMBA · TODAY A SPACE MUSEUM</small></div>
+<div class="cr" id="c4" style="top:1392px;left:84px">ચિત્રાંકન · ILLUSTRATION: ROCKET · MAP: SVG-MAPS/INDIA, CC BY 4.0{{CR_CH}}</div>
+<!-- 5 · loss -->
+<div class="date" id="d5" style="top:1120px;left:84px;font-size:72px">30.12.1971<small>માત્ર 52 વર્ષની ઉંમરે</small></div>
+<!-- 6 · Moon payoff -->
+<div class="stampv" id="sv">VIKRAM<small>ચંદ્રયાન-૩ · 23.08.2023</small></div>
+<div class="cr" id="c6" style="top:1340px">ચિત્રાંકન · ILLUSTRATION: LANDER · NAMED AFTER VIKRAM SARABHAI</div>
+<!-- 7 · ask -->
+<div class="ask" id="ask"><div class="hd">તમે કઈ સંસ્થા<br>જોઈ છે?<small>WHICH OF HIS INSTITUTIONS HAVE YOU SEEN?</small></div>
+ <div class="chips"><span>PRL</span><span>અટીરા</span><span>IIM-A</span><span>દર્પણ</span></div></div>
+<!--/HUD-->
+<!--BUILD-->
+const s = id => L[id].s, w = (id, t) => L[id].s + t, e = id => L[id].e, f = (id, k) => L[id].s + (L[id].e - L[id].s) * k;
+const show = (sel, t, d = .6) => tl.fromTo(sel, {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const fade = (sel, t, d = .5, to = 1) => tl.fromTo(sel, {opacity: 0}, {opacity: to, duration: d, ease: 'power1.out', immediateRender: false}, t);
+const hide = (sel, t, d = .4) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.out'}, t);
+const W_ = window.WT || {};
+const at = (id, k, word) => (W_[id] && W_[id][word] !== undefined) ? W_[id][word] : f(id, k);
+// stars: deterministic
+let ST = '', r = 7; const rn = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+for (let i = 0; i < 160; i++) ST += `<circle cx="${(rn() * 1080).toFixed(1)}" cy="${(rn() * 2300).toFixed(1)}" r="${(rn() * 1.8 + .5).toFixed(2)}" fill="#fff" opacity="${(rn() * .6 + .25).toFixed(2)}"/>`;
+document.querySelector('#starsvg').innerHTML = ST;
+kicker(.3);
+
+// 1 · frame 0: the lander settles on the lunar horizon; dust ring; VIKRAM. Then crane down: dotted line falls to Ahmedabad on Earth.
+tl.set('#plM', {opacity: 1}, 0); tl.set('#sky', {y: 0}, 0);
+tl.fromTo('#ld', {y: -260}, {y: 0, duration: 1.15, ease: 'power2.out', immediateRender: false}, 0); sfx('whoosh', .05);
+tl.fromTo('#dust', {opacity: 0, scaleX: .4}, {opacity: .9, scaleX: 1.2, duration: .5, ease: 'power2.out', immediateRender: false}, 1.0);
+tl.to('#dust', {opacity: 0, duration: .9, ease: 'power1.in'}, 1.5); sfx('thud', 1.1);
+show('#h1', .15, .5); fade('#c1', .8, .4, .9);
+tl.fromTo('#vtag', {opacity: 0, scale: 1.15}, {opacity: 1, scale: 1, duration: .6, ease: 'power2.out', immediateRender: false}, 1.2);
+const A1 = at('s1', .5, 'એ') - .1;
+hide(['#h1', '#c1'], A1 - .15, .3);
+tl.to('#dl', {opacity: 1, duration: .1}, A1);
+tl.fromTo('#dl', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.5, ease: 'power1.inOut', immediateRender: false}, A1);
+tl.to('#sky', {y: -1500, duration: 1.6, ease: 'power3.inOut'}, A1); sfx('whoosh', A1 + .3);
+pop('#epin', A1 + 1.45); show('#h1b', A1 + 1.2, .5);
+// 2 · the real man: framed print, push in; birth date card
+hide(['#h1b'], s('s2') - .25, .3); hide('#plM', s('s2') - .2, .45); fade('#plP', s('s2') - .2, .5);
+show('#h2', w('s2', -.05), .5);
+tl.fromTo('#pr', {opacity: 0, y: 40, rotation: -2.5}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: 'power3.out', immediateRender: false}, w('s2', 0)); sfx('paper', w('s2', .02));
+tl.fromTo('#primg', {scale: 1}, {scale: 1.1, duration: e('s2') - s('s2') + .6, ease: 'none', immediateRender: false}, w('s2', 0));
+fade('#c2', w('s2', .5), .4, .9);
+const D2 = at('s2', .5, 'જન્મ'); tl.fromTo('#d2', {opacity: 0, x: 40}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out', immediateRender: false}, D2 - .05); sfx('tick', D2);
+// 3 · his Ahmedabad: each card lands on its spoken name
+hide(['#h2', '#pr', '#d2', '#c2'], s('s3') - .25, .3); hide('#plP', s('s3') - .2, .45); fade('#plI', s('s3') - .2, .5);
+tl.fromTo('#iimbg', {scale: 1.1}, {scale: 1.18, duration: e('s3') - s('s3') + .6, ease: 'none', immediateRender: false}, s('s3') - .2);
+show('#h3', w('s3', -.05), .45); fade('#c3', w('s3', .6), .4, .9);
+const K = [at('s3', .02, 'PRL'), at('s3', .16, 'અટીરા'), at('s3', .3, 'IIM'), at('s3', .5, 'દર્પણ')];
+K.forEach((t, i) => { tl.fromTo('#k' + (i + 1), {opacity: 0, scale: .82, y: 30}, {opacity: 1, scale: 1, y: 0, duration: .45, ease: 'back.out(1.6)', immediateRender: false}, t - .08); sfx('pop', t - .04); });
+// 4 · the turn: Ahmedabad -> Thumba; the rocket rises; the church
+hide(['#h3', '#k1', '#k2', '#k3', '#k4', '#c3'], s('s4') - .25, .3); hide('#plI', s('s4') - .2, .45); fade('#plT', s('s4') - .2, .5);
+show('#h4', w('s4', -.05), .45);
+tl.fromTo('#mp', {opacity: 0, scale: 1.06}, {opacity: 1, scale: 1, duration: .6, ease: 'power2.out', immediateRender: false}, w('s4', -.05));
+fade('#pA', w('s4', .2), .3); fade('#c4', w('s4', .6), .4, .9);
+const T4 = at('s4', .2, 'થુમ્બાથી');
+tl.to('#sGJ', {attr: {'fill-opacity': .55, 'stroke-opacity': 1}, duration: .4}, w('s4', .1));
+tl.to('#rt', {attr: {'stroke-dashoffset': 0}, duration: .9, ease: 'power1.inOut'}, T4 - .5);
+tl.to('#sKL', {attr: {'fill-opacity': .55, 'stroke-opacity': 1}, duration: .4}, T4 + .3); fade('#pT', T4 + .3, .3); sfx('pop', T4 + .35);
+tl.fromTo('#d4', {opacity: 0, x: 40}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out', immediateRender: false}, T4 + .4); sfx('tick', T4 + .45);
+const R4 = at('s4', .45, 'રોકેટ');
+tl.set('#rk', {opacity: 1}, R4); tl.fromTo('#rkb', {y: 0}, {y: -250, duration: 1.8, ease: 'power2.in', immediateRender: false}, R4);
+tl.fromTo('#rtrail', {attr: {d: 'M181 668 L181 668'}}, {attr: {d: 'M181 668 L181 420'}, duration: 1.8, ease: 'power2.in', immediateRender: false}, R4); sfx('rise', R4 + .9);
+const C4 = at('s4', .7, 'એ');
+hide('#d4', C4 - .2, .3);
+tl.fromTo('#chp', {opacity: 0, y: 40, rotation: 2}, {opacity: 1, y: 0, rotation: 1.5, duration: .55, ease: 'power3.out', immediateRender: false}, C4); sfx('paper', C4 + .02);
+show('#chl', C4 + .35, .45);
+// 5 · loss: the portrait again, greyed; slow pull back; the date
+hide(['#h4', '#mp', '#chp', '#chl', '#c4'], s('s5') - .25, .3); hide('#plT', s('s5') - .2, .45); fade('#plP', s('s5') - .2, .5);
+tl.set('#pr', {rotation: -1.5, y: 0, opacity: 0}, s('s5') - .3);
+tl.fromTo('#pr', {opacity: 0}, {opacity: 1, duration: .5, ease: 'power1.out', immediateRender: false}, s('s5') - .15);
+tl.fromTo('#primg', {scale: 1.12, filter: 'grayscale(0) brightness(1)'}, {scale: 1.0, filter: 'grayscale(1) brightness(.8)', duration: e('s5') - s('s5') + .4, ease: 'power1.inOut', immediateRender: false}, s('s5') - .15);
+tl.fromTo('#d5', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .6, ease: 'power2.out', immediateRender: false}, w('s5', .05));
+hush(e('s5') - .1, .5);
+// 6 · payoff: back on the Moon; crane up; the stamp
+hide(['#pr', '#d5'], s('s6') - .25, .3); hide('#plP', s('s6') - .2, .45);
+tl.set('#sky', {y: -1500}, s('s6') - .3); tl.set(['#dl', '#epin', '#vtag'], {opacity: 0}, s('s6') - .3); tl.set('#ld', {y: 0}, s('s6') - .3);
+fade('#plM', s('s6') - .2, .5);
+tl.to('#sky', {y: 0, duration: 1.9, ease: 'power3.inOut'}, s('s6') - .1); sfx('whoosh', s('s6') + .2);
+const M6 = at('s6', .7, 'ચંદ્ર');
+tl.fromTo('#vtag', {opacity: 0}, {opacity: 1, duration: .5}, M6 - .2);
+stamp('#sv', M6 + .1, 0); sfx('chime', M6 + .2); fade('#c6', M6 + .4, .4, .9);
+// 7 · the ask
+hide(['#sv', '#c6', '#vtag'], s('s7') - .25, .3);
+tl.to('#plM', {opacity: .35, duration: .5}, s('s7') - .2);
+show('#ask', w('s7', -.05), .5);
+tl.fromTo('#ask .chips span', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .35, stagger: .22, ease: 'power2.out', immediateRender: false}, w('s7', .5));
+hide('#ask', e('s7') + .1, .3);
+<!--/BUILD-->

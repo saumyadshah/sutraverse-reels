@@ -1,0 +1,32 @@
+{
+ "dir": "otlo/work/2027-01-02-1930-vikram-moon",
+ "time": "2027-01-02T19:30+05:30",
+ "title": "The 'Vikram' on the Moon was from Ahmedabad (Vikram Sarabhai)",
+ "series": "Forgotten Heroes · History · planned week 28 Dec, row #6",
+ "caption_file": "otlo/work/2027-01-02-1930-vikram-moon/caption.txt",
+ "cover": "otlo/work/2027-01-02-1930-vikram-moon/cover.jpg",
+ "show_me_first": false,
+ "approved": "auto: planned Reel in the approved week plan 28 Dec 2026 (Status: APPROVED, Saumya 26 Dec 2026)",
+ "facts_verified": [
+  "born 12 Aug 1919 Ahmedabad; died 30 Dec 1971 Kovalam/Thiruvananthapuram, aged 52: ISRO former-chairman page; Wikipedia (checked 2 Jan)",
+  "PRL 1947: ISRO (11 Nov 1947), Wikipedia; ATIRA registered Dec 1947, Sarabhai first Director: atira.in, Wikipedia; IIM-A 1961, major role: ISRO, Wikipedia, IIMA; Darpana with Mrinalini: ISRO, Wikipedia",
+  "first rocket from Thumba 21 Nov 1963: ISRO diamond-jubilee page, The Better India, The News Minute; assembled in St Mary Magdalene church, now a space museum: The Better India, The News Minute",
+  "Chandrayaan-3 Vikram lander landed 23 Aug 2023, named after Sarabhai: Wikipedia Chandrayaan-3, collectSPACE, Space.com"
+ ],
+ "quality_bar": {
+  "studio": "4.0",
+  "qa_report": "otlo/work/2027-01-02-1930-vikram-moon/qa_report.md",
+  "verdict": "READY",
+  "duration_s": 31.46,
+  "hyperframes_check_errors": 0,
+  "reels_check": "13 checks, 0 failed, 1 warning",
+  "loudness": "-14.3 LUFS / -1.4 dBTP",
+  "voice_pace": "9.8 letters/s (pace.py)",
+  "wordtime": "7 lines, 1 WARN (letter-split of PRL/IIM, no spill)",
+  "frame_review": "every 0.5 s",
+  "contact_sheet": "otlo/work/2027-01-02-1930-vikram-moon/contact_05s.jpg",
+  "cover_check": "OK",
+  "caption_lint": "OK (v5, 2,134 chars)"
+ },
+ "tags": "none (ISRO, IIM-A, PRL handles not in handles.md and not verified with vidiq_ig_profile this run)"
+}

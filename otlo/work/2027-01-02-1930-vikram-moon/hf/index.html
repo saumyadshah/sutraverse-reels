@@ -1,0 +1,572 @@
+<!doctype html><html lang="gu"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<!-- OTLO 2.0 shell (approved by Saumya, 23 Dec 2026; STUDIO.md §10). Same helpers and slots as the v8 shell (scene3d / reveal / pop / ticks / footage / proof / maps). Brand: indigo night stage behind real footage, sandstone type, Anek Gujarati + Inter only, jharokha corner mark top right, two-step bar (brass over kesudo orange), series accent via --accent, sandstone end card with the window logo and the 2.0 sonic logo. The old ink-stage shell is kept as shell-v8.html. Layers: #bg > #cam > #fx > #hud (corner mark, kicker, subtitles, overlays) > #end. -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/DrawSVGPlugin.min.js"></script><script src="vendor/MotionPathPlugin.min.js"></script>
+<script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script><script src="vendor/gujarat.js"></script>
+<script src="timings.js"></script>
+<style>
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-gujarati.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0951-0952,U+0964-0965,U+0A80-0AFF,U+200C-200D,U+20B9,U+25CC,U+A830-A839}
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-latin.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Anek Gujarati';src:url('brand/fonts/anek-latext.woff2') format('woff2');font-weight:100 900;font-stretch:75% 125%;unicode-range:U+0100-02AF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';src:url('brand/fonts/inter600.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Inter';src:url('brand/fonts/inter700.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Baloo Bhai 2';src:url('fonts/baloo800.woff2') format('woff2');font-weight:800}
+@font-face{font-family:'Fira Sans';src:url('fonts/fira600.ttf');font-weight:600}
+@font-face{font-family:'Fraunces';src:url('fonts/fraunces.woff2') format('woff2');font-weight:100 900}
+/* OTLO 2.0 colours (one job each). Old names kept as aliases so v8 comps still render: haldi -> kesudo, kumkum -> madder, ivory -> sandstone, ink -> indigo night.
+   Series accent (--accent): lists/food kesudo · festivals madder · history teal · guides indigo-on-sandstone · now kesudo */
+:root{--indigo:#1B2F6B;--kesudo:#F26A21;--brass:#C8962E;--madder:#A8322D;--teal:#0F5C5F;--sand:#F6EEDF;--inkt:#1E1A17;
+  --ink:#0F1733;--ink2:#16204A;--ivory:var(--sand);--mute:#B9B4C8;--haldi:var(--kesudo);--kumkum:var(--madder);--accent:var(--kesudo)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Anek Gujarati';font-stretch:86%;color:var(--ivory)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 42%,#1D2A5C 0,var(--ink) 78%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:40}
+#fx .vig{position:absolute;inset:0;background:radial-gradient(120% 85% at 50% 46%,transparent 55%,rgba(0,0,0,.55) 100%)}
+#fx .grain{position:absolute;inset:-60px;opacity:.06;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* light leak (port of HyperFrames registry block organic-light-leak-overlay, Apache-2.0): warm haldi/kumkum, screen blend */
+#leak{position:absolute;inset:-10%;mix-blend-mode:screen;opacity:0}
+#leak i{position:absolute;border-radius:50%;filter:blur(60px)}
+#leak i:nth-child(1){left:-10%;top:30%;width:70%;height:55%;background:radial-gradient(closest-side,rgba(255,236,190,.95),rgba(255,236,190,0))}
+#leak i:nth-child(2){left:5%;top:20%;width:90%;height:75%;background:radial-gradient(closest-side,rgba(242,106,33,.6),rgba(242,106,33,0))}
+#leak i:nth-child(3){left:40%;top:45%;width:70%;height:60%;background:radial-gradient(closest-side,rgba(200,150,46,.5),rgba(200,150,46,0))}
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.kick{position:absolute;left:96px;top:240px;display:flex;gap:16px;align-items:center;line-height:1;font:700 24px 'Inter';letter-spacing:5px;text-transform:uppercase;color:var(--sand);opacity:0;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.kick .tag{display:inline-block;line-height:1.25;font:700 32px 'Anek Gujarati';font-stretch:100%;letter-spacing:0;text-transform:none;color:#fff;background:var(--accent);padding:6px 18px 3px;border-radius:8px;text-shadow:none}
+/* OTLO 2.0 corner mark: the jharokha window, top right, on every frame until the end card */
+.cmark{position:absolute;right:70px;top:226px;height:118px;width:auto;opacity:0;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+/* subtitles: own the band 1420-1640; Gujarati Anek 700 54 + English Inter 30, on a soft indigo-night plate */
+.sub{position:absolute;left:70px;right:70px;top:1430px;text-align:center;opacity:0}
+.sub .g{display:inline-block;font:700 54px/1.3 'Anek Gujarati';font-stretch:100%;color:#fff;padding:4px 20px 0;background:rgba(15,23,51,.66);border-radius:12px}
+.sub .e{margin-top:8px;font:600 30px/1.3 'Inter';color:#E6E2D8}
+.sub .e span{background:rgba(15,23,51,.58);padding:2px 12px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* OTLA STEP (2.0): brass bar over a longer kesudo bar, the base of the logo */
+.step{position:absolute;height:28px;width:340px}
+.step i{position:absolute;left:0;bottom:0;height:12px;width:100%;background:var(--kesudo);border-radius:2px;transform-origin:left center}
+.step b{position:absolute;left:4%;top:0;height:12px;width:84%;background:var(--brass);border-radius:2px;transform-origin:left center}
+/* OTLO 2.0 end card: sandstone, window logo rises, wordmark, two-step bar, tagline, handle, caption cue (timed to the sonic logo) */
+#end{position:absolute;inset:0;z-index:60;opacity:0;background:var(--sand)}
+#end .sym{position:absolute;left:350px;top:372px;width:380px;height:auto}
+#end .mark{position:absolute;left:0;right:0;top:830px;text-align:center;font:760 208px/1 'Anek Gujarati';font-stretch:86%;color:var(--indigo)}
+#end .step{left:345px;top:1062px;width:390px}
+#end .tl{position:absolute;left:0;right:0;top:1140px;text-align:center;font:600 58px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--madder)}
+#end .hd{position:absolute;left:0;right:0;top:1236px;text-align:center;font:700 38px 'Inter';letter-spacing:6px;color:var(--indigo)}
+#end .cue{position:absolute;left:0;right:0;top:1360px;text-align:center;font:600 40px 'Anek Gujarati';font-stretch:100%;color:var(--indigo)}
+#end .cue small{font:600 30px 'Inter';color:#6B5E50}
+
+:root{--accent:#0F5C5F}
+#world{position:absolute;inset:0;background:#070B1C}
+.plate{position:absolute;inset:0;opacity:0;overflow:hidden}
+.plate>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,32,.88) 0%,rgba(10,14,32,.35) 34%,rgba(10,14,32,.45) 64%,rgba(10,14,32,.92) 100%)}
+#sky{position:absolute;left:0;top:0;width:1080px;height:3000px}
+.stars{position:absolute;inset:0}
+.moon{position:absolute;left:-660px;top:1010px;width:2400px;height:2400px;border-radius:50%;overflow:hidden;box-shadow:0 -10px 90px rgba(210,220,255,.22)}
+.moon img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(1.05) contrast(1.15)}
+.moon i{position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(0,0,0,0) 40%,rgba(7,11,28,.55) 100%)}
+.earth{position:absolute;left:-440px;top:2340px;width:1960px;height:1960px;border-radius:50%;background:radial-gradient(70% 60% at 45% 20%,#2F6FB4 0%,#173E74 45%,#0B2147 80%);box-shadow:0 -14px 80px rgba(90,160,255,.45)}
+.lander{position:absolute;left:390px;top:780px;width:300px;height:240px}
+.lander svg{width:100%;height:100%;overflow:visible}
+.dust{position:absolute;left:340px;top:990px;width:400px;height:60px;border-radius:50%;background:radial-gradient(50% 50% at 50% 50%,rgba(235,235,240,.55),rgba(235,235,240,0) 70%);opacity:0}
+.vtag{position:absolute;left:0;width:1080px;text-align:center;top:700px;font:800 44px/1 'Inter';letter-spacing:12px;color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+.epin{position:absolute;left:540px;top:2330px;opacity:0}
+.epin b{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;background:#F26A21;box-shadow:0 0 0 12px rgba(242,106,33,.28),0 0 40px rgba(242,106,33,.6)}
+.epin span{position:absolute;left:40px;top:-46px;font:800 64px/1.05 'Anek Gujarati';color:#F6EEDF;white-space:nowrap;text-shadow:0 3px 14px rgba(0,0,0,.7)}
+.epin span small{display:block;font:700 22px/1.5 'Inter';letter-spacing:4px;color:#CFC9BD}
+#dline{position:absolute;left:0;top:0;width:1080px;height:3000px;overflow:visible}
+.hl{position:absolute;left:84px;font:800 100px/1.1 'Anek Gujarati';font-stretch:86%;color:#F6EEDF;opacity:0;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+.hl em{font-style:normal;color:#F2A521}
+.hl small{display:block;margin-top:12px;font:700 24px/1.3 'Inter';letter-spacing:4px;color:#E6E2D8}
+.cr{position:absolute;left:84px;width:912px;font:600 20px/1.35 'Inter';letter-spacing:1px;color:#CFC9BD;opacity:0;white-space:normal;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.print{position:absolute;left:270px;top:560px;width:540px;height:660px;border:12px solid #EDE3CC;border-radius:6px;overflow:hidden;opacity:0;box-shadow:0 30px 80px rgba(0,0,0,.7);background:#222}
+.print img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.date{position:absolute;left:84px;padding:14px 26px 8px;border-radius:14px;background:rgba(11,15,34,.9);border:4px solid rgba(246,238,223,.25);font:800 64px/1.1 'Inter';color:#F2A521;opacity:0;white-space:nowrap}
+.date small{display:block;font:800 34px/1.35 'Anek Gujarati';color:#F6EEDF}
+.card{position:absolute;width:444px;height:430px;border-radius:22px;overflow:hidden;background:#F6EEDF;color:#0F1733;opacity:0;box-shadow:0 22px 60px rgba(0,0,0,.6)}
+.card .ph{position:absolute;left:0;top:0;width:100%;height:250px;object-fit:cover}
+.card .ty{position:absolute;left:0;top:0;width:100%;height:250px;background:#0F5C5F;display:flex;align-items:center;justify-content:center;font:800 88px/1 'Anek Gujarati';color:#F6EEDF}
+.card .nm{position:absolute;left:26px;top:266px;font:800 56px/1.05 'Anek Gujarati'}
+.card .nm small{display:block;margin-top:8px;font:700 19px/1.35 'Inter';letter-spacing:2px;color:#4A5068}
+.card .yr{position:absolute;right:22px;top:270px;font:800 34px/1 'Inter';color:#A8322D}
+.map{position:absolute;left:100px;top:430px;width:816px;height:928px;opacity:0}
+.map img,.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map img{filter:invert(1) brightness(.55) sepia(.3) hue-rotate(150deg);opacity:.55}
+.plab{font-family:'Anek Gujarati';font-weight:800;fill:#F6EEDF}
+.chplate{position:absolute;left:560px;top:800px;width:440px;height:330px;border:8px solid #EDE3CC;border-radius:6px;overflow:hidden;opacity:0;box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.chplate img{width:100%;height:100%;object-fit:cover}
+.chlab{position:absolute;left:560px;top:1150px;width:440px;font:800 40px/1.15 'Anek Gujarati';color:#F6EEDF;opacity:0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.chlab small{display:block;font:700 18px/1.45 'Inter';letter-spacing:2px;color:#CFC9BD}
+.stampv{position:absolute;left:215px;width:650px;box-sizing:border-box;top:430px;padding:18px 36px 10px;border:7px solid #F2A521;border-radius:18px;background:rgba(7,11,28,.82);color:#F6EEDF;font:800 64px/1.1 'Inter';letter-spacing:8px;opacity:0;white-space:nowrap;text-align:center}
+.stampv small{display:block;font:800 36px/1.4 'Anek Gujarati';letter-spacing:0;color:#F2A521}
+.ask{position:absolute;left:84px;top:470px;width:912px;border-radius:28px;background:#F6EEDF;color:#0F1733;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.55);overflow:hidden}
+.ask .hd{background:#0F5C5F;color:#F6EEDF;padding:26px 40px 16px;font:800 62px/1.15 'Anek Gujarati'}
+.ask .hd small{display:block;font:700 21px/1.5 'Inter';letter-spacing:3px;color:#CFE3E0}
+.ask .chips{display:flex;flex-wrap:wrap;gap:20px;padding:34px 40px 40px}
+.ask .chips span{padding:14px 28px 8px;border-radius:40px;border:4px solid #0F5C5F;font:800 48px/1.1 'Anek Gujarati';opacity:0}
+.ask .chips span small{font:700 20px 'Inter';letter-spacing:2px;color:#4A5068;margin-left:8px}
+
+/* v7 PROOF PAGE (15 Dec 2026, from the Square Explainer kit): a real public page, captured clean, with haldi marker sweeps landing on the
+   exact words the voice says. Clean window (.proof) or torn ivory clipping (.proof.torn) with washi tape; site + date chip under it. */
+.proof{position:absolute;opacity:0}
+.proof .win{position:relative;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 0 0 2px rgba(244,234,215,.22),0 30px 70px rgba(0,0,0,.6)}
+.proof .bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#24212B}
+.proof .bar i{width:13px;height:13px;border-radius:50%;background:#5A5463}
+.proof .bar u{flex:1;margin-left:18px;height:28px;border-radius:8px;background:#34303C;color:#CFC7B8;font:600 19px/28px 'Fira Sans';text-decoration:none;text-align:center;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.proof .vp{position:relative;overflow:hidden}
+.proof .pg{position:absolute;left:0;top:0;transform-origin:0 0}
+.proof .pg img{display:block;position:absolute;left:0;top:0}
+.proof .mk{position:absolute;border-radius:5px;background:rgba(242,106,33,.40);mix-blend-mode:multiply;transform-origin:left center;transform:scaleX(0)}
+.proof .ul{position:absolute;height:7px;border-radius:4px;background:#C7362B;transform-origin:left center;transform:scaleX(0)}
+.proof svg.loop{position:absolute;left:0;top:0;overflow:visible}
+.proof svg.loop path{fill:none;stroke:#C7362B;stroke-width:7;stroke-linecap:round}
+.proof .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%)}
+.proof.torn .win{border-radius:0;background:#F4EAD7;padding:16px;box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.proof.torn .bar{display:none}
+.proof .tp{position:absolute;width:160px;height:44px;background:rgba(232,215,170,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:3}
+.proof .src{margin-top:16px;display:inline-flex;gap:12px;align-items:center;padding:8px 20px 6px;border-radius:30px;background:rgba(14,13,18,.72);
+  font:600 22px 'Fira Sans';letter-spacing:2px;color:#D9D1C1;white-space:nowrap}
+.proof .src b{color:var(--haldi);font-weight:600}
+/* v8 (17 Dec 2026): 3D hosts and footage frames */
+.s3d{position:absolute;opacity:0;pointer-events:none}
+.s3d canvas{-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.s3d.full canvas{-webkit-mask-image:none;mask-image:none}
+.foot{position:absolute;overflow:hidden;border-radius:18px;opacity:0;box-shadow:0 0 0 2px rgba(244,234,215,.18),0 28px 60px rgba(0,0,0,.55)}
+.foot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foot .src{position:absolute;right:14px;bottom:12px;font:600 18px 'Fira Sans';letter-spacing:1px;color:#D9D1C1;background:rgba(14,13,18,.6);padding:4px 12px;border-radius:14px}
+/* v9 (17 Dec 2026): map journey (otlo-map.js), time ribbon (otlo-time.js), characters (otlo-char.js: .st-char rigs, .st-pup image puppets) */
+.st-char,.st-pup{position:absolute;z-index:6}
+.st-pup img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.st-map{position:absolute;z-index:5}
+.st-map>.zoom,.st-map>.pin,.st-map>.route,.st-time>.ev{display:none}
+.mp-svg{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.mp-nb{fill:none;stroke:rgba(244,234,215,.18);stroke-width:1.2}
+.mp-fill{fill:rgba(232,163,23,.10)}
+.mp-dist{fill:none;stroke:rgba(244,234,215,.16);stroke-width:1}
+.mp-line{fill:none;stroke:var(--accent,#E8A317);stroke-width:4;stroke-linejoin:round}
+.mp-route{fill:none;stroke:#F4EAD7;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round}
+.mp-layer{position:absolute;inset:0;pointer-events:none}
+.mp-pin{position:absolute;width:0;height:0}
+.mp-pin b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 8px rgba(199,54,43,.25),0 6px 18px rgba(0,0,0,.5)}
+.mp-pin span{position:absolute;top:-30px;white-space:nowrap;font:800 46px/1.1 'Anek Gujarati';color:#F4EAD7;text-shadow:0 3px 14px rgba(0,0,0,.8)}
+.mp-pin.r span{left:30px}.mp-pin.l span{right:30px;text-align:right}
+.mp-pin small{display:block;font:600 22px 'Fira Sans';letter-spacing:4px;color:#D9CFBD;text-transform:uppercase}
+.st-time{position:absolute;overflow:hidden;opacity:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.tm-axis{position:absolute;height:4px;margin-top:-2px;background:linear-gradient(90deg,rgba(244,234,215,.25),rgba(244,234,215,.6),rgba(244,234,215,.25));transform-origin:left center}
+.tm-tick{position:absolute;width:2px;height:22px;margin-left:-1px;background:rgba(244,234,215,.35)}
+.tm-tick.big{height:44px;background:rgba(244,234,215,.6)}
+.tm-yr{position:absolute;transform:translateX(-50%);font:600 24px 'Fira Sans';letter-spacing:2px;color:var(--mute)}
+.tm-ev{position:absolute;width:0;height:0}
+.tm-dot{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--kumkum);box-shadow:0 0 0 7px rgba(199,54,43,.25)}
+.tm-stem{position:absolute;left:-1px;width:2px;height:70px;background:rgba(244,234,215,.55)}
+.tm-ev.up .tm-stem{top:-84px;transform-origin:50% 100%}.tm-ev.dn .tm-stem{top:14px;transform-origin:50% 0}
+.tm-card{position:absolute;left:-170px;width:340px;text-align:center}
+.tm-ev.up .tm-card{bottom:90px}.tm-ev.dn .tm-card{top:90px}
+.tm-card img{display:block;width:260px;height:170px;margin:0 auto 12px;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px rgba(244,234,215,.2),0 16px 34px rgba(0,0,0,.55)}
+.tm-card b{display:block;font:800 54px/1 'Anek Gujarati';color:var(--haldi)}
+.tm-card span{display:block;margin-top:6px;font:800 40px/1.15 'Anek Gujarati';color:var(--ivory)}
+.tm-card small{display:block;margin-top:4px;font:600 22px 'Fira Sans';letter-spacing:3px;text-transform:uppercase;color:#D9CFBD}
+.tm-head{position:absolute;width:0;height:0;z-index:3}
+.tm-head i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;background:var(--haldi);transform:rotate(45deg);box-shadow:0 0 30px rgba(232,163,23,.6)}
+.tm-now{position:absolute;left:0;right:0;top:0;text-align:center;font:800 96px/1 'Anek Gujarati';color:var(--ivory);text-shadow:0 4px 16px rgba(0,0,0,.7)}
+/* ==== OTLO STUDIO 3.0 (23 Dec 2026): signature transitions, karaoke subtitles, speaker colours, archival look, lower thirds ==== */
+#xf{position:absolute;inset:0;z-index:45;pointer-events:none;opacity:0;overflow:hidden}
+#xf svg.arch{position:absolute;left:-660px;top:-840px;width:2400px;height:3600px;transform-origin:50% 50%;transform:scale(0)}
+#xf .bw{position:absolute;top:-400px;height:2720px;width:1900px;transform:skewX(-14deg) translateX(-2600px)}
+#xf .bw.b1{background:var(--brass)}#xf .bw.b2{background:var(--kesudo)}#xf .bw.b3{background:var(--indigo)}
+#xf .flash{position:absolute;inset:0;background:#fff;opacity:0}
+.sub .g .kw{display:inline;opacity:.5}
+.sub[data-who="M"] .g{box-shadow:inset 8px 0 0 var(--brass)}
+.sub[data-who="F"] .g{box-shadow:inset 8px 0 0 var(--kesudo)}
+.arch{filter:sepia(.55) contrast(1.08) brightness(.95)}
+.archfx{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.35;
+  background:repeating-linear-gradient(90deg,transparent 0 140px,rgba(255,255,255,.18) 140px 141px,transparent 141px 400px,rgba(255,255,255,.10) 400px 402px,transparent 402px 760px)}
+.lt3{position:absolute;opacity:0;white-space:nowrap;padding:14px 26px 8px 34px;background:rgba(15,23,51,.88);border-radius:0 12px 12px 0}
+.lt3::before{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--accent)}
+.lt3 b{display:block;font:700 50px/1.2 'Anek Gujarati';font-stretch:100%;color:var(--sand)}
+.lt3 small{display:block;font:600 22px/1.5 'Inter';letter-spacing:5px;color:#D9D3C6;text-transform:uppercase}
+.slam{display:inline-block}
+/* STUDIO 3.0 drawings (24 Dec 2026, Saumya: "more drawings, animations, explainer stuff; images not always in frames, cut-outs when required") */
+.sk{position:absolute;pointer-events:none;overflow:visible}
+.sk path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hw{position:absolute;overflow:visible}
+.hw text{font-family:'Anek Gujarati';font-weight:760;font-stretch:86%;fill-opacity:0;stroke-linejoin:round}
+.cut{position:absolute;opacity:0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.cut img{display:block;width:100%}
+.cut.fadeb img{-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.polar{position:absolute;opacity:0;background:#F3E8D2;padding:18px 18px 64px;box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.polar img{display:block;width:100%;height:100%;object-fit:cover}
+.polar i{position:absolute;left:50%;top:-22px;width:150px;height:44px;margin-left:-75px;background:rgba(233,196,106,.75);transform:rotate(-4deg)}
+.polar b{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 34px 'Anek Gujarati';font-stretch:100%;color:#1E1A17}
+.paper{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#F3E8D2 0,#E5D4B4 70%,#CDB68E 100%);opacity:0}
+.paper::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(15,92,95,.10) 0 2px,transparent 2px 64px),repeating-linear-gradient(90deg,rgba(15,92,95,.10) 0 2px,transparent 2px 64px)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="31.46" data-width="1080" data-height="1920">
+ <div id="bg"></div>
+ <div id="cam">
+<div id="world">
+ <div class="plate" id="plM"><div id="sky">
+  <svg class="stars" viewBox="0 0 1080 3000" id="starsvg"></svg>
+  <div class="moon"><img src="img/moon.jpg" alt=""><i></i></div>
+  <div class="dust" id="dust"></div>
+  <div class="lander" id="ld"><svg viewBox="-150 -120 300 240">
+   <g stroke="#0B0F22" stroke-width="3" stroke-linejoin="round">
+    <path d="M-118 96 L-84 20 M118 96 L84 20 M-60 100 L-44 30 M60 100 L44 30" stroke="#C9CCD6" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-118" cy="100" rx="20" ry="6" fill="#C9CCD6"/><ellipse cx="118" cy="100" rx="20" ry="6" fill="#C9CCD6"/><ellipse cx="-60" cy="103" rx="16" ry="5" fill="#AEB2BE"/><ellipse cx="60" cy="103" rx="16" ry="5" fill="#AEB2BE"/>
+    <rect x="-92" y="-30" width="184" height="70" rx="4" fill="#D9A531"/>
+    <path d="M-92 -30 L-70 -60 H70 L92 -30 Z" fill="#E8BF55"/>
+    <path d="M-92 -12 H92 M-40 -30 V40 M40 -30 V40" stroke="#B3841F" stroke-width="2" fill="none"/>
+    <rect x="-62" y="-104" width="124" height="44" fill="#22315E"/><path d="M-62 -82 H62 M-31 -104 V-60 M0 -104 V-60 M31 -104 V-60" stroke="#4E6AB0" stroke-width="2"/>
+    <path d="M70 -60 L96 -92" stroke="#C9CCD6" stroke-width="4"/><path d="M84 -104 A18 18 0 0 0 112 -78 Z" fill="#E9EBF0"/>
+    <path d="M-30 40 L-22 62 H22 L30 40 Z" fill="#8C919E"/>
+   </g></svg></div>
+  <div class="vtag" id="vtag">VIKRAM</div>
+  <svg id="dline" viewBox="0 0 1080 3000"><path id="dl" d="M540 1030 C 560 1500, 520 1900, 540 2320" fill="none" stroke="#F2A521" stroke-width="6" stroke-dasharray="4 20" stroke-linecap="round" opacity="0"/></svg>
+  <div class="earth"></div>
+  <div class="epin" id="epin"><b></b><span>અમદાવાદ<small>AHMEDABAD, GUJARAT</small></span></div>
+ </div></div>
+ <div class="plate" id="plP"><img src="img/sarabhai.jpg" alt="" style="filter:blur(26px) brightness(.32) saturate(.6) sepia(.3);transform:scale(1.2)"><div class="veil"></div></div>
+ <div class="plate" id="plI"><img src="img/iim.jpg" alt="" id="iimbg" style="filter:blur(14px) brightness(.3) saturate(.7);transform:scale(1.1)"><div class="veil"></div></div>
+ <div class="plate" id="plT"><div style="position:absolute;inset:0;background:radial-gradient(90% 70% at 40% 45%,#123A4A 0%,#0A1428 75%)"></div></div>
+</div>
+</div>
+ <div id="xf"><svg class="arch" viewBox="0 0 2400 3600"><path d="M0 3600 L0 1500 C0 900 700 520 1200 160 C1700 520 2400 900 2400 1500 L2400 3600 Z" fill="#1B2F6B"/><path d="M120 3600 L120 1540 C120 1000 760 660 1200 330 C1640 660 2280 1000 2280 1540 L2280 3600" fill="none" stroke="#C8962E" stroke-width="40"/></svg><i class="bw b1"></i><i class="bw b2"></i><i class="bw b3"></i><div class="flash"></div></div>
+ <div id="fx"><div class="vig"></div><div class="grain"></div><div id="leak"><i></i><i></i><i></i></div></div>
+ <div id="hud"><img class="cmark" src="brand/otlo-corner-mark.svg" alt=""><div id="subs"><div class="sub clip" id="sub0" data-who="" data-start="0.0" data-duration="2.595" data-track-index="20"><div class="g">ચંદ્ર પર ઉતરેલા લેન્ડરનું નામ &#x27;વિક્રમ&#x27;.</div><div class="e"><span>The lander that touched the Moon is called &#x27;Vikram&#x27;.</span></div></div><div class="sub clip" id="sub1" data-who="" data-start="2.595" data-duration="1.53" data-track-index="21"><div class="g">એ વિક્રમ અમદાવાદના હતા.</div><div class="e"><span>That Vikram was from Ahmedabad.</span></div></div><div class="sub clip" id="sub2" data-who="" data-start="4.125" data-duration="3.582" data-track-index="20"><div class="g">વિક્રમ સારાભાઈ. જન્મ ૧૯૧૯, અમદાવાદ.</div><div class="e"><span>Vikram Sarabhai. Born 1919, Ahmedabad.</span></div></div><div class="sub clip" id="sub3" data-who="" data-start="7.707" data-duration="1.887" data-track-index="21"><div class="g">PRL, અટીરા, IIM અમદાવાદ, દર્પણ:</div><div class="e"><span>PRL, ATIRA, IIM Ahmedabad, Darpana:</span></div></div><div class="sub clip" id="sub4" data-who="" data-start="9.594" data-duration="1.278" data-track-index="20"><div class="g">બધાની શરૂઆતમાં એ હતા.</div><div class="e"><span>he was there at the start of each.</span></div></div><div class="sub clip" id="sub5" data-who="" data-start="10.872" data-duration="4.212" data-track-index="21"><div class="g">૧૯૬૩માં થુમ્બાથી ભારતનું પહેલું રોકેટ ઊડ્યું.</div><div class="e"><span>In 1963 India&#x27;s first rocket rose from Thumba.</span></div></div><div class="sub clip" id="sub6" data-who="" data-start="15.084" data-duration="2.715" data-track-index="20"><div class="g">એ તૈયાર થયું હતું એક ચર્ચમાં.</div><div class="e"><span>It was readied inside a church.</span></div></div><div class="sub clip" id="sub7" data-who="" data-start="17.799" data-duration="4.164" data-track-index="21"><div class="g">૩૦ ડિસેમ્બર ૧૯૭૧, માત્ર બાવન વર્ષે, એ ગયા.</div><div class="e"><span>On 30 December 1971, at just 52, he was gone.</span></div></div><div class="sub clip" id="sub8" data-who="" data-start="21.963" data-duration="3.872" data-track-index="20"><div class="g">ને ૨૦૨૩માં, એમનું નામ ચંદ્ર પર ઉતર્યું.</div><div class="e"><span>And in 2023, his name landed on the Moon.</span></div></div><div class="sub clip" id="sub9" data-who="" data-start="25.835" data-duration="2.192" data-track-index="21"><div class="g">અમદાવાદમાં એમની કઈ સંસ્થા તમે જોઈ છે?</div><div class="e"><span>Which of his Ahmedabad institutions have you seen?</span></div></div><div class="sub clip" id="sub10" data-who="" data-start="28.027" data-duration="0.829" data-track-index="20"><div class="g">કમેન્ટમાં લખો.</div><div class="e"><span>Tell us in the comments.</span></div></div></div>
+<div class="kick"><span class="tag">ભૂલાયેલા નાયક</span>Vikram Sarabhai · 1919–1971</div>
+<!-- 1 · Moon -->
+<div class="hl" id="h1" style="top:372px">ચંદ્ર પર <em>'વિક્રમ'</em><small>CHANDRAYAAN-3 LANDER · 2023</small></div>
+<div class="hl" id="h1b" style="top:372px">એ વિક્રમ<br><em>અમદાવાદના</em></div>
+<div class="cr" id="c1" style="top:1340px">ચિત્રાંકન · ILLUSTRATION: LANDER, NOT TO SCALE · MOON PHOTO: LUC VIATOUR / COMMONS, CC BY-SA 3.0</div>
+<!-- 2 · portrait -->
+<div class="hl" id="h2" style="top:330px;font-size:96px">વિક્રમ <em>સારાભાઈ</em></div>
+<div class="print" id="pr"><img src="img/sarabhai.jpg" alt="" id="primg"></div>
+<div class="date" id="d2" style="top:1120px;left:560px">12.08.1919<small>જન્મ, અમદાવાદ</small></div>
+<div class="cr" id="c2" style="top:1350px">PORTRAIT: ISRO, VIA WIKIMEDIA COMMONS</div>
+<!-- 3 · four institutions -->
+<div class="hl" id="h3" style="top:300px;font-size:76px">એમનું <em>અમદાવાદ</em><small>HE WAS THERE AT THE START</small></div>
+<div class="card" id="k1" style="left:84px;top:500px"><img class="ph" src="img/prl.jpg" alt=""><div class="nm">PRL<small>PHYSICAL RESEARCH LAB</small></div><div class="yr">1947</div></div>
+<div class="card" id="k2" style="left:552px;top:500px"><img class="ph" src="img/atira.jpg" alt=""><div class="nm">અટીરા<small>TEXTILE RESEARCH (ATIRA)</small></div><div class="yr">1947</div></div>
+<div class="card" id="k3" style="left:84px;top:960px;height:410px"><img class="ph" src="img/iim.jpg" alt=""><div class="nm">IIM અમદાવાદ<small>MANAGEMENT INSTITUTE</small></div><div class="yr">1961</div></div>
+<div class="card" id="k4" style="left:552px;top:960px;height:410px"><img class="ph" src="img/darpana.jpg" alt=""><div class="nm">દર્પણ<small>WITH MRINALINI SARABHAI</small></div></div>
+<div class="cr" id="c3" style="top:1378px;font-size:17px">PHOTOS / COMMONS: JAIMIL JOSHI CC BY-SA 3.0 · SRIKEIT CC BY-SA 3.0 · PERSPECTIVES, IIM-A CC BY-SA 4.0 · JIGNESHNAT CC BY-SA 4.0</div>
+<!-- 4 · Thumba -->
+<div class="hl" id="h4" style="top:300px;font-size:84px">પહેલું <em>રોકેટ</em><small>INDIA'S FIRST ROCKET LAUNCH</small></div>
+<div class="map" id="mp"><img src="img/india.svg" alt=""><svg viewBox="0 0 612 696">
+ <path id="sGJ" d="m 30.172,354.32358 0.616,0.71129 -0.43,0.49065 -1.012,-0.69215 0.826,-0.50979 z m -10.275,-0.41106 0.209,0.32744 -1.297,0.95813 0.18,-0.91985 0.908,-0.36572 z m 18.259,-2.62352 0.378,0.57427 -1.448,0.4161 0.151,-0.64379 0.919,-0.34658 z m -30.371,-16.4091 1.128,0.39292 0.058,0.57125 -0.89,0.24079 0.035,0.36069 -0.75,-0.59644 0.622,-0.2287 -0.203,-0.74051 z m 0.645,-1.3843 0.605,0.46344 -0.012,0.60349 -0.832,-0.5652 -0.204,-0.4564 0.443,-0.0453 z m -2.432,-2.42404 0.461,0.55916 -0.233,1.21302 -0.535,-0.34355 0.076,-0.81305 -0.843,0.76267 -0.186,-0.27303 1.26,-1.10522 z m 0.194,-2.66282 -0.018,0.81406 -1.064,1.22612 0.105,-1.13141 0.977,-0.90877 z m -0.542,-0.64177 0.215,0.54606 -0.546,0.33046 -0.122,-0.68006 0.453,-0.19646 z m -2.046,-4.12873 0.826,0.46446 0.593,-0.22971 -0.75,3.21895 -1.582,1.62812 -0.849,-0.19646 0.384,-0.19042 -0.407,-0.39494 -0.651,0.2549 0.169,0.35665 -0.60400002,0.0192 0.099,-0.38789 L 0.244,328.4158 0,327.77906 l 0.384,-0.53297 1.36,-0.0453 1.256,-1.69864 0.604,-1.86387 z m -0.816,0.14307 0.101,1.47901 -0.926,0.66595 -0.006,-1.94951 0.831,-0.19545 z m 3.706,-0.73547 0.425,1.75002 -1.663,0.3496 0.401,-0.79491 -0.181,-0.74454 1.018,-0.56017 z m -2.33,-0.72641 0.573,0.0151 0.292,1.1818 -1.24,-0.0836 -0.146,-0.52491 0.521,-0.58838 z m 1.187,-1.66438 0.003,1.48605 -1.355,-0.14105 -0.57,0.70122 0.06,-1.13645 1.862,-0.90977 z m 1.897,-0.0554 0.468,0.47655 0.559,0.13803 -1.35,1.24526 -0.547,-0.22366 0.057,-0.49871 0.92,-0.68006 -0.107,-0.45741 z m -1.056,-1.2634 0.762,1.56767 -1.57,1.74095 0.531,-1.89913 -0.271,-0.37781 -0.58,0.22467 0.413,-0.98735 0.715,-0.269 z m -1.088,-0.0635 -0.419,1.38934 -1.367,0.77174 -0.15,1.87898 -0.349,0.28009 -0.36,-0.40099 -0.797,0.72641 0.023,2.31623 -0.593,0.24886 -0.959,-1.14654 0.873,-1.00447 -0.448,-1.36919 0.454,-0.0312 0.889,-1.80946 1.204,-0.0635 0.529,-1.37624 0.756,0.28009 0.714,-0.69014 z m 56.039,-15.77438 3.99,1.68554 1.115,-1.05182 0.671,0.72741 2.203,-1.20396 2.686,0.0736 0.941,0.86342 2.877,-0.8604 0.268,1.12336 0.976,0.40703 0.379,-1.63819 0.913,0.18034 0.504,0.93697 2.267,-1.82457 0.686,0.2025 -0.007,1.02261 1.685,0.88257 0.947,0.0443 0.405,-0.46849 1.781,0.55413 0.811,-0.21359 -0.582,0.72136 -0.979,-0.30325 -0.592,0.4574 0.924,0.96216 1.315,-0.32441 0,0 0.594,1.19791 1.176,-0.0866 0,0 -0.122,1.0085 0.586,1.23015 0.901,-0.0635 -0.15,-0.93093 0.922,-1.3037 0.919,0.7919 2.276,0.35262 -0.079,0.87451 0.818,1.33594 2.838,-0.10478 1.168,0.90876 1.414,-0.86645 -0.588998,-0.45438 0.774998,-2.00189 0.261,-0.27203 0.801,0.39595 0.907,-0.68006 0.292,1.57673 -0.489,0.73447 1.78,1.0085 0.858,-0.56924 0.429,0.24684 -0.427,0.70122 -0.379,-0.21561 -0.258,0.96821 -0.747,-0.1471 -1.304,2.82704 0.659,1.06593 2.295,0.92791 -0.521,1.07399 0.982,0.93596 0.946,-0.38284 0.868,-1.06392 0.056,-0.95108 0.802,-0.30023 -0.081,0.92286 0.924,0.84832 -0.182,1.39034 0.411,1.36415 -1.31,1.58681 0.012,1.7067 0.277,0.47655 0.933,-0.29016 1.231,1.61199 0.612,0.12896 0.104,1.98175 1.335,-0.88257 1.748,0.74253 -0.495,1.71274 0.446,1.00448 -0.537,1.1828 0.428,0.27303 1.067,-0.3496 0.459,0.98634 0.808,-1.04981 0.384,0.54807 1.027,-0.27706 1.301,2.50363 0.934,-0.0987 0.176,-0.73346 0.497,-0.0826 0.414,0.90271 0.876,0.1209 0.248,0.82816 1.197,0.007 0.672,0.60147 -0.141,2.06739 1.172,0.60752 0.513,-0.90776 0.806,0.0867 0.882,1.5858 -0.118,0.54002 0.842,0.73648 0,0 1.005,1.88301 -0.61,0.3496 0.427,0.72036 0.803,0.76771 1.069,-0.56117 0.574,1.48908 -1.587,2.90965 -0.396,1.98174 -2.487,-0.0282 -2.346,2.89253 -1.812,-0.75965 -0.672,0.96518 0.173,0.39897 0.886,-0.40099 -0.15,0.97324 0.528,-0.0504 0.412,1.06694 0.445,-0.81406 0.353,0.55715 0.536,-0.27203 0.087,-0.76569 0.289,0.92387 1.034,0.0917 0.841,0.87552 -0.758,-0.12594 -0.648,0.94201 -0.424,-0.20654 -0.329,1.03571 -1.189,-0.23475 -0.467,-0.89163 -0.837,0.25893 -0.269,1.68856 0.679,0.95309 -0.331,0.49267 0.984,0.20351 0.157,2.60841 0.511,-0.17631 0.545,0.42819 -1.738,1.60897 1.175,0.65689 -0.164,0.73245 0,0 -7.023,2.95398 0.721,0.73749 -0.288,0.62767 1.364,1.41251 -0.225,1.24526 -2.052,0.45136 0.772,0.60349 0.76,2.3112 4.375,-1.43669 2.44,-0.002 0.459,0.63875 0.624,-0.42416 0.67,0.32643 0.745,-0.66696 0.479,0.54203 -0.019,1.02362 -1.634,0.74051 -0.432,-0.37681 -0.135,0.46345 -1.961,-0.10175 -0.417,0.3496 -0.875,-0.76368 -0.39,1.40646 -1.671,0.61659 -0.332,-0.23173 -0.091,2.36057 -1.183,0.78988 -1.253,-0.11284 -0.201,2.14899 -1.694,0.1078 -0.104,0.64883 -1.159,-0.31232 -0.94,0.43826 -0.486,-0.97627 -0.521,0.18437 1.5,1.33796 1.939,-0.12795 -0.218,1.31579 0.684,1.01253 0.688,-0.27303 0.182,0.59644 1.885,0.28915 -0.239,0.96619 1.048,2.2447 0.093,2.19433 -0.6,0.42114 -0.739,-0.13702 -0.46,0.79088 -0.857,0.0111 0.475,0.59946 -0.148,1.15057 -1.886,1.08406 -0.988,-0.24683 -0.634,0.35867 -0.71,-0.37882 -0.617,-1.27852 -1.442,-0.84126 -0.836,0.45741 -0.331,-1.42863 -0.605,0.15112 -0.288,1.0216 -0.779,0.49871 0.788,1.06392 0.847,0.25792 0.021,0.90272 0.396,0.0685 -1.486,2.81696 -0.804,0.54102 0.672,0.85235 0.136,3.26026 -1.164,0.30325 -0.141,-0.46244 -0.309,0.33248 -0.873,-0.19445 -0.462,1.28758 -1.523,0.61457 0,0 -0.426,-0.39997 0.677,-0.89768 -0.385,-0.38587 -1.343,-0.2146 0.091,0.76267 -0.526,0.36069 -0.659,-0.38487 -0.231,0.38688 -0.117,-1.63617 0.704,-0.0514 1,-1.30471 0.433,0.0897 -0.366,-0.6861 -1.016,0.27303 -0.115,-1.24627 -0.345,0.75763 -0.846,0.0866 -0.132,0.71129 -0.509,-0.58636 0.014,0.5914 -0.629,-0.0262 -0.133,0.4564 -0.797,-0.48561 -0.448,0.32945 0.959,1.48303 0,0 -2.008,-0.30124 -0.835,0.89466 0.015,0.91884 -0.697,-0.0856 -0.004,0.52491 -1.344,-0.25792 0,0 0.378,-3.47587 1.378,-1.76513 1.325,-2.89454 0.268,-1.94044 -2.21,-6.93762 0.035,-1.09112 -0.454,0.21862 -1.023,-2.55199 0.988,-0.39897 -1.366,-0.1622 0.326,-1.55457 -1.123,-0.27404 -0.168,1.51628 -0.663,0.27505 -0.186,-3.30358 -0.64,-1.54248 0.786,-2.03313 1.494,-1.87092 -1.082,0.69416 0.604,-1.95252 0.646,-0.26296 -0.454,-0.24382 -1.204,1.13948 -0.593,-1.35307 0.646,-1.45281 1.523,-0.78282 1.809,0.14407 1,-0.51281 -1.158,0.10578 -0.913,-0.59543 -4.158,0.56924 -0.634,-0.8332 0.692,-0.77678 0.616,-1.99485 -1.087,-0.7526 -0.325,-2.20944 0.948,-4.42492 0.715,-1.13243 1.373,-0.37076 2.233,0.99339 1.145,-1.64826 1.448,0.50274 0.512,-0.23878 0.256,-0.98735 -0.384,0.7123 -0.616,0.0867 -0.483,-0.8997 -1.919,1.16366 -1.343,-0.17026 -1.122,-1.04377 -1.948,0.93798 -0.082,-0.69215 -1.076,1.72987 0.14,-0.9007 -0.459,-0.0373 -0.745,-1.42057 -0.879,-0.41005 0.403,-0.8876 -0.692,-0.61055 -0.384,0.31535 0.698,0.48259 -0.443,0.85335 0.85,0.33953 0.058,1.59184 -0.354,0.62969 -0.908,-1.62308 0.122,1.49714 0.611,0.83723 -0.32,0.41408 -0.426,-0.75562 -0.254,1.32284 -0.413,-0.11989 -0.948,4.48034 -0.773,-2.65879 0.936,-0.5521 0.238,0.24482 0.035,-1.03067 -1.355,1.20698 -0.041,0.85436 -0.273,1.57068 0.68,1.09918 0.261,3.59475 0.867,2.5258 -1.732,4.27682 -2.035,2.42102 -0.355,1.08809 -0.686,-0.4443 0.442,0.60047 -0.32,0.68106 0.664,1.10624 -2,0.94906 -0.221,0.48763 0.064,-1.19893 -0.71,1.46088 -3.285,1.09817 -0.482,0.33751 0.209,0.43121 -1.919,0.39292 -3.129,1.58479 -1.063,0.0373 0.023,0.58032 -1.582,1.17776 -1.308,-0.0947 0.14,0.38083 -3.675,1.23419 -1.117,0.52994 -0.128,0.46647 -1.221,0 -0.285,0.46748 -2.442,-0.0937 -1.517,0.70021 0,0 -0.714,-0.98634 0,0 0,0 0,0 -0.2,-0.23273 0.47,-0.0121 0.002,-0.68207 0.554,0.008 0.049,-0.67603 -1.659,-0.59241 1.744,-0.77477 -0.278,-1.33493 -0.858,-0.56823 -1.569,0.2156 -0.615,-0.65386 -1.311,3.27739 -0.11,1.80845 0,0 -1.239,-0.14407 -3.675,-1.85782 -7.105,-5.65609 -8.095,-9.55309 1.07,-1.11429 -0.552,-1.62308 -0.273,0.40703 -1.023,-0.14407 0.872,0.82615 -0.459,0.20654 0.599,0.48863 -0.396,0.72741 -9.902,-9.1118 -5.751,-6.67567 -0.448,-1.68756 1.018,-2.31825 1.732,-1.49311 0.373,0.18941 -0.866,0.8876 0.523,0.8322 2.623,-0.6307 0.215,0.49771 -0.971,2.016 1.564,1.24627 1.826,-0.75562 0.291,-0.87451 1.791,0.32038 1.378,-0.45941 0.809,-1.16568 -0.535,-1.09515 1.094,0.6982 0.238,1.11429 1.942,-0.0756 0.198,-0.78686 0.732,-0.0443 -0.023,-1.07097 -0.546,-0.17631 1.18,-0.5239 0.343,0.97728 0.314,-0.24583 0.796,0.94503 0.808,-1.22814 0.71,0.17027 1.275,-1.40748 0.55,0.29822 -0.098,-0.77678 1.807,-0.75562 0.547,0.36572 2.047,-0.10679 1.675,-2.52378 0.209,-1.61099 1.052,-0.54909 1.059,-2.57214 1.454,-1.40445 1.472,-3.25321 -1.175,0.29117 -0.75,0.72238 -0.308,1.87797 -0.82,0.40501 -2.303,-1.12033 -0.366,0.51987 -1.221,0.3224 -0.808,-0.41106 0.186,0.82211 -6.984,1.68252 -0.959,0.70122 -0.977,1.80644 -1.314,-0.57427 -0.884,0.15113 -0.971,-0.75865 -1.722,0.4302 -2.453,-1.25736 -3.303,-0.22164 -8.013,-5.21279 -1.157,-0.29722 -3.512,-3.04667 -0.146,-0.4312 1.826,-0.84429 -0.651,0.0766 -0.082,-1.83364 -0.646,-0.7798 -0.983,-0.12695 0.029,-0.74857 -0.517,-0.0443 -0.698,-1.02865 -0.285,-3.79927 0.244,-0.56017 0.419,0.0574 0.087,-0.82614 2.262,-1.54651 0.703,-1.15761 1.483,-0.80902 -0.424,-0.31837 -2.343,0.44531 -1.646,1.85279 -0.233,-1.54651 0.657,-0.24885 0.547,-1.03168 1.8959997,-0.85436 -0.8879997,0.0887 -0.52,-0.63674 -0.157,0.44633 -0.623,-0.0383 -0.45,-0.53599 0.197,-0.3627 4.238,0.0262 0.49,-7.63179 1.125,-0.32845 0.447,2.30113 0.833,0.28814 1.25,-1.85883 1.116,1.16769 1.934,-0.99339 2.236,0.77879 2.313,-0.9541 3.996,0.49871 2.083,-0.5249 2.594,2.36359 5.779,0.19948 1.228,-0.60752 1.25,-2.25176 9.542,-2.9842 0.774,0.45539 -0.832,1.2906 0.321,0.79089 -0.275,1.32989 1.696,0.62666 3.15,0.0554 1.85,-0.79089 -0.188,-0.77476 1.562,-1.27751 0.81,-0.32945 1.021,0.30527 1.771,-1.25433 -0.269,-0.67402 -2.325,-0.25187 0.156,-1.86287 -0.357,-0.42717 0.465,-2.05731 1.813,-1.15661 z" fill="#F26A21" fill-opacity="0" stroke="#F2A521" stroke-width="1.5" stroke-opacity="0"/><path id="sKL" d="m 139.851,568.07111 2.621,-0.77376 0.342,0.6448 -0.499,0.65689 0.574,0.15012 -0.106,0.29318 0.891,-0.11788 -0.039,1.17373 0.739,-0.13601 0.063,-0.67401 1.351,0.46042 -0.161,0.92388 0.339,0.3496 0.885,-0.17329 0.449,1.34098 1.126,-1.05183 1.071,0.56823 -1.068,0.45136 0.09,0.98634 1.125,0.59946 0.125,0.73446 1.542,-0.87249 0.168,0.78686 -1.17,0.18034 -0.021,0.95712 1.168,0.86342 -0.047,1.72383 1.331,0.005 1.97,2.90361 1.219,0.17933 0.572,1.09817 0.82,-0.19545 0.323,0.81909 1.73,-0.19444 0.517,1.86185 1.096,0.93294 2.464,0.37278 2.375,-1.01355 0.003,2.55804 1.59,-0.27001 0.722,1.36415 1.12,-0.0746 1.318,1.56061 1.521,-0.48562 0.235,0.77678 -0.471,0.34255 0.566,0.89365 0,0 0.028,0.77175 -0.937,0.0191 -0.626,0.84932 -1.093,0.39393 -0.564,-0.61054 -0.946,0.60853 0.3,2.24067 0.794,-0.31837 0.897,0.63875 0.268,-0.30023 1.606,0.53699 0.795,1.1153 1.279,0.74253 0.601,-0.10579 0.042,1.26642 -1.963,1.32285 0.133,1.07399 0.73,-0.48259 2.834,0.36572 1.547,-0.97626 0.599,0.48057 -0.72,1.37423 0.996,0.49569 -0.034,1.57572 1.159,0.10881 -1.799,0.23475 -1.201,2.28802 3.525,1.33091 0.479,1.15459 1.002,0.16624 0.193,0.62061 -0.879,2.03616 0.358,0.97727 -1.416,0.0655 0.518,0.88056 -0.469,3.62598 0.67,1.17675 -0.412,1.37222 0.395,0.37478 0.539,-0.26497 -0.042,0.48965 0.904,0.9007 1.367,0.34355 1.418,-0.84125 0.279,-0.79492 2.326,-1.29463 1.239,0.12795 -0.16,0.73446 0.755,1.10926 -0.084,0.70525 0.71,0.28411 -0.433,1.87596 -1.507,0.56621 1.262,1.53845 0.229,1.42259 -0.509,0.22467 -0.745,1.63416 0.514,0.36068 -0.309,0.73346 0.524,0.55312 -0.506,0.18336 -0.033,1.23821 -0.383,0.13098 -0.796,2.32832 0.922,0.0393 1.237,0.8332 1.032,-0.59644 0.429,0.63371 0.337,-0.67703 0.202,1.46087 0.957,0.6317 -0.37,0.97324 -0.928,0.41811 -0.48,2.19131 -0.569,0.0101 -0.362,0.77577 0,1.74197 -0.632,0.62968 0.317,0.76771 -1.17,1.15762 -0.288,1.1022 -1.045,0.5239 1.005,1.37523 0.005,0.66293 0.508,-0.0353 0.801,1.23318 -0.593,1.77118 -0.798,0.86342 -0.444,-0.0544 2.299,4.24055 -0.369,0.76469 -1.278,0.16926 0.481,1.17877 -1.563,1.25333 0.52,1.39941 -0.79,-0.22165 -0.533,0.52692 0,0 -2.545,-1.84472 -7.182,-9.55913 -1.791,-1.40244 -0.576,-2.46232 -3.785,-8.43779 -2.105,-11.67991 0.332,-0.0887 0.889,1.69562 1.359,1.45281 0.002,2.57617 0.617,0.4302 -0.692,3.28948 0.546,0.39997 0,-0.41509 2.483,-0.11183 -1.797,-0.73749 0.296,-0.96216 -0.186,-0.83219 -0.39,0.0645 0.233,-1.05082 -0.652,-0.14206 -0.11,-3.43153 -0.779,-1.16366 -0.343,0.11183 0.245,0.6448 -0.349,-0.10176 -1.448,-3.00133 0.314,-1.05283 -1.233,-1.44274 0.791,3.53531 -0.407,0.0826 -2.611,-8.59193 -3.96,-8.7753 -1.099,-4.8249 -2.552,-7.15122 -1.111,-2.0301 -1.367,-0.6176 -1.57,-4.37959 -2.872,-3.3469 -1.041,-0.45841 -1.873,-3.13433 -0.738,-0.3899 -0.611,0.40099 -0.413,-1.92231 -4.361,-8.65742 -2.225,-5.48985 z" fill="#F26A21" fill-opacity="0" stroke="#F2A521" stroke-width="1.5" stroke-opacity="0"/>
+ <path id="rt" d="M92 341 C 60 470, 110 600, 181 656" fill="none" stroke="#F2A521" stroke-width="3.5" stroke-dasharray="330" stroke-dashoffset="330" stroke-linecap="round"/>
+ <g id="pA" opacity="0"><circle cx="92" cy="341" r="7" fill="#F26A21" stroke="#0A1428" stroke-width="2.5"/><text x="104" y="334" class="plab" font-size="24">અમદાવાદ</text></g>
+ <g id="pT" opacity="0"><circle cx="181" cy="656" r="7" fill="#F26A21" stroke="#0A1428" stroke-width="2.5"/><text x="196" y="662" class="plab" font-size="26">થુમ્બા</text><text x="196" y="680" font-family="Inter" font-weight="700" font-size="11" letter-spacing="2" fill="#CFC9BD">THUMBA, KERALA</text></g>
+ <g id="rk" opacity="0"><path id="rtrail" d="M181 650 L181 650" stroke="#F6EEDF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <g id="rkb"><path d="M181 612 L187 626 V652 H175 V626 Z" fill="#F6EEDF"/><path d="M175 644 L169 656 H175 Z M187 644 L193 656 H187 Z" fill="#A8322D"/><path d="M178 654 L181 668 L184 654 Z" fill="#F2A521"/></g></g>
+</svg></div>
+<div class="date" id="d4" style="top:560px;left:560px;font-size:56px">21.11.1963<small>થુમ્બા, કેરળ</small></div>
+<div class="chplate" id="chp"><svg viewBox="0 0 440 330" style="width:100%;height:100%;background:#123A4A"><g fill="none" stroke="#F6EEDF" stroke-width="6" stroke-linejoin="round"><path d="M90 280 V170 L170 110 L250 170 V280 Z"/><path d="M250 280 V120 H320 V280"/><path d="M250 120 L285 80 L320 120"/><path d="M285 80 V50 M272 62 H298"/><path d="M150 280 V225 A20 20 0 0 1 190 225 V280"/><circle cx="170" cy="165" r="16"/><path d="M40 280 H400" stroke-opacity=".5"/></g><text x="24" y="318" font-family="Inter" font-weight="700" font-size="15" letter-spacing="2" fill="#CFE3E0">ILLUSTRATION · NOT THE REAL FACADE</text></svg></div>
+<div class="chlab" id="chl">એક ચર્ચમાં તૈયાર<small>ST MARY MAGDALENE CHURCH, THUMBA · TODAY A SPACE MUSEUM</small></div>
+<div class="cr" id="c4" style="top:1392px;left:84px">ચિત્રાંકન · ILLUSTRATION: ROCKET · MAP: SVG-MAPS/INDIA, CC BY 4.0</div>
+<!-- 5 · loss -->
+<div class="date" id="d5" style="top:1120px;left:84px;font-size:72px">30.12.1971<small>માત્ર 52 વર્ષની ઉંમરે</small></div>
+<!-- 6 · Moon payoff -->
+<div class="stampv" id="sv">VIKRAM<small>ચંદ્રયાન-૩ · 23.08.2023</small></div>
+<div class="cr" id="c6" style="top:1340px">ચિત્રાંકન · ILLUSTRATION: LANDER · NAMED AFTER VIKRAM SARABHAI</div>
+<!-- 7 · ask -->
+<div class="ask" id="ask"><div class="hd">તમે કઈ સંસ્થા<br>જોઈ છે?<small>WHICH OF HIS INSTITUTIONS HAVE YOU SEEN?</small></div>
+ <div class="chips"><span>PRL</span><span>અટીરા</span><span>IIM-A</span><span>દર્પણ</span></div></div>
+</div>
+ <div id="end"><img class="sym" src="brand/otlo-symbol-indigo.svg" alt=""><div class="mark">ઓટલો</div><div class="step"><b></b><i></i></div>
+  <div class="tl">ગુજરાતની વાતો, ઓટલા પર</div><div class="hd">@OTLO.GUJARAT</div>
+  <div class="cue">📖 પૂરી વાત કેપ્શનમાં <small>· Full story in the caption</small></div></div>
+</div>
+<script src="vendor/otlo-char.js"></script><script src="vendor/otlo-map.js"></script><script src="vendor/otlo-time.js"></script>
+<script>
+const tl = gsap.timeline({paused: true});
+const L = {}; window.LINES.forEach(l => L[l.id] = l);
+window.SFX = [];                                   // sound design cues read by hfbuild: whoosh, paper, stamp, pop, sting, chime
+const sfx = (kind, at) => window.SFX.push([kind, +at.toFixed(3)]);
+gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+// ---- camera rig: tween #cam itself (seek-safe). Focus (x,y) in world px, zoom z. HOME of a zone = its centre at z 1.
+const camTo = (x, y, z) => ({x: 540 - x * z, y: 960 - y * z, scale: z});
+const look = (at, x, y, z = 1, dur = 1.1, ease = 'power3.inOut') => tl.to('#cam', {...camTo(x, y, z), duration: dur, ease}, at);
+const cut = (at, x, y, z = 1) => tl.set('#cam', camTo(x, y, z), at);
+gsap.set('#cam', camTo(540, 960, 1));
+// ---- helpers (all deterministic: tween properties only, never callbacks)
+const E = 'power3.out', I = 'power2.in';
+const enter = (sel, at, o = {}) => tl.fromTo(sel, {y: o.y ?? 60, x: o.x ?? 0, opacity: 0, scale: o.s ?? 1, rotation: o.r ?? 0}, {y: 0, x: 0, opacity: 1, scale: 1, rotation: o.r2 ?? 0, duration: o.d ?? .6, stagger: o.st ?? .08, ease: o.ease ?? E}, at);
+const leave = (sel, at, o = {}) => tl.to(sel, {y: o.y ?? -40, opacity: 0, duration: o.d ?? .4, stagger: o.st ?? 0, ease: I}, at);
+const words = (sel, at, st = .08) => { document.querySelectorAll(sel).forEach(el => { if (el.dataset.split) return; el.dataset.split = 1;
+    el.querySelectorAll('.ln').forEach(ln => ln.innerHTML = ln.innerHTML.split(/(\s+)/).map(w => w.trim() ? `<span class="wd" style="display:inline-block">${w}</span>` : w).join('')); });
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' .wd', {y: 34, opacity: 0}, {y: 0, opacity: 1, duration: .5, stagger: st, ease: E}, at); };
+const step = (sel, at) => { tl.set(sel, {opacity: 1}, at); tl.fromTo(sel + ' i', {scaleX: 0}, {scaleX: 1, duration: .5, ease: 'power4.out'}, at); tl.fromTo(sel + ' b', {scaleX: 0}, {scaleX: 1, duration: .45, ease: 'power4.out'}, at + .12); };
+const stamp = (sel, at, rot = -8) => { tl.fromTo(sel, {opacity: 0, scale: 1.7, rotation: rot - 8}, {opacity: 1, scale: 1, rotation: rot, duration: .28, ease: 'power4.in'}, at); sfx('stamp', at + .26); };
+const count = (sel, at, to, dur = 1.2, suffix = '') => { const el = document.querySelector(sel);
+  tl.fromTo(el, {innerText: 0}, {innerText: to, duration: dur, ease: 'power2.out', snap: {innerText: 1},
+    modifiers: {innerText: v => new Intl.NumberFormat('gu-IN-u-nu-gujr').format(Math.round(v)) + suffix}}, at); };
+const draw = (sel, at, dur = .8, ease = 'power2.out') => tl.fromTo(sel, {drawSVG: '0%', opacity: 1}, {drawSVG: '100%', duration: dur, ease}, at);
+const leak = (at, peak = .55, dur = 1.1) => { tl.fromTo('#leak', {opacity: 0, x: -120}, {opacity: peak, x: 0, duration: dur * .45, ease: 'sine.out'}, at);
+  tl.to('#leak', {opacity: 0, x: 120, duration: dur * .55, ease: 'sine.in'}, at + dur * .45); };
+const travel = (at, x, y, z = 1, dur = 1.0) => { look(at, x, y, z, dur, 'power2.inOut'); sfx('whoosh', at + dur * .25); };
+const kicker = (at) => tl.fromTo('.kick', {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: .5, ease: E}, at);
+// grain lives: deterministic position steps (12 fps feel)
+for (let t = 0, k = 0; t < window.DUR; t += 1 / 12, k++) tl.set('#fx .grain', {x: (k * 37) % 60 - 30, y: (k * 53) % 60 - 30}, t);
+// ---- subtitles (timed clips written by hfbuild)
+document.querySelectorAll('#subs .sub').forEach(d => { const a = +d.dataset.start, b = a + +d.dataset.duration;
+  tl.fromTo(d, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: .18, ease: 'power2.out'}, a);
+  tl.to(d, {opacity: 0, duration: .12}, Math.max(a + .2, b - .12)); });
+// ---- v7 PROOF PAGE helper (15 Dec 2026). Markup in WORLD: <div class="proof [torn]" id="pf1" style="left:..;top:.."></div>
+// proof('#pf1', at, {page:'sacnilk', crop:[x,y,w,h] (still px), w:900 (on-screen width), site:'sacnilk.com', date:'15 DEC 2026',
+//   marks:[{p:'exact phrase', at:secs, style:'marker'|'underline'|'loop', rect:[x,y,w,h] (optional override, still px)}], zoom:true|false, tilt:-1.6,
+//   out: secs (optional fade-out time)}). Page stills + phrase boxes come from img/page_<name>.png/.json (capture_pages.py) via window.PAGES.
+const proof = (sel, at, o) => {
+  const box = document.querySelector(sel), P = (window.PAGES || {})[o.page];
+  if (!P) throw new Error('proof: no captured page ' + o.page);
+  const [cx, cy, cw, ch] = o.crop || [0, 0, P.size[0], Math.min(P.size[1], 1200)], W = o.w || 900, k = W / cw, H = ch * k;
+  const torn = box.classList.contains('torn');
+  box.innerHTML = `<div class="win"><div class="bar"><i></i><i></i><i></i><u>🔒 ${o.site || ''}</u></div><div class="vp" style="width:${W}px;height:${H}px">
+    <div class="pg"><img src="img/page_${o.page}.png" style="width:${P.size[0] * k}px;height:${P.size[1] * k}px;left:${-cx * k}px;top:${-cy * k}px"></div></div>
+    <div class="sweep"></div></div><div class="src">${o.site || ''}${o.date ? ' · <b>' + o.date + '</b>' : ''}</div>`;
+  const pg = box.querySelector('.pg');
+  if (torn) {
+    let r = 11, pts = []; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= 30; i++) pts.push(`${i / 30 * 100}% ${rnd() * 1.6}%`); for (let i = 0; i <= 30; i++) pts.push(`${100 - rnd() * 1}% ${i / 30 * 100}%`);
+    for (let i = 30; i >= 0; i--) pts.push(`${i / 30 * 100}% ${100 - rnd() * 1.8}%`); for (let i = 30; i >= 0; i--) pts.push(`${rnd() * 1}% ${i / 30 * 100}%`);
+    box.querySelector('.win').style.clipPath = `polygon(${pts.join(',')})`;
+    box.insertAdjacentHTML('afterbegin', `<div class="tp" style="left:40px;top:-18px;transform:rotate(-6deg)"></div><div class="tp" style="right:40px;top:-14px;transform:rotate(5deg)"></div>`);
+  }
+  const ms = (o.marks || []).map((m, i) => {
+    const rc = m.rect || P.rects[m.p]; if (!rc) throw new Error('proof: phrase not captured: ' + m.p);
+    const x = (rc[0] - cx) * k, y = (rc[1] - cy) * k, w = rc[2] * k, h = rc[3] * k, st = m.style || 'marker';
+    let el;
+    if (st === 'underline') { el = document.createElement('div'); el.className = 'ul'; Object.assign(el.style, {left: x + 'px', top: y + h + 2 + 'px', width: w + 'px'}); }
+    else if (st === 'loop') {
+      const rx = w / 2 + 24, ry = h / 2 + 20, c1 = x + w / 2, c2 = y + h / 2;
+      el = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); el.setAttribute('class', 'loop'); el.setAttribute('width', W); el.setAttribute('height', H);
+      el.innerHTML = `<path id="${box.id}_lp${i}" d="M ${c1 - rx * .2} ${c2 - ry} C ${c1 + rx * 1.1} ${c2 - ry * 1.15}, ${c1 + rx * 1.05} ${c2 + ry * 1.1}, ${c1} ${c2 + ry} S ${c1 - rx * 1.12} ${c2 + ry * .2}, ${c1 - rx * .95} ${c2 - ry * .35} S ${c1 + rx * .1} ${c2 - ry * 1.3}, ${c1 + rx * .45} ${c2 - ry * .98}"/>`;
+    } else { el = document.createElement('div'); el.className = 'mk'; Object.assign(el.style, {left: x - 4 + 'px', top: y - 2 + 'px', width: w + 8 + 'px', height: h + 4 + 'px'}); }
+    pg.appendChild(el); return {el, st, x, y, w, h, at: m.at, i};
+  });
+  // entrance: rise + settle (clipping lands with a small tilt); light sweep across the window
+  tl.fromTo(box, {opacity: 0, y: 70, rotation: torn ? (o.tilt ?? -1.6) + 3 : 0, scale: .96}, {opacity: 1, y: 0, rotation: torn ? (o.tilt ?? -1.6) : 0, scale: 1, duration: .55, ease: E}, at);
+  tl.fromTo(box.querySelector('.sweep'), {x: '-120%'}, {x: '120%', duration: .8, ease: 'power2.inOut'}, at + .25);
+  sfx(torn ? 'paper' : 'whoosh', at);
+  // marks land on their words (0-0.1 s before)
+  ms.forEach(m => {
+    if (m.st === 'loop') { const path = '#' + box.id + '_lp' + m.i; tl.fromTo(path, {drawSVG: '0%'}, {drawSVG: '100%', duration: .5, ease: 'power2.out'}, m.at - .05); }
+    else tl.to(m.el, {scaleX: 1, duration: m.st === 'underline' ? .35 : .4, ease: 'expo.out'}, m.at - .05);
+    sfx('marker', m.at - .05);
+  });
+  // optional camera inside the page: one eased move per group of marks (within .7 s), capped 1.4x, never past the crop edge
+  if (o.zoom && ms.length) {
+    const groups = []; ms.slice().sort((a, b) => a.at - b.at).forEach(m => {
+      const g = groups[groups.length - 1];
+      if (g && m.at - g.last < .7) Object.assign(g, {x0: Math.min(g.x0, m.x), y0: Math.min(g.y0, m.y), x1: Math.max(g.x1, m.x + m.w), y1: Math.max(g.y1, m.y + m.h), last: m.at});
+      else groups.push({at: m.at, last: m.at, x0: m.x, y0: m.y, x1: m.x + m.w, y1: m.y + m.h}); });
+    groups.forEach(g => {
+      const z = Math.max(1.12, Math.min(1.4, (W * .78) / Math.max(1, g.x1 - g.x0)));
+      const fx = Math.min(Math.max((g.x0 + g.x1) / 2, W / (2 * z)), W - W / (2 * z)), fy = Math.min(Math.max((g.y0 + g.y1) / 2, H / (2 * z)), H - H / (2 * z));
+      tl.to(pg, {x: W / 2 - fx * z, y: H / 2 - fy * z, scale: z, duration: 1.1, ease: 'power3.inOut'}, g.at - .3);
+    });
+  } else tl.fromTo(pg, {scale: 1}, {scale: 1.035, duration: 4, ease: 'none', transformOrigin: '50% 30%'}, at);
+  if (o.out !== undefined) tl.to(box, {opacity: 0, y: -30, duration: .35, ease: I}, o.out);
+};
+// ---- v8 helpers (17 Dec 2026). All deterministic, all with a reason on screen.
+// reveal: a photo or panel uncovers along a direction (l, r, u, d) like a page turned over; the content holds still
+const reveal = (sel, at, dir = 'l', dur = .7) => { const from = {l: 'inset(0 100% 0 0)', r: 'inset(0 0 0 100%)', u: 'inset(100% 0 0 0)', d: 'inset(0 0 100% 0)'}[dir];
+  tl.set(sel, {opacity: 1}, at); tl.fromTo(sel, {clipPath: from}, {clipPath: 'inset(0 0 0 0)', duration: dur, ease: 'power3.inOut'}, at); sfx('paper', at); };
+// pop: a small object (badge, icon, price tag) lands with a little overshoot and a pop sound
+const pop = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, scale: .4, rotation: o.r ?? 0}, {opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'back.out(2.2)', stagger: o.st ?? .12}, at);
+  const n = document.querySelectorAll(sel).length; for (let i = 0; i < n; i++) sfx('pop', at + i * (o.st ?? .12) + .05); };
+// ticks: a checklist where each item gets its tick on the word that names it (times = [secs per item])
+const ticks = (sel, times) => document.querySelectorAll(sel).forEach((el, i) => { const at = times[i]; if (at === undefined) return;
+  enter(el, at - .15, {y: 24, d: .4}); const t = el.querySelector('.tk'); if (t) { tl.fromTo(t, {scale: 0}, {scale: 1, duration: .35, ease: 'back.out(3)'}, at); sfx('tick', at); } });
+// footage: a framed, muted real clip (<div class="foot" id="f1"><video class="clip" muted playsinline data-start=".." data-duration=".." ...></video></div>)
+// rises into place; the video's own data-start/data-duration time it (never play/pause/seek it)
+const footage = (sel, at, o = {}) => { tl.fromTo(sel, {opacity: 0, y: 50, scale: .97}, {opacity: 1, y: 0, scale: 1, duration: .5, ease: E}, at); sfx('shutter', at);
+  if (o.out !== undefined) tl.to(sel, {opacity: 0, duration: .3, ease: I}, o.out); };
+// scene3d: a Three.js shot inside a host div (<div class="s3d" id="m3" style="left:0;top:210px;width:1080px;height:1180px"></div>)
+// types: card3d {img}, diorama {layers}, map3d {to:[lon,lat]}, stack3d {n, kind, color}, petals {n}. See runtime/otlo-3d8.js.
+const scene3d = (sel, at, dur, o = {}) => {
+  if (!window.__otlo3dDone) { window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady.otlo3d = new Promise(r => window.__otlo3dDone = r); }
+  (window.OTLO_3D = window.OTLO_3D || []).push({...o, host: sel, start: at, dur});
+  tl.fromTo(sel, {opacity: 0}, {opacity: 1, duration: o.fade ?? .3, ease: 'power2.out'}, at);
+  if (o.out !== false) tl.to(sel, {opacity: 0, duration: .3, ease: I}, at + dur - .3);
+  const s = {card3d: 'whoosh', map3d: 'whoosh', stack3d: 'coin', diorama: 'whoosh'}[o.type]; if (s && o.sfx !== false) sfx(s, at); };
+// ==== OTLO STUDIO 3.0 helpers (23 Dec 2026). Transitions carry the story from one beat to the next; never decoration.
+// jwipe: the jharokha window (brand mark) rises to fill the frame, the camera cuts behind it, the window opens out. Use for chapter turns (max 2 a Reel).
+const jwipe = (at, x, y, z = 1, dur = .9) => { tl.set('#xf', {opacity: 1}, at);
+  tl.fromTo('#xf svg.arch', {scale: .04, opacity: 1}, {scale: 1.05, duration: dur * .5, ease: 'power3.in'}, at); cut(at + dur * .5, x, y, z);
+  tl.to('#xf svg.arch', {scale: 1.6, opacity: 0, duration: dur * .5, ease: 'power2.out'}, at + dur * .5); tl.set('#xf', {opacity: 0}, at + dur + .02);
+  sfx('whoosh', at + dur * .3); };
+// barwipe: the OTLA two-step (brass, kesudo, indigo) sweeps across, the camera cuts behind it. Use for a "but…" turn or a time jump.
+const barwipe = (at, x, y, z = 1, dur = .8) => { tl.set('#xf', {opacity: 1}, at);
+  ['.b1', '.b2', '.b3'].forEach((b, k) => { tl.fromTo('#xf ' + b, {x: -2600}, {x: -200, duration: dur * .45, ease: 'power3.in'}, at + k * .05);
+    tl.to('#xf ' + b, {x: 2200, duration: dur * .45, ease: 'power3.out'}, at + dur * .5 + k * .05); });
+  cut(at + dur * .5 + .1, x, y, z); tl.set('#xf', {opacity: 0}, at + dur + .2); sfx('whoosh', at + dur * .25); };
+// whip: fast camera move with motion blur (a whip pan) for quick "meanwhile" cuts inside one world.
+const whip = (at, x, y, z = 1, dur = .5) => { look(at, x, y, z, dur, 'expo.inOut');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(16px)', duration: dur * .5, ease: 'power2.in'}, at);
+  tl.to('#cam', {filter: 'blur(0px)', duration: dur * .5, ease: 'power2.out'}, at + dur * .5); sfx('whoosh', at + dur * .2); };
+// zoomthru: push the camera INTO a detail (a window, an eye, a photo) and come out in the next zone.
+const zoomthru = (at, fx, fy, x, y, z = 1, dur = .8) => { look(at, fx, fy, 3.2, dur * .55, 'power3.in');
+  tl.fromTo('#cam', {filter: 'blur(0px)'}, {filter: 'blur(10px)', duration: dur * .25, ease: 'power2.in'}, at + dur * .3);
+  cut(at + dur * .55, x, y, z * 1.4); look(at + dur * .55, x, y, z, dur * .45, 'power3.out'); tl.to('#cam', {filter: 'blur(0px)', duration: dur * .3}, at + dur * .55);
+  sfx('whoosh', at + dur * .2); };
+// slam: a number or word hits the frame with a white flash and a low impact (the payoff beat only, once or twice a Reel).
+const slam = (sel, at) => { tl.fromTo(sel, {opacity: 0, scale: 2.3}, {opacity: 1, scale: 1, duration: .24, ease: 'power4.in'}, at);
+  tl.fromTo('#xf', {opacity: 0}, {opacity: 1, duration: .01}, at + .24); tl.fromTo('#xf .flash', {opacity: .22}, {opacity: 0, duration: .3}, at + .24); tl.set('#xf', {opacity: 0}, at + .56);
+  sfx('impact', at + .22); };
+// lt3: lower third (name + role) for a person or a place; slides in on the accent bar.
+const lt3 = (sel, at, out) => { tl.fromTo(sel, {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: .5, ease: E}, at); if (out !== undefined) tl.to(sel, {opacity: 0, x: -30, duration: .3, ease: I}, out); };
+// oldfilm: archival flicker on an element holding .arch photos + an .archfx overlay (history reconstructions), from a to b.
+const oldfilm = (sel, a, b) => { for (let t = a, k = 0; t < b; t += 1 / 12, k++) tl.set(sel + ' .archfx', {x: ((k * 53) % 90) - 45, opacity: .22 + ((k * 7) % 5) * .04}, t); };
+// hush: the music bed drops away for a beat (0.3-0.5 s) right before a reveal; pair with slam() or a held image.
+const hush = (at, dur = .45) => sfx('hush:' + dur, at);
+// karaoke subtitles: each word of the Gujarati line lights up as it is spoken (timed by character share inside the subtitle).
+const karaoke = () => document.querySelectorAll('#subs .sub').forEach(d => { const g = d.querySelector('.g'); if (!g || g.dataset.k) return; g.dataset.k = 1;
+  const ws = g.textContent.split(/\s+/).filter(Boolean); g.innerHTML = ws.map(w => `<span class="kw">${w}</span>`).join(' ');
+  const a = +d.dataset.start, D = +d.dataset.duration * .94, tot = ws.reduce((n, w) => n + w.length, 0); let t = a;
+  g.querySelectorAll('.kw').forEach((s, i) => { tl.set(s, {opacity: 1, color: '#FFC08F'}, t); tl.set(s, {color: '#FFFFFF'}, t + Math.max(.18, D * ws[i].length / tot)); t += D * ws[i].length / tot; }); });
+if (window.SUBSTYLE === 'karaoke') karaoke();
+// ---- STUDIO 3.0 drawings (24 Dec 2026): hand-drawn marks, line-art doodles and handwriting, all deterministic (seeded wobble)
+const _rnd = (k => () => (k = (k * 16807) % 2147483647) / 2147483647)(42);
+const _wob = (pts, a = 6) => pts.map(([x, y]) => [x + (_rnd() - .5) * a, y + (_rnd() - .5) * a]);
+const _path = pts => 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L');
+const _curve = pts => { let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`; for (let i = 1; i < pts.length - 1; i++) { const mx = (pts[i][0] + pts[i + 1][0]) / 2, my = (pts[i][1] + pts[i + 1][1]) / 2; d += ` Q${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`; } const l = pts[pts.length - 1]; return d + ` L${l[0].toFixed(1)} ${l[1].toFixed(1)}`; };
+const SHAPES = {
+  circle: (w, h) => { const p = []; for (let i = 0; i <= 26; i++) { const a = -1.2 + i / 24 * Math.PI * 2.08; p.push([w / 2 + Math.cos(a) * w / 2 * (1 + (_rnd() - .5) * .06), h / 2 + Math.sin(a) * h / 2 * (1 + (_rnd() - .5) * .06)]); } return [_curve(p)]; },
+  underline: (w, h) => [_curve(_wob([[0, h * .6], [w * .3, h * .45], [w * .65, h * .58], [w, h * .4]], 8))],
+  double: (w, h) => [_curve(_wob([[0, h * .35], [w * .5, h * .25], [w, h * .3]], 6)), _curve(_wob([[w * .05, h * .8], [w * .55, h * .7], [w * .95, h * .78]], 6))],
+  arrow: (w, h) => [_curve(_wob([[0, h], [w * .35, h * .35], [w * .92, h * .08]], 6)), _path(_wob([[w * .68, h * .02], [w * .95, h * .07], [w * .86, h * .32]], 5))],
+  arrowdown: (w, h) => [_curve(_wob([[w * .5, 0], [w * .45, h * .5], [w * .5, h * .92]], 6)), _path(_wob([[w * .3, h * .72], [w * .5, h * .96], [w * .7, h * .72]], 5))],
+  bracket: (w, h) => [_path(_wob([[0, 0], [0, h * .5], [w * .5, h * .5], [w * .5, h], [w * .5, h * .5], [w, h * .5], [w, 0]], 4))],
+  box: (w, h) => [_path(_wob([[4, 4], [w, 0], [w - 4, h], [0, h - 4], [6, 2]], 7))],
+  cross: (w, h) => [_path(_wob([[0, 0], [w, h]], 8)), _path(_wob([[w, 0], [0, h]], 8))],
+  tick: (w, h) => [_path(_wob([[0, h * .55], [w * .35, h], [w, 0]], 6))],
+  star: (w, h) => { const p = []; for (let i = 0; i <= 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? .42 : 1; p.push([w / 2 + Math.cos(a) * w / 2 * r, h / 2 + Math.sin(a) * h / 2 * r]); } return [_path(_wob(p, 4))]; },
+  sparkle: (w, h) => [_path(_wob([[w / 2, 0], [w / 2, h]], 3)), _path(_wob([[0, h / 2], [w, h / 2]], 3)), _path(_wob([[w * .2, h * .2], [w * .8, h * .8]], 3)), _path(_wob([[w * .8, h * .2], [w * .2, h * .8]], 3))],
+  heart: (w, h) => [_curve([[w / 2, h], [w * .05, h * .5], [w * .1, h * .1], [w * .45, h * .12], [w / 2, h * .32], [w * .55, h * .12], [w * .9, h * .1], [w * .95, h * .5], [w / 2, h]])],
+  book: (w, h) => [_path(_wob([[w * .5, h * .15], [w * .05, h * .05], [w * .05, h * .85], [w * .5, h * .95], [w * .95, h * .85], [w * .95, h * .05], [w * .5, h * .15], [w * .5, h * .95]], 4)),
+    _path(_wob([[w * .14, h * .3], [w * .4, h * .35]], 3)), _path(_wob([[w * .14, h * .45], [w * .4, h * .5]], 3)), _path(_wob([[w * .6, h * .35], [w * .86, h * .3]], 3)), _path(_wob([[w * .6, h * .5], [w * .86, h * .45]], 3))],
+  ship: (w, h) => [_path(_wob([[0, h * .62], [w, h * .62], [w * .82, h * .92], [w * .14, h * .92], [0, h * .62]], 4)), _path(_wob([[w * .48, h * .62], [w * .48, 0]], 3)),
+    _path(_wob([[w * .48, h * .05], [w * .82, h * .5], [w * .48, h * .5]], 4)), _path(_wob([[w * .44, h * .1], [w * .16, h * .5], [w * .44, h * .5]], 4))],
+  pen: (w, h) => [_path(_wob([[w * .1, h * .9], [w * .2, h * .6], [w * .85, h * .05], [w * .95, h * .15], [w * .4, h * .8], [w * .1, h * .9]], 3)), _path(_wob([[w * .2, h * .6], [w * .4, h * .8]], 3))],
+  school: (w, h) => [_path(_wob([[0, h * .45], [w * .5, 0], [w, h * .45]], 4)), _path(_wob([[w * .1, h * .4], [w * .1, h], [w * .9, h], [w * .9, h * .4]], 4)), _path(_wob([[w * .42, h], [w * .42, h * .65], [w * .58, h * .65], [w * .58, h]], 3))],
+  wave: (w, h) => [_curve(_wob([[0, h / 2], [w * .125, 0], [w * .25, h / 2], [w * .375, h], [w * .5, h / 2], [w * .625, 0], [w * .75, h / 2], [w * .875, h], [w, h / 2]], 4))],
+  // 24 Dec v3 additions: a cooking pot with handles, rising steam, a speech bubble, a map pin, a medal, a question mark
+  pot: (w, h) => [_curve(_wob([[w * .08, h * .38], [w * .1, h * .8], [w * .3, h * .97], [w * .7, h * .97], [w * .9, h * .8], [w * .92, h * .38]], 4)), _path(_wob([[w * .02, h * .38], [w * .98, h * .38]], 3)),
+    _curve(_wob([[w * .08, h * .5], [0, h * .52], [w * .08, h * .62]], 2)), _curve(_wob([[w * .92, h * .5], [w, h * .52], [w * .92, h * .62]], 2)), _curve(_wob([[w * .35, h * .38], [w * .5, h * .28], [w * .65, h * .38]], 3))],
+  steam: (w, h) => [0, 1, 2].map(i => _curve(_wob([[w * (.2 + i * .3), h], [w * (.12 + i * .3), h * .7], [w * (.26 + i * .3), h * .45], [w * (.14 + i * .3), h * .2], [w * (.22 + i * .3), 0]], 3))),
+  bubble: (w, h) => [_curve(_wob([[w * .2, h * .78], [w * .02, h * .55], [w * .06, h * .15], [w * .5, h * .02], [w * .94, h * .15], [w * .98, h * .55], [w * .8, h * .78], [w * .4, h * .8], [w * .22, h], [w * .26, h * .78]], 5))],
+  pin: (w, h) => [_curve(_wob([[w / 2, h], [w * .12, h * .45], [w * .2, h * .1], [w / 2, 0], [w * .8, h * .1], [w * .88, h * .45], [w / 2, h]], 3)), SHAPES_circ(w * .5, h * .35, w * .16)],
+  medal: (w, h) => [_path(_wob([[w * .3, 0], [w * .45, h * .42]], 3)), _path(_wob([[w * .7, 0], [w * .55, h * .42]], 3)), SHAPES_circ(w / 2, h * .68, Math.min(w, h) * .3)],
+  leaf: (w, h) => [_curve(_wob([[w * .05, h * .95], [w * .2, h * .35], [w * .6, h * .05], [w * .95, h * .05], [w * .85, h * .5], [w * .45, h * .9], [w * .05, h * .95]], 4)), _path(_wob([[w * .08, h * .92], [w * .7, h * .3]], 3))],
+  car: (w, h) => [_curve(_wob([[w * .04, h * .72], [w * .06, h * .45], [w * .26, h * .4], [w * .36, h * .12], [w * .7, h * .12], [w * .82, h * .4], [w * .96, h * .48], [w * .96, h * .72], [w * .04, h * .72]], 3)), SHAPES_circ(w * .26, h * .76, h * .14), SHAPES_circ(w * .76, h * .76, h * .14)],
+  question: (w, h) => [_curve(_wob([[w * .2, h * .28], [w * .3, h * .05], [w * .7, h * .02], [w * .8, h * .3], [w * .5, h * .5], [w * .5, h * .72]], 4)), _path(_wob([[w * .5, h * .88], [w * .5, h * .95]], 2))]
+};
+function SHAPES_circ(cx, cy, r) { const p = []; for (let i = 0; i <= 22; i++) { const a = i / 20 * Math.PI * 2.05; p.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } return _curve(p); }
+// sketch(sel, shape, at, {dur, col, w}): draws a hand-drawn mark or line-art doodle inside an absolutely placed box (left/top/width/height)
+const sketch = (sel, shape, at, o = {}) => { const el = document.querySelector(sel); const W = el.offsetWidth || parseFloat(el.style.width), H = el.offsetHeight || parseFloat(el.style.height);
+  el.innerHTML = `<svg class="sk" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">` + SHAPES[shape](W, H).map(d => `<path d="${d}" stroke="${o.col || '#F26A21'}" stroke-width="${o.w || 8}"/>`).join('') + '</svg>';
+  gsap.set(el, {opacity: 1}); const ps = el.querySelectorAll('path');
+  tl.fromTo(ps, {drawSVG: '0%'}, {drawSVG: '100%', duration: o.dur || .6, ease: 'power2.inOut', stagger: (o.dur || .6) * .35}, at); if (o.sfx !== false) sfx('marker', at); };
+// handwrite(sel, at, dur): a Gujarati word written stroke by stroke, then filled (an <svg class="hw"><text>…</text></svg>)
+const handwrite = (sel, at, dur = 1.2, col = '#F6EEDF') => { const t = document.querySelector(sel + ' text'); gsap.set(sel, {opacity: 1});
+  t.setAttribute('stroke', col); t.setAttribute('fill', col); t.setAttribute('stroke-width', 3); t.style.strokeDasharray = 2600; t.style.strokeDashoffset = 2600;
+  tl.to(t, {strokeDashoffset: 0, duration: dur, ease: 'power1.inOut'}, at); tl.to(t, {fillOpacity: 1, duration: .4}, at + dur * .75); sfx('marker', at); };
+// cutin(sel, at, from): a cut-out subject (no frame) rises into the scene with a soft shadow
+const cutin = (sel, at, from = {y: 120}) => tl.fromTo(sel, {opacity: 0, ...from}, {opacity: 1, x: 0, y: 0, duration: .7, ease: E}, at);
+// ---- the film
+
+window.WT = {"s1": {"ચંદ્ર": 0.0, "પર": 0.62, "ઉતરેલા": 1.04, "લેન્ડરનું": 1.04, "નામ": 1.58, "વિક્રમ": 2.24, "એ": 2.24, "અમદાવાદના": 2.76, "હતા": 3.22}, "s2": {"વિક્રમ": 4.125, "સારાભાઈ": 5.085, "જન્મ": 5.525, "૧૯૧૯": 6.045, "અમદાવાદ": 7.085}, "s3": {"PRL": 7.707, "અટીરા": 8.327, "IIM": 8.787, "અમદાવાદ": 9.127, "દર્પણ": 9.647, "બધાની": 9.987, "શરૂઆતમાં": 10.168, "એ": 10.547, "હતા": 10.848}, "s4": {"૧૯૬૩માં": 10.872, "થુમ્બાથી": 11.472, "ભારતનું": 12.912, "પહેલું": 13.512, "રોકેટ": 13.672, "ઊડ્યું": 15.072, "એ": 15.552, "તૈયાર": 16.252, "થયું": 16.672, "હતું": 17.272, "એક": 17.472, "ચર્ચમાં": 17.732}, "s5": {"૩૦": 17.799, "ડિસેમ્બર": 18.759, "૧૯૭૧": 19.199, "માત્ર": 19.659, "બાવન": 20.119, "વર્ષે": 20.879, "એ": 21.219, "ગયા": 21.659}, "s6": {"ને": 21.963, "૨૦૨૩માં": 22.163, "એમનું": 23.043, "નામ": 23.523, "ચંદ્ર": 24.063, "પર": 24.963, "ઉતર્યું": 25.383}, "s7": {"અમદાવાદમાં": 25.835, "એમની": 26.495, "કઈ": 26.695, "સંસ્થા": 27.015, "તમે": 27.415, "જોઈ": 27.595, "છે": 28.215, "કમેન્ટમાં": 28.535, "લખો": 28.655}};
+const s = id => L[id].s, w = (id, t) => L[id].s + t, e = id => L[id].e, f = (id, k) => L[id].s + (L[id].e - L[id].s) * k;
+const show = (sel, t, d = .6) => tl.fromTo(sel, {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: d, ease: 'power2.out', immediateRender: false}, t);
+const fade = (sel, t, d = .5, to = 1) => tl.fromTo(sel, {opacity: 0}, {opacity: to, duration: d, ease: 'power1.out', immediateRender: false}, t);
+const hide = (sel, t, d = .4) => tl.to(sel, {opacity: 0, duration: d, ease: 'power1.out'}, t);
+const W_ = window.WT || {};
+const at = (id, k, word) => (W_[id] && W_[id][word] !== undefined) ? W_[id][word] : f(id, k);
+// stars: deterministic
+let ST = '', r = 7; const rn = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+for (let i = 0; i < 160; i++) ST += `<circle cx="${(rn() * 1080).toFixed(1)}" cy="${(rn() * 2300).toFixed(1)}" r="${(rn() * 1.8 + .5).toFixed(2)}" fill="#fff" opacity="${(rn() * .6 + .25).toFixed(2)}"/>`;
+document.querySelector('#starsvg').innerHTML = ST;
+kicker(.3);
+
+// 1 · frame 0: the lander settles on the lunar horizon; dust ring; VIKRAM. Then crane down: dotted line falls to Ahmedabad on Earth.
+tl.set('#plM', {opacity: 1}, 0); tl.set('#sky', {y: 0}, 0);
+tl.fromTo('#ld', {y: -260}, {y: 0, duration: 1.15, ease: 'power2.out', immediateRender: false}, 0); sfx('whoosh', .05);
+tl.fromTo('#dust', {opacity: 0, scaleX: .4}, {opacity: .9, scaleX: 1.2, duration: .5, ease: 'power2.out', immediateRender: false}, 1.0);
+tl.to('#dust', {opacity: 0, duration: .9, ease: 'power1.in'}, 1.5); sfx('thud', 1.1);
+show('#h1', .15, .5); fade('#c1', .8, .4, .9);
+tl.fromTo('#vtag', {opacity: 0, scale: 1.15}, {opacity: 1, scale: 1, duration: .6, ease: 'power2.out', immediateRender: false}, 1.2);
+const A1 = at('s1', .5, 'એ') - .1;
+hide(['#h1', '#c1'], A1 - .15, .3);
+tl.to('#dl', {opacity: 1, duration: .1}, A1);
+tl.fromTo('#dl', {drawSVG: '0%'}, {drawSVG: '100%', duration: 1.5, ease: 'power1.inOut', immediateRender: false}, A1);
+tl.to('#sky', {y: -1500, duration: 1.6, ease: 'power3.inOut'}, A1); sfx('whoosh', A1 + .3);
+pop('#epin', A1 + 1.45); show('#h1b', A1 + 1.2, .5);
+// 2 · the real man: framed print, push in; birth date card
+hide(['#h1b'], s('s2') - .25, .3); hide('#plM', s('s2') - .2, .45); fade('#plP', s('s2') - .2, .5);
+show('#h2', w('s2', -.05), .5);
+tl.fromTo('#pr', {opacity: 0, y: 40, rotation: -2.5}, {opacity: 1, y: 0, rotation: -1.5, duration: .6, ease: 'power3.out', immediateRender: false}, w('s2', 0)); sfx('paper', w('s2', .02));
+tl.fromTo('#primg', {scale: 1}, {scale: 1.1, duration: e('s2') - s('s2') + .6, ease: 'none', immediateRender: false}, w('s2', 0));
+fade('#c2', w('s2', .5), .4, .9);
+const D2 = at('s2', .5, 'જન્મ'); tl.fromTo('#d2', {opacity: 0, x: 40}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out', immediateRender: false}, D2 - .05); sfx('tick', D2);
+// 3 · his Ahmedabad: each card lands on its spoken name
+hide(['#h2', '#pr', '#d2', '#c2'], s('s3') - .25, .3); hide('#plP', s('s3') - .2, .45); fade('#plI', s('s3') - .2, .5);
+tl.fromTo('#iimbg', {scale: 1.1}, {scale: 1.18, duration: e('s3') - s('s3') + .6, ease: 'none', immediateRender: false}, s('s3') - .2);
+show('#h3', w('s3', -.05), .45); fade('#c3', w('s3', .6), .4, .9);
+const K = [at('s3', .02, 'PRL'), at('s3', .16, 'અટીરા'), at('s3', .3, 'IIM'), at('s3', .5, 'દર્પણ')];
+K.forEach((t, i) => { tl.fromTo('#k' + (i + 1), {opacity: 0, scale: .82, y: 30}, {opacity: 1, scale: 1, y: 0, duration: .45, ease: 'back.out(1.6)', immediateRender: false}, t - .08); sfx('pop', t - .04); });
+// 4 · the turn: Ahmedabad -> Thumba; the rocket rises; the church
+hide(['#h3', '#k1', '#k2', '#k3', '#k4', '#c3'], s('s4') - .25, .3); hide('#plI', s('s4') - .2, .45); fade('#plT', s('s4') - .2, .5);
+show('#h4', w('s4', -.05), .45);
+tl.fromTo('#mp', {opacity: 0, scale: 1.06}, {opacity: 1, scale: 1, duration: .6, ease: 'power2.out', immediateRender: false}, w('s4', -.05));
+fade('#pA', w('s4', .2), .3); fade('#c4', w('s4', .6), .4, .9);
+const T4 = at('s4', .2, 'થુમ્બાથી');
+tl.to('#sGJ', {attr: {'fill-opacity': .55, 'stroke-opacity': 1}, duration: .4}, w('s4', .1));
+tl.to('#rt', {attr: {'stroke-dashoffset': 0}, duration: .9, ease: 'power1.inOut'}, T4 - .5);
+tl.to('#sKL', {attr: {'fill-opacity': .55, 'stroke-opacity': 1}, duration: .4}, T4 + .3); fade('#pT', T4 + .3, .3); sfx('pop', T4 + .35);
+tl.fromTo('#d4', {opacity: 0, x: 40}, {opacity: 1, x: 0, duration: .45, ease: 'power3.out', immediateRender: false}, T4 + .4); sfx('tick', T4 + .45);
+const R4 = at('s4', .45, 'રોકેટ');
+tl.set('#rk', {opacity: 1}, R4); tl.fromTo('#rkb', {y: 0}, {y: -250, duration: 1.8, ease: 'power2.in', immediateRender: false}, R4);
+tl.fromTo('#rtrail', {attr: {d: 'M181 668 L181 668'}}, {attr: {d: 'M181 668 L181 420'}, duration: 1.8, ease: 'power2.in', immediateRender: false}, R4); sfx('rise', R4 + .9);
+const C4 = at('s4', .7, 'એ');
+hide('#d4', C4 - .2, .3);
+tl.fromTo('#chp', {opacity: 0, y: 40, rotation: 2}, {opacity: 1, y: 0, rotation: 1.5, duration: .55, ease: 'power3.out', immediateRender: false}, C4); sfx('paper', C4 + .02);
+show('#chl', C4 + .35, .45);
+// 5 · loss: the portrait again, greyed; slow pull back; the date
+hide(['#h4', '#mp', '#chp', '#chl', '#c4'], s('s5') - .25, .3); hide('#plT', s('s5') - .2, .45); fade('#plP', s('s5') - .2, .5);
+tl.set('#pr', {rotation: -1.5, y: 0, opacity: 0}, s('s5') - .3);
+tl.fromTo('#pr', {opacity: 0}, {opacity: 1, duration: .5, ease: 'power1.out', immediateRender: false}, s('s5') - .15);
+tl.fromTo('#primg', {scale: 1.12, filter: 'grayscale(0) brightness(1)'}, {scale: 1.0, filter: 'grayscale(1) brightness(.8)', duration: e('s5') - s('s5') + .4, ease: 'power1.inOut', immediateRender: false}, s('s5') - .15);
+tl.fromTo('#d5', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .6, ease: 'power2.out', immediateRender: false}, w('s5', .05));
+hush(e('s5') - .1, .5);
+// 6 · payoff: back on the Moon; crane up; the stamp
+hide(['#pr', '#d5'], s('s6') - .25, .3); hide('#plP', s('s6') - .2, .45);
+tl.set('#sky', {y: -1500}, s('s6') - .3); tl.set(['#dl', '#epin', '#vtag'], {opacity: 0}, s('s6') - .3); tl.set('#ld', {y: 0}, s('s6') - .3);
+fade('#plM', s('s6') - .2, .5);
+tl.to('#sky', {y: 0, duration: 1.9, ease: 'power3.inOut'}, s('s6') - .1); sfx('whoosh', s('s6') + .2);
+const M6 = at('s6', .7, 'ચંદ્ર');
+tl.fromTo('#vtag', {opacity: 0}, {opacity: 1, duration: .5}, M6 - .2);
+stamp('#sv', M6 + .1, 0); sfx('chime', M6 + .2); fade('#c6', M6 + .4, .4, .9);
+// 7 · the ask
+hide(['#sv', '#c6', '#vtag'], s('s7') - .25, .3);
+tl.to('#plM', {opacity: .35, duration: .5}, s('s7') - .2);
+show('#ask', w('s7', -.05), .5);
+tl.fromTo('#ask .chips span', {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .35, stagger: .22, ease: 'power2.out', immediateRender: false}, w('s7', .5));
+hide('#ask', e('s7') + .1, .3);
+
+(window.OTLO_TWEENS || []).forEach(f => f(tl));      // rigged characters, puppets, maps, time ribbons (otlo-char/map/time.js)
+// ---- corner mark: in with the first frame's settle, out as the end card comes up
+tl.fromTo('.cmark', {opacity: 0}, {opacity: 1, duration: .6, ease: 'power2.out'}, .35);
+tl.to('.cmark', {opacity: 0, duration: .3, ease: I}, window.END_AT);
+// ---- OTLO 2.0 end card, timed to the sonic logo (knock at +0.05 s, notes at +0.78 s and +1.28 s): the window rises, the wordmark
+// settles on the first note, the two-step draws on the second, then tagline, handle and caption cue. Needs a "tail" of 2.6 s or more.
+tl.fromTo('#end', {opacity: 0}, {opacity: 1, duration: .35, ease: 'power2.out'}, window.END_AT);
+tl.fromTo('#end .sym', {clipPath: 'inset(100% 0 0 0)', y: 24, opacity: 0}, {clipPath: 'inset(0% 0 0 0)', y: 0, opacity: 1, duration: .8, ease: 'power3.out'}, window.END_AT + .05);
+tl.fromTo('#end .mark', {y: 26, opacity: 0}, {y: 0, opacity: 1, duration: .6, ease: E}, window.END_AT + .62);
+step('#end .step', window.END_AT + 1.1);
+tl.fromTo(['#end .tl', '#end .hd', '#end .cue'], {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .5, stagger: .18, ease: E}, window.END_AT + 1.35);
+sfx('sting', window.END_AT);
+tl.set({}, {}, window.DUR);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script>
+<script type="module">if ((window.OTLO_3D || []).length) import('./vendor/otlo-3d8.js');</script></body></html>

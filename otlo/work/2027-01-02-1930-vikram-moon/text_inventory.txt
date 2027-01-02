@@ -1,0 +1,35 @@
+# on-screen text (HUD), in order
+ભૂલાયેલા નાયક | Vikram Sarabhai · 1919–1971
+<!-- 1 · Moon -->
+ચંદ્ર પર | 'વિક્રમ' | CHANDRAYAAN-3 LANDER · 2023
+એ વિક્રમ | અમદાવાદના
+ચિત્રાંકન · ILLUSTRATION: LANDER, NOT TO SCALE · MOON PHOTO: LUC VIATOUR / COMMONS, CC BY-SA 3.0
+<!-- 2 · portrait -->
+વિક્રમ | સારાભાઈ
+12.08.1919 | જન્મ, અમદાવાદ
+PORTRAIT: ISRO, VIA WIKIMEDIA COMMONS
+<!-- 3 · four institutions -->
+એમનું | અમદાવાદ | HE WAS THERE AT THE START
+PRL | PHYSICAL RESEARCH LAB | 1947
+અટીરા | TEXTILE RESEARCH (ATIRA) | 1947
+IIM અમદાવાદ | MANAGEMENT INSTITUTE | 1961
+દર્પણ | WITH MRINALINI SARABHAI
+PHOTOS / COMMONS: JAIMIL JOSHI CC BY-SA 3.0 · SRIKEIT CC BY-SA 3.0 · PERSPECTIVES, IIM-A CC BY-SA 4.0 · JIGNESHNAT CC BY-SA 4.0
+<!-- 4 · Thumba -->
+પહેલું | રોકેટ | INDIA'S FIRST ROCKET LAUNCH
+21.11.1963 | થુમ્બા, કેરળ
+એક ચર્ચમાં તૈયાર | ST MARY MAGDALENE CHURCH, THUMBA · TODAY A SPACE MUSEUM
+ચિત્રાંકન · ILLUSTRATION: ROCKET · MAP: SVG-MAPS/INDIA, CC BY 4.0
+<!-- 5 · loss -->
+30.12.1971 | માત્ર 52 વર્ષની ઉંમરે
+<!-- 6 · Moon payoff -->
+VIKRAM | ચંદ્રયાન-૩ · 23.08.2023
+ચિત્રાંકન · ILLUSTRATION: LANDER · NAMED AFTER VIKRAM SARABHAI
+<!-- 7 · ask -->
+તમે કઈ સંસ્થા | જોઈ છે? | WHICH OF HIS INSTITUTIONS HAVE YOU SEEN?
+PRL | અટીરા | IIM-A | દર્પણ
+# map labels (svg)
+અમદાવાદ | થુમ્બા | THUMBA, KERALA
+# church card
+ILLUSTRATION · NOT THE REAL FACADE
+# subtitles = script.json lines s1-s7 (gu + en)

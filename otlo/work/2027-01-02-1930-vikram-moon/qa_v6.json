@@ -1,0 +1,157 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 31.46,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.125,
+   "gu": "ચંદ્ર પર ઉતરેલા લેન્ડરનું નામ 'વિક્રમ'. એ વિક્રમ અમદાવાદના હતા.",
+   "en": [
+    "The lander that touched the Moon is called 'Vikram'.",
+    "That Vikram was from Ahmedabad."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.125,
+   "e": 7.707,
+   "gu": "વિક્રમ સારાભાઈ. જન્મ ૧૯૧૯, અમદાવાદ.",
+   "en": [
+    "Vikram Sarabhai. Born 1919, Ahmedabad."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 7.707,
+   "e": 10.872,
+   "gu": "PRL, અટીરા, IIM અમદાવાદ, દર્પણ: બધાની શરૂઆતમાં એ હતા.",
+   "en": [
+    "PRL, ATIRA, IIM Ahmedabad, Darpana:",
+    "he was there at the start of each."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 10.872,
+   "e": 17.799,
+   "gu": "૧૯૬૩માં થુમ્બાથી ભારતનું પહેલું રોકેટ ઊડ્યું. એ તૈયાર થયું હતું એક ચર્ચમાં.",
+   "en": [
+    "In 1963 India's first rocket rose from Thumba.",
+    "It was readied inside a church."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 17.799,
+   "e": 21.963,
+   "gu": "૩૦ ડિસેમ્બર ૧૯૭૧, માત્ર બાવન વર્ષે, એ ગયા.",
+   "en": [
+    "On 30 December 1971, at just 52, he was gone."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 21.963,
+   "e": 25.835,
+   "gu": "ને ૨૦૨૩માં, એમનું નામ ચંદ્ર પર ઉતર્યું.",
+   "en": [
+    "And in 2023, his name landed on the Moon."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s7",
+   "s": 25.835,
+   "e": 28.856,
+   "gu": "અમદાવાદમાં એમની કઈ સંસ્થા તમે જોઈ છે? કમેન્ટમાં લખો.",
+   "en": [
+    "Which of his Ahmedabad institutions have you seen?",
+    "Tell us in the comments."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "escaped_container",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  15.3,
+  9.8,
+  16.7,
+  10.8,
+  10.1,
+  10.1,
+  17.2
+ ],
+ "sfx_to_voice_peak": 0.43,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}
