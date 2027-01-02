@@ -1,0 +1,43 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, proud Gujarati presenter telling a friend a surprising connection: conversational, clear, steady natural pace. A small spark of surprise on the first line, matter-of-fact on dates, a quiet softer tone on the line about his death, proud but calm on the Moon line, warm invitation at the end. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+ "speed": 1.0,
+ "music": {"track": "otlo-explainer", "gain": 0.33},
+ "max_duration": 40,
+ "pace_target": 9.9,
+ "thumb": {"gu": "ચંદ્ર પર અમદાવાદ", "en": "An Amdavadi on the Moon"},
+ "images": [
+  {"id": "sarabhai", "source": "wiki_poster", "page": "Vikram Sarabhai", "credit": "Wikimedia Commons"},
+  {"id": "sarabhai2", "source": "commons", "query": "Vikram Sarabhai", "min_width": 300},
+  {"id": "sarabhai2", "source": "commons", "query": "incategory:\"Vikram Sarabhai\"", "min_width": 300},
+  {"id": "prl", "source": "commons", "query": "Physical Research Laboratory Ahmedabad", "min_width": 900},
+  {"id": "prl", "source": "commons", "query": "incategory:\"Physical Research Laboratory\"", "min_width": 900},
+  {"id": "church", "source": "commons", "query": "St. Mary Magdalene Church Thumba space museum", "min_width": 800},
+  {"id": "church", "source": "commons", "query": "Thumba space museum church", "min_width": 800},
+  {"id": "tercls", "source": "commons", "query": "Thumba Equatorial Rocket Launching Station", "min_width": 800},
+  {"id": "atira", "source": "commons", "query": "ATIRA Ahmedabad Textile Industry Research Association", "min_width": 800},
+  {"id": "darpana", "source": "commons", "query": "Darpana Academy of Performing Arts Ahmedabad", "min_width": 800},
+  {"id": "lunar", "source": "commons", "query": "Moon surface south pole LRO", "min_width": 1400}
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: drawn lander diagram on a real Moon plate at frame 0, a dotted line falls from the Moon to an Ahmedabad pin; real portrait with date card; Ahmedabad map with four institution pins and real plates; India route Ahmedabad -> Thumba with a rocket diagram rising from the church; date card 30.12.1971; crane back up to the Moon with VIKRAM 23.08.2023",
+  "structure": "famous-name hook -> who -> his Ahmedabad -> turn: Thumba 1963 -> loss 1971 -> payoff: the Moon 2023 -> question",
+  "hook_type": "famous name, hidden hometown",
+  "cta": "comment which institution you have seen + send to a friend at IIM/PRL/ISRO"
+ },
+ "lines": [
+  {"id": "s1", "gu": "ચંદ્ર પર ઉતરેલા લેન્ડરનું નામ 'વિક્રમ'. એ વિક્રમ અમદાવાદના હતા.", "en": ["The lander that touched the Moon is called 'Vikram'.", "That Vikram was from Ahmedabad."]},
+  {"id": "s2", "gu": "વિક્રમ સારાભાઈ. જન્મ ૧૯૧૯, અમદાવાદ.", "en": ["Vikram Sarabhai. Born 1919, Ahmedabad."]},
+  {"id": "s3", "gu": "PRL, અટીરા, IIM અમદાવાદ, દર્પણ: બધાની શરૂઆતમાં એ હતા.", "en": ["PRL, ATIRA, IIM Ahmedabad, Darpana:", "he was there at the start of each."]},
+  {"id": "s4", "gu": "૧૯૬૩માં થુમ્બાથી ભારતનું પહેલું રોકેટ ઊડ્યું. એ તૈયાર થયું હતું એક ચર્ચમાં.", "en": ["In 1963 India's first rocket rose from Thumba.", "It was readied inside a church."]},
+  {"id": "s5", "gu": "૩૦ ડિસેમ્બર ૧૯૭૧, માત્ર બાવન વર્ષે, એ ગયા.", "en": ["On 30 December 1971, at just 52, he was gone."]},
+  {"id": "s6", "gu": "ને ૨૦૨૩માં, એમનું નામ ચંદ્ર પર ઉતર્યું.", "en": ["And in 2023, his name landed on the Moon."]},
+  {"id": "s7", "gu": "અમદાવાદમાં એમની કઈ સંસ્થા તમે જોઈ છે? કમેન્ટમાં લખો.", "en": ["Which of his Ahmedabad institutions have you seen?", "Tell us in the comments."], "tail": 2.6}
+ ]
+}
