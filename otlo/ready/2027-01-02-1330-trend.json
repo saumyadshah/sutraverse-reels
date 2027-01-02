@@ -1,0 +1,33 @@
+{
+  "series": "OTLO Trend",
+  "needs_approval": true,
+  "show_me_first": false,
+  "tags": "none",
+  "dir": "otlo/work/2027-01-02-trend-gsrtc-logo",
+  "time": "2027-01-02T13:30+05:30",
+  "title": "GSRTC's new ST bus logo, decoded: Modhera's Sun Temple, a stepwell and the bus (NID Ahmedabad)",
+  "proposal_id": "P0102A-1",
+  "approved": "Saumya in chat 2 Jan 2027 morning ('Approve', then 'Both'), hook A",
+  "facts_verified": [
+    "NID Ahmedabad designed GSRTC's new identity; Modhera Sun Temple top, stepwell below, bus centre, circle: GS English 1 Jan 2027; DeshGujarat 1 Jan 2027",
+    "Orange from Kutch embroidery, blue = trust: GS English; DeshGujarat",
+    "Rollout: bus stations, uniforms, signage, app/digital: GS English; DeshGujarat",
+    "Kept off screen: unveiling date, old logo's age (neither source)"
+  ],
+  "quality_bar": {
+    "studio": "4.0",
+    "hyperframes_check_errors": 0,
+    "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+    "duration_s": 28.81,
+    "frame_review": "every 0.5 s",
+    "qa_report": "otlo/work/2027-01-02-trend-gsrtc-logo/qa_report.md",
+    "contact_sheet": "otlo/work/2027-01-02-trend-gsrtc-logo/contact_05s.jpg",
+    "caption_lint": "OK (v5)",
+    "cover_check": "OK"
+  },
+  "critical_review": "Strongest: the real logo lands on a real ST bus at frame 0; the decode is concrete (three real photos on their words) and ends on an easy 1-or-2 poll with both logos side by side; ties to yesterday's Modhera 1,000 Reel. Weakest: the logo source is a soft news frame; the rollout icons are simple line drawings.",
+  "neutrality": "Civic/design news, no party or official named.",
+  "caption_file": "otlo/work/2027-01-02-trend-gsrtc-logo/caption.txt",
+  "cover": "otlo/work/2027-01-02-trend-gsrtc-logo/cover.jpg",
+  "publish_plan": "Metricool 13:30 IST with cover.jpg"
+}

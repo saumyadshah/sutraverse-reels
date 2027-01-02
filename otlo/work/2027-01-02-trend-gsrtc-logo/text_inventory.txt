@@ -1,0 +1,24 @@
+# on-screen text (HUD), in order
+OTLO હમણાં | 2 Jan 2027 · GSRTC
+ST બસનો / | નવો લોગો | GSRTC'S NEW LOGO · DESIGNED BY NID
+FILE PHOTO · | NIZIL SHAH, COMMONS, CC BY-SA 4.0 | / LOGO © GSRTC · NID AHMEDABAD
+NID અમદાવાદ | DESIGNED BY NID AHMEDABAD
+1 | 2 | 3 | ગુજરાતી ચીજ
+1 | સૂર્ય મંદિર | TOP · MODHERA
+2 | વાવની ભાત | BELOW · STEPWELL
+3 | આપણી બસ | CENTRE · THE BUS
+Source: GS English · DeshGujarat · | Photos: B. Gagnon, CR Pushpa, N. Shah / Commons
+બે રંગ | TWO COLOURS, TWO MEANINGS
+કેસરી | FROM KUTCH EMBROIDERY
+વાદળી = ભરોસો | BLUE STANDS FOR TRUST
+Source: GS English · DeshGujarat · Photo: Fewword / Commons
+ધીમે ધીમે બધે | ROLLING OUT STEP BY STEP
+બસ સ્ટેશન | BUS STATIONS
+યુનિફોર્મ | UNIFORMS
+એપ | THE APP
+તમને કયો ગમ્યો? | WHICH ONE DO YOU LIKE?
+1 | / નવો | NEW
+2 | / જૂનો | OLD
+💬 1 કે 2? કૉમેન્ટમાં લખો | COMMENT 1 OR 2
+LOGOS © GSRTC
+# subtitles: script.json lines (Gujarati + English), voice-matched

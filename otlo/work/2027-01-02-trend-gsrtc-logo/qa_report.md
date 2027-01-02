@@ -1,0 +1,12 @@
+# QA report: Trend P0102A-1 · GSRTC's new logo, designed by NID Ahmedabad (Studio 4.0 explainer, 2 Jan 2027)
+- Approved by Saumya in the morning Trend Desk chat, 2 Jan 2027 ("Approve", then "Both"), hook A by default. Built inside "good until" (3 Jan 18:30).
+- Facts on screen: NID Ahmedabad designed it; Modhera Sun Temple on top, stepwell pattern below, bus in the centre; orange from Kutch embroidery, blue for trust; rollout to bus stations, uniforms, app (Gujarat Samachar English 1 Jan 2027; DeshGujarat 1 Jan 2027, full bodies read). Kept off screen: unveiling date and the old logo's age (in neither article); "tickets" (GS only).
+- Duration 28.8 s; HyperFrames check 0 errors; reels check 13 checks, 0 failed (warning: no subtitle track, subs burned in); -14.3 LUFS, TP -1.5 dBTP.
+- Voice: single take Sadaltager, tightened 0.35, paced 8.9 → 9.9 letters/s; wordtime 6 lines, 0 warnings; "ST" and "NID" confirmed spoken as letters (whisper transcript).
+- Graphics land on words: logo lands on the real bus at the hook; badges 1-2-3 on "ત્રણ"; leader lines + real-photo cards on "મોઢેરાનું / વાવની / બસ"; colour swatches on "કેસરી" and "વાદળી"; rollout icons on "બસ સ્ટેશન / યુનિફોર્મ / એપ"; new vs old roundels + comment seal.
+- Layers: R (Commons photos: Himmatnagar bus station, Modhera, Rani ki Vav, Kutch embroidery; the official logo as published), G (roundels, leader lines, badges, swatches, icons), T (kinetic Gujarati + English, mild music). No AI images, no 3D, no characters. Logo shown unaltered (crop of the published image only).
+- Frame 0: real ST bus station photo pushing in + hook A.
+- Text: text_inventory.txt proofread word by word.
+- Frame review every 0.5 s (contact_05s.jpg). Fixed after the first render: rollout beat sat empty for 2 s (the logo now lands on "હવે આ લોગો" and the icons on their words); earlier check fixes: logo move animated with transforms, credits and cards lifted clear of the subtitles.
+- Cover: separate cover.jpg (real bus station + logo, "ST બસનો / નવો લોગો"), cover_check OK, readable at 150 px. Caption: caption_lint OK (v5).
+- Not perfect: the logo source is a 1028 px news frame, so the roundel is slightly soft at full size; the colour swatches are generic orange/blue, not sampled brand values.
