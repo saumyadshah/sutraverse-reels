@@ -1,0 +1,120 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, friendly Gujarati presenter telling a friend something fun they noticed: conversational, clear, normal natural pace. Emphasis only on the key name or number in each line. Light and smiling on the last line. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 30,
+ "pace_target": 9.9,
+ "proposal_id": "P0102A-2",
+ "thumb": {
+  "gu": "ફૂલોની વ્હેલ: વિશ્વ રેકોર્ડ",
+  "en": "Ahmedabad Flower Show: 2 Guinness records"
+ },
+ "images": [
+  {
+   "id": "whale",
+   "source": "og",
+   "url": "https://deshgujarat.com/2027/01/01/ahmedabad-flower-show-2027-sets-two-guinness-world-records/",
+   "credit": "Photo: DeshGujarat"
+  },
+  {
+   "id": "whale",
+   "source": "og",
+   "url": "https://deshgujarat.com/2027/01/01/in-pictures-ahmedabad-flower-show-2027-kicks-off-at-sabarmati-riverfront/",
+   "credit": "Photo: DeshGujarat"
+  },
+  {
+   "id": "whale",
+   "source": "og",
+   "url": "https://theprint.in/india/ahmedabad-international-flower-show-2027-sets-two-guinness-world-records/3142076/",
+   "credit": "Photo: ThePrint"
+  },
+  {
+   "id": "gsimg",
+   "source": "og",
+   "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-flower-show-sets-two-new-guinness-world-records-makes-it-four-years-in-a-row-38506659849",
+   "credit": "Photo: Gujarat Samachar"
+  },
+  {
+   "id": "fs",
+   "source": "commons",
+   "query": "Ahmedabad Flower Show",
+   "min_width": 1200
+  },
+  {
+   "id": "river",
+   "source": "commons",
+   "query": "Sabarmati Riverfront Ahmedabad",
+   "min_width": 1400
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real whale photo at frame 0 with hook A; dimension lines draw 33 x 21 x 10 m with a bus for scale; a jar silhouette fills with forest, 5 m vs a person; a year ladder 2024-2027 counts records to 6; ticket card; tag seal",
+  "structure": "hook -> whale size -> jar terrarium -> 4-year streak, 6 records -> dates and tickets -> tag",
+  "hook_type": "number + pride",
+  "cta": "tag who you're going with"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "અમદાવાદના ફ્લાવર શોની ફૂલોની વ્હેલ હવે ગિનેસ વર્લ્ડ રેકોર્ડ છે.",
+   "en": [
+    "The flower whale at Ahmedabad's Flower Show",
+    "is now a Guinness World Record."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "તેત્રીસ મીટર લાંબી, એકવીસ મીટર પહોળી, ને દસ મીટર ઊંચી.",
+   "en": [
+    "33 metres long, 21 metres wide,",
+    "10 metres high."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "બીજો રેકોર્ડ: બરણીમાં આખું જંગલ, દુનિયાનું સૌથી મોટું ટેરેરિયમ.",
+   "en": [
+    "Record two: a whole forest in a jar,",
+    "the world's largest jar terrarium."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "ને આ સતત ચોથું વર્ષ છે. 2024થી અમદાવાદના નામે છ રેકોર્ડ.",
+   "en": [
+    "And it's the fourth year in a row:",
+    "six records for Ahmedabad since 2024."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "શો રિવરફ્રન્ટ પર સત્તર જાન્યુઆરી સુધી. ટિકિટ સો રૂપિયા, શનિ-રવિ એકસો ત્રીસ.",
+   "en": [
+    "On at the Riverfront till 17 January.",
+    "₹100, ₹130 on weekends."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "જેની સાથે ફ્લાવર શો જવાના છો, એને ટેગ કરો.",
+   "en": [
+    "Tag the person you're going",
+    "to the Flower Show with."
+   ],
+   "tail": 2.6
+  }
+ ]
+}

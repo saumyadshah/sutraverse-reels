@@ -1,0 +1,126 @@
+{
+ "voice": "Sadaltager",
+ "single_take": true,
+ "persona": false,
+ "direction": "A warm, friendly Gujarati presenter telling a friend something fun they noticed: conversational, clear, normal natural pace. Emphasis only on the key name or number in each line. Light and smiling on the last line. No whispering, no trailer voice, no drama.",
+ "studio": true,
+ "studio4": true,
+ "subs": "bilingual",
+ "models": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "speed": 1.0,
+ "music": {
+  "track": "otlo-explainer",
+  "gain": 0.35
+ },
+ "max_duration": 30,
+ "pace_target": 9.9,
+ "proposal_id": "P0102A-1",
+ "thumb": {
+  "gu": "ST બસનો નવો લોગો",
+  "en": "GSRTC's new logo, decoded"
+ },
+ "images": [
+  {
+   "id": "logo",
+   "source": "og",
+   "url": "https://english.gujaratsamachar.com/news/gujarat/gsrtc-unveils-new-logo-designed-by-nid-ahmedabad-featuring-modhera-sun-temple-and-stepwell-58789937499",
+   "credit": "GSRTC logo © GSRTC, designed by NID Ahmedabad"
+  },
+  {
+   "id": "logo",
+   "source": "og",
+   "url": "https://deshgujarat.com/2027/01/01/gsrtc-unveils-new-nid-designed-logo-inspired-by-modhera-sun-temple-and-gujarats-stepwells/",
+   "credit": "GSRTC logo © GSRTC, designed by NID Ahmedabad"
+  },
+  {
+   "id": "oldlogo",
+   "source": "wiki_logo",
+   "page": "Gujarat State Road Transport Corporation",
+   "credit": "GSRTC logo © GSRTC"
+  },
+  {
+   "id": "vav",
+   "source": "commons",
+   "query": "Rani ki vav Patan stepwell",
+   "min_width": 1400
+  },
+  {
+   "id": "bus",
+   "source": "commons",
+   "query": "GSRTC bus",
+   "min_width": 1200
+  },
+  {
+   "id": "bus",
+   "source": "commons",
+   "query": "Gujarat State Road Transport Corporation bus",
+   "min_width": 1000
+  },
+  {
+   "id": "kutch",
+   "source": "commons",
+   "query": "Kutch embroidery",
+   "min_width": 1000
+  }
+ ],
+ "experiment": {
+  "treatment": "STUDIO 4.0 explainer: real ST bus plate at frame 0 with hook A; the new logo in a roundel; three numbered callouts decode it over real photos (Modhera, stepwell, bus); colour swatches over Kutch embroidery; rollout icons; old vs new poll",
+  "structure": "hook -> NID made it, 3 hidden things -> decode -> colours -> where it will appear -> 1 or 2 poll",
+  "hook_type": "poll + curiosity",
+  "cta": "comment 1 new / 2 old"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "gu": "આપણી ST બસનો લોગો બદલાયો છે. જુઓ, એમાં શું છુપાયું છે.",
+   "en": [
+    "Our ST bus has a new logo.",
+    "Look what's hidden in it."
+   ]
+  },
+  {
+   "id": "s2",
+   "gu": "નવો લોગો NID અમદાવાદે બનાવ્યો છે, ને એમાં ત્રણ ગુજરાતી ચીજ છે.",
+   "en": [
+    "NID Ahmedabad designed it,",
+    "and it hides three Gujarati things."
+   ]
+  },
+  {
+   "id": "s3",
+   "gu": "ઉપર મોઢેરાનું સૂર્ય મંદિર, નીચે વાવની ભાત, ને વચ્ચે આપણી બસ.",
+   "en": [
+    "Modhera's Sun Temple on top, a stepwell pattern below,",
+    "and our bus in the middle."
+   ]
+  },
+  {
+   "id": "s4",
+   "gu": "કેસરી રંગ કચ્છી ભરતકામમાંથી આવ્યો, ને વાદળી એટલે ભરોસો.",
+   "en": [
+    "The orange comes from Kutch embroidery,",
+    "the blue stands for trust."
+   ]
+  },
+  {
+   "id": "s5",
+   "gu": "હવે આ લોગો ધીમે ધીમે બસ સ્ટેશન, યુનિફોર્મ ને એપ પર આવશે.",
+   "en": [
+    "Bit by bit it will reach bus stations,",
+    "uniforms and the app."
+   ]
+  },
+  {
+   "id": "s6",
+   "gu": "તમને કયો ગમ્યો? એક નવો, બે જૂનો. કૉમેન્ટમાં લખો.",
+   "en": [
+    "Which one do you like?",
+    "1 new, 2 old. Tell us in the comments."
+   ],
+   "tail": 2.6
+  }
+ ]
+}
