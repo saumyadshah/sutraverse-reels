@@ -176,3 +176,30 @@ vs STRATEGY §9: median plays 436 (goal 500; last week 361) · skip 56.0% (< 45;
 - 2026-12-31 TREND evening: proposed 2 (P1231P-1 Jam Saheb, Warsaw's 'Good Maharaja', now in NCERT Class 10, 34/40, confirm '650' in a second full article; P1231P-2 Mal village's first ST bus since Independence, 31/40, weak visuals). Graded: P1231A-1 (train timetable) and P1231A-2 (Delimitation Commission) both APPROVED same morning and posted 10:05 and 12:30, so today's two-Trend cap was used and the 31st-night road closure was skipped; P1230P-1 (₹1 freeze) open till 1 Jan 18:30, unanswered; none expired. No new numbers beyond the 29 Dec PREP read. Note: the 2026 CG Road closure order only appeared on 31 Dec morning, too late for a Trend slot; the best pass was a national education story with a Gujarat hero, found by reading the full body of a DeshGujarat roundup, not its headline.
 - 2027-01-01 TREND evening: proposed 2 (P0101P-1 Delhi–Vadodara Expressway last Gujarat gap open, 10-day toll-free trial, 30/40, km/speed rest on DeshGujarat + a derivative copy; P0101P-2 Flower Show ₹500 VIP slots scrapped in 24 h, 31/40, outlets differ on who cancelled). Graded: P0101A-1 (ration strike) and P0101A-2 (Modhera 1,000) both APPROVED same morning ("Approve both") and built for 12:30 and 17:00, so the two-Trend cap is used and tonight's proposals are for 2 Jan; P1230P-1 (₹1 freeze) closes today 18:30 unanswered; P1231P-1/-2 still open; none expired. No new numbers beyond the 29 Dec PREP read. Note: the `deshgujarat.com 2027/01/01` extended search again gave the day's list first try; Swarajya copies DeshGujarat, so it is not an independent second source; the best "this is so us" lead (Blinkit shrikhand/chaas) was single-outlet.
 - 2027-01-02 TREND evening: proposed 2 for Sun 3 Jan (P0102P-1 AMC's proposed second-car pollution charge, 0.25% → up to 2%, 15-day objections, 34/40; P0102P-2 Dakor laddu "hike" denied by the temple, ₹20/₹50-for-3, 31/40, bhet counts disputed). Graded: P0102A-1 (GSRTC logo) and P0102A-2 (Flower Show Guinness) both APPROVED same morning and built for 13:30 and 15:30, so the two-Trend cap is used; P0101P-2 (VIP slots) CLOSED as merged into P0102A-2; P1231P-2 (Mal ST bus) closes today 18:30 unanswered; P0101P-1 and P1231P-1 open till 3 Jan 18:30. No new numbers beyond the 29 Dec PREP read. Note: the `deshgujarat.com 2027/01/02` extended search worked first try again; the Dakor pass came from the "latest" list and a Gujarati-outlet search, where Sandesh/GSTV carried the hike and the clarification side by side, so on rumour stories read the later article, not the first headline.
+
+## Weekly look-back, 2 Jan 2027 (Mon 28 Dec – Sat 2 Jan; vidIQ read 2 Jan 16:50 IST, 18 Reels, lifetime to date; account read same time)
+| Posted (IST) | Reel | Plays | Skip % | Watched % | Shares | Saves | Secs |
+|---|---|---|---|---|---|---|---|
+| Mon 28 · 21:01 | Trend: 1 Jan rules, WhatsApp SIM | 1,878 | 42.4 | 39.8 | 14 | 8 | 30 |
+| Tue 29 · 16:39 | Trend: Amba ₹23 lakh → ₹16 cr | 1,843 | 52.1 | 37.4 | 8 | 5 | 27 |
+| Thu 31 · 13:21 | Super Kaand review (124 s) | 1,574 | 69.2 | 7.7 | 57 | 3 | 124 |
+| Tue 29 · 19:29 | Gujarat has three New Years | 1,317 | 55.9 | 31.4 | 13 | 11 | 30 |
+| Wed 30 · 09:05 | Super Kaand: one studio, ten years | 1,254 | 63.3 | – | 3 | 1 | – |
+| Fri 1 · 10:23 | Ba's 2027 resolutions, 5 kahevats | 717 | 61.7 | 20.1 | 5 | 6 | 38 |
+| Mon 28 · 10:02 | Rogan art of Nirona | 657 | 56.3 | 27.2 | 2 | 2 | 39 |
+| Thu 31 · 12:33 | Trend: Delimitation Commission | 561 | 66.2 | 19.9 | 0 | 3 | 30 |
+| Fri 1 · 12:33 | Trend: ration shop strike | 331 | 68.3 | 15.1 | 1 | 0 | 32 |
+| Mon 28 · 08:51 | Trend: Capt. Smit Machchhar | 197 | 57.5 | 22.7 | 0 | 0 | 30 |
+| Wed 30 · 19:33 | K. M. Munshi, who was 'Ghanshyam'? | 191 | 65.5 | 16.4 | 9 | 1 | 37 |
+| Thu 31 · 10:06 | Trend: new train timetable | 185 | 60.8 | 19.3 | 0 | 0 | 31 |
+| Sat 2 · 15:34 | Trend: Flower Show Guinness (3 h old) | 184 | 67.6 | 14.7 | 0 | 0 | 31 |
+| Fri 1 · 17:02 | Trend: Modhera 1,000 years | 164 | 69.2 | 12.7 | 0 | 0 | 31 |
+| Tue 29 · 12:34 | Trend: TRAI outage rule | 163 | 69.0 | 17.9 | 0 | 0 | 31 |
+| Mon 28 · 19:39 | Dumas lokvayka (57 s) | 150 | 56.3 | 14.8 | 2 | 0 | 57 |
+| Sat 2 · 13:34 | Trend: GSRTC logo (5 h old) | 147 | 61.4 | 26.9 | 0 | 0 | 28 |
+| Fri 1 · 20:31 | Dalpatram's Karoliyo (trial, 58 s) | 131 | 52.0 | 13.2 | 2 | 0 | 58 |
+vs STRATEGY §9: median plays 264 (goal 500; last week 436, DOWN) · skip 60.8% (< 45; 1 of 18 met) · watched 21.0% (≥ 35; 2 of 18 met) · shares per 1,000 10.0 (≥ 8, MET, but 57 of 116 came from one review) · saves 40 (72 last week) · follows: +30 / −6 in 7 days on 25,976 account views = 1.2 per 1,000 (goal 6) · followers 522 (493 on 27 Dec).
+- REPEAT: the viewer's own stake in line 1 at ≤ 30 s ("your WhatsApp", "₹23 lakh → ₹16 cr", "which New Year is biggest at your home?"): the only three Reels with watched % above 31 and the week's best hold.
+- STOP: three posts a day. 18 Reels in 6 days (10 of them Trend Reels, median ~190 plays) pulled the median from 436 to 264; the "one post a day" rhythm plus at most ONE Trend Reel a day, 60+ min from 19:30. Also stop anything over 35 s: Dumas 57 s, Karoliyo 58 s and the 124 s review had the three worst watched % (7.7–14.8).
+- WATCH: the Super Kaand review got 36 shares per 1,000 at 124 s; a 30 s cut of a first-person verdict could keep the shares and fix the hold. Planned culture Reels without a personal stake (Munshi 191, Modhera 164) stall; give every culture Reel a "you" question in line 1.
+- Plan w/c 4 Jan (otlo/plans/2027-01-04.md, PROPOSED): 7 Reels at 19:30, six new + the approved kite explainer (Sat 9 Jan, 44 s: trim to ≤ 35 s recommended); every new script 28–31 s with a "you" line.

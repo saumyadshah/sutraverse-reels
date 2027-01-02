@@ -39,7 +39,7 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 - Unsung freedom fighters: Bhikaiji Cama (Bombay-born Parsi, first flag in Stuttgart 1907, Gujarati roots: check) · A · 15 Aug · archive · check
 - Dandi March: 24 days, 390 km, the villages on the route · C/D · 12 Mar · route map · Gandhi Heritage Portal
 - Bardoli Satyagraha 1928: how Vallabhbhai became "Sardar" · D · anniversary · archive · histories
-- Kutch's Lakhpat: a port town that emptied when the Indus moved · K · Rann Utsav season · photos · histories
+- Kutch's Lakhpat: a port town that emptied when the Indus moved · K · Rann Utsav season · photos · histories · PLANNED 4 Jan 2027 (plan 2027-01-04 #1)
 - Sidi Saiyyed jali: the tree of life in stone (IIM logo) · C · Ahmedabad heritage week · photos · AMC heritage
 - Ahmedabad's pols and secret passages · C · World Heritage City day · photos · AMC heritage
 - Bhuj's Aina Mahal and the sailor Ramsinh Malam · K · Rann Utsav · photos · Kutch museum
@@ -65,7 +65,7 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 
 ## 4. Food & visrati vangio (સ્વાદ)
 - Umbadiyu follow-up: undhiyu vs umbadiyu vs ponkh · D/S · Uttarayan · photos · recipes from two sources
-- Khichdo of Uttarayan · A · 14 Jan · photos · cooks
+- Khichdo of Uttarayan · A · 14 Jan · photos · cooks · PLANNED 10 Jan 2027 (plan 2027-01-04 #7)
 - Ponkh season in Surat · D · Dec-Jan · photos · news
 - Locho: a "mistake" that became Surat's breakfast · D · food story · photos · two sources for the origin claim
 - Dabeli: Mandvi's Keshavji Gabha Chudasama and the 1960s origin story · K · Mandvi peg · photos · check origin claims
@@ -127,5 +127,19 @@ Columns: idea · region (K Kutch, S Saurashtra, N North, C Central, D South, A a
 - Gujarat's three New Years (Bestu Varas, 1 Jan, Navroz) · A/D · New Year week · calendars + Commons Udvada · DeshGujarat, holiday list · PLANNED 29 Dec 2026
 - Uttarayan sweet shelf: chikki, tal sankli, mamra laddu (carousel) · A · 10 days before 14 Jan · real photos · two recipes · PLANNED 3 Jan 2027
 - Ponkh nagar: Surat's 15-day green-grain season · D · Dec-Jan (with a dated ponkh-nagar opening) · real photos · Surat news, two outlets
+
+## Added 2 Jan 2027 (Saturday plan)
+- Ba's five winter words (ટાઢ, તાપણું, સગડી, ગોદડું, કાનટોપી) · A · January cold · real photos + type · GujaratiLexicon, Bhagavadgomandal · PLANNED 5 Jan 2027
+- Every Uttarayan terrace has these six people (ઘરની વાત) · A · Uttarayan week · real terrace/object photos, no drawn people · GujaratiLexicon (kinna, firki, lapet) · PLANNED 6 Jan 2027
+- Kai Po Che!: the terrace cry a film taught India (Behind the Screen) · C/N (Vadnagar) · Uttarayan week · official poster · Wikipedia, DeshGujarat 2012 · PLANNED 7 Jan 2027
+- Hind Swaraj: written in Gujarati on a ship in 1909, banned in 1910 (One Book) · A/S · 9 Jan Pravasi Bharatiya Divas · Commons title pages · Wikipedia, mkgandhi.org, Countercurrents · PLANNED 8 Jan 2027
+- Bhunga: Kutch's round houses that stood in the 2001 earthquake · K · Rann Utsav / 26 Jan anniversary · Commons photos + diagram · Outlook Traveller, The Diplomat, World Housing Encyclopedia · RESERVE A w/c 4 Jan
+- Sindri Fort and the Allah Bund: the 1819 quake drowned a fort and raised a natural dam · K · Rann Utsav season · map + Commons engravings · Wikipedia Sindri Fort, CIRES (Bilham) chronology
+- Vinod Bhatt: Gujarati humour's best-loved columnist · A · 14 Jan birthday (check) · book covers, Commons portrait · Vishwakosh, Gujarati Sahitya Parishad
+- Mareez: "Gujarati gazal's Ghalib", death anniversary 19 Jan (check) · D (Surat) · old Surat photos · Vishwakosh, Rekhta Gujarati
+- Bhujodi weavers and the winter dhablo (shawl) · K · winter / Rann Utsav · Commons photos · Gujarat Tourism, craft sources
+- Vasi Uttarayan: why Gujarat gets a second kite day on 15 Jan · A · 15 Jan · terrace photos · Drik Panchang, Gujarat holiday list
+- Kochrab Ashram: Gandhi's first ashram in India (Ahmedabad, 1915) · C · 25 May founding / Pravasi week · Commons photos · Gandhi Heritage Portal, Wikipedia
+- Uttarayan bird-rescue helplines (Karuna Abhiyan): what to do if you find an injured bird · A · 10–20 Jan · official graphics only · Gujarat Forest Dept., official press release (save post)
 
 (Add 10 ideas every Saturday from STRATEGY4.md §4.)

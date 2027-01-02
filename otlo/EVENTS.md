@@ -31,7 +31,9 @@ CONFIRMED = official page or two independent sources for this year's dates. EXPE
 
 | 16 Dec 2026 – 14 Jan 2027 (Sun enters Makar ~21:10–21:14 IST, 14 Jan) | Kamurta: Hindu wedding muhurats pause; resume 15 Jan | all Gujarat | CONFIRMED | DeshGujarat 16 Dec 2026; Free Press Journal (Kharmas 2026) | already posted 9 Dec |
 | from 27 Dec 2026 | IMD cold-wave forecast, parts of Gujarat | Kutch, Saurashtra, North | EXPECTED (headline seen 26 Dec; open the IMD note) | DeshGujarat related story | Naliya already posted 12 Dec |
-| 1 Jan 2027 | Super Kaand (Gujarati film) release | theatres | EXPECTED (District listing read 26 Dec; IMDb listing tt44112305; needs an official/press source) | district.in; imdb.com | plan 31 Dec #4; reactions Tue 5 Jan |
+| 1 Jan 2027 | Super Kaand (Gujarati film) release | theatres | RELEASED (OTLO review posted 31 Dec after the premiere) | district.in; imdb.com | box-office figures not published as of 2 Jan: Reserve B in plans/2027-01-04.md |
+| 8 Jan 2027 | No Gujarati theatrical release found (Hindi: Golmaal 5) | – | CHECKED 2 Jan | vtvgujarati.com 23 Dec 2026; Wikipedia 2026 list | no Friday ni Film w/c 4 Jan |
+| 9 Jan 2027 | Pravasi Bharatiya Divas (Gandhi's return, 9 Jan 1915) | – | CONFIRMED (fixed date) | MEA PBD page; mkgandhi.org | plan 2027-01-04 #5 Hind Swaraj |
 
 ## Process
 - WEEKLY PLAN (Saturday): read this file after STRATEGY.md; re-check every EXPECTED row in the next 21 days; update Status and sources here; plan ≥2 pegged food/festival Reels when one qualifies.
