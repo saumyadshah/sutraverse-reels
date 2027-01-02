@@ -1,8 +1,8 @@
 [
  {
-  "id": "whale",
-  "title": "Photo: DeshGujarat",
-  "author": "Photo: DeshGujarat",
+  "id": "cert",
+  "title": "Photo via DeshGujarat",
+  "author": "Photo via DeshGujarat",
   "licence": "official promotional artwork, used with credit for news/commentary",
   "url": "https://deshgujarat.com/2027/01/01/ahmedabad-flower-show-2027-sets-two-guinness-world-records/"
  },
@@ -26,5 +26,12 @@
   "author": "Harshil169",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Sabarmati_Riverfront_in_evening.jpg"
+ },
+ {
+  "id": "whale",
+  "title": "Photo: Gujarat Samachar (upscaled copy of gsimg)",
+  "author": "Photo: Gujarat Samachar",
+  "licence": "news photo, used with credit for news/commentary",
+  "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-flower-show-sets-two-new-guinness-world-records-makes-it-four-years-in-a-row-38506659849"
  }
 ]

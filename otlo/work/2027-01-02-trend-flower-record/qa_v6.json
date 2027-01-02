@@ -1,0 +1,148 @@
+{
+ "engine": "hyperframes 0.10.33 + ffmpeg-skill",
+ "duration": 31.0,
+ "lines": [
+  {
+   "id": "s1",
+   "s": 0.0,
+   "e": 4.647,
+   "gu": "અમદાવાદના ફ્લાવર શોની ફૂલોની વ્હેલ હવે ગિનેસ વર્લ્ડ રેકોર્ડ છે.",
+   "en": [
+    "The flower whale at Ahmedabad's Flower Show",
+    "is now a Guinness World Record."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s2",
+   "s": 4.647,
+   "e": 9.636,
+   "gu": "તેત્રીસ મીટર લાંબી, એકવીસ મીટર પહોળી, ને દસ મીટર ઊંચી.",
+   "en": [
+    "33 metres long, 21 metres wide,",
+    "10 metres high."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s3",
+   "s": 9.636,
+   "e": 15.083,
+   "gu": "બીજો રેકોર્ડ: બરણીમાં આખું જંગલ, દુનિયાનું સૌથી મોટું ટેરેરિયમ.",
+   "en": [
+    "Record two: a whole forest in a jar,",
+    "the world's largest jar terrarium."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s4",
+   "s": 15.083,
+   "e": 20.164,
+   "gu": "ને આ સતત ચોથું વર્ષ છે. 2024થી અમદાવાદના નામે છ રેકોર્ડ.",
+   "en": [
+    "And it's the fourth year in a row:",
+    "six records for Ahmedabad since 2024."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s5",
+   "s": 20.164,
+   "e": 25.207,
+   "gu": "શો રિવરફ્રન્ટ પર સત્તર જાન્યુઆરી સુધી. ટિકિટ સો રૂપિયા, શનિ-રવિ એકસો ત્રીસ.",
+   "en": [
+    "On at the Riverfront till 17 January.",
+    "₹100, ₹130 on weekends."
+   ],
+   "who": ""
+  },
+  {
+   "id": "s6",
+   "s": 25.207,
+   "e": 28.401,
+   "gu": "જેની સાથે ફ્લાવર શો જવાના છો, એને ટેગ કરો.",
+   "en": [
+    "Tag the person you're going",
+    "to the Flower Show with."
+   ],
+   "who": ""
+  }
+ ],
+ "check_errors": 0,
+ "check_warnings": [
+  "duplicate_media_discovery_risk",
+  "duplicate_media_discovery_risk",
+  "overlapping_gsap_tweens",
+  "composition_file_too_large",
+  "timeline_track_too_dense",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "nested_structure_needs_subcomposition",
+  "container_overflow",
+  "container_overflow",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone",
+  "outside_safe_zone"
+ ],
+ "platform_check": true,
+ "platform_report": "  13 checks, 0 failed, 1 warnings",
+ "chars_per_sec": [
+  13.6,
+  10.8,
+  11.6,
+  11.0,
+  14.9,
+  13.1
+ ],
+ "sfx_to_voice_peak": 0.37,
+ "music_credit": "",
+ "flash_frames_repaired": []
+}

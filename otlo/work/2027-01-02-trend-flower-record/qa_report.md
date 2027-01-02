@@ -1,0 +1,12 @@
+# QA report: Trend P0102A-2 · Ahmedabad Flower Show 2027 sets two Guinness World Records (Studio 4.0 explainer, 2 Jan 2027)
+- Approved by Saumya in the morning Trend Desk chat, 2 Jan 2027 ("Both"), hook A by default. Built inside "good until" (3 Jan 12:00). Closes the overlapping P0101P-2 (VIP slots).
+- Facts on screen: two records recognised 1 Jan (largest mammal flower sculpture, whale 33.22 x 21.13 x 10.29 m; largest jar terrarium, 5.02 m); fourth year in a row, six records since 2024 with each year's record (DeshGujarat 1 Jan; Gujarat Samachar English 1 Jan; ThePrint 1 Jan headline). Show till 17 Jan; Rs 100 regular days, Rs 130 weekends/holidays, Atal Bridge included (DeshGujarat 29 Dec; GS English 1 Jan). Kept off screen: ~19,000 day-one visitors (one source).
+- Duration 31.0 s; HyperFrames check 0 errors; reels check 13 checks, 0 failed (warning: no subtitle track, subs burned in); -14.2 LUFS, TP -1.6 dBTP.
+- Voice: single take Sadaltager, tightened 0.35, paced 9.5 → 9.9 letters/s; wordtime 6 lines, 0 warnings.
+- Graphics land on words: metre counter 0 → 33 under the hook; whale diagram drawn roughly to scale with length, width, height landing on each number and a 12 m bus for scale; jar fills with forest, person for scale, 5.02 m; record ladder 2024 → 2027 one rung per year; ticket card rows on "સત્તર જાન્યુઆરી", "સો", "એકસો ત્રીસ"; Guinness certificate photo + tag seal.
+- Layers: R (news photos of this year's whale and the certificate hand-over, credited; Commons photos of the 2025 show and the Riverfront), G (counter, scale diagram, jar build, ladder, ticket card), T (kinetic Gujarati + English, mild music). No AI images, no 3D, no characters.
+- Frame 0: real aerial photo of the flower whale pushing in + hook A + counter running.
+- Text: text_inventory.txt proofread word by word.
+- Frame review every 0.5 s (contact_05s.jpg). Fixed after review: the whale outline read as a fish and was not to scale (redrawn as a whale with a pectoral fin and horizontal flukes, height scaled to 10.3 m against 33 m); the scale credit ran off the right edge (moved beside the bus); counter box and credits lifted clear of the subtitles.
+- Cover: separate cover.jpg (real whale, "ફૂલોની વ્હેલ / વિશ્વ રેકોર્ડ"), cover_check OK, readable at 150 px. Caption: caption_lint OK (v5).
+- Not perfect: the only real photo of this year's whale is a 656 px news frame (soft when enlarged); no licensed photo of the jar terrarium, so that beat is a diagram.

@@ -1,0 +1,33 @@
+{
+  "series": "OTLO Trend",
+  "needs_approval": true,
+  "show_me_first": false,
+  "tags": "none",
+  "dir": "otlo/work/2027-01-02-trend-flower-record",
+  "time": "2027-01-02T15:30+05:30",
+  "title": "Ahmedabad Flower Show's 33 m flower whale is a Guinness World Record (and so is a jar): 4 years, 6 records",
+  "proposal_id": "P0102A-2",
+  "approved": "Saumya in chat 2 Jan 2027 morning ('Both'), hook A; closes P0101P-2",
+  "facts_verified": [
+    "Two Guinness records recognised 1 Jan 2027; whale 33.22 x 21.13 x 10.292 m; jar terrarium 5.024 m, 49.40 m3: DeshGujarat 1 Jan; GS English 1 Jan; ThePrint 1 Jan",
+    "Four years in a row, six since 2024 (2024 flower wall, 2025 bouquet, 2026 mandala + Sardar Patel portrait): DeshGujarat; GS English",
+    "1-17 Jan; Rs 100 regular days, Rs 130 Sat/Sun/holidays; Atal Bridge included: DeshGujarat 29 Dec; GS English 1 Jan",
+    "Kept off screen: ~19,000 day-one visitors (DeshGujarat only)"
+  ],
+  "quality_bar": {
+    "studio": "4.0",
+    "hyperframes_check_errors": 0,
+    "reels_check": "13 checks, 0 failed, 1 warning (no subtitle track; subs burned in)",
+    "duration_s": 31.0,
+    "frame_review": "every 0.5 s",
+    "qa_report": "otlo/work/2027-01-02-trend-flower-record/qa_report.md",
+    "contact_sheet": "otlo/work/2027-01-02-trend-flower-record/contact_05s.jpg",
+    "caption_lint": "OK (v5)",
+    "cover_check": "OK"
+  },
+  "critical_review": "Strongest: the real whale at frame 0 with a counter; a to-scale size diagram with a bus makes 33 m tangible; the streak ladder gives a pride beat; a useful ticket card for weekend visitors; ends on the real certificate photo. Weakest: whale photo is a soft 656 px news frame; jar beat is a diagram only; fourth Flower Show topic in three weeks.",
+  "neutrality": "Civic pride news; officials in the certificate photo are not named.",
+  "caption_file": "otlo/work/2027-01-02-trend-flower-record/caption.txt",
+  "cover": "otlo/work/2027-01-02-trend-flower-record/cover.jpg",
+  "publish_plan": "Metricool 15:30 IST with cover.jpg"
+}
