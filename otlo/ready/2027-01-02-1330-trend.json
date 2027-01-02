@@ -29,5 +29,12 @@
   "neutrality": "Civic/design news, no party or official named.",
   "caption_file": "otlo/work/2027-01-02-trend-gsrtc-logo/caption.txt",
   "cover": "otlo/work/2027-01-02-trend-gsrtc-logo/cover.jpg",
-  "publish_plan": "Metricool 13:30 IST with cover.jpg"
+  "publish_plan": "Metricool 13:30 IST with cover.jpg",
+  "metricool_post": {
+    "id": 499020238,
+    "uuid": "6704029976435117709",
+    "scheduled": "2027-01-02T13:30 Asia/Calcutta",
+    "cover": "videoThumbnailUrl set (cover.jpg)",
+    "status": "PENDING"
+  }
 }
