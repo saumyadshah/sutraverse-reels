@@ -29,5 +29,12 @@
   "neutrality": "Civic pride news; officials in the certificate photo are not named.",
   "caption_file": "otlo/work/2027-01-02-trend-flower-record/caption.txt",
   "cover": "otlo/work/2027-01-02-trend-flower-record/cover.jpg",
-  "publish_plan": "Metricool 15:30 IST with cover.jpg"
+  "publish_plan": "Metricool 15:30 IST with cover.jpg",
+  "metricool_post": {
+    "id": 499029155,
+    "uuid": "-6772726397705630787",
+    "scheduled": "2027-01-02T15:30 Asia/Calcutta",
+    "cover": "videoThumbnailUrl set (cover.jpg)",
+    "status": "PENDING"
+  }
 }
